@@ -8310,27 +8310,14 @@
               </node>
             </node>
             <node concept="3cpWs6" id="1bcTgnJz2mi" role="3cqZAp">
-              <node concept="3cpWs3" id="1bcTgnJz2ml" role="3cqZAk">
-                <node concept="2OqwBi" id="1bcTgnJz2mm" role="3uHU7w">
-                  <node concept="37vLTw" id="1bcTgnJz2mn" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1bcTgnJz2lt" resolve="props" />
-                  </node>
-                  <node concept="liA8E" id="1bcTgnJz2mo" role="2OqNvi">
-                    <ref role="37wK5l" to="33ny:~Properties.getProperty(java.lang.String)" resolve="getProperty" />
-                    <node concept="Xl_RD" id="1bcTgnJz2mp" role="37wK5m">
-                      <property role="Xl_RC" value="mpsBootstrapCore.version.bugfixNr" />
-                    </node>
-                  </node>
+              <node concept="2OqwBi" id="1bcTgnJz2mq" role="3cqZAk">
+                <node concept="37vLTw" id="1bcTgnJz2mr" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1bcTgnJz2lt" resolve="props" />
                 </node>
-                <node concept="2OqwBi" id="1bcTgnJz2mq" role="3uHU7B">
-                  <node concept="37vLTw" id="1bcTgnJz2mr" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1bcTgnJz2lt" resolve="props" />
-                  </node>
-                  <node concept="liA8E" id="1bcTgnJz2ms" role="2OqNvi">
-                    <ref role="37wK5l" to="33ny:~Properties.getProperty(java.lang.String)" resolve="getProperty" />
-                    <node concept="Xl_RD" id="1bcTgnJz2mt" role="37wK5m">
-                      <property role="Xl_RC" value="mpsBootstrapCore.version" />
-                    </node>
+                <node concept="liA8E" id="1bcTgnJz2ms" role="2OqNvi">
+                  <ref role="37wK5l" to="33ny:~Properties.getProperty(java.lang.String)" resolve="getProperty" />
+                  <node concept="Xl_RD" id="1bcTgnJz2mt" role="37wK5m">
+                    <property role="Xl_RC" value="mpsBootstrapCore.version" />
                   </node>
                 </node>
               </node>
