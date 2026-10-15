@@ -29,8 +29,8 @@
     <import index="ivtb" ref="r:25091019-42b3-4abf-873c-094c1af46a65(regelspraak.translator)" />
     <import index="df4k" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.editor.runtime.deletionApprover(MPS.Editor/)" />
     <import index="b3he" ref="r:450f3072-302f-4926-a072-11cf949c7ff9(RekenkundigeFuncties_Test.Afronden.Afronden)" />
-    <import index="ekwn" ref="r:9832fb5f-2578-4b58-8014-a5de79da988e(jetbrains.mps.ide.editor.actions)" />
     <import index="f4zo" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.openapi.editor.cells(MPS.Editor/)" />
+    <import index="ekwn" ref="r:9832fb5f-2578-4b58-8014-a5de79da988e(jetbrains.mps.ide.editor.actions)" />
     <import index="kv4l" ref="r:333ffe06-45a6-4a2f-9f2c-e32da362f291(interpreter.debug.behavior)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
     <import index="ykqi" ref="r:c71b9efb-c880-476d-a07a-2493b4c1967f(gegevensspraak.base)" implicit="true" />
@@ -2446,7 +2446,7 @@
             <node concept="2boe1X" id="1nxn9podHa$" role="1wO7i6">
               <node concept="3_mHL5" id="1nxn9podHa_" role="2bokzF">
                 <node concept="c2t0s" id="6kT5D6kWD1C" role="eaaoM">
-                  <ref role="Qu8KH" to="n7la:6kT5D6kWD0g" resolve=" realdummy" />
+                  <ref role="Qu8KH" to="n7la:6kT5D6kWD0g" resolve="realdummy" />
                 </node>
                 <node concept="3_kdyS" id="1nxn9podHhf" role="pQQuc">
                   <ref role="Qu8KH" to="n7la:2ONNSf1DC6O" resolve="Rekening" />
@@ -2876,7 +2876,7 @@
             <node concept="2boe1X" id="4WdfOwuuHKb" role="1wO7i6">
               <node concept="3_mHL5" id="4WdfOwuuHKc" role="2bokzF">
                 <node concept="c2t0s" id="4WdfOwuuHKd" role="eaaoM">
-                  <ref role="Qu8KH" to="n7la:6kT5D6kWD0g" resolve=" realdummy" />
+                  <ref role="Qu8KH" to="n7la:6kT5D6kWD0g" resolve="realdummy" />
                 </node>
                 <node concept="3_kdyS" id="4WdfOwuuHKe" role="pQQuc">
                   <ref role="Qu8KH" to="n7la:2ONNSf1DC6O" resolve="Rekening" />
@@ -4327,206 +4327,6 @@
       </node>
     </node>
   </node>
-  <node concept="LiM7Y" id="2FrD_$fN4HK">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_WisselTallenNaarDecimalen" />
-    <node concept="1qefOq" id="2FrD_$fN4JN" role="25YQCW">
-      <node concept="29kKyO" id="2FrD_$fN4JL" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2FrD_$fN4JM" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR2TCg" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FrD_$fN4KB" role="25YQFr">
-      <node concept="29kKyO" id="2FrD_$fN4K_" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="1" />
-        <node concept="2MOiMP" id="2FrD_$fN4KA" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2FrD_$fN4Ql" role="LjaKd">
-      <node concept="2HxZob" id="2FrD_$fN4Qj" role="3cqZAp">
-        <node concept="1iFQzN" id="2FrD_$fN4QA" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="3JRruOfKua7" role="3cqZAp">
-        <node concept="pLAjd" id="3JRruOfKua9" role="yd6KS">
-          <property role="pLAjf" value="VK_DOWN" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FrD_$fN52e" role="3cqZAp">
-        <node concept="pLAjd" id="2FrD_$fN52g" role="yd6KS">
-          <property role="pLAjf" value="VK_ENTER" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2FrD_$fNkNF">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_VulOngeldigeCijferInVoorTallen" />
-    <node concept="1qefOq" id="2FrD_$fNkUe" role="25YQCW">
-      <node concept="29kKyO" id="2FrD_$fNkUc" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2FrD_$fNkUd" role="29kKy2" />
-        <node concept="LIFWc" id="3JRruOfKEeC" role="lGtFl">
-          <property role="LIFWa" value="1" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="1" />
-          <property role="p6zMs" value="1" />
-          <property role="LIFWd" value="ASEC_property_powerOf10" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FrD_$fNkV1" role="25YQFr">
-      <node concept="29kKyO" id="2FrD_$fNkUZ" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2FrD_$fNkV0" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2FrD_$fNlpm" role="LjaKd">
-      <node concept="2TK7Tu" id="2FrD_$fNlpl" role="3cqZAp">
-        <property role="2TTd_B" value="2" />
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="3JRruOfKM3_">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_WisselDecimalenNaarTallen" />
-    <node concept="1qefOq" id="3JRruOfKM58" role="25YQCW">
-      <node concept="29kKyO" id="3JRruOfKM56" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <node concept="2MOiMP" id="3JRruOfKM57" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3fJ2" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="3JRruOfKM5p" role="25YQFr">
-      <node concept="29kKyO" id="3JRruOfKM5F" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="3JRruOfKM5G" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="3JRruOfKMbr" role="LjaKd">
-      <node concept="2HxZob" id="3JRruOfKMbp" role="3cqZAp">
-        <node concept="1iFQzN" id="3JRruOfKMbG" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="3JRruOfKMhq" role="3cqZAp">
-        <node concept="pLAjd" id="3JRruOfKMhs" role="yd6KS">
-          <property role="pLAjf" value="VK_ENTER" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="3JRruOfLg7Q">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_VulGeldigeCijferInVoorTallen" />
-    <node concept="1qefOq" id="3JRruOfLg7R" role="25YQCW">
-      <node concept="29kKyO" id="3JRruOfLg7S" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="3JRruOfLg7T" role="29kKy2" />
-        <node concept="LIFWc" id="3JRruOfLgEx" role="lGtFl">
-          <property role="LIFWa" value="1" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="1" />
-          <property role="p6zMs" value="1" />
-          <property role="LIFWd" value="ASEC_property_powerOf10" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="3JRruOfLg7V" role="25YQFr">
-      <node concept="29kKyO" id="3JRruOfLg7W" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-2" />
-        <node concept="2MOiMP" id="3JRruOfLg7X" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="3JRruOfLg7Y" role="LjaKd">
-      <node concept="2TK7Tu" id="3JRruOfLg7Z" role="3cqZAp">
-        <property role="2TTd_B" value="0" />
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2FAlTN$x4_t">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_BackspaceAction" />
-    <node concept="1qefOq" id="2FAlTN$x5EK" role="25YQCW">
-      <node concept="29kKyO" id="2FAlTN$x5EI" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-2" />
-        <node concept="2MOiMP" id="2FAlTN$x5EJ" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3fQW" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FAlTN$x6Nk" role="25YQFr">
-      <node concept="29kKyO" id="2FAlTN$x6Ni" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2FAlTN$x6Nj" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2FAlTN$x8eB" role="LjaKd">
-      <node concept="2HxZob" id="2FAlTN$IFwv" role="3cqZAp">
-        <node concept="1iFQzN" id="2FAlTN$IFwL" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:7HPyHg86S0x" resolve="Backspace" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2FAlTN$IccP">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_KeyMap" />
-    <node concept="1qefOq" id="2FAlTN$IcdS" role="25YQCW">
-      <node concept="29kKyO" id="2FAlTN$IcdQ" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2FAlTN$IcdR" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3g02" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FAlTN$IceG" role="25YQFr">
-      <node concept="29kKyO" id="2FAlTN$IceE" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-2" />
-        <node concept="2MOiMP" id="2FAlTN$IceF" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2FAlTN$IckT" role="LjaKd">
-      <node concept="2TK7Tu" id="2FAlTN$IckS" role="3cqZAp">
-        <property role="2TTd_B" value="0" />
-      </node>
-    </node>
-  </node>
   <node concept="LiM7Y" id="2FAlTNGhcxK">
     <property role="3GE5qa" value="afronding_editor_tests" />
     <property role="TrG5h" value="Afronden_WisselTallenNaarGeheelGetal" />
@@ -4570,162 +4370,6 @@
       <node concept="yd1bK" id="2FAlTNGhdkZ" role="3cqZAp">
         <node concept="pLAjd" id="2FAlTNGhdl1" role="yd6KS">
           <property role="pLAjf" value="VK_ENTER" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2FAlTNKTxWV">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_WisselGeheelGetalNaarDecimalen" />
-    <node concept="1qefOq" id="2FAlTNKTyfa" role="25YQCW">
-      <node concept="29kKyO" id="2FAlTNKTyf8" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <node concept="2MOiMP" id="2FAlTNKTyf9" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3gvI" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FAlTNKTyj1" role="25YQFr">
-      <node concept="29kKyO" id="2FAlTNKTyiZ" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="1" />
-        <node concept="2MOiMP" id="2FAlTNKTyj0" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2FAlTNKTyHi" role="LjaKd">
-      <node concept="2HxZob" id="2FAlTNKTyHg" role="3cqZAp">
-        <node concept="1iFQzN" id="2FAlTNKTyIJ" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FAlTNKTzfh" role="3cqZAp">
-        <node concept="pLAjd" id="2FAlTNKTzfj" role="yd6KS">
-          <property role="pLAjf" value="VK_DOWN" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FAlTNKTzCo" role="3cqZAp">
-        <node concept="pLAjd" id="2FAlTNKTzCq" role="yd6KS">
-          <property role="pLAjf" value="VK_ENTER" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2FAlTNKTOsE">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_WisselGeheelGetalNaarTallen" />
-    <node concept="3clFbS" id="2FAlTNKTQTE" role="LjaKd">
-      <node concept="2HxZob" id="2FAlTNKTQTC" role="3cqZAp">
-        <node concept="1iFQzN" id="2FAlTNKTQTV" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FAlTNKTR2K" role="3cqZAp">
-        <node concept="pLAjd" id="2FAlTNKTR2M" role="yd6KS">
-          <property role="pLAjf" value="VK_ENTER" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FAlTNKTReq" role="25YQCW">
-      <node concept="29kKyO" id="2FAlTNKTReo" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <node concept="2MOiMP" id="2FAlTNKTRep" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3gBF" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FAlTNKTReH" role="25YQFr">
-      <node concept="29kKyO" id="2FAlTNKTReF" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2FAlTNKTReG" role="29kKy2" />
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2FAlTNKTZ5b">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_WisselDecimalenNaarGeheelGetal" />
-    <node concept="1qefOq" id="2FAlTNKTZ9u" role="25YQCW">
-      <node concept="29kKyO" id="2FAlTNKTZ9s" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="1" />
-        <node concept="2MOiMP" id="2FAlTNKTZ9t" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3gJI" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2FAlTNKTZa1" role="25YQFr">
-      <node concept="29kKyO" id="2FAlTNKTZ9Z" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="0" />
-        <node concept="2MOiMP" id="2FAlTNKTZa0" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2FAlTNKTZiS" role="LjaKd">
-      <node concept="2HxZob" id="2FAlTNKTZiQ" role="3cqZAp">
-        <node concept="1iFQzN" id="2FAlTNKTZj9" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FAlTNKTZMO" role="3cqZAp">
-        <node concept="pLAjd" id="2FAlTNKTZMQ" role="yd6KS">
-          <property role="pLAjf" value="VK_DOWN" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FAlTNKU0iE" role="3cqZAp">
-        <node concept="pLAjd" id="2FAlTNKU0iG" role="yd6KS">
-          <property role="pLAjf" value="VK_DOWN" />
-        </node>
-      </node>
-      <node concept="yd1bK" id="2FAlTNKU0rm" role="3cqZAp">
-        <node concept="pLAjd" id="2FAlTNKU0ro" role="yd6KS">
-          <property role="pLAjf" value="VK_ENTER" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="LiM7Y" id="2j7IssY8ecV">
-    <property role="3GE5qa" value="afronding_editor_tests" />
-    <property role="TrG5h" value="Afronden_BackspaceActionConditie" />
-    <node concept="1qefOq" id="2j7IssY8efe" role="25YQCW">
-      <node concept="29kKyO" id="2j7IssY8efc" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2j7IssY8efd" role="29kKy2" />
-        <node concept="LIFWc" id="1uCdzwR3gPg" role="lGtFl">
-          <property role="LIFWa" value="0" />
-          <property role="OXtK3" value="true" />
-          <property role="p6zMq" value="0" />
-          <property role="p6zMs" value="0" />
-          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
-        </node>
-      </node>
-    </node>
-    <node concept="1qefOq" id="2j7IssY8erJ" role="25YQFr">
-      <node concept="29kKyO" id="2j7IssY8erH" role="1qenE9">
-        <property role="35Sgwk" value="true" />
-        <property role="29kKyf" value="-1" />
-        <node concept="2MOiMP" id="2j7IssY8erI" role="29kKy2" />
-      </node>
-    </node>
-    <node concept="3clFbS" id="2j7IssY8ext" role="LjaKd">
-      <node concept="2HxZob" id="2j7IssY8exr" role="3cqZAp">
-        <node concept="1iFQzN" id="2j7IssY8exI" role="3iKnsn">
-          <ref role="1iFR8X" to="ekwn:7HPyHg86S0x" resolve="Backspace" />
         </node>
       </node>
     </node>
@@ -4903,6 +4547,188 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="2FAlTNKTZ5b">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_WisselDecimalenNaarGeheelGetal" />
+    <node concept="1qefOq" id="2FAlTNKTZ9u" role="25YQCW">
+      <node concept="29kKyO" id="2FAlTNKTZ9s" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="1" />
+        <node concept="2MOiMP" id="2FAlTNKTZ9t" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3gJI" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FAlTNKTZa1" role="25YQFr">
+      <node concept="29kKyO" id="2FAlTNKTZ9Z" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="0" />
+        <node concept="2MOiMP" id="2FAlTNKTZa0" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2FAlTNKTZiS" role="LjaKd">
+      <node concept="2HxZob" id="2FAlTNKTZiQ" role="3cqZAp">
+        <node concept="1iFQzN" id="2FAlTNKTZj9" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FAlTNKTZMO" role="3cqZAp">
+        <node concept="pLAjd" id="2FAlTNKTZMQ" role="yd6KS">
+          <property role="pLAjf" value="VK_DOWN" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FAlTNKU0iE" role="3cqZAp">
+        <node concept="pLAjd" id="2FAlTNKU0iG" role="yd6KS">
+          <property role="pLAjf" value="VK_DOWN" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FAlTNKU0rm" role="3cqZAp">
+        <node concept="pLAjd" id="2FAlTNKU0ro" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2j7IssY8ecV">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_BackspaceActionConditie" />
+    <node concept="1qefOq" id="2j7IssY8efe" role="25YQCW">
+      <node concept="29kKyO" id="2j7IssY8efc" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2j7IssY8efd" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3gPg" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2j7IssY8erJ" role="25YQFr">
+      <node concept="29kKyO" id="2j7IssY8erH" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2j7IssY8erI" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2j7IssY8ext" role="LjaKd">
+      <node concept="2HxZob" id="2j7IssY8exr" role="3cqZAp">
+        <node concept="1iFQzN" id="2j7IssY8exI" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:7HPyHg86S0x" resolve="Backspace" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2FAlTN$x4_t">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_BackspaceAction" />
+    <node concept="1qefOq" id="2FAlTN$x5EK" role="25YQCW">
+      <node concept="29kKyO" id="2FAlTN$x5EI" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-2" />
+        <node concept="2MOiMP" id="2FAlTN$x5EJ" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3fQW" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FAlTN$x6Nk" role="25YQFr">
+      <node concept="29kKyO" id="2FAlTN$x6Ni" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2FAlTN$x6Nj" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2FAlTN$x8eB" role="LjaKd">
+      <node concept="2HxZob" id="2FAlTN$IFwv" role="3cqZAp">
+        <node concept="1iFQzN" id="2FAlTN$IFwL" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:7HPyHg86S0x" resolve="Backspace" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2FrD_$fNkNF">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_VulOngeldigeCijferInVoorTallen" />
+    <node concept="1qefOq" id="2FrD_$fNkUe" role="25YQCW">
+      <node concept="29kKyO" id="2FrD_$fNkUc" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2FrD_$fNkUd" role="29kKy2" />
+        <node concept="LIFWc" id="3JRruOfKEeC" role="lGtFl">
+          <property role="LIFWa" value="1" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="1" />
+          <property role="p6zMs" value="1" />
+          <property role="LIFWd" value="ASEC_property_powerOf10" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FrD_$fNkV1" role="25YQFr">
+      <node concept="29kKyO" id="2FrD_$fNkUZ" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2FrD_$fNkV0" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2FrD_$fNlpm" role="LjaKd">
+      <node concept="2TK7Tu" id="2FrD_$fNlpl" role="3cqZAp">
+        <property role="2TTd_B" value="2" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2FAlTNKTxWV">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_WisselGeheelGetalNaarDecimalen" />
+    <node concept="1qefOq" id="2FAlTNKTyfa" role="25YQCW">
+      <node concept="29kKyO" id="2FAlTNKTyf8" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <node concept="2MOiMP" id="2FAlTNKTyf9" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3gvI" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FAlTNKTyj1" role="25YQFr">
+      <node concept="29kKyO" id="2FAlTNKTyiZ" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="1" />
+        <node concept="2MOiMP" id="2FAlTNKTyj0" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2FAlTNKTyHi" role="LjaKd">
+      <node concept="2HxZob" id="2FAlTNKTyHg" role="3cqZAp">
+        <node concept="1iFQzN" id="2FAlTNKTyIJ" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FAlTNKTzfh" role="3cqZAp">
+        <node concept="pLAjd" id="2FAlTNKTzfj" role="yd6KS">
+          <property role="pLAjf" value="VK_DOWN" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FAlTNKTzCo" role="3cqZAp">
+        <node concept="pLAjd" id="2FAlTNKTzCq" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
   <node concept="LiM7Y" id="B05gQS54DY">
     <property role="3GE5qa" value="afronding_editor_tests" />
     <property role="TrG5h" value="Afronden_WisselDecimalenNaarTallenToontTal" />
@@ -4973,6 +4799,180 @@
         </node>
         <node concept="Xl_RD" id="B05gQS5ahT" role="3tpDZA">
           <property role="Xl_RC" value="-tal" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="3JRruOfLg7Q">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_VulGeldigeCijferInVoorTallen" />
+    <node concept="1qefOq" id="3JRruOfLg7R" role="25YQCW">
+      <node concept="29kKyO" id="3JRruOfLg7S" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="3JRruOfLg7T" role="29kKy2" />
+        <node concept="LIFWc" id="3JRruOfLgEx" role="lGtFl">
+          <property role="LIFWa" value="1" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="1" />
+          <property role="p6zMs" value="1" />
+          <property role="LIFWd" value="ASEC_property_powerOf10" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="3JRruOfLg7V" role="25YQFr">
+      <node concept="29kKyO" id="3JRruOfLg7W" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-2" />
+        <node concept="2MOiMP" id="3JRruOfLg7X" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="3JRruOfLg7Y" role="LjaKd">
+      <node concept="2TK7Tu" id="3JRruOfLg7Z" role="3cqZAp">
+        <property role="2TTd_B" value="0" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2FAlTN$IccP">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_KeyMap" />
+    <node concept="1qefOq" id="2FAlTN$IcdS" role="25YQCW">
+      <node concept="29kKyO" id="2FAlTN$IcdQ" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2FAlTN$IcdR" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3g02" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FAlTN$IceG" role="25YQFr">
+      <node concept="29kKyO" id="2FAlTN$IceE" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-2" />
+        <node concept="2MOiMP" id="2FAlTN$IceF" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2FAlTN$IckT" role="LjaKd">
+      <node concept="2TK7Tu" id="2FAlTN$IckS" role="3cqZAp">
+        <property role="2TTd_B" value="0" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2FAlTNKTOsE">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_WisselGeheelGetalNaarTallen" />
+    <node concept="3clFbS" id="2FAlTNKTQTE" role="LjaKd">
+      <node concept="2HxZob" id="2FAlTNKTQTC" role="3cqZAp">
+        <node concept="1iFQzN" id="2FAlTNKTQTV" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FAlTNKTR2K" role="3cqZAp">
+        <node concept="pLAjd" id="2FAlTNKTR2M" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FAlTNKTReq" role="25YQCW">
+      <node concept="29kKyO" id="2FAlTNKTReo" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <node concept="2MOiMP" id="2FAlTNKTRep" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3gBF" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FAlTNKTReH" role="25YQFr">
+      <node concept="29kKyO" id="2FAlTNKTReF" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2FAlTNKTReG" role="29kKy2" />
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="3JRruOfKM3_">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_WisselDecimalenNaarTallen" />
+    <node concept="1qefOq" id="3JRruOfKM58" role="25YQCW">
+      <node concept="29kKyO" id="3JRruOfKM56" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <node concept="2MOiMP" id="3JRruOfKM57" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR3fJ2" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="3JRruOfKM5p" role="25YQFr">
+      <node concept="29kKyO" id="3JRruOfKM5F" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="3JRruOfKM5G" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="3JRruOfKMbr" role="LjaKd">
+      <node concept="2HxZob" id="3JRruOfKMbp" role="3cqZAp">
+        <node concept="1iFQzN" id="3JRruOfKMbG" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="3JRruOfKMhq" role="3cqZAp">
+        <node concept="pLAjd" id="3JRruOfKMhs" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="2FrD_$fN4HK">
+    <property role="3GE5qa" value="afronding_editor_tests" />
+    <property role="TrG5h" value="Afronden_WisselTallenNaarDecimalen" />
+    <node concept="1qefOq" id="2FrD_$fN4JN" role="25YQCW">
+      <node concept="29kKyO" id="2FrD_$fN4JL" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="-1" />
+        <node concept="2MOiMP" id="2FrD_$fN4JM" role="29kKy2" />
+        <node concept="LIFWc" id="1uCdzwR2TCg" role="lGtFl">
+          <property role="LIFWa" value="0" />
+          <property role="OXtK3" value="true" />
+          <property role="p6zMq" value="0" />
+          <property role="p6zMs" value="0" />
+          <property role="LIFWd" value="AfrondingSoortROAccessModelCell" />
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="2FrD_$fN4KB" role="25YQFr">
+      <node concept="29kKyO" id="2FrD_$fN4K_" role="1qenE9">
+        <property role="35Sgwk" value="true" />
+        <property role="29kKyf" value="1" />
+        <node concept="2MOiMP" id="2FrD_$fN4KA" role="29kKy2" />
+      </node>
+    </node>
+    <node concept="3clFbS" id="2FrD_$fN4Ql" role="LjaKd">
+      <node concept="2HxZob" id="2FrD_$fN4Qj" role="3cqZAp">
+        <node concept="1iFQzN" id="2FrD_$fN4QA" role="3iKnsn">
+          <ref role="1iFR8X" to="ekwn:2XByp9s_j7f" resolve="Complete" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="3JRruOfKua7" role="3cqZAp">
+        <node concept="pLAjd" id="3JRruOfKua9" role="yd6KS">
+          <property role="pLAjf" value="VK_DOWN" />
+        </node>
+      </node>
+      <node concept="yd1bK" id="2FrD_$fN52e" role="3cqZAp">
+        <node concept="pLAjd" id="2FrD_$fN52g" role="yd6KS">
+          <property role="pLAjf" value="VK_ENTER" />
         </node>
       </node>
     </node>

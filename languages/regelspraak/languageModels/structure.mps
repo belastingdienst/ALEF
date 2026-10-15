@@ -1723,7 +1723,7 @@
       <ref role="PrY4T" to="3ic2:2k62pTb3lQI" resolve="Typed" />
     </node>
     <node concept="PrWs8" id="6Cw8uHwQ7Lz" role="PrDN$">
-      <ref role="PrY4T" to="3ic2:7MZNd$UgxhB" resolve="Naamwoord" />
+      <ref role="PrY4T" to="3ic2:4Jsm7EuZdud" resolve="NaamwoordRef" />
     </node>
     <node concept="1TJgyj" id="6Cw8uHsmaR6" role="1TKVEi">
       <property role="IQ2ns" value="7647149462025448902" />
@@ -1932,6 +1932,16 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" to="3ic2:4KQiE3qx$2O" resolve="Rol" />
       <ref role="20ksaX" node="5_kzpqNqH9t" resolve="eigenschap" />
+    </node>
+    <node concept="1TJgyi" id="2JunpjHyeGJ" role="1TKVEl">
+      <property role="IQ2nx" value="3161066882682383151" />
+      <property role="TrG5h" value="showAdjective" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="2JunpjHyeMb" role="1TKVEl">
+      <property role="IQ2nx" value="3161066882682383499" />
+      <property role="TrG5h" value="showOppositeAdjective" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>
   <node concept="1TIwiD" id="R9Qv6ISKy$">
