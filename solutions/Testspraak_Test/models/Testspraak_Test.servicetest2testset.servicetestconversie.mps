@@ -14,6 +14,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342323205923" name="regelspraak.structure.Aggregatie" flags="ng" index="255MOc">
@@ -299,6 +302,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="23WABGScVi4">
@@ -554,63 +558,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="23WABGSepbe">
-    <property role="TrG5h" value="rootmapping" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="23WABGScVi8" resolve="root" />
-    <node concept="1IH5HN" id="23WABGSepbf" role="2785Bw">
-      <ref role="1IJyWM" node="23WABGScViX" resolve="rootlabel" />
-      <node concept="2JwNib" id="6CyhYm2TaIq" role="1IwI06">
-        <property role="2JwNin" value="versteklabel" />
-      </node>
-    </node>
-    <node concept="2JY8Sb" id="46a9zCa4aem" role="2785Bw">
-      <property role="TrG5h" value="id" />
-      <property role="2JYaAr" value="true" />
-      <node concept="2R$z7" id="46a9zCa4aew" role="2JYs8z">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-    </node>
-    <node concept="KB4bO" id="7oFfgdUoUx8" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="branch" />
-      <ref role="KGglo" node="7oFfgdUoUxd" resolve="branchmapping" />
-      <ref role="1fpn6W" node="23WABGScVjq" resolve="branch" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7oFfgdUoUxd">
-    <property role="TrG5h" value="branchmapping" />
-    <ref role="1Ig6_r" node="23WABGScVi_" resolve="branch" />
-    <node concept="1IH5HN" id="7oFfgdUoUxn" role="2785Bw">
-      <ref role="1IJyWM" node="23WABGScVj5" resolve="branchlabel" />
-    </node>
-    <node concept="KB4bO" id="7oFfgdUoUxr" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="leaf" />
-      <property role="3cd6q_" value="leaves" />
-      <ref role="KGglo" node="7oFfgdUoUxw" resolve="leafmapping" />
-      <ref role="1fpn6W" node="23WABGScVlb" resolve="leaf" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7oFfgdUoUxw">
-    <property role="TrG5h" value="leafmapping" />
-    <ref role="1Ig6_r" node="23WABGScVik" resolve="leaf" />
-    <node concept="1IH5HN" id="7oFfgdUoUxx" role="2785Bw">
-      <ref role="1IJyWM" node="23WABGScVjd" resolve="leaflabel" />
-    </node>
-  </node>
-  <node concept="2785BU" id="330Rvj6hnnZ">
-    <property role="TrG5h" value="uitvoer" />
-    <ref role="1Ig6_r" node="23WABGScVi8" resolve="root" />
-    <node concept="1IHXn0" id="330Rvj6hno0" role="2785Bw">
-      <ref role="1IJyWM" node="5ZqGdvBBB1m" resolve="resultaat" />
-    </node>
-    <node concept="KBdxu" id="34lFc31zKis" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="branches" />
-      <ref role="KGglo" node="4k86tUY_YF7" resolve="resultbranchmapping" />
-    </node>
-  </node>
   <node concept="1rXTK1" id="6I4vRQ5A8XS">
     <property role="TrG5h" value="treeflowtest" />
     <node concept="3WogBB" id="6I4vRQ5A8XT" role="vfxHU">
@@ -731,27 +678,6 @@
           </node>
         </node>
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="4V0gIOQvE38">
-    <property role="TrG5h" value="locatiemapping" />
-    <ref role="1Ig6_r" node="4V0gIOQvE3V" resolve="treelocatie" />
-    <node concept="1IH5HN" id="4V0gIOQvE62" role="2785Bw">
-      <ref role="1IJyWM" node="4V0gIOQvE4d" resolve="locatie" />
-    </node>
-  </node>
-  <node concept="2785BV" id="34lFc31zKhn">
-    <property role="TrG5h" value="resultleafmapping" />
-    <ref role="1Ig6_r" node="34lFc31zKdc" resolve="resultleaf" />
-    <node concept="1IH5HN" id="34lFc31zKho" role="2785Bw">
-      <ref role="1IJyWM" node="34lFc31zKdd" resolve="leaflabel" />
-    </node>
-  </node>
-  <node concept="2785BU" id="4k86tUY_YF7">
-    <property role="TrG5h" value="resultbranchmapping" />
-    <ref role="1Ig6_r" node="34lFc31zKcS" resolve="resultbranch" />
-    <node concept="1IHXn0" id="4k86tUY_YF8" role="2785Bw">
-      <ref role="1IJyWM" node="34lFc31zKcT" resolve="branchlabel" />
     </node>
   </node>
   <node concept="vdosF" id="4phBNfSjyg$">
@@ -1196,6 +1122,92 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6R8">
+    <property role="TrG5h" value="treecheck mappings" />
+    <node concept="2785BV" id="23WABGSepbe" role="1HAOa1">
+      <property role="TrG5h" value="rootmapping" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="23WABGScVi8" resolve="root" />
+      <node concept="1IH5HN" id="23WABGSepbf" role="2785Bw">
+        <ref role="1IJyWM" node="23WABGScViX" resolve="rootlabel" />
+        <node concept="2JwNib" id="6CyhYm2TaIq" role="1IwI06">
+          <property role="2JwNin" value="versteklabel" />
+        </node>
+      </node>
+      <node concept="2JY8Sb" id="46a9zCa4aem" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <property role="2JYaAr" value="true" />
+        <node concept="2R$z7" id="46a9zCa4aew" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="KB4bO" id="7oFfgdUoUx8" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="branch" />
+        <ref role="KGglo" node="7oFfgdUoUxd" resolve="branchmapping" />
+        <ref role="1fpn6W" node="23WABGScVjq" resolve="branch" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7oFfgdUoUxd" role="1HAOa1">
+      <property role="TrG5h" value="branchmapping" />
+      <ref role="1Ig6_r" node="23WABGScVi_" resolve="branch" />
+      <node concept="1IH5HN" id="7oFfgdUoUxn" role="2785Bw">
+        <ref role="1IJyWM" node="23WABGScVj5" resolve="branchlabel" />
+      </node>
+      <node concept="KB4bO" id="7oFfgdUoUxr" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="leaf" />
+        <property role="3cd6q_" value="leaves" />
+        <ref role="KGglo" node="7oFfgdUoUxw" resolve="leafmapping" />
+        <ref role="1fpn6W" node="23WABGScVlb" resolve="leaf" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7oFfgdUoUxw" role="1HAOa1">
+      <property role="TrG5h" value="leafmapping" />
+      <ref role="1Ig6_r" node="23WABGScVik" resolve="leaf" />
+      <node concept="1IH5HN" id="7oFfgdUoUxx" role="2785Bw">
+        <ref role="1IJyWM" node="23WABGScVjd" resolve="leaflabel" />
+      </node>
+    </node>
+    <node concept="2785BU" id="330Rvj6hnnZ" role="1HAOa1">
+      <property role="TrG5h" value="uitvoer" />
+      <ref role="1Ig6_r" node="23WABGScVi8" resolve="root" />
+      <node concept="1IHXn0" id="330Rvj6hno0" role="2785Bw">
+        <ref role="1IJyWM" node="5ZqGdvBBB1m" resolve="resultaat" />
+      </node>
+      <node concept="KBdxu" id="34lFc31zKis" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="branches" />
+        <ref role="KGglo" node="4k86tUY_YF7" resolve="resultbranchmapping" />
+      </node>
+    </node>
+    <node concept="2785BU" id="4k86tUY_YF7" role="1HAOa1">
+      <property role="TrG5h" value="resultbranchmapping" />
+      <ref role="1Ig6_r" node="34lFc31zKcS" resolve="resultbranch" />
+      <node concept="1IHXn0" id="4k86tUY_YF8" role="2785Bw">
+        <ref role="1IJyWM" node="34lFc31zKcT" resolve="branchlabel" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLT" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6R9">
+    <property role="TrG5h" value="mappings" />
+    <node concept="2785BV" id="4V0gIOQvE38" role="1HAOa1">
+      <property role="TrG5h" value="locatiemapping" />
+      <ref role="1Ig6_r" node="4V0gIOQvE3V" resolve="treelocatie" />
+      <node concept="1IH5HN" id="4V0gIOQvE62" role="2785Bw">
+        <ref role="1IJyWM" node="4V0gIOQvE4d" resolve="locatie" />
+      </node>
+    </node>
+    <node concept="2785BV" id="34lFc31zKhn" role="1HAOa1">
+      <property role="TrG5h" value="resultleafmapping" />
+      <ref role="1Ig6_r" node="34lFc31zKdc" resolve="resultleaf" />
+      <node concept="1IH5HN" id="34lFc31zKho" role="2785Bw">
+        <ref role="1IJyWM" node="34lFc31zKdd" resolve="leaflabel" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLU" role="1HAOa1" />
   </node>
 </model>
 

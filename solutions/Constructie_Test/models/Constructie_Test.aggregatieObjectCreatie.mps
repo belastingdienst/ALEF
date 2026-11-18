@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -227,6 +230,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="AkS0Uo1F9s">
@@ -391,24 +395,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="AkS0Uo1I2n">
-    <property role="TrG5h" value="Invoerbericht_spBericht" />
-    <ref role="1Ig6_r" node="AkS0Uo1FQh" resolve="Bericht" />
-    <node concept="KB4bO" id="AkS0Uo1IP6" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="items" />
-      <property role="3cd6q_" value="items" />
-      <ref role="KGglo" node="AkS0Uo1IQG" resolve="Invoerbericht_spItem" />
-      <ref role="1fpn6W" node="AkS0Uo1FRP" resolve="item" />
-    </node>
-  </node>
-  <node concept="2785BV" id="AkS0Uo1IQG">
-    <property role="TrG5h" value="Invoerbericht_spItem" />
-    <ref role="1Ig6_r" node="AkS0Uo1FQL" resolve="Item" />
-    <node concept="1IH5HN" id="AkS0Uo1JAx" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0Uo1FRd" resolve="bedrag" />
-    </node>
-  </node>
   <node concept="3dMsQ2" id="AkS0Uo1JHI">
     <property role="3dMsO8" value="AggregatieObjectCreatieServicetest" />
     <ref role="2_MxLh" node="692EwaiMMYf" resolve="DecisionService" />
@@ -477,12 +463,34 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="AkS0Uo1Mot">
-    <property role="TrG5h" value="Uitvoerbericht_spBericht" />
-    <ref role="1Ig6_r" node="AkS0Uo1FQh" resolve="Bericht" />
-    <node concept="1IHXn0" id="AkS0Uo1NcG" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0Uo1GPm" resolve="totaal bedrag" />
+  <node concept="1RZ3w3" id="3zubJMJA63H">
+    <property role="TrG5h" value="aggregatieobjectcreatie mappings" />
+    <node concept="2785BV" id="AkS0Uo1I2n" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spBericht" />
+      <ref role="1Ig6_r" node="AkS0Uo1FQh" resolve="Bericht" />
+      <node concept="KB4bO" id="AkS0Uo1IP6" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="items" />
+        <property role="3cd6q_" value="items" />
+        <ref role="KGglo" node="AkS0Uo1IQG" resolve="Invoerbericht_spItem" />
+        <ref role="1fpn6W" node="AkS0Uo1FRP" resolve="item" />
+      </node>
     </node>
+    <node concept="2785BV" id="AkS0Uo1IQG" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spItem" />
+      <ref role="1Ig6_r" node="AkS0Uo1FQL" resolve="Item" />
+      <node concept="1IH5HN" id="AkS0Uo1JAx" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0Uo1FRd" resolve="bedrag" />
+      </node>
+    </node>
+    <node concept="2785BU" id="AkS0Uo1Mot" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spBericht" />
+      <ref role="1Ig6_r" node="AkS0Uo1FQh" resolve="Bericht" />
+      <node concept="1IHXn0" id="AkS0Uo1NcG" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0Uo1GPm" resolve="totaal bedrag" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKZ" role="1HAOa1" />
   </node>
 </model>
 

@@ -1805,11 +1805,8 @@
               <node concept="37vLTw" id="h0QVkElFJc" role="2Oq$k0">
                 <ref role="3cqZAo" node="h0QVkElpEA" resolve="node" />
               </node>
-              <node concept="2qgKlT" id="h0QVkD5ZIr" role="2OqNvi">
-                <ref role="37wK5l" to="txb8:I0uujHxewQ" resolve="getBerichtType" />
-                <node concept="37vLTw" id="h0QVkElqPn" role="37wK5m">
-                  <ref role="3cqZAo" node="h0QVkElqcQ" resolve="service" />
-                </node>
+              <node concept="2qgKlT" id="1kY8nd2ETrD" role="2OqNvi">
+                <ref role="37wK5l" to="txb8:4yfvH3pHsLr" resolve="externType" />
               </node>
             </node>
           </node>
@@ -1975,11 +1972,8 @@
                                 <node concept="37vLTw" id="h0QVkElGa9" role="2Oq$k0">
                                   <ref role="3cqZAo" node="h0QVkElpEA" resolve="node" />
                                 </node>
-                                <node concept="2qgKlT" id="bd4JGTwCAr" role="2OqNvi">
-                                  <ref role="37wK5l" to="txb8:I0uujHxewQ" resolve="getBerichtType" />
-                                  <node concept="37vLTw" id="h0QVkElswX" role="37wK5m">
-                                    <ref role="3cqZAo" node="h0QVkElqcQ" resolve="service" />
-                                  </node>
+                                <node concept="2qgKlT" id="1kY8nd2ERPx" role="2OqNvi">
+                                  <ref role="37wK5l" to="txb8:4yfvH3pHsLr" resolve="externType" />
                                 </node>
                               </node>
                               <node concept="2qgKlT" id="bd4JGTxEco" role="2OqNvi">
@@ -1994,11 +1988,8 @@
                             <node concept="37vLTw" id="h0QVkElGf0" role="2Oq$k0">
                               <ref role="3cqZAo" node="h0QVkElpEA" resolve="node" />
                             </node>
-                            <node concept="2qgKlT" id="bd4JGTxk2e" role="2OqNvi">
-                              <ref role="37wK5l" to="txb8:I0uujHxewQ" resolve="getBerichtType" />
-                              <node concept="37vLTw" id="h0QVkEls8x" role="37wK5m">
-                                <ref role="3cqZAo" node="h0QVkElqcQ" resolve="service" />
-                              </node>
+                            <node concept="2qgKlT" id="1kY8nd2ES_N" role="2OqNvi">
+                              <ref role="37wK5l" to="txb8:4yfvH3pHsLr" resolve="externType" />
                             </node>
                           </node>
                         </node>
@@ -2219,28 +2210,14 @@
                 </node>
               </node>
             </node>
-            <node concept="1Wc70l" id="3S7ul9V6zjE" role="3eO9$A">
-              <node concept="3fqX7Q" id="3S7ul9V6zjF" role="3uHU7B">
-                <node concept="2OqwBi" id="3S7ul9V6zjG" role="3fr31v">
-                  <node concept="37vLTw" id="3S7ul9V6GnK" role="2Oq$k0">
-                    <ref role="3cqZAo" node="3S7ul9V6EtN" resolve="mapping" />
-                  </node>
-                  <node concept="1mIQ4w" id="3S7ul9V6zjI" role="2OqNvi">
-                    <node concept="chp4Y" id="3S7ul9V6zjJ" role="cj9EA">
-                      <ref role="cht4Q" to="ku5w:659DFnwLYYb" resolve="MappedEnumTypeRef" />
-                    </node>
-                  </node>
+            <node concept="3fqX7Q" id="3S7ul9V6zjK" role="3eO9$A">
+              <node concept="2OqwBi" id="3S7ul9V6zjL" role="3fr31v">
+                <node concept="37vLTw" id="3S7ul9V6Gso" role="2Oq$k0">
+                  <ref role="3cqZAo" node="3S7ul9V6EtN" resolve="mapping" />
                 </node>
-              </node>
-              <node concept="3fqX7Q" id="3S7ul9V6zjK" role="3uHU7w">
-                <node concept="2OqwBi" id="3S7ul9V6zjL" role="3fr31v">
-                  <node concept="37vLTw" id="3S7ul9V6Gso" role="2Oq$k0">
-                    <ref role="3cqZAo" node="3S7ul9V6EtN" resolve="mapping" />
-                  </node>
-                  <node concept="1mIQ4w" id="3S7ul9V6zjN" role="2OqNvi">
-                    <node concept="chp4Y" id="3S7ul9V6zjO" role="cj9EA">
-                      <ref role="cht4Q" to="ku5w:659DFnwIiy5" resolve="Enumeratiemapping" />
-                    </node>
+                <node concept="1mIQ4w" id="3S7ul9V6zjN" role="2OqNvi">
+                  <node concept="chp4Y" id="3S7ul9V6zjO" role="cj9EA">
+                    <ref role="cht4Q" to="ku5w:659DFnwIiy5" resolve="Enumeratiemapping" />
                   </node>
                 </node>
               </node>

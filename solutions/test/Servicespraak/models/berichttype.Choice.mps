@@ -10,6 +10,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -195,6 +198,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="5LhSaJUelYr">
@@ -567,123 +571,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="2_HNuzYhMa6">
-    <property role="TrG5h" value="Aangifte" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2_HNuzYhLrV" resolve="aangifte" />
-    <node concept="1IH5HN" id="2_HNuzYhMc6" role="2785Bw">
-      <ref role="1IJyWM" node="2_HNuzYhLyZ" resolve="factor" />
-    </node>
-    <node concept="KB4bO" id="43IEK1qApbM" role="2785Bw">
-      <property role="TrG5h" value="relatie" />
-      <ref role="KGglo" node="43IEK1qAgQx" resolve="rel" />
-      <ref role="1fpn6W" node="43IEK1qAp21" resolve="persrel" />
-    </node>
-    <node concept="ySD5S" id="2_HNuzYhMc2" role="2785Bw">
-      <node concept="KB4bO" id="2_HNuzYKMML" role="yzhjm">
-        <property role="TrG5h" value="belastingplichtige" />
-        <property role="3cd6q_" value="belastingplichtigen" />
-        <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="2_HNuzYhMcF" resolve="Persoon" />
-        <ref role="1fpn6W" node="5LhSaJUem6s" resolve="belastingplichtige" />
-      </node>
-      <node concept="3hcdIi" id="kBCCPX2UlV" role="yzhjm">
-        <property role="TrG5h" value="test1" />
-        <node concept="ZHYmi" id="kBCCPX2UlW" role="ZG00w">
-          <node concept="3hdxpo" id="kBCCPX2UlX" role="ZBGM6">
-            <ref role="3hdxpp" node="kBCCPWZHEC" resolve="code1" />
-          </node>
-          <node concept="Zd43v" id="kBCCPX2UlY" role="ZBGM6">
-            <property role="3QMQB4" value="-" />
-          </node>
-          <node concept="3hdxpo" id="kBCCPX2UlZ" role="ZBGM6">
-            <ref role="3hdxpp" node="kBCCPWZHZ2" resolve="code2" />
-          </node>
-        </node>
-      </node>
-      <node concept="KB4bO" id="2_HNuzYhMce" role="yzhjm">
-        <property role="TrG5h" value="zaak" />
-        <property role="h6B3z" value="1" />
-        <property role="h6B3Y" value="0" />
-        <ref role="KGglo" node="2_HNuzYhMbB" resolve="Bedrijf" />
-        <ref role="1fpn6W" node="5LhSaJUem4P" resolve="zaak" />
-      </node>
-    </node>
-    <node concept="ySD5S" id="137b3POKLsq" role="2785Bw">
-      <property role="TrG5h" value="Choice" />
-      <node concept="1IH5HN" id="137b3POKLst" role="yzhjm">
-        <ref role="1IJyWM" node="137b3POKLrv" resolve="loon" />
-      </node>
-      <node concept="3hcdIi" id="kBCCPX2MFz" role="yzhjm">
-        <property role="TrG5h" value="test2" />
-        <node concept="ZHYmi" id="kBCCPX2MF_" role="ZG00w">
-          <node concept="3hdxpo" id="kBCCPX2MPC" role="ZBGM6">
-            <ref role="3hdxpp" node="kBCCPWZHEC" resolve="code1" />
-          </node>
-          <node concept="Zd43v" id="kBCCPX2SFv" role="ZBGM6">
-            <property role="3QMQB4" value="-" />
-          </node>
-          <node concept="3hdxpo" id="kBCCPX2SRc" role="ZBGM6">
-            <ref role="3hdxpp" node="kBCCPWZHZ2" resolve="code2" />
-          </node>
-        </node>
-      </node>
-      <node concept="1IH5HN" id="137b3POKLsA" role="yzhjm">
-        <ref role="1IJyWM" node="137b3POKLrS" resolve="inkomen" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="2_HNuzYhMbB">
-    <property role="TrG5h" value="Bedrijf" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="5LhSaJUem0Q" resolve="bedrijf" />
-    <node concept="1IH5HN" id="2_HNuzYhMbE" role="2785Bw">
-      <ref role="1IJyWM" node="2_HNuzYhLva" resolve="naam" />
-    </node>
-    <node concept="1IH5HN" id="2_HNuzYhMbJ" role="2785Bw">
-      <ref role="1IJyWM" node="5LhSaJUem1y" resolve="plaats" />
-    </node>
-    <node concept="1IH5HN" id="2_HNuzYhMbO" role="2785Bw">
-      <ref role="1IJyWM" node="5LhSaJUem15" resolve="straat" />
-    </node>
-    <node concept="1IH5HN" id="2_HNuzYhMbT" role="2785Bw">
-      <ref role="1IJyWM" node="2_HNuzYhLvt" resolve="winst" />
-    </node>
-    <node concept="KB4bO" id="1usS2sr8X9d" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="eigenaar" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="2_HNuzYhMcF" resolve="Persoon" />
-      <ref role="1fpn6W" node="1usS2sr8X6G" resolve="eingenaar" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2_HNuzYhMcF">
-    <property role="TrG5h" value="Persoon" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="5LhSaJUelYC" resolve="persoon" />
-    <node concept="1IH5HN" id="2_HNuzYhMcG" role="2785Bw">
-      <ref role="1IJyWM" node="5LhSaJUelZ8" resolve="naam" />
-    </node>
-    <node concept="1IH5HN" id="2_HNuzYhMcV" role="2785Bw">
-      <ref role="1IJyWM" node="5LhSaJUem4p" resolve="adres" />
-    </node>
-    <node concept="1IH5HN" id="2_HNuzYhMd0" role="2785Bw">
-      <ref role="1IJyWM" node="2_HNuzYhLtM" resolve="plaats" />
-    </node>
-    <node concept="1IH5HN" id="2_HNuzYhMcK" role="2785Bw">
-      <ref role="1IJyWM" node="2_HNuzYhLuR" resolve="inkomsten" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2_HNuzYhMdX">
-    <property role="TrG5h" value="Aanslag" />
-    <ref role="1Ig6_r" node="2_HNuzYhLrV" resolve="aangifte" />
-    <node concept="1IHXn0" id="2_HNuzYhMdY" role="2785Bw">
-      <ref role="1IJyWM" node="2_HNuzYhLsh" resolve="bedrag" />
-    </node>
-    <node concept="1IHXn0" id="137b3POKMp6" role="2785Bw">
-      <ref role="1IJyWM" node="137b3POKLGa" resolve="Loon_of_inkomen" />
-    </node>
-  </node>
   <node concept="3dMsQ2" id="3IdhZNIH6Tl">
     <property role="3dMsO8" value="KiesDeKeuze" />
     <ref role="2_MxLh" node="2_HNuzYhM9W" resolve="kiesdekeuze" />
@@ -944,28 +831,149 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="43IEK1qAgQx">
-    <property role="TrG5h" value="rel" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="43IEK1qAgFO" resolve="relatie" />
-    <node concept="1IH5HN" id="43IEK1qAgQy" role="2785Bw">
-      <ref role="1IJyWM" node="43IEK1qAgG7" resolve="groepnaam" />
+  <node concept="1RZ3w3" id="3zubJMJA7s8">
+    <property role="TrG5h" value="keuzes mappings" />
+    <node concept="2785BV" id="2_HNuzYhMa6" role="1HAOa1">
+      <property role="TrG5h" value="Aangifte" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2_HNuzYhLrV" resolve="aangifte" />
+      <node concept="1IH5HN" id="2_HNuzYhMc6" role="2785Bw">
+        <ref role="1IJyWM" node="2_HNuzYhLyZ" resolve="factor" />
+      </node>
+      <node concept="KB4bO" id="43IEK1qApbM" role="2785Bw">
+        <property role="TrG5h" value="relatie" />
+        <ref role="KGglo" node="43IEK1qAgQx" resolve="rel" />
+        <ref role="1fpn6W" node="43IEK1qAp21" resolve="persrel" />
+      </node>
+      <node concept="ySD5S" id="2_HNuzYhMc2" role="2785Bw">
+        <node concept="KB4bO" id="2_HNuzYKMML" role="yzhjm">
+          <property role="TrG5h" value="belastingplichtige" />
+          <property role="3cd6q_" value="belastingplichtigen" />
+          <property role="h6B3z" value="1" />
+          <ref role="KGglo" node="2_HNuzYhMcF" resolve="Persoon" />
+          <ref role="1fpn6W" node="5LhSaJUem6s" resolve="belastingplichtige" />
+        </node>
+        <node concept="3hcdIi" id="kBCCPX2UlV" role="yzhjm">
+          <property role="TrG5h" value="test1" />
+          <node concept="ZHYmi" id="kBCCPX2UlW" role="ZG00w">
+            <node concept="3hdxpo" id="kBCCPX2UlX" role="ZBGM6">
+              <ref role="3hdxpp" node="kBCCPWZHEC" resolve="code1" />
+            </node>
+            <node concept="Zd43v" id="kBCCPX2UlY" role="ZBGM6">
+              <property role="3QMQB4" value="-" />
+            </node>
+            <node concept="3hdxpo" id="kBCCPX2UlZ" role="ZBGM6">
+              <ref role="3hdxpp" node="kBCCPWZHZ2" resolve="code2" />
+            </node>
+          </node>
+        </node>
+        <node concept="KB4bO" id="2_HNuzYhMce" role="yzhjm">
+          <property role="TrG5h" value="zaak" />
+          <property role="h6B3z" value="1" />
+          <property role="h6B3Y" value="0" />
+          <ref role="KGglo" node="2_HNuzYhMbB" resolve="Bedrijf" />
+          <ref role="1fpn6W" node="5LhSaJUem4P" resolve="zaak" />
+        </node>
+      </node>
+      <node concept="ySD5S" id="137b3POKLsq" role="2785Bw">
+        <property role="TrG5h" value="Choice" />
+        <node concept="1IH5HN" id="137b3POKLst" role="yzhjm">
+          <ref role="1IJyWM" node="137b3POKLrv" resolve="loon" />
+        </node>
+        <node concept="3hcdIi" id="kBCCPX2MFz" role="yzhjm">
+          <property role="TrG5h" value="test2" />
+          <node concept="ZHYmi" id="kBCCPX2MF_" role="ZG00w">
+            <node concept="3hdxpo" id="kBCCPX2MPC" role="ZBGM6">
+              <ref role="3hdxpp" node="kBCCPWZHEC" resolve="code1" />
+            </node>
+            <node concept="Zd43v" id="kBCCPX2SFv" role="ZBGM6">
+              <property role="3QMQB4" value="-" />
+            </node>
+            <node concept="3hdxpo" id="kBCCPX2SRc" role="ZBGM6">
+              <ref role="3hdxpp" node="kBCCPWZHZ2" resolve="code2" />
+            </node>
+          </node>
+        </node>
+        <node concept="1IH5HN" id="137b3POKLsA" role="yzhjm">
+          <ref role="1IJyWM" node="137b3POKLrS" resolve="inkomen" />
+        </node>
+      </node>
     </node>
-    <node concept="ySD5S" id="43IEK1qAgQA" role="2785Bw">
-      <property role="TrG5h" value="Choice" />
-      <node concept="KB4bO" id="43IEK1qAgQD" role="yzhjm">
-        <property role="TrG5h" value="persoon" />
+    <node concept="2785BV" id="2_HNuzYhMbB" role="1HAOa1">
+      <property role="TrG5h" value="Bedrijf" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="5LhSaJUem0Q" resolve="bedrijf" />
+      <node concept="1IH5HN" id="2_HNuzYhMbE" role="2785Bw">
+        <ref role="1IJyWM" node="2_HNuzYhLva" resolve="naam" />
+      </node>
+      <node concept="1IH5HN" id="2_HNuzYhMbJ" role="2785Bw">
+        <ref role="1IJyWM" node="5LhSaJUem1y" resolve="plaats" />
+      </node>
+      <node concept="1IH5HN" id="2_HNuzYhMbO" role="2785Bw">
+        <ref role="1IJyWM" node="5LhSaJUem15" resolve="straat" />
+      </node>
+      <node concept="1IH5HN" id="2_HNuzYhMbT" role="2785Bw">
+        <ref role="1IJyWM" node="2_HNuzYhLvt" resolve="winst" />
+      </node>
+      <node concept="KB4bO" id="1usS2sr8X9d" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="eigenaar" />
         <property role="h6B3z" value="1" />
         <ref role="KGglo" node="2_HNuzYhMcF" resolve="Persoon" />
-        <ref role="1fpn6W" node="43IEK1qAgGk" resolve="persrelaties" />
-      </node>
-      <node concept="KB4bO" id="43IEK1qAgTz" role="yzhjm">
-        <property role="TrG5h" value="zaak" />
-        <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="2_HNuzYhMbB" resolve="Bedrijf" />
-        <ref role="1fpn6W" node="43IEK1qAgMp" resolve="zaakrelaties" />
+        <ref role="1fpn6W" node="1usS2sr8X6G" resolve="eingenaar" />
       </node>
     </node>
+    <node concept="2785BV" id="2_HNuzYhMcF" role="1HAOa1">
+      <property role="TrG5h" value="Persoon" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="5LhSaJUelYC" resolve="persoon" />
+      <node concept="1IH5HN" id="2_HNuzYhMcG" role="2785Bw">
+        <ref role="1IJyWM" node="5LhSaJUelZ8" resolve="naam" />
+      </node>
+      <node concept="1IH5HN" id="2_HNuzYhMcV" role="2785Bw">
+        <ref role="1IJyWM" node="5LhSaJUem4p" resolve="adres" />
+      </node>
+      <node concept="1IH5HN" id="2_HNuzYhMd0" role="2785Bw">
+        <ref role="1IJyWM" node="2_HNuzYhLtM" resolve="plaats" />
+      </node>
+      <node concept="1IH5HN" id="2_HNuzYhMcK" role="2785Bw">
+        <ref role="1IJyWM" node="2_HNuzYhLuR" resolve="inkomsten" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2_HNuzYhMdX" role="1HAOa1">
+      <property role="TrG5h" value="Aanslag" />
+      <ref role="1Ig6_r" node="2_HNuzYhLrV" resolve="aangifte" />
+      <node concept="1IHXn0" id="2_HNuzYhMdY" role="2785Bw">
+        <ref role="1IJyWM" node="2_HNuzYhLsh" resolve="bedrag" />
+      </node>
+      <node concept="1IHXn0" id="137b3POKMp6" role="2785Bw">
+        <ref role="1IJyWM" node="137b3POKLGa" resolve="Loon_of_inkomen" />
+      </node>
+    </node>
+    <node concept="2785BV" id="43IEK1qAgQx" role="1HAOa1">
+      <property role="TrG5h" value="rel" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="43IEK1qAgFO" resolve="relatie" />
+      <node concept="1IH5HN" id="43IEK1qAgQy" role="2785Bw">
+        <ref role="1IJyWM" node="43IEK1qAgG7" resolve="groepnaam" />
+      </node>
+      <node concept="ySD5S" id="43IEK1qAgQA" role="2785Bw">
+        <property role="TrG5h" value="Choice" />
+        <node concept="KB4bO" id="43IEK1qAgQD" role="yzhjm">
+          <property role="TrG5h" value="persoon" />
+          <property role="h6B3z" value="1" />
+          <ref role="KGglo" node="2_HNuzYhMcF" resolve="Persoon" />
+          <ref role="1fpn6W" node="43IEK1qAgGk" resolve="persrelaties" />
+        </node>
+        <node concept="KB4bO" id="43IEK1qAgTz" role="yzhjm">
+          <property role="TrG5h" value="zaak" />
+          <property role="h6B3z" value="1" />
+          <ref role="KGglo" node="2_HNuzYhMbB" resolve="Bedrijf" />
+          <ref role="1fpn6W" node="43IEK1qAgMp" resolve="zaakrelaties" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLR" role="1HAOa1" />
   </node>
 </model>
 

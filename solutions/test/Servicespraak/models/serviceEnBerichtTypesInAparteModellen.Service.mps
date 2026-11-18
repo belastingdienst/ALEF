@@ -161,6 +161,13 @@
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
+    </language>
+    <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
   </registry>
   <node concept="2kTx5H" id="TYfGhEQTKy">

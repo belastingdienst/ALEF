@@ -12,6 +12,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -151,8 +154,6 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
-        <child id="3470082797177933968" name="datatype" index="2P2lV" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -166,11 +167,17 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
         <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
+      </concept>
+      <concept id="3820307713892736437" name="servicespraak.structure.DataTypeSectie" flags="ng" index="3ehEwE">
+        <child id="3205519913621500193" name="datatypes" index="2nDvD1" />
       </concept>
       <concept id="3670915702568119714" name="servicespraak.structure.BerichtDataTypeRef" flags="ng" index="3x25J3">
         <reference id="3670915702568123411" name="ref" index="3x24DM" />
@@ -183,6 +190,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="66MSbkudlMK">
@@ -229,20 +237,6 @@
     <property role="2R2JWx" value="her" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Hernoemingservice" />
-    <node concept="3AW6rv" id="66MSbkudmZJ" role="21XpMX">
-      <node concept="1EDDdA" id="66MSbkudwNz" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="3x25J3" id="66MSbkudmZS" role="2KWIQ6">
-        <ref role="3x24DM" node="66MSbkudmZD" resolve="ddMMyyyy" />
-      </node>
-    </node>
-    <node concept="2OB35" id="66MSbkudmZD" role="2P2lV">
-      <property role="TrG5h" value="ddMMyyyy" />
-      <node concept="2R$z7" id="66MSbkudwNx" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXElI/date" />
-      </node>
-    </node>
     <node concept="2xwknM" id="692EwaiMMZS" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rshernoemingservice" />
@@ -261,13 +255,6 @@
       <node concept="17AEQp" id="4xKWB0uLG7" role="2dhVIB">
         <ref role="17AE6y" node="66MSbkudm4a" resolve="Hernoeming regelgroep" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="66MSbkudn78">
-    <property role="TrG5h" value="Hernoeming__invoer" />
-    <ref role="1Ig6_r" node="66MSbkudm1g" resolve="Bericht" />
-    <node concept="1IH5HN" id="66MSbkudwTw" role="2785Bw">
-      <ref role="1IJyWM" node="66MSbkudwQs" resolve="datum" />
     </node>
   </node>
   <node concept="3dMsQ2" id="66MSbkud_wx">
@@ -375,6 +362,35 @@
         <property role="1GVIVt" value="SERVICE_OK" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sq">
+    <property role="TrG5h" value="hernoemingservice mappings" />
+    <node concept="2785BV" id="66MSbkudn78" role="1HAOa1">
+      <property role="TrG5h" value="Hernoeming__invoer" />
+      <ref role="1Ig6_r" node="66MSbkudm1g" resolve="Bericht" />
+      <node concept="1IH5HN" id="66MSbkudwTw" role="2785Bw">
+        <ref role="1IJyWM" node="66MSbkudwQs" resolve="datum" />
+      </node>
+    </node>
+    <node concept="3ehEwE" id="3OC324DloVP" role="1HAOa1">
+      <node concept="2OB35" id="66MSbkudmZD" role="2nDvD1">
+        <property role="TrG5h" value="ddMMyyyy" />
+        <node concept="2R$z7" id="66MSbkudwNx" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXElI/date" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiJt" role="1HAOa1">
+      <node concept="3AW6rv" id="66MSbkudmZJ" role="_mLmy">
+        <node concept="1EDDdA" id="66MSbkudwNz" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+        </node>
+        <node concept="3x25J3" id="66MSbkudmZS" role="2KWIQ6">
+          <ref role="3x24DM" node="66MSbkudmZD" resolve="ddMMyyyy" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJu" role="1HAOa1" />
   </node>
 </model>
 

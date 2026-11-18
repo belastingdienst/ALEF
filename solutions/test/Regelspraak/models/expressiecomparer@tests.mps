@@ -78,6 +78,7 @@
       <concept id="1107535904670" name="jetbrains.mps.baseLanguage.structure.ClassifierType" flags="in" index="3uibUv">
         <reference id="1107535924139" name="classifier" index="3uigEE" />
       </concept>
+      <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk" />
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
@@ -195,9 +196,8 @@
               <ref role="3uigEE" to="u5to:7vvASeMY5X8" resolve="ExpressieComparer" />
             </node>
             <node concept="2ShNRf" id="1fYnyB2kkbp" role="33vP2m">
-              <node concept="HV5vD" id="1fYnyB2kkbq" role="2ShVmc">
-                <property role="373rjd" value="true" />
-                <ref role="HV5vE" to="u5to:7vvASeMY5X8" resolve="ExpressieComparer" />
+              <node concept="1pGfFk" id="1b3BgaQtvGU" role="2ShVmc">
+                <ref role="37wK5l" to="u5to:7I2GI8t2RNS" resolve="ExpressieComparer" />
               </node>
             </node>
           </node>

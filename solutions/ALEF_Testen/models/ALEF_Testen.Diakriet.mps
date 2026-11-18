@@ -8,6 +8,15 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
+        <reference id="1070055650356740564" name="context" index="3vG5w_" />
+      </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+      <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
+        <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342265147481" name="regelspraak.structure.SamengesteldPredicaat" flags="ng" index="28AkDQ">
@@ -196,9 +205,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -225,7 +231,6 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -239,6 +244,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -255,6 +263,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bQVlO" id="1TWd9nRQuiG">
@@ -782,7 +791,7 @@
           <node concept="27HnP5" id="4OM0jCBJYnO" role="27HnP2">
             <node concept="3dWX$1" id="4OM0jCBJYnP" role="27HnPe">
               <property role="3dWX$t" value="Belgie" />
-              <ref role="3dWXzV" node="1TWd9nRQv0z" resolve="landMetDiakriet" />
+              <ref role="3dWXzV" node="3zubJMJA5B1" resolve="landMetDiakriet" />
             </node>
           </node>
         </node>
@@ -811,7 +820,7 @@
           <node concept="27HnP5" id="6QDNEfY8vVO" role="27HnP2">
             <node concept="3dWX$1" id="6QDNEfY8vVP" role="27HnPe">
               <property role="3dWX$t" value="Nederland" />
-              <ref role="3dWXzV" node="1TWd9nRQv0z" resolve="landMetDiakriet" />
+              <ref role="3dWXzV" node="3zubJMJA5B1" resolve="landMetDiakriet" />
             </node>
           </node>
         </node>
@@ -869,7 +878,7 @@
           <node concept="27HnP5" id="4OM0jCBJUMX" role="27HnP2">
             <node concept="3dWX$1" id="4OM0jCBJUMY" role="27HnPe">
               <property role="3dWX$t" value="Belgie" />
-              <ref role="3dWXzV" node="1TWd9nRQv0C" resolve="landZonderDiakriet" />
+              <ref role="3dWXzV" node="3zubJMJA5B3" resolve="landZonderDiakriet" />
             </node>
           </node>
         </node>
@@ -898,7 +907,7 @@
           <node concept="27HnP5" id="6QDNEfY8wbw" role="27HnP2">
             <node concept="3dWX$1" id="6QDNEfY8wbx" role="27HnPe">
               <property role="3dWX$t" value="Nederland" />
-              <ref role="3dWXzV" node="1TWd9nRQv0C" resolve="landZonderDiakriet" />
+              <ref role="3dWXzV" node="3zubJMJA5B3" resolve="landZonderDiakriet" />
             </node>
           </node>
         </node>
@@ -1127,96 +1136,6 @@
       </node>
     </node>
   </node>
-  <node concept="21W8SK" id="1TWd9nRQuTa">
-    <property role="TrG5h" value="Enum_Landen_md_naar_md" />
-    <ref role="21W8SN" node="1TWd9nRQuco" resolve="Landen met diakriet" />
-    <node concept="2R$z7" id="1TWd9nRQuTb" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuTc" role="21W0Qb">
-      <property role="3pANFR" value="Nederland" />
-      <ref role="21W8SW" node="1TWd9nRQudw" resolve="Nederland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuTd" role="21W0Qb">
-      <property role="3pANFR" value="Duitsland" />
-      <ref role="21W8SW" node="1TWd9nRQud8" resolve="Duitsland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuTe" role="21W0Qb">
-      <property role="3pANFR" value="België" />
-      <ref role="21W8SW" node="1TWd9nRQucq" resolve="België" />
-    </node>
-  </node>
-  <node concept="21W8SK" id="1TWd9nRQuSC">
-    <property role="TrG5h" value="Enum_Landen_md_naar_zd" />
-    <ref role="21W8SN" node="1TWd9nRQr8I" resolve="Landen zonder diakriet" />
-    <node concept="2R$z7" id="1TWd9nRQuSD" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSE" role="21W0Qb">
-      <property role="3pANFR" value="Nederland" />
-      <ref role="21W8SW" node="1TWd9nRQubS" resolve="Nederland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSF" role="21W0Qb">
-      <property role="3pANFR" value="Duitsland" />
-      <ref role="21W8SW" node="1TWd9nRQuc0" resolve="Duitsland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSG" role="21W0Qb">
-      <property role="3pANFR" value="België" />
-      <ref role="21W8SW" node="1TWd9nRQueM" resolve="Belgie" />
-    </node>
-  </node>
-  <node concept="21W8SK" id="1TWd9nRQuSO">
-    <property role="TrG5h" value="Enum_Landen_zd_naar_md" />
-    <ref role="21W8SN" node="1TWd9nRQuco" resolve="Landen met diakriet" />
-    <node concept="2R$z7" id="1TWd9nRQuSP" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSQ" role="21W0Qb">
-      <property role="3pANFR" value="Nederland" />
-      <ref role="21W8SW" node="1TWd9nRQudw" resolve="Nederland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSR" role="21W0Qb">
-      <property role="3pANFR" value="Duitsland" />
-      <ref role="21W8SW" node="1TWd9nRQud8" resolve="Duitsland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSS" role="21W0Qb">
-      <property role="3pANFR" value="Belgie" />
-      <ref role="21W8SW" node="1TWd9nRQucq" resolve="België" />
-    </node>
-  </node>
-  <node concept="21W8SK" id="1TWd9nRQuS4">
-    <property role="TrG5h" value="Enum_Landen_zd_naar_zd" />
-    <ref role="21W8SN" node="1TWd9nRQr8I" resolve="Landen zonder diakriet" />
-    <node concept="2R$z7" id="1TWd9nRQuSf" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSi" role="21W0Qb">
-      <property role="3pANFR" value="Nederland" />
-      <ref role="21W8SW" node="1TWd9nRQubS" resolve="Nederland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSj" role="21W0Qb">
-      <property role="3pANFR" value="Duitsland" />
-      <ref role="21W8SW" node="1TWd9nRQuc0" resolve="Duitsland" />
-    </node>
-    <node concept="21W8SX" id="1TWd9nRQuSk" role="21W0Qb">
-      <property role="3pANFR" value="Belgie" />
-      <ref role="21W8SW" node="1TWd9nRQueM" resolve="Belgie" />
-    </node>
-  </node>
-  <node concept="2785BV" id="1TWd9nRQv0y">
-    <property role="TrG5h" value="Ib_spMet_spDiakriet" />
-    <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
-    <node concept="1IH5HN" id="1TWd9nRQv0z" role="2785Bw">
-      <ref role="1IJyWM" node="1TWd9nRQugd" resolve="land met diakriet" />
-    </node>
-  </node>
-  <node concept="2785BV" id="1TWd9nRQv0B">
-    <property role="TrG5h" value="Ib_spZonder_spDiakriet" />
-    <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
-    <node concept="1IH5HN" id="1TWd9nRQv0C" role="2785Bw">
-      <ref role="1IJyWM" node="1TWd9nRQuh8" resolve="land zonder diakriet" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="1TWd9nRQv0S">
     <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__met" />
     <property role="2R2JXj" value="alf" />
@@ -1224,15 +1143,6 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__met__naar__ot__met" />
     <property role="3jS_BH" value="https://tokadia1.example.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_met_naar_ot_met" />
-    <node concept="21z$$Y" id="1TWd9nRQv0T" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuTa" resolve="Enum_Landen_md_naar_md" />
-    </node>
-    <node concept="3AW6rv" id="1TWd9nRQv12" role="21XpMX">
-      <node concept="THod0" id="1TWd9nRQv1j" role="3AW66m" />
-      <node concept="2R$z7" id="1TWd9nRQv1f" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
     <node concept="2xwknM" id="4pW_K7YB_L$" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_met_naar_ot_met" />
@@ -1264,15 +1174,6 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__met__naar__ot__zonder" />
     <property role="3jS_BH" value="https://tokadia2.example.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_met_naar_ot_zonder" />
-    <node concept="21z$$Y" id="1TWd9nRQvcq" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuSC" resolve="Enum_Landen_md_naar_zd" />
-    </node>
-    <node concept="3AW6rv" id="1TWd9nRQvcr" role="21XpMX">
-      <node concept="THod0" id="1TWd9nRQvcs" role="3AW66m" />
-      <node concept="2R$z7" id="1TWd9nRQvct" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
     <node concept="2xwknM" id="4pW_K7YB_L_" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_met_naar_ot_zonder" />
@@ -1304,15 +1205,6 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__zonder__naar__ot__met" />
     <property role="3jS_BH" value="https://tokadia3.example.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_zonder_naar_ot_met" />
-    <node concept="21z$$Y" id="4OM0jCBJYrY" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuSO" resolve="Enum_Landen_zd_naar_md" />
-    </node>
-    <node concept="3AW6rv" id="4OM0jCBJYrZ" role="21XpMX">
-      <node concept="THod0" id="4OM0jCBJYs0" role="3AW66m" />
-      <node concept="2R$z7" id="4OM0jCBJYs1" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
     <node concept="2xwknM" id="4pW_K7YB_LB" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_zonder_naar_ot_met" />
@@ -1325,7 +1217,7 @@
       <node concept="KB4bO" id="4OM0jCBJYs2" role="2xTiv3">
         <property role="TrG5h" value="invoer" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="1TWd9nRQv0y" resolve="Ib_spMet_spDiakriet" />
+        <ref role="KGglo" node="3zubJMJA5B0" resolve="Ib_spMet_spDiakriet" />
       </node>
       <node concept="KBdxu" id="4OM0jCBJYs3" role="2xTiv2">
         <property role="TrG5h" value="uitvoer" />
@@ -1344,15 +1236,6 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__zonder__naar__ot__zonder" />
     <property role="3jS_BH" value="http://tokadia4.bexample.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_zonder_naar_ot_zonder" />
-    <node concept="21z$$Y" id="1TWd9nRQzHk" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuS4" resolve="Enum_Landen_zd_naar_zd" />
-    </node>
-    <node concept="3AW6rv" id="1TWd9nRQzHl" role="21XpMX">
-      <node concept="THod0" id="1TWd9nRQzHm" role="3AW66m" />
-      <node concept="2R$z7" id="1TWd9nRQzHn" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
     <node concept="2xwknM" id="4pW_K7YB_LA" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_zonder_naar_ot_zonder" />
@@ -1365,7 +1248,7 @@
       <node concept="KB4bO" id="1TWd9nRQzHo" role="2xTiv3">
         <property role="TrG5h" value="invoer" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="1TWd9nRQv0B" resolve="Ib_spZonder_spDiakriet" />
+        <ref role="KGglo" node="3zubJMJA5B2" resolve="Ib_spZonder_spDiakriet" />
       </node>
       <node concept="KBdxu" id="1TWd9nRQzHp" role="2xTiv2">
         <property role="TrG5h" value="uitvoer" />
@@ -1377,19 +1260,183 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="1TWd9nRQv0G">
-    <property role="TrG5h" value="Ub_spMet_spDiakriet" />
-    <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
-    <node concept="1IHXn0" id="1TWd9nRQv0H" role="2785Bw">
-      <ref role="1IJyWM" node="1TWd9nRQug_" resolve="tekst" />
+  <node concept="1RZ3w3" id="3zubJMJA611">
+    <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__met mappings" />
+    <node concept="2785BV" id="1TWd9nRQv0y" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spMet_spDiakriet" />
+      <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
+      <node concept="1IH5HN" id="1TWd9nRQv0z" role="2785Bw">
+        <ref role="1IJyWM" node="1TWd9nRQugd" resolve="land met diakriet" />
+      </node>
     </node>
+    <node concept="_mjjl" id="6h58LD1ivU1" role="1HAOa1">
+      <node concept="21W8SK" id="1TWd9nRQuTa" role="_mLmy">
+        <property role="TrG5h" value="Enum_Landen_md_naar_md" />
+        <ref role="21W8SN" node="1TWd9nRQuco" resolve="Landen met diakriet" />
+        <node concept="2R$z7" id="1TWd9nRQuTb" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuTc" role="21W0Qb">
+          <property role="3pANFR" value="Nederland" />
+          <ref role="21W8SW" node="1TWd9nRQudw" resolve="Nederland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuTd" role="21W0Qb">
+          <property role="3pANFR" value="Duitsland" />
+          <ref role="21W8SW" node="1TWd9nRQud8" resolve="Duitsland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuTe" role="21W0Qb">
+          <property role="3pANFR" value="België" />
+          <ref role="21W8SW" node="1TWd9nRQucq" resolve="België" />
+        </node>
+      </node>
+    </node>
+    <node concept="3vG5wy" id="3zubJMJA61j" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA615" resolve="sd__alef__diakriet__met__naar__ot__met en sd__alef__diakriet__zonder__naar__ot__met mappings" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD1ivTY" role="1HAOa1" />
   </node>
-  <node concept="2785BU" id="1TWd9nRQv0N">
-    <property role="TrG5h" value="Ub_spZonder_spDiakriet" />
-    <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
-    <node concept="1IHXn0" id="1TWd9nRQv0O" role="2785Bw">
-      <ref role="1IJyWM" node="1TWd9nRQuha" resolve="tekst" />
+  <node concept="1RZ3w3" id="3zubJMJA612">
+    <property role="TrG5h" value="sd__alef__diakriet__zonder__naar__ot__met mappings" />
+    <node concept="2785BV" id="3zubJMJA5B0" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spMet_spDiakriet" />
+      <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
+      <node concept="1IH5HN" id="3zubJMJA5B1" role="2785Bw">
+        <ref role="1IJyWM" node="1TWd9nRQugd" resolve="land met diakriet" />
+      </node>
     </node>
+    <node concept="_mjjl" id="6h58LD1ivZQ" role="1HAOa1">
+      <node concept="21W8SK" id="1TWd9nRQuSO" role="_mLmy">
+        <property role="TrG5h" value="Enum_Landen_zd_naar_md" />
+        <ref role="21W8SN" node="1TWd9nRQuco" resolve="Landen met diakriet" />
+        <node concept="2R$z7" id="1TWd9nRQuSP" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSQ" role="21W0Qb">
+          <property role="3pANFR" value="Nederland" />
+          <ref role="21W8SW" node="1TWd9nRQudw" resolve="Nederland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSR" role="21W0Qb">
+          <property role="3pANFR" value="Duitsland" />
+          <ref role="21W8SW" node="1TWd9nRQud8" resolve="Duitsland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSS" role="21W0Qb">
+          <property role="3pANFR" value="Belgie" />
+          <ref role="21W8SW" node="1TWd9nRQucq" resolve="België" />
+        </node>
+      </node>
+    </node>
+    <node concept="3vG5wy" id="3zubJMJA61k" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA615" resolve="sd__alef__diakriet__met__naar__ot__met en sd__alef__diakriet__zonder__naar__ot__met mappings" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD1ivZT" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA613">
+    <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__zonder mappings" />
+    <node concept="2785BV" id="1TWd9nRQv0B" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spZonder_spDiakriet" />
+      <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
+      <node concept="1IH5HN" id="1TWd9nRQv0C" role="2785Bw">
+        <ref role="1IJyWM" node="1TWd9nRQuh8" resolve="land zonder diakriet" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD1ivXw" role="1HAOa1">
+      <node concept="21W8SK" id="1TWd9nRQuSC" role="_mLmy">
+        <property role="TrG5h" value="Enum_Landen_md_naar_zd" />
+        <ref role="21W8SN" node="1TWd9nRQr8I" resolve="Landen zonder diakriet" />
+        <node concept="2R$z7" id="1TWd9nRQuSD" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSE" role="21W0Qb">
+          <property role="3pANFR" value="Nederland" />
+          <ref role="21W8SW" node="1TWd9nRQubS" resolve="Nederland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSF" role="21W0Qb">
+          <property role="3pANFR" value="Duitsland" />
+          <ref role="21W8SW" node="1TWd9nRQuc0" resolve="Duitsland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSG" role="21W0Qb">
+          <property role="3pANFR" value="België" />
+          <ref role="21W8SW" node="1TWd9nRQueM" resolve="Belgie" />
+        </node>
+      </node>
+    </node>
+    <node concept="3vG5wy" id="3zubJMJA61l" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA616" resolve="sd__alef__diakriet__met__naar__ot__zonder en sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD1ivXz" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA614">
+    <property role="TrG5h" value="sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
+    <node concept="2785BV" id="3zubJMJA5B2" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spZonder_spDiakriet" />
+      <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
+      <node concept="1IH5HN" id="3zubJMJA5B3" role="2785Bw">
+        <ref role="1IJyWM" node="1TWd9nRQuh8" resolve="land zonder diakriet" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD1iw1b" role="1HAOa1">
+      <node concept="21W8SK" id="1TWd9nRQuS4" role="_mLmy">
+        <property role="TrG5h" value="Enum_Landen_zd_naar_zd" />
+        <ref role="21W8SN" node="1TWd9nRQr8I" resolve="Landen zonder diakriet" />
+        <node concept="2R$z7" id="1TWd9nRQuSf" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSi" role="21W0Qb">
+          <property role="3pANFR" value="Nederland" />
+          <ref role="21W8SW" node="1TWd9nRQubS" resolve="Nederland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSj" role="21W0Qb">
+          <property role="3pANFR" value="Duitsland" />
+          <ref role="21W8SW" node="1TWd9nRQuc0" resolve="Duitsland" />
+        </node>
+        <node concept="21W8SX" id="1TWd9nRQuSk" role="21W0Qb">
+          <property role="3pANFR" value="Belgie" />
+          <ref role="21W8SW" node="1TWd9nRQueM" resolve="Belgie" />
+        </node>
+      </node>
+    </node>
+    <node concept="3vG5wy" id="3zubJMJA61m" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA616" resolve="sd__alef__diakriet__met__naar__ot__zonder en sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD1iw18" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA615">
+    <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__met en sd__alef__diakriet__zonder__naar__ot__met mappings" />
+    <node concept="2785BU" id="1TWd9nRQv0G" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spMet_spDiakriet" />
+      <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
+      <node concept="1IHXn0" id="1TWd9nRQv0H" role="2785Bw">
+        <ref role="1IJyWM" node="1TWd9nRQug_" resolve="tekst" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD1ivRH" role="1HAOa1">
+      <node concept="3AW6rv" id="1TWd9nRQv12" role="_mLmy">
+        <node concept="THod0" id="1TWd9nRQv1j" role="3AW66m" />
+        <node concept="2R$z7" id="1TWd9nRQv1f" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD1ivRG" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA616">
+    <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__zonder en sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
+    <node concept="2785BU" id="1TWd9nRQv0N" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spZonder_spDiakriet" />
+      <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
+      <node concept="1IHXn0" id="1TWd9nRQv0O" role="2785Bw">
+        <ref role="1IJyWM" node="1TWd9nRQuha" resolve="tekst" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD1ivVf" role="1HAOa1">
+      <node concept="3AW6rv" id="1TWd9nRQvcr" role="_mLmy">
+        <node concept="THod0" id="1TWd9nRQvcs" role="3AW66m" />
+        <node concept="2R$z7" id="1TWd9nRQvct" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD1ivVe" role="1HAOa1" />
   </node>
 </model>
 

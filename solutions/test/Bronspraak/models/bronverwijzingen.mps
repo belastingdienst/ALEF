@@ -9,6 +9,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -275,6 +278,9 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="6943599237798301884" name="servicespraak.structure.IdentificerendBerichtVeld" flags="ng" index="2JY8Sb">
         <property id="6943599237798311724" name="optioneel" index="2JYaAr" />
         <child id="6943599237798386836" name="datatype" index="2JYs8z" />
@@ -321,6 +327,7 @@
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bQVlO" id="eGWxnN9_KK">
@@ -653,224 +660,6 @@
       <property role="2dTALi" value="Service" />
     </node>
   </node>
-  <node concept="21W8SK" id="1cHBqfXVV_t">
-    <property role="TrG5h" value="MappedEnumTypeMetBron" />
-    <ref role="21W8SN" node="1cHBqfXUbkY" resolve="DomeinMetBron" />
-    <node concept="21W8SX" id="1cHBqfXVV_B" role="21W0Qb">
-      <property role="3pANFR" value="Naam" />
-      <ref role="21W8SW" node="1cHBqfXVVF2" resolve="Waarde" />
-      <node concept="35pc1T" id="652HH6jgSMz" role="lGtFl">
-        <node concept="16K2u0" id="652HH6jgSM_" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186599" />
-          <property role="16H$SI" value="Enumeratiewaarde" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="4tCHsXghYAD" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="Enumeratiewaarde" />
-      </node>
-    </node>
-    <node concept="2R$z7" id="1cHBqfXVV_z" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="35pc1T" id="1cHBqfXVVFf" role="lGtFl">
-      <node concept="16K2u0" id="1cHBqfXVVFi" role="3qQBGW">
-        <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186589" />
-        <property role="16H$SI" value="MappedEnumType" />
-      </node>
-    </node>
-    <node concept="2dTAK3" id="2v$zA9yLaKj" role="2dTRZp">
-      <property role="TrG5h" value="TAG1" />
-      <property role="2dTALi" value="MappedEnumType" />
-    </node>
-  </node>
-  <node concept="2785BV" id="1cHBqfXWhKh">
-    <property role="TrG5h" value="Invoerberichttypemetbron" />
-    <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
-    <node concept="1IH5HN" id="1cHBqfXWhKw" role="2785Bw">
-      <ref role="1IJyWM" node="eGWxnN9_LY" resolve="attribuutMetBron" />
-      <node concept="1EHZmx" id="1cHBqfXWhKx" role="1Eu5hh">
-        <ref role="1EHZmw" node="eGWxnNu85r" resolve="A" />
-      </node>
-      <node concept="35pc1T" id="4tCHsXe8EjB" role="lGtFl">
-        <node concept="16K2u0" id="4tCHsXe8Ekd" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277408" />
-          <property role="16H$SI" value="DirectInvoerAttribuut" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="4tCHsXghYAe" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="DirectInvoerAttribuut" />
-      </node>
-    </node>
-    <node concept="35pc1T" id="1cHBqfXWhKs" role="lGtFl">
-      <node concept="16K2u0" id="1cHBqfXWhKu" role="3qQBGW">
-        <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277393" />
-        <property role="16H$SI" value="InvoerBerichttype" />
-      </node>
-    </node>
-    <node concept="2dTAK3" id="2v$zA9yLaKg" role="2dTRZp">
-      <property role="TrG5h" value="TAG1" />
-      <property role="2dTALi" value="Berichttype" />
-    </node>
-    <node concept="3fcF_Q" id="62g2Sk90Evf" role="2785Bw">
-      <ref role="3fi62A" node="eGWxnNu869" resolve="kenmerk1" />
-      <node concept="35pc1T" id="62g2Sk90Evq" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90Evv" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141199" />
-          <property role="16H$SI" value="DirectInvoerKenmerk" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90EvU" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="DirectInvoerKenmerk" />
-      </node>
-      <node concept="2Jx4MH" id="62g2SkaIgtM" role="3fcF_L">
-        <property role="2Jx4MO" value="false" />
-      </node>
-    </node>
-    <node concept="KB4bO" id="62g2Sk90Ewg" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="ComplexInvoerVeld" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="1cHBqfXWhKh" resolve="Invoerberichttypemetbron" />
-      <node concept="35pc1T" id="62g2Sk90EwI" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90EwN" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141264" />
-          <property role="16H$SI" value="ComplexInvoerVeld" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90EwS" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="ComplexInvoerVeld" />
-      </node>
-    </node>
-    <node concept="2JY8Sb" id="62g2Sk90E_p" role="2785Bw">
-      <property role="TrG5h" value="IdentificerendVeld" />
-      <property role="2JYaAr" value="true" />
-      <node concept="2R$z7" id="62g2Sk90E_X" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-      <node concept="35pc1T" id="62g2Sk90EBJ" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90EBO" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141593" />
-          <property role="16H$SI" value="IdentificerendVeld" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90EC2" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="IdentificerendVeld" />
-      </node>
-    </node>
-    <node concept="3hcdIi" id="62g2Sk90EEj" role="2785Bw">
-      <property role="TrG5h" value="NumeriekeCodes" />
-      <node concept="ZHYmi" id="62g2Sk90EEl" role="ZG00w" />
-      <node concept="35pc1T" id="62g2Sk90EF4" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90EF9" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141907" />
-          <property role="16H$SI" value="NumeriekeCodes" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90EFk" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="NumeriekeCodes" />
-      </node>
-    </node>
-    <node concept="34Jv9Q" id="62g2Sk90EGr" role="2785Bw">
-      <property role="TrG5h" value="TekstAfhankelijk" />
-      <node concept="34CAxA" id="62g2Sk90EGt" role="3aJjHw">
-        <property role="3IVkjw" value="abc" />
-        <ref role="3IVqIv" node="eGWxnNu869" resolve="kenmerk1" />
-      </node>
-      <node concept="35pc1T" id="62g2Sk90EIf" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90EIk" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297142043" />
-          <property role="16H$SI" value="TekstAfhankelijk" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90EI_" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="TekstAfhankelijk" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="1cHBqfXWhKU">
-    <property role="TrG5h" value="Uitvoerberichttypemetbron" />
-    <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
-    <node concept="1IHXn0" id="1cHBqfXWhKV" role="2785Bw">
-      <ref role="1IJyWM" node="eGWxnN9_LY" resolve="attribuutMetBron" />
-      <node concept="1EHZmx" id="1cHBqfXWhL5" role="1Eu5hh">
-        <ref role="1EHZmw" node="eGWxnNu85r" resolve="A" />
-      </node>
-      <node concept="35pc1T" id="4tCHsXef$EW" role="lGtFl">
-        <node concept="16K2u0" id="4tCHsXef$F6" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277435" />
-          <property role="16H$SI" value="DirectUitvoerAttribuut" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="4tCHsXgorxU" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="DirectUitvoerAttribuut" />
-      </node>
-    </node>
-    <node concept="35pc1T" id="1cHBqfXWhLn" role="lGtFl">
-      <node concept="16K2u0" id="1cHBqfXWhLp" role="3qQBGW">
-        <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277434" />
-        <property role="16H$SI" value="Uitvoerbericht" />
-      </node>
-    </node>
-    <node concept="2dTAK3" id="2v$zA9yLcOi" role="2dTRZp">
-      <property role="TrG5h" value="TAG1" />
-      <property role="2dTALi" value="`Berichttype" />
-    </node>
-    <node concept="3fcF_K" id="62g2Sk8ZXu2" role="2785Bw">
-      <ref role="3fi62A" node="eGWxnNu869" resolve="kenmerk1" />
-      <node concept="35pc1T" id="62g2Sk8ZXud" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk8ZXui" role="3qQBGW">
-          <property role="16H$SI" value="DirectUitvoerKenmerk" />
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090296956802" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk8ZXuw" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="DirectUitvoerKenmerk" />
-      </node>
-    </node>
-    <node concept="KBdxu" id="62g2Sk90Ehs" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="ComplexUitvoerVeld" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="1cHBqfXWhKU" resolve="Uitvoerberichttypemetbron" />
-      <ref role="1fpn6W" node="1cHBqfXULMU" resolve="RolMetBron" />
-      <node concept="35pc1T" id="62g2Sk90EhR" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90EhW" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297140316" />
-          <property role="16H$SI" value="ComplexUitvoerVeld" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90Eir" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="ComplexUitvoerVeld" />
-      </node>
-    </node>
-    <node concept="2JY8Sb" id="62g2Sk90EkE" role="2785Bw">
-      <property role="TrG5h" value="IdentificerendVeld" />
-      <property role="2JYaAr" value="true" />
-      <node concept="2R$z7" id="62g2Sk90Eln" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-      <node concept="2dTAK3" id="62g2Sk90Els" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="IdentificerendVeld" />
-      </node>
-      <node concept="35pc1T" id="62g2Sk90Emy" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90EmB" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297140522" />
-          <property role="16H$SI" value="IdentificerendVeld" />
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="3dMsQ2" id="1cHBqfXWk2z">
     <property role="3dMsO8" value="ServiceTestMetBron" />
     <ref role="2_MxLh" node="1cHBqfXWk2M" resolve="EntrypointMetBron" />
@@ -1091,59 +880,287 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="62g2Sk90Eqy">
-    <property role="TrG5h" value="Uitvoerberichttypeparametermetbron" />
-    <node concept="35pc1T" id="62g2Sk90EqU" role="lGtFl">
-      <node concept="16K2u0" id="62g2Sk90EqV" role="3qQBGW">
-        <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277434" />
-        <property role="16H$SI" value="Uitvoerbericht" />
+  <node concept="1RZ3w3" id="3zubJMJA6Ua">
+    <property role="TrG5h" value="servicemetbron mappings" />
+    <node concept="2785BV" id="1cHBqfXWhKh" role="1HAOa1">
+      <property role="TrG5h" value="Invoerberichttypemetbron" />
+      <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
+      <node concept="1IH5HN" id="1cHBqfXWhKw" role="2785Bw">
+        <ref role="1IJyWM" node="eGWxnN9_LY" resolve="attribuutMetBron" />
+        <node concept="1EHZmx" id="1cHBqfXWhKx" role="1Eu5hh">
+          <ref role="1EHZmw" node="eGWxnNu85r" resolve="A" />
+        </node>
+        <node concept="35pc1T" id="4tCHsXe8EjB" role="lGtFl">
+          <node concept="16K2u0" id="4tCHsXe8Ekd" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277408" />
+            <property role="16H$SI" value="DirectInvoerAttribuut" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="4tCHsXghYAe" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="DirectInvoerAttribuut" />
+        </node>
       </node>
-    </node>
-    <node concept="2dTAK3" id="62g2Sk90EqW" role="2dTRZp">
-      <property role="TrG5h" value="TAG1" />
-      <property role="2dTALi" value="`Berichttype" />
-    </node>
-    <node concept="3OFBzG" id="62g2Sk90ErB" role="2785Bw">
-      <property role="3OFAkT" value="true" />
-      <ref role="3OFCKU" node="1cHBqfXU6ig" resolve="ParameterMetBron" />
-      <node concept="2dTAK3" id="62g2Sk90ErF" role="2dTRZp">
+      <node concept="35pc1T" id="1cHBqfXWhKs" role="lGtFl">
+        <node concept="16K2u0" id="1cHBqfXWhKu" role="3qQBGW">
+          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277393" />
+          <property role="16H$SI" value="InvoerBerichttype" />
+        </node>
+      </node>
+      <node concept="2dTAK3" id="2v$zA9yLaKg" role="2dTRZp">
         <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="UitvoerParameterVeld" />
+        <property role="2dTALi" value="Berichttype" />
       </node>
-      <node concept="35pc1T" id="62g2Sk90ErJ" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90ErN" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297140967" />
-          <property role="16H$SI" value="UitvoerParameterVeld" />
+      <node concept="3fcF_Q" id="62g2Sk90Evf" role="2785Bw">
+        <ref role="3fi62A" node="eGWxnNu869" resolve="kenmerk1" />
+        <node concept="35pc1T" id="62g2Sk90Evq" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90Evv" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141199" />
+            <property role="16H$SI" value="DirectInvoerKenmerk" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90EvU" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="DirectInvoerKenmerk" />
+        </node>
+        <node concept="2Jx4MH" id="62g2SkaIgtM" role="3fcF_L">
+          <property role="2Jx4MO" value="false" />
+        </node>
+      </node>
+      <node concept="KB4bO" id="62g2Sk90Ewg" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="ComplexInvoerVeld" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="1cHBqfXWhKh" resolve="Invoerberichttypemetbron" />
+        <node concept="35pc1T" id="62g2Sk90EwI" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90EwN" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141264" />
+            <property role="16H$SI" value="ComplexInvoerVeld" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90EwS" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="ComplexInvoerVeld" />
+        </node>
+      </node>
+      <node concept="2JY8Sb" id="62g2Sk90E_p" role="2785Bw">
+        <property role="TrG5h" value="IdentificerendVeld" />
+        <property role="2JYaAr" value="true" />
+        <node concept="2R$z7" id="62g2Sk90E_X" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="35pc1T" id="62g2Sk90EBJ" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90EBO" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141593" />
+            <property role="16H$SI" value="IdentificerendVeld" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90EC2" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="IdentificerendVeld" />
+        </node>
+      </node>
+      <node concept="3hcdIi" id="62g2Sk90EEj" role="2785Bw">
+        <property role="TrG5h" value="NumeriekeCodes" />
+        <node concept="ZHYmi" id="62g2Sk90EEl" role="ZG00w" />
+        <node concept="35pc1T" id="62g2Sk90EF4" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90EF9" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297141907" />
+            <property role="16H$SI" value="NumeriekeCodes" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90EFk" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="NumeriekeCodes" />
+        </node>
+      </node>
+      <node concept="34Jv9Q" id="62g2Sk90EGr" role="2785Bw">
+        <property role="TrG5h" value="TekstAfhankelijk" />
+        <node concept="34CAxA" id="62g2Sk90EGt" role="3aJjHw">
+          <property role="3IVkjw" value="abc" />
+          <ref role="3IVqIv" node="eGWxnNu869" resolve="kenmerk1" />
+        </node>
+        <node concept="35pc1T" id="62g2Sk90EIf" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90EIk" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297142043" />
+            <property role="16H$SI" value="TekstAfhankelijk" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90EI_" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="TekstAfhankelijk" />
         </node>
       </node>
     </node>
+    <node concept="2785BU" id="1cHBqfXWhKU" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerberichttypemetbron" />
+      <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
+      <node concept="1IHXn0" id="1cHBqfXWhKV" role="2785Bw">
+        <ref role="1IJyWM" node="eGWxnN9_LY" resolve="attribuutMetBron" />
+        <node concept="1EHZmx" id="1cHBqfXWhL5" role="1Eu5hh">
+          <ref role="1EHZmw" node="eGWxnNu85r" resolve="A" />
+        </node>
+        <node concept="35pc1T" id="4tCHsXef$EW" role="lGtFl">
+          <node concept="16K2u0" id="4tCHsXef$F6" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277435" />
+            <property role="16H$SI" value="DirectUitvoerAttribuut" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="4tCHsXgorxU" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="DirectUitvoerAttribuut" />
+        </node>
+      </node>
+      <node concept="35pc1T" id="1cHBqfXWhLn" role="lGtFl">
+        <node concept="16K2u0" id="1cHBqfXWhLp" role="3qQBGW">
+          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277434" />
+          <property role="16H$SI" value="Uitvoerbericht" />
+        </node>
+      </node>
+      <node concept="2dTAK3" id="2v$zA9yLcOi" role="2dTRZp">
+        <property role="TrG5h" value="TAG1" />
+        <property role="2dTALi" value="`Berichttype" />
+      </node>
+      <node concept="3fcF_K" id="62g2Sk8ZXu2" role="2785Bw">
+        <ref role="3fi62A" node="eGWxnNu869" resolve="kenmerk1" />
+        <node concept="35pc1T" id="62g2Sk8ZXud" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk8ZXui" role="3qQBGW">
+            <property role="16H$SI" value="DirectUitvoerKenmerk" />
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090296956802" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk8ZXuw" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="DirectUitvoerKenmerk" />
+        </node>
+      </node>
+      <node concept="KBdxu" id="62g2Sk90Ehs" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="ComplexUitvoerVeld" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="1cHBqfXWhKU" resolve="Uitvoerberichttypemetbron" />
+        <ref role="1fpn6W" node="1cHBqfXULMU" resolve="RolMetBron" />
+        <node concept="35pc1T" id="62g2Sk90EhR" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90EhW" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297140316" />
+            <property role="16H$SI" value="ComplexUitvoerVeld" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90Eir" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="ComplexUitvoerVeld" />
+        </node>
+      </node>
+      <node concept="2JY8Sb" id="62g2Sk90EkE" role="2785Bw">
+        <property role="TrG5h" value="IdentificerendVeld" />
+        <property role="2JYaAr" value="true" />
+        <node concept="2R$z7" id="62g2Sk90Eln" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90Els" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="IdentificerendVeld" />
+        </node>
+        <node concept="35pc1T" id="62g2Sk90Emy" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90EmB" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297140522" />
+            <property role="16H$SI" value="IdentificerendVeld" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKO" role="1HAOa1" />
   </node>
-  <node concept="2785BV" id="62g2Sk90EMs">
-    <property role="TrG5h" value="Invoerberichttypeparametermetbron" />
-    <node concept="35pc1T" id="62g2Sk90EMY" role="lGtFl">
-      <node concept="16K2u0" id="62g2Sk90EMZ" role="3qQBGW">
-        <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277393" />
-        <property role="16H$SI" value="InvoerBerichttype" />
-      </node>
-    </node>
-    <node concept="2dTAK3" id="62g2Sk90EN0" role="2dTRZp">
-      <property role="TrG5h" value="TAG1" />
-      <property role="2dTALi" value="Berichttype" />
-    </node>
-    <node concept="KHk8S" id="62g2Sk90ENG" role="2785Bw">
-      <property role="3oJn92" value="true" />
-      <ref role="3OFCKU" node="1cHBqfXU6ig" resolve="ParameterMetBron" />
-      <node concept="35pc1T" id="62g2Sk90ENK" role="lGtFl">
-        <node concept="16K2u0" id="62g2Sk90ENO" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297142508" />
-          <property role="16H$SI" value="InvoerParameterVeld" />
+  <node concept="1RZ3w3" id="3zubJMJA6Ub">
+    <property role="TrG5h" value="mappings" />
+    <node concept="2785BU" id="62g2Sk90Eqy" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerberichttypeparametermetbron" />
+      <node concept="35pc1T" id="62g2Sk90EqU" role="lGtFl">
+        <node concept="16K2u0" id="62g2Sk90EqV" role="3qQBGW">
+          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277434" />
+          <property role="16H$SI" value="Uitvoerbericht" />
         </node>
       </node>
-      <node concept="2dTAK3" id="62g2Sk90ENY" role="2dTRZp">
+      <node concept="2dTAK3" id="62g2Sk90EqW" role="2dTRZp">
         <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="InvoerParameterVeld" />
+        <property role="2dTALi" value="`Berichttype" />
+      </node>
+      <node concept="3OFBzG" id="62g2Sk90ErB" role="2785Bw">
+        <property role="3OFAkT" value="true" />
+        <ref role="3OFCKU" node="1cHBqfXU6ig" resolve="ParameterMetBron" />
+        <node concept="2dTAK3" id="62g2Sk90ErF" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="UitvoerParameterVeld" />
+        </node>
+        <node concept="35pc1T" id="62g2Sk90ErJ" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90ErN" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297140967" />
+            <property role="16H$SI" value="UitvoerParameterVeld" />
+          </node>
+        </node>
       </node>
     </node>
+    <node concept="2785BV" id="62g2Sk90EMs" role="1HAOa1">
+      <property role="TrG5h" value="Invoerberichttypeparametermetbron" />
+      <node concept="35pc1T" id="62g2Sk90EMY" role="lGtFl">
+        <node concept="16K2u0" id="62g2Sk90EMZ" role="3qQBGW">
+          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277393" />
+          <property role="16H$SI" value="InvoerBerichttype" />
+        </node>
+      </node>
+      <node concept="2dTAK3" id="62g2Sk90EN0" role="2dTRZp">
+        <property role="TrG5h" value="TAG1" />
+        <property role="2dTALi" value="Berichttype" />
+      </node>
+      <node concept="KHk8S" id="62g2Sk90ENG" role="2785Bw">
+        <property role="3oJn92" value="true" />
+        <ref role="3OFCKU" node="1cHBqfXU6ig" resolve="ParameterMetBron" />
+        <node concept="35pc1T" id="62g2Sk90ENK" role="lGtFl">
+          <node concept="16K2u0" id="62g2Sk90ENO" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F6958074090297142508" />
+            <property role="16H$SI" value="InvoerParameterVeld" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="62g2Sk90ENY" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="InvoerParameterVeld" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiKM" role="1HAOa1">
+      <node concept="21W8SK" id="1cHBqfXVV_t" role="_mLmy">
+        <property role="TrG5h" value="MappedEnumTypeMetBron" />
+        <ref role="21W8SN" node="1cHBqfXUbkY" resolve="DomeinMetBron" />
+        <node concept="21W8SX" id="1cHBqfXVV_B" role="21W0Qb">
+          <property role="3pANFR" value="Naam" />
+          <ref role="21W8SW" node="1cHBqfXVVF2" resolve="Waarde" />
+          <node concept="35pc1T" id="652HH6jgSMz" role="lGtFl">
+            <node concept="16K2u0" id="652HH6jgSM_" role="3qQBGW">
+              <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186599" />
+              <property role="16H$SI" value="Enumeratiewaarde" />
+            </node>
+          </node>
+          <node concept="2dTAK3" id="4tCHsXghYAD" role="2dTRZp">
+            <property role="TrG5h" value="TAG1" />
+            <property role="2dTALi" value="Enumeratiewaarde" />
+          </node>
+        </node>
+        <node concept="2R$z7" id="1cHBqfXVV_z" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="35pc1T" id="1cHBqfXVVFf" role="lGtFl">
+          <node concept="16K2u0" id="1cHBqfXVVFi" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186589" />
+            <property role="16H$SI" value="MappedEnumType" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="2v$zA9yLaKj" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="MappedEnumType" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKN" role="1HAOa1" />
   </node>
 </model>
 

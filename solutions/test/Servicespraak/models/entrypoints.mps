@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -180,6 +183,9 @@
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
+      </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3">
+        <property id="3682503654627335411" name="useKeyValuePairs" index="pejPz" />
       </concept>
     </language>
   </registry>
@@ -357,24 +363,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="2I6Ow30bxi1">
-    <property role="TrG5h" value="Bericht_spInvoer" />
-    <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
-    <node concept="1IH5HN" id="2I6Ow30bxCy" role="2785Bw">
-      <ref role="1IJyWM" node="2I6Ow30bsIf" resolve="gewicht" />
-    </node>
-    <node concept="1IH5HN" id="2I6Ow30bxGt" role="2785Bw">
-      <ref role="1IJyWM" node="2I6Ow30bt3y" resolve="ftp" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2I6Ow30bxKn">
-    <property role="TrG5h" value="Bericht_spUitvoer" />
-    <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
-    <node concept="1IHXn0" id="2I6Ow30byit" role="2785Bw">
-      <property role="TrG5h" value="wKg" />
-      <ref role="1IJyWM" node="2I6Ow30btsN" resolve="w/kg" />
-    </node>
-  </node>
   <node concept="3dMsQ2" id="1y$CgmywhZr">
     <property role="3dMsO8" value="BerekenEntrypointTest" />
     <property role="3GE5qa" value="Complex berichttype" />
@@ -484,7 +472,7 @@
       <node concept="KB4bO" id="7onPAVHD3B7" role="2xTiv3">
         <property role="TrG5h" value="bericht" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="2I6Ow30bxi1" resolve="Bericht_spInvoer" />
+        <ref role="KGglo" node="3cqSp10osKj" resolve="Bericht_spInvoer" />
       </node>
       <node concept="17AEQp" id="4xKWB0uLG2" role="2dhVIB">
         <ref role="17AE6y" node="2I6Ow30bv0Z" resolve="Validatieregels" />
@@ -500,12 +488,12 @@
       <node concept="KB4bO" id="7onPAVHD3B9" role="2xTiv3">
         <property role="TrG5h" value="bericht" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="2I6Ow30bxi1" resolve="Bericht_spInvoer" />
+        <ref role="KGglo" node="3cqSp10osKj" resolve="Bericht_spInvoer" />
       </node>
       <node concept="KBdxu" id="7onPAVHD3Ba" role="2xTiv2">
         <property role="TrG5h" value="bericht" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="2I6Ow30bxKn" resolve="Bericht_spUitvoer" />
+        <ref role="KGglo" node="3cqSp10osKm" resolve="Bericht_spUitvoer" />
       </node>
       <node concept="17AEQp" id="4xKWB0uLGf" role="2dhVIB">
         <ref role="17AE6y" node="2I6Ow30btOc" resolve="Rekenregels" />
@@ -525,11 +513,11 @@
           <node concept="27HnP5" id="7onPAVHD3Ol" role="27HnP2">
             <node concept="3dWX$1" id="7onPAVHD3Om" role="27HnPe">
               <property role="3dWX$t" value="70" />
-              <ref role="3dWXzV" node="2I6Ow30bxCy" resolve="gewicht" />
+              <ref role="3dWXzV" node="3cqSp10osKk" resolve="gewicht" />
             </node>
             <node concept="3dWX$1" id="7onPAVHD3On" role="27HnPe">
               <property role="3dWX$t" value="310" />
-              <ref role="3dWXzV" node="2I6Ow30bxGt" resolve="ftp" />
+              <ref role="3dWXzV" node="3cqSp10osKl" resolve="ftp" />
             </node>
           </node>
         </node>
@@ -543,7 +531,7 @@
           <node concept="27HnPa" id="7onPAVHD3Oq" role="27HnPl">
             <node concept="1GVH3N" id="7onPAVHD3Or" role="27HnPh">
               <property role="1GVH2a" value="4.43" />
-              <ref role="1GVH3K" node="2I6Ow30byit" resolve="wKg" />
+              <ref role="1GVH3K" node="3cqSp10osKn" resolve="wKg" />
             </node>
           </node>
         </node>
@@ -563,11 +551,11 @@
           <node concept="27HnP5" id="7onPAVHD49l" role="27HnP2">
             <node concept="3dWX$1" id="7onPAVHD49m" role="27HnPe">
               <property role="3dWX$t" value="0" />
-              <ref role="3dWXzV" node="2I6Ow30bxCy" resolve="gewicht" />
+              <ref role="3dWXzV" node="3cqSp10osKk" resolve="gewicht" />
             </node>
             <node concept="3dWX$1" id="7onPAVHD49n" role="27HnPe">
               <property role="3dWX$t" value="0" />
-              <ref role="3dWXzV" node="2I6Ow30bxGt" resolve="ftp" />
+              <ref role="3dWXzV" node="3cqSp10osKl" resolve="ftp" />
             </node>
           </node>
         </node>
@@ -586,11 +574,11 @@
           <node concept="27HnP5" id="7onPAVHD49s" role="27HnP2">
             <node concept="3dWX$1" id="7onPAVHD49t" role="27HnPe">
               <property role="3dWX$t" value="1" />
-              <ref role="3dWXzV" node="2I6Ow30bxCy" resolve="gewicht" />
+              <ref role="3dWXzV" node="3cqSp10osKk" resolve="gewicht" />
             </node>
             <node concept="3dWX$1" id="7onPAVHD49u" role="27HnPe">
               <property role="3dWX$t" value="1" />
-              <ref role="3dWXzV" node="2I6Ow30bxGt" resolve="ftp" />
+              <ref role="3dWXzV" node="3cqSp10osKl" resolve="ftp" />
             </node>
           </node>
         </node>
@@ -599,6 +587,51 @@
         <property role="1GVIAy" value="1" />
         <property role="1GVIVt" value="SERVICE_OK" />
         <property role="1Axj1u" value="true" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sM">
+    <property role="TrG5h" value="fitheidservice mappings" />
+    <node concept="1uxNW$" id="6h58LD4qiL9" role="1HAOa1" />
+    <node concept="2785BV" id="2I6Ow30bxi1" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_spInvoer" />
+      <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
+      <node concept="1IH5HN" id="2I6Ow30bxCy" role="2785Bw">
+        <ref role="1IJyWM" node="2I6Ow30bsIf" resolve="gewicht" />
+      </node>
+      <node concept="1IH5HN" id="2I6Ow30bxGt" role="2785Bw">
+        <ref role="1IJyWM" node="2I6Ow30bt3y" resolve="ftp" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2I6Ow30bxKn" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_spUitvoer" />
+      <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
+      <node concept="1IHXn0" id="2I6Ow30byit" role="2785Bw">
+        <property role="TrG5h" value="wKg" />
+        <ref role="1IJyWM" node="2I6Ow30btsN" resolve="w/kg" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sN">
+    <property role="TrG5h" value="fitheidservicekeyvaluepairs mappings" />
+    <property role="pejPz" value="true" />
+    <node concept="1uxNW$" id="6h58LD4qiLb" role="1HAOa1" />
+    <node concept="2785BV" id="3cqSp10osKj" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_spInvoer" />
+      <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
+      <node concept="1IH5HN" id="3cqSp10osKk" role="2785Bw">
+        <ref role="1IJyWM" node="2I6Ow30bsIf" resolve="gewicht" />
+      </node>
+      <node concept="1IH5HN" id="3cqSp10osKl" role="2785Bw">
+        <ref role="1IJyWM" node="2I6Ow30bt3y" resolve="ftp" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3cqSp10osKm" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_spUitvoer" />
+      <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
+      <node concept="1IHXn0" id="3cqSp10osKn" role="2785Bw">
+        <property role="TrG5h" value="wKg" />
+        <ref role="1IJyWM" node="2I6Ow30btsN" resolve="w/kg" />
       </node>
     </node>
   </node>

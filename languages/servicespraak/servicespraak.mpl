@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<language namespace="servicespraak" uuid="d8af31be-1847-4d5b-8686-78e232d4e0f8" languageVersion="19" moduleVersion="0">
+<language namespace="servicespraak" uuid="d8af31be-1847-4d5b-8686-78e232d4e0f8" languageVersion="20" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot location="models" />
@@ -45,6 +45,8 @@
     <dependency reexport="false">9624b6ec-18c7-44ba-9a78-e6c1520c2cf7(xmlUtils)</dependency>
     <dependency reexport="false">20c6e580-bdc5-4067-8049-d7e3265a86de(jetbrains.mps.typesystemEngine)</dependency>
     <dependency reexport="false">daafa647-f1f7-4b0b-b096-69cd7c8408c0(jetbrains.mps.baseLanguage.regexp)</dependency>
+    <dependency reexport="false">d936855b-48da-4812-a8a0-2bfddd633ac5(jetbrains.mps.lang.behavior.api)</dependency>
+    <dependency reexport="false">6bf90e42-57fe-4f10-8f78-bd89cffdf18c(editorcells)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:08d6f877-03cc-45d3-b03c-d6f786266853:bronspraak" version="1" />
@@ -129,6 +131,7 @@
     <module reference="08d6f877-03cc-45d3-b03c-d6f786266853(bronspraak)" version="0" />
     <module reference="09c04f52-88c5-4bd6-a481-cabab9f61ff5(contexts)" version="0" />
     <module reference="9998cc6e-c037-49ca-8952-a06209a23d94(editorUtils)" version="0" />
+    <module reference="6bf90e42-57fe-4f10-8f78-bd89cffdf18c(editorcells)" version="0" />
     <module reference="471364db-8078-4933-b2ef-88232bfa34fc(gegevensspraak)" version="6" />
     <module reference="73790f24-2f5f-4a73-ac29-aed1b764b1a9(generatorUtils)" version="0" />
     <module reference="75a4f7b0-f943-40c5-be40-0e00015495b9(gridcsv)" version="0" />
@@ -173,6 +176,7 @@
     <module reference="9624b6ec-18c7-44ba-9a78-e6c1520c2cf7(xmlUtils)" version="0" />
   </dependencyVersions>
   <extendedLanguages>
+    <extendedLanguage>09c04f52-88c5-4bd6-a481-cabab9f61ff5(contexts)</extendedLanguage>
     <extendedLanguage>08d6f877-03cc-45d3-b03c-d6f786266853(bronspraak)</extendedLanguage>
     <extendedLanguage>a4bbe181-88ec-4b30-b7d3-db0b30b5c709(interpreter.debug)</extendedLanguage>
     <extendedLanguage>7bbaf860-5f96-44b4-9731-6e00ae137ece(regelspraak)</extendedLanguage>

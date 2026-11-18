@@ -11,6 +11,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342263124657" name="regelspraak.structure.Vergelijking" flags="ng" index="28IAyu">
@@ -203,9 +206,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -231,7 +231,6 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -246,6 +245,9 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -258,6 +260,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -649,38 +652,41 @@
         <ref role="KGglo" node="1FhlTMOz5a9" resolve="Bericht__uitvoer" />
       </node>
     </node>
-    <node concept="21z$$Y" id="7E49IyJ3r1g" role="21XpMX">
-      <ref role="21z$$T" node="7E49IyJ3r1c" resolve="Type" />
-    </node>
   </node>
-  <node concept="2785BV" id="1FhlTMOz4Mv">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="1FhlTMOwMng" resolve="Bericht" />
-    <node concept="1IH5HN" id="1FhlTMOz55v" role="2785Bw">
-      <ref role="1IJyWM" node="1FhlTMOwMnr" resolve="type" />
+  <node concept="1RZ3w3" id="3zubJMJA61Q">
+    <property role="TrG5h" value="nietdeclaratiefalsdeclaratief mappings" />
+    <node concept="2785BV" id="1FhlTMOz4Mv" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="1FhlTMOwMng" resolve="Bericht" />
+      <node concept="1IH5HN" id="1FhlTMOz55v" role="2785Bw">
+        <ref role="1IJyWM" node="1FhlTMOwMnr" resolve="type" />
+      </node>
     </node>
-  </node>
-  <node concept="2785BU" id="1FhlTMOz5a9">
-    <property role="TrG5h" value="Bericht__uitvoer" />
-    <ref role="1Ig6_r" node="1FhlTMOwMng" resolve="Bericht" />
-    <node concept="1IHXn0" id="1FhlTMOz5t9" role="2785Bw">
-      <ref role="1IJyWM" node="1FhlTMOwMp7" resolve="tekst" />
+    <node concept="2785BU" id="1FhlTMOz5a9" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__uitvoer" />
+      <ref role="1Ig6_r" node="1FhlTMOwMng" resolve="Bericht" />
+      <node concept="1IHXn0" id="1FhlTMOz5t9" role="2785Bw">
+        <ref role="1IJyWM" node="1FhlTMOwMp7" resolve="tekst" />
+      </node>
     </node>
-  </node>
-  <node concept="21W8SK" id="7E49IyJ3r1c">
-    <property role="TrG5h" value="Type" />
-    <ref role="21W8SN" node="1FhlTMOwMnR" resolve="Type" />
-    <node concept="2R$z7" id="7E49IyJ3r1d" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="_mjjl" id="6h58LD4qiLc" role="1HAOa1">
+      <node concept="21W8SK" id="7E49IyJ3r1c" role="_mLmy">
+        <property role="TrG5h" value="Type" />
+        <ref role="21W8SN" node="1FhlTMOwMnR" resolve="Type" />
+        <node concept="2R$z7" id="7E49IyJ3r1d" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="7E49IyJ3r1e" role="21W0Qb">
+          <property role="3pANFR" value="A" />
+          <ref role="21W8SW" node="1FhlTMOwMop" resolve="A" />
+        </node>
+        <node concept="21W8SX" id="7E49IyJ3r1f" role="21W0Qb">
+          <property role="3pANFR" value="B" />
+          <ref role="21W8SW" node="1FhlTMOwMox" resolve="B" />
+        </node>
+      </node>
     </node>
-    <node concept="21W8SX" id="7E49IyJ3r1e" role="21W0Qb">
-      <property role="3pANFR" value="A" />
-      <ref role="21W8SW" node="1FhlTMOwMop" resolve="A" />
-    </node>
-    <node concept="21W8SX" id="7E49IyJ3r1f" role="21W0Qb">
-      <property role="3pANFR" value="B" />
-      <ref role="21W8SW" node="1FhlTMOwMox" resolve="B" />
-    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLd" role="1HAOa1" />
   </node>
 </model>
 

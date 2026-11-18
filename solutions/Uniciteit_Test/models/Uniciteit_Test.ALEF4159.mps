@@ -10,6 +10,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="7605431665394769272" name="regelspraak.structure.Term" flags="ng" index="22PNqP">
@@ -245,7 +248,6 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -259,6 +261,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -281,6 +286,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bQVlO" id="2EOdOhf1z7a">
@@ -3227,108 +3233,6 @@
     </node>
     <node concept="1uxNW$" id="2EOdOhf1AKC" role="2bv6Cn" />
   </node>
-  <node concept="2785BV" id="2EOdOhf3x8g">
-    <property role="TrG5h" value="Boekin" />
-    <ref role="1Ig6_r" node="2EOdOhf1z7t" resolve="Boek" />
-    <node concept="1IH5HN" id="2EOdOhf3x8E" role="2785Bw">
-      <property role="TrG5h" value="aantalPaginas" />
-      <ref role="1IJyWM" node="2EOdOhf1z8E" resolve="aantal pagina's" />
-    </node>
-    <node concept="1IH5HN" id="2EOdOhf3x8h" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Aei" resolve="aantal dagen uitgeleend" />
-    </node>
-    <node concept="3fcF_Q" id="7nKwIOgOIVA" role="2785Bw">
-      <ref role="3fi62A" node="2EOdOhf1HFm" resolve="gelezen" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2EOdOhf3xao">
-    <property role="TrG5h" value="Boekuit" />
-    <ref role="1Ig6_r" node="2EOdOhf1z7t" resolve="Boek" />
-    <node concept="1IHXn0" id="2EOdOhf3xaS" role="2785Bw">
-      <property role="TrG5h" value="aantalPaginas" />
-      <ref role="1IJyWM" node="2EOdOhf1z8E" resolve="aantal pagina's" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xav" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Aei" resolve="aantal dagen uitgeleend" />
-    </node>
-    <node concept="3fcF_K" id="7nKwIOgOIVB" role="2785Bw">
-      <ref role="3fi62A" node="2EOdOhf1HFm" resolve="gelezen" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2EOdOhf3x87">
-    <property role="TrG5h" value="Kastin" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2EOdOhf1z7J" resolve="Boekenkast" />
-    <node concept="KB4bO" id="2EOdOhf3x89" role="2785Bw">
-      <property role="TrG5h" value="boekenplank" />
-      <ref role="KGglo" node="2EOdOhf3x8f" resolve="Plankin" />
-      <ref role="1fpn6W" node="2EOdOhf1AHQ" resolve="boekenplank" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2EOdOhf3x88">
-    <property role="TrG5h" value="Kastuit" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2EOdOhf1z7J" resolve="Boekenkast" />
-    <node concept="1IHXn0" id="2EOdOhf3xe6" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Ac2" resolve="aantal gelezen boeken" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xe$" role="2785Bw">
-      <property role="TrG5h" value="minimaleAantalPaginas" />
-      <ref role="1IJyWM" node="2EOdOhf1AdA" resolve="minimale aantal pagina's" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xek" role="2785Bw">
-      <property role="TrG5h" value="maximaleAantalPaginas" />
-      <ref role="1IJyWM" node="2EOdOhf1Ad5" resolve="maximale aantal pagina's" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xfc" role="2785Bw">
-      <property role="TrG5h" value="verschilTussenMinimaleEnMaximalePaginas" />
-      <ref role="1IJyWM" node="2EOdOhf1Ucl" resolve="verschil tussen minimale en maximale pagina's" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xfA" role="2785Bw">
-      <property role="TrG5h" value="totaalAantalPaginas" />
-      <ref role="1IJyWM" node="2EOdOhf1An0" resolve="totaal aantal pagina's" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xg2" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Aoy" resolve="minimale tijd uitgeleend" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xgC" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1AjF" resolve="maximale tijd uitgeleend" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xhg" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Um$" resolve="verschil tussen minimale en maximale tijd uitgeleend" />
-    </node>
-    <node concept="1IHXn0" id="2EOdOhf3xhU" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Aqs" resolve="totale tijd uitgeleend" />
-    </node>
-    <node concept="KBdxu" id="2EOdOhf3xcX" role="2785Bw">
-      <property role="TrG5h" value="boekenplank" />
-      <ref role="KGglo" node="2EOdOhf3xan" resolve="Plankuit" />
-      <ref role="1fpn6W" node="2EOdOhf1AHQ" resolve="boekenplank" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2EOdOhf3x8f">
-    <property role="TrG5h" value="Plankin" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2EOdOhf1z8i" resolve="Boekenplank" />
-    <node concept="KB4bO" id="2EOdOhf3x9x" role="2785Bw">
-      <property role="TrG5h" value="boek" />
-      <ref role="KGglo" node="2EOdOhf3x8g" resolve="Boekin" />
-      <ref role="1fpn6W" node="2EOdOhf1A_k" resolve="boek" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2EOdOhf3xan">
-    <property role="TrG5h" value="Plankuit" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2EOdOhf1z8i" resolve="Boekenplank" />
-    <node concept="1IHXn0" id="2EOdOhf3xce" role="2785Bw">
-      <ref role="1IJyWM" node="2EOdOhf1Acz" resolve="aantal boeken" />
-    </node>
-    <node concept="KBdxu" id="2EOdOhf3xcp" role="2785Bw">
-      <property role="TrG5h" value="boek" />
-      <ref role="KGglo" node="2EOdOhf3xao" resolve="Boekuit" />
-      <ref role="1fpn6W" node="2EOdOhf1A_k" resolve="boek" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="2EOdOhf3x86">
     <property role="TrG5h" value="sd__alef4159aggregatie" />
     <property role="2R2JXj" value="alf" />
@@ -3336,28 +3240,6 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef4159aggregatie" />
     <property role="3jS_BH" value="https://toka4159.example.org" />
     <property role="1CIKbk" value="rssd_alef4159aggregatie" />
-    <node concept="3AW6rv" id="2EOdOhf3xOK" role="21XpMX">
-      <node concept="1EDDeX" id="2EOdOhf3xYd" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="2EOdOhf3xTy" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="2EOdOhf3y6y" role="21XpMX">
-      <node concept="2R$z7" id="2EOdOhf3ydT" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2c2r/float" />
-      </node>
-      <node concept="1EDDeX" id="2EOdOhf3y4t" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-        <node concept="PwxsY" id="2EOdOhf3y4u" role="PyN7z">
-          <node concept="Pwxi7" id="2EOdOhf3y4v" role="Pwxi2">
-            <property role="Pwxi6" value="1" />
-            <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
-          </node>
-        </node>
-      </node>
-    </node>
     <node concept="2xwknM" id="4pW_K7YB_Lt" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef4159aggregatie" />
@@ -3381,12 +3263,142 @@
         <ref role="17AE6y" node="2EOdOhf1z7a" resolve="Aggregatie regels" />
       </node>
     </node>
-    <node concept="3AW6rv" id="37jOHKX14RU" role="21XpMX">
-      <node concept="1EDDcM" id="37jOHKX150T" role="3AW66m" />
-      <node concept="2R$z7" id="37jOHKX14Wy" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6TS">
+    <property role="TrG5h" value="sd__alef4159aggregatie mappings" />
+    <node concept="2785BV" id="2EOdOhf3x8g" role="1HAOa1">
+      <property role="TrG5h" value="Boekin" />
+      <ref role="1Ig6_r" node="2EOdOhf1z7t" resolve="Boek" />
+      <node concept="1IH5HN" id="2EOdOhf3x8E" role="2785Bw">
+        <property role="TrG5h" value="aantalPaginas" />
+        <ref role="1IJyWM" node="2EOdOhf1z8E" resolve="aantal pagina's" />
+      </node>
+      <node concept="1IH5HN" id="2EOdOhf3x8h" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Aei" resolve="aantal dagen uitgeleend" />
+      </node>
+      <node concept="3fcF_Q" id="7nKwIOgOIVA" role="2785Bw">
+        <ref role="3fi62A" node="2EOdOhf1HFm" resolve="gelezen" />
       </node>
     </node>
+    <node concept="2785BU" id="2EOdOhf3xao" role="1HAOa1">
+      <property role="TrG5h" value="Boekuit" />
+      <ref role="1Ig6_r" node="2EOdOhf1z7t" resolve="Boek" />
+      <node concept="1IHXn0" id="2EOdOhf3xaS" role="2785Bw">
+        <property role="TrG5h" value="aantalPaginas" />
+        <ref role="1IJyWM" node="2EOdOhf1z8E" resolve="aantal pagina's" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xav" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Aei" resolve="aantal dagen uitgeleend" />
+      </node>
+      <node concept="3fcF_K" id="7nKwIOgOIVB" role="2785Bw">
+        <ref role="3fi62A" node="2EOdOhf1HFm" resolve="gelezen" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2EOdOhf3x87" role="1HAOa1">
+      <property role="TrG5h" value="Kastin" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2EOdOhf1z7J" resolve="Boekenkast" />
+      <node concept="KB4bO" id="2EOdOhf3x89" role="2785Bw">
+        <property role="TrG5h" value="boekenplank" />
+        <ref role="KGglo" node="2EOdOhf3x8f" resolve="Plankin" />
+        <ref role="1fpn6W" node="2EOdOhf1AHQ" resolve="boekenplank" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2EOdOhf3x88" role="1HAOa1">
+      <property role="TrG5h" value="Kastuit" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2EOdOhf1z7J" resolve="Boekenkast" />
+      <node concept="1IHXn0" id="2EOdOhf3xe6" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Ac2" resolve="aantal gelezen boeken" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xe$" role="2785Bw">
+        <property role="TrG5h" value="minimaleAantalPaginas" />
+        <ref role="1IJyWM" node="2EOdOhf1AdA" resolve="minimale aantal pagina's" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xek" role="2785Bw">
+        <property role="TrG5h" value="maximaleAantalPaginas" />
+        <ref role="1IJyWM" node="2EOdOhf1Ad5" resolve="maximale aantal pagina's" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xfc" role="2785Bw">
+        <property role="TrG5h" value="verschilTussenMinimaleEnMaximalePaginas" />
+        <ref role="1IJyWM" node="2EOdOhf1Ucl" resolve="verschil tussen minimale en maximale pagina's" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xfA" role="2785Bw">
+        <property role="TrG5h" value="totaalAantalPaginas" />
+        <ref role="1IJyWM" node="2EOdOhf1An0" resolve="totaal aantal pagina's" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xg2" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Aoy" resolve="minimale tijd uitgeleend" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xgC" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1AjF" resolve="maximale tijd uitgeleend" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xhg" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Um$" resolve="verschil tussen minimale en maximale tijd uitgeleend" />
+      </node>
+      <node concept="1IHXn0" id="2EOdOhf3xhU" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Aqs" resolve="totale tijd uitgeleend" />
+      </node>
+      <node concept="KBdxu" id="2EOdOhf3xcX" role="2785Bw">
+        <property role="TrG5h" value="boekenplank" />
+        <ref role="KGglo" node="2EOdOhf3xan" resolve="Plankuit" />
+        <ref role="1fpn6W" node="2EOdOhf1AHQ" resolve="boekenplank" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2EOdOhf3x8f" role="1HAOa1">
+      <property role="TrG5h" value="Plankin" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2EOdOhf1z8i" resolve="Boekenplank" />
+      <node concept="KB4bO" id="2EOdOhf3x9x" role="2785Bw">
+        <property role="TrG5h" value="boek" />
+        <ref role="KGglo" node="2EOdOhf3x8g" resolve="Boekin" />
+        <ref role="1fpn6W" node="2EOdOhf1A_k" resolve="boek" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2EOdOhf3xan" role="1HAOa1">
+      <property role="TrG5h" value="Plankuit" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2EOdOhf1z8i" resolve="Boekenplank" />
+      <node concept="1IHXn0" id="2EOdOhf3xce" role="2785Bw">
+        <ref role="1IJyWM" node="2EOdOhf1Acz" resolve="aantal boeken" />
+      </node>
+      <node concept="KBdxu" id="2EOdOhf3xcp" role="2785Bw">
+        <property role="TrG5h" value="boek" />
+        <ref role="KGglo" node="2EOdOhf3xao" resolve="Boekuit" />
+        <ref role="1fpn6W" node="2EOdOhf1A_k" resolve="boek" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiO3" role="1HAOa1">
+      <node concept="3AW6rv" id="2EOdOhf3xOK" role="_mLmy">
+        <node concept="1EDDeX" id="2EOdOhf3xYd" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="2EOdOhf3xTy" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="2EOdOhf3y6y" role="_mLmy">
+        <node concept="2R$z7" id="2EOdOhf3ydT" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2c2r/float" />
+        </node>
+        <node concept="1EDDeX" id="2EOdOhf3y4t" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+          <node concept="PwxsY" id="2EOdOhf3y4u" role="PyN7z">
+            <node concept="Pwxi7" id="2EOdOhf3y4v" role="Pwxi2">
+              <property role="Pwxi6" value="1" />
+              <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3AW6rv" id="37jOHKX14RU" role="_mLmy">
+        <node concept="1EDDcM" id="37jOHKX150T" role="3AW66m" />
+        <node concept="2R$z7" id="37jOHKX14Wy" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiO2" role="1HAOa1" />
   </node>
 </model>
 
