@@ -9,7 +9,6 @@
     <use id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation" version="5" />
     <use id="13744753-c81f-424a-9c1b-cf8943bf4e86" name="jetbrains.mps.lang.sharedConcepts" version="0" />
     <use id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers" version="0" />
-    <use id="1a8554c4-eb84-43ba-8c34-6f0d90c6e75a" name="jetbrains.mps.lang.smodel.query" version="3" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
@@ -23,17 +22,13 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="dxuu" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:javax.swing(JDK/)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
-    <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
     <import index="n5dx" ref="r:49dfe53e-0a88-4e48-90c5-597090c5e903(mpsUtils)" />
     <import index="kv4l" ref="r:333ffe06-45a6-4a2f-9f2c-e32da362f291(interpreter.debug.behavior)" />
     <import index="m234" ref="r:dab861ec-284c-4992-a98c-1e3b9c9dd555(regelspraak.structure)" />
     <import index="st2d" ref="r:65f24cdd-fd7d-435b-8500-e884df66d827(testspraak.translator)" />
     <import index="x0ng" ref="r:f3738b84-ccb7-4c26-9cf0-55f6a880e7d8(interpreter.runtime)" />
-    <import index="z1c3" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.project(MPS.Platform/)" />
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
-    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="rzok" ref="r:a8fb563d-47c7-4600-a897-619c6d2de4c5(contexts.structure)" />
-    <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" />
     <import index="x5ko" ref="r:1f952255-fd4b-4c65-9d83-c95dfe2eae15(bronspraak.behavior)" />
     <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
     <import index="dse8" ref="r:bbb1f8ef-a8a5-48ec-918c-331fca20e41c(interpreter.debug.structure)" implicit="true" />
@@ -3632,7 +3627,7 @@
             <node concept="2Sf5sV" id="1BREw2bDS8F" role="37wK5m" />
             <node concept="2YIFZM" id="1BREw2bD$DW" role="37wK5m">
               <ref role="37wK5l" to="r02f:7hF7fwi2qC5" resolve="of" />
-              <ref role="1Pybhc" to="r02f:7hF7fwi2m3l" resolve="UserState" />
+              <ref role="1Pybhc" to="r02f:7hF7fwi2m3l" resolve="TestResult" />
               <node concept="2Sf5sV" id="3$RLyPlklZu" role="37wK5m" />
             </node>
             <node concept="3clFbT" id="1BREw2bDSJL" role="37wK5m">
@@ -4081,66 +4076,6 @@
       </node>
     </node>
   </node>
-  <node concept="2S6QgY" id="6tO5$Lrheg_">
-    <property role="TrG5h" value="VoegDagsoortVoorspellingToe" />
-    <ref role="2ZfgGC" to="6ldf:YPZHqeHgOs" resolve="TestGeval" />
-    <node concept="2S6ZIM" id="6tO5$LrhegA" role="2ZfVej">
-      <node concept="3clFbS" id="6tO5$LrhegB" role="2VODD2">
-        <node concept="3clFbF" id="6tO5$LrheV$" role="3cqZAp">
-          <node concept="Xl_RD" id="6tO5$LrheVz" role="3clFbG">
-            <property role="Xl_RC" value="Voeg Dagsoortvoorspelling Toe" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2Sbjvc" id="6tO5$LrhegC" role="2ZfgGD">
-      <node concept="3clFbS" id="6tO5$LrhegD" role="2VODD2">
-        <node concept="3cpWs8" id="6tO5$LrhNuz" role="3cqZAp">
-          <node concept="3cpWsn" id="6tO5$LrhNu$" role="3cpWs9">
-            <property role="TrG5h" value="datumDagSoortVoorspelling" />
-            <node concept="3Tqbb2" id="6tO5$LrhNc8" role="1tU5fm">
-              <ref role="ehGHo" to="6ldf:6tO5$LqO4dn" resolve="DatumDagsoortVoorspelling" />
-            </node>
-            <node concept="2OqwBi" id="6tO5$LrhNu_" role="33vP2m">
-              <node concept="2OqwBi" id="6tO5$LrhNuA" role="2Oq$k0">
-                <node concept="2Sf5sV" id="6tO5$LrhNuB" role="2Oq$k0" />
-                <node concept="3Tsc0h" id="6tO5$LrhNuC" role="2OqNvi">
-                  <ref role="3TtcxE" to="6ldf:6tO5$LqOmmH" resolve="dagsoorten" />
-                </node>
-              </node>
-              <node concept="WFELt" id="6tO5$LrhNuD" role="2OqNvi">
-                <ref role="1A0vxQ" to="6ldf:6tO5$LqO4dn" resolve="DatumDagsoortVoorspelling" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="6tO5$Lrhxqo" role="3cqZAp">
-          <node concept="2OqwBi" id="6tO5$LrhPfl" role="3clFbG">
-            <node concept="2OqwBi" id="6tO5$LrhOrO" role="2Oq$k0">
-              <node concept="37vLTw" id="6tO5$LrhNuE" role="2Oq$k0">
-                <ref role="3cqZAo" node="6tO5$LrhNu$" resolve="datumDagSoortVoorspelling" />
-              </node>
-              <node concept="3TrEf2" id="6tO5$LrhOQi" role="2OqNvi">
-                <ref role="3Tt5mk" to="6ldf:6tO5$LqOkgN" resolve="datum" />
-              </node>
-            </node>
-            <node concept="zfrQC" id="6tO5$LrhSnq" role="2OqNvi">
-              <ref role="1A9B2P" to="3ic2:4K62$zpiMzT" resolve="DatumTijdLiteral" />
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2SaL7w" id="6tO5$LrhfDJ" role="2ZfVeh">
-      <node concept="3clFbS" id="6tO5$LrhfDK" role="2VODD2">
-        <node concept="3clFbF" id="6tO5$LrhgDg" role="3cqZAp">
-          <node concept="3clFbT" id="6tO5$LrhgDf" role="3clFbG">
-            <property role="3clFbU" value="true" />
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="2S6QgY" id="6tO5$LrhUfa">
     <property role="TrG5h" value="VoegSituatieEnResultaatToe" />
     <ref role="2ZfgGC" to="6ldf:YPZHqeHgOs" resolve="TestGeval" />
@@ -4241,6 +4176,119 @@
                     </node>
                   </node>
                   <node concept="1v1jN8" id="6tO5$LuBgLZ" role="2OqNvi" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2S6QgY" id="6tO5$Lrheg_">
+    <property role="TrG5h" value="VoegDagsoortVoorspellingToe" />
+    <ref role="2ZfgGC" to="6ldf:YPZHqeHgOs" resolve="TestGeval" />
+    <node concept="2S6ZIM" id="6tO5$LrhegA" role="2ZfVej">
+      <node concept="3clFbS" id="6tO5$LrhegB" role="2VODD2">
+        <node concept="3clFbF" id="6tO5$LrheV$" role="3cqZAp">
+          <node concept="Xl_RD" id="6tO5$LrheVz" role="3clFbG">
+            <property role="Xl_RC" value="Voeg Dagsoortvoorspelling Toe" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2Sbjvc" id="6tO5$LrhegC" role="2ZfgGD">
+      <node concept="3clFbS" id="6tO5$LrhegD" role="2VODD2">
+        <node concept="3cpWs8" id="6tO5$LrhNuz" role="3cqZAp">
+          <node concept="3cpWsn" id="6tO5$LrhNu$" role="3cpWs9">
+            <property role="TrG5h" value="datumDagSoortVoorspelling" />
+            <node concept="3Tqbb2" id="6tO5$LrhNc8" role="1tU5fm">
+              <ref role="ehGHo" to="6ldf:6tO5$LqO4dn" resolve="DatumDagsoortVoorspelling" />
+            </node>
+            <node concept="2OqwBi" id="6tO5$LrhNu_" role="33vP2m">
+              <node concept="2OqwBi" id="6tO5$LrhNuA" role="2Oq$k0">
+                <node concept="2Sf5sV" id="6tO5$LrhNuB" role="2Oq$k0" />
+                <node concept="3Tsc0h" id="6tO5$LrhNuC" role="2OqNvi">
+                  <ref role="3TtcxE" to="6ldf:6tO5$LqOmmH" resolve="dagsoorten" />
+                </node>
+              </node>
+              <node concept="WFELt" id="6tO5$LrhNuD" role="2OqNvi">
+                <ref role="1A0vxQ" to="6ldf:6tO5$LqO4dn" resolve="DatumDagsoortVoorspelling" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="6tO5$Lrhxqo" role="3cqZAp">
+          <node concept="2OqwBi" id="6tO5$LrhPfl" role="3clFbG">
+            <node concept="2OqwBi" id="6tO5$LrhOrO" role="2Oq$k0">
+              <node concept="37vLTw" id="6tO5$LrhNuE" role="2Oq$k0">
+                <ref role="3cqZAo" node="6tO5$LrhNu$" resolve="datumDagSoortVoorspelling" />
+              </node>
+              <node concept="3TrEf2" id="6tO5$LrhOQi" role="2OqNvi">
+                <ref role="3Tt5mk" to="6ldf:6tO5$LqOkgN" resolve="datum" />
+              </node>
+            </node>
+            <node concept="zfrQC" id="6tO5$LrhSnq" role="2OqNvi">
+              <ref role="1A9B2P" to="3ic2:4K62$zpiMzT" resolve="DatumTijdLiteral" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2SaL7w" id="6tO5$LrhfDJ" role="2ZfVeh">
+      <node concept="3clFbS" id="6tO5$LrhfDK" role="2VODD2">
+        <node concept="3clFbF" id="6tO5$LrhgDg" role="3cqZAp">
+          <node concept="3clFbT" id="6tO5$LrhgDf" role="3clFbG">
+            <property role="3clFbU" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="2S6QgY" id="mnanJseC93">
+    <property role="TrG5h" value="RunTestWithoutDebug" />
+    <property role="2ZfUl0" value="true" />
+    <ref role="2ZfgGC" to="6ldf:7ypotQ8J$0P" resolve="ITestGeval" />
+    <node concept="2S6ZIM" id="mnanJseC94" role="2ZfVej">
+      <node concept="3clFbS" id="mnanJseC95" role="2VODD2">
+        <node concept="3clFbF" id="mnanJseC96" role="3cqZAp">
+          <node concept="Xl_RD" id="mnanJseC97" role="3clFbG">
+            <property role="Xl_RC" value="Test Zonder Debug-trace" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2Sbjvc" id="mnanJseC98" role="2ZfgGD">
+      <node concept="3clFbS" id="mnanJseC99" role="2VODD2">
+        <node concept="3clFbF" id="mnanJseC9a" role="3cqZAp">
+          <node concept="2YIFZM" id="mnanJseKgu" role="3clFbG">
+            <ref role="37wK5l" to="r02f:mnanJseItK" resolve="runWithoutDebugger" />
+            <ref role="1Pybhc" to="r02f:4tGWrODgrhH" resolve="TestsRunConfiguration" />
+            <node concept="1XNTG" id="mnanJseKgv" role="37wK5m" />
+            <node concept="2Sf5sV" id="mnanJseKgw" role="37wK5m" />
+            <node concept="2YIFZM" id="mnanJseU8C" role="37wK5m">
+              <ref role="37wK5l" to="r02f:7hF7fwi2qC5" resolve="of" />
+              <ref role="1Pybhc" to="r02f:7hF7fwi2m3l" resolve="TestResult" />
+              <node concept="2Sf5sV" id="mnanJseU9K" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2SaL7w" id="mnanJseC9h" role="2ZfVeh">
+      <node concept="3clFbS" id="mnanJseC9i" role="2VODD2">
+        <node concept="3clFbF" id="mnanJseC9j" role="3cqZAp">
+          <node concept="1Wc70l" id="mnanJseC9k" role="3clFbG">
+            <node concept="2OqwBi" id="mnanJseC9l" role="3uHU7B">
+              <node concept="2Sf5sV" id="mnanJseC9m" role="2Oq$k0" />
+              <node concept="2qgKlT" id="mnanJseC9n" role="2OqNvi">
+                <ref role="37wK5l" to="r02f:72vEOu2WqtC" resolve="canDebugTest" />
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="mnanJseC9o" role="3uHU7w">
+              <node concept="2OqwBi" id="mnanJseC9p" role="3fr31v">
+                <node concept="2Sf5sV" id="mnanJseC9q" role="2Oq$k0" />
+                <node concept="2qgKlT" id="mnanJseC9r" role="2OqNvi">
+                  <ref role="37wK5l" to="8l26:30WUhM5mN2k" resolve="negeer" />
                 </node>
               </node>
             </node>

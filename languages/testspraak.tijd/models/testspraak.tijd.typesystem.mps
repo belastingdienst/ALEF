@@ -17,7 +17,6 @@
     <import index="sshz" ref="r:9ee4edf8-d813-4db9-b430-0de3afe8cce5(testspraak.tijd.structure)" />
     <import index="lxx5" ref="r:fc4a1009-2df4-497d-b754-af7772a25efa(gegevensspraak.tijd.structure)" />
     <import index="28m1" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.time(JDK/)" />
-    <import index="f6cw" ref="r:57bbe3fc-bd7c-495c-b829-0fc2a7cfe592(bronspraak.structure)" />
     <import index="aoeo" ref="r:8e89f9b3-55b3-4971-8bfa-03f46d3f5626(testspraak.tijd.behavior)" implicit="true" />
     <import index="ku5w" ref="r:564b4c06-4df3-411c-8d2f-3714256fe7ba(servicespraak.structure)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
