@@ -10,8 +10,7 @@ Er zijn twee opties voor het opgeven van criteria waarop gecontroleerd moet word
 * attribuut moet aan criterium voldoen.
 * rol of expressie moet aan criterium voldoen.
 
-In consistentieregels kan ook de uniciteit van instanties gecontroleerd worden, oftewel of waarden in  identificerende velden maar een keer voorkomen.
-// Guanshengdijun: Dubbele spatie tussen "in" en "identificerende"
+In consistentieregels kan ook de uniciteit van instanties gecontroleerd worden, oftewel of waarden in identificerende velden maar een keer voorkomen.
 
 ## variant: attribuut moet aan criterium voldoen
 
@@ -45,11 +44,9 @@ In RegelSpraak wordt ervan uitgegaan dat de verschillende instanties van een obj
 Uniciteitschecks zijn alleen nodig als dat niet het geval is. De objecten zijn dan eerdere representaties van (of gegevens over) deze werkelijke objecten in verschillende contexten.
 Om dan te kunnen achterhalen dat twee representaties over hetzelfde werkelijke object gaan is er een identificerend attribuut nodig waarvan de uniciteit per werkelijk object gewaarborgd wordt.
 Daar bestaat meestal een identificerend nummer voor in een veld met Datatype *numeriek* of *tekst*. Daar kan deze controle over worden uitgevoerd.
-Daarvoor is het speciale predicaat is **uniek zijn**.
-// Guanshengdijun: dubbel voorkomen van "is"
+Daarvoor bestaat het speciale predicaat **uniek zijn**.
 Met dit predicaat kan voor &#233;&#233;n of een combinatie van attributen gecontroleerd worden of deze over de instanties heen dezelfde waarde hebben.
-Dit noemen we *uniciteit*. Dit predicaat is *waar* als Is de waarde van een attribuut of combinatie van attributen uniek over instanties heen.
-// Guanshengdijun: Hier lopen twee zinconstructies door elkaar. "Is" moet op een andere plek in de zin.
+Dit noemen we *uniciteit*. Dit predicaat is *waar* als de waarde van een attribuut of combinatie van attributen uniek is bij het vergelijken van alle instanties.
 Dit predicaat kan alleen gebruikt worden in [consistentieregels](Actie_Consistentieregel.md), en alleen in een enkel criterium (dus niet in een samengesteld criterium).
 De attributen waarvan de waardes worden vergeleken moeten hierbij gespecificeerd worden.
 
@@ -57,15 +54,17 @@ De attributen waarvan de waardes worden vergeleken moeten hierbij gespecificeerd
 
 Uniciteit kan verder ook gecontroleerd worden voor een combinatie van attributen.
 Er wordt dan gecontroleerd of de combinatie van de attribuutwaarden uniek is.
-Een consistentieregel met twee of meer attributen schrijven we door een concatenatie van deze twee attributen te specificeren. (Zet in de expressie eerst **concatenatie**)
+Een consistentieregel met twee of meer attributen schrijven we door een concatenatie van deze twee attributen te specificeren. Zet in de expressie eerst "**concatenatie**".
 
 ![Voorbeeld uniciteit met concatenatie](img/Uniciteit2.png)
 
-Dit doen we door een vereniging te specificeren van de twee attributen. (Druk op ENTER aan het einde van **van** in de expressie.)
-Let wel: een vereniging is de combinatie van twee attributen met hetzelfde datatype.
-Het resultaat hiervan is een verzameling die bestaat uit de waarden van naam voor alle instanties van beide objecttypen.
+## Uniciteit met vereniging
 
-Tenslotte kan de uniciteit gecontroleerd worden voor een combinatie van twee attributen van twee objecttypen. We kunnen dan bijvoorbeeld controleren of er geen figuren zijn met dezelfde combinatie van naam en kleur. We specificeren dan twee concatenaties van deze attributen voor beide objecttypen die we gebruiken voor de vereniging waarvoor vervolgens de uniciteit bepaald moet worden:
-// Guanshengdijun: Ik neem aan dat je hier doelt op "twee verschillende objecttypen"
+Ten slotte kan de uniciteit gecontroleerd worden voor een combinatie van twee attributen van twee objecttypen. In het voorbeeld worden de combinaties van bestemming en vertrek gecontroleerd over twee objecttypen die deze attributen hebben.
+Dit doen we door een **vereniging** te specificeren van de concatenaties van attributen. Druk op ENTER aan het einde van "**van**" in de expressie.
+We specificeren dan twee concatenaties van deze attributen voor twee verschillende objecttypen die we gebruiken voor de vereniging, waarvoor vervolgens de uniciteit bepaald moet worden:
+Het resultaat hiervan is een verzameling die bestaat uit de waarden van deze attributen voor alle instanties van deze objecttypen.
+
+Let wel: een vereniging heeft alleen betekenis als de attributen dezelfde of een vergelijkbare betekenis hebben. De volgorde waarin ze in de concatenatie staan moet ook overeenkomen. Het is aan de gebruiker om te bepalen welke vereniging van twee verschillende objecten nuttig is.
 
 ![Voorbeeld uniciteit van verenigde concatenaties](img/Uniciteit3.png)
