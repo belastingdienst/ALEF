@@ -15,6 +15,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -172,6 +175,7 @@
         <property id="3470082797188803844" name="achterKomma" index="3ytzJ" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -182,8 +186,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
-        <child id="3470082797177933968" name="datatype" index="2P2lV" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -223,6 +226,7 @@
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="6Kuwjen0IOp">
@@ -311,41 +315,7 @@
     <property role="2R2JWx" value="der" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Decimaalrestrictie" />
-    <node concept="2OB35" id="6Kuwjen0IXF" role="2P2lV">
-      <property role="TrG5h" value="bedrag4_3" />
-      <node concept="2R$z7" id="6Kuwjen0IXL" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-      <node concept="3ytzF" id="6Kuwjen0IXP" role="2OxYR">
-        <property role="3ytzC" value="4" />
-        <property role="3ytzJ" value="3" />
-      </node>
-    </node>
-    <node concept="2OB35" id="1JRDkcKLJFE" role="2P2lV">
-      <property role="TrG5h" value="nummer_tekst" />
-      <node concept="2R$z7" id="1JRDkcKLLEd" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-      <node concept="1sFm6q" id="1JRDkcKLNqv" role="2OxYR">
-        <property role="1sFm72" value="-?\d+([.,]\d+)?" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="6Kuwjen0IXR" role="21XpMX">
-      <node concept="1EDDfm" id="6Kuwjen0IYf" role="3AW66m">
-        <ref role="1EDDfl" node="6Kuwjen0IPf" resolve="Decimaal4,3" />
-      </node>
-      <node concept="3x25J3" id="6Kuwjen0IY1" role="2KWIQ6">
-        <ref role="3x24DM" node="6Kuwjen0IXF" resolve="bedrag4_3" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="1JRDkcKLFvX" role="21XpMX">
-      <node concept="1EDDfm" id="1JRDkcKLOX0" role="3AW66m">
-        <ref role="1EDDfl" node="1JRDkcKLyuU" resolve="NummerAlsTekst" />
-      </node>
-      <node concept="3x25J3" id="1JRDkcKLOIH" role="2KWIQ6">
-        <ref role="3x24DM" node="1JRDkcKLJFE" resolve="nummer_tekst" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OHT" resolve="restricties mappings" />
     <node concept="2xwknM" id="692EwaiMMZP" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdecimaalrestrictie" />
@@ -373,6 +343,7 @@
   <node concept="2785BV" id="6Kuwjen0IRm">
     <property role="TrG5h" value="Bericht__invoer" />
     <ref role="1Ig6_r" node="6Kuwjen0IOx" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OHT" resolve="restricties mappings" />
     <node concept="1IH5HN" id="6Kuwjen0IRn" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" node="6Kuwjen0IOH" resolve="bedrag" />
@@ -391,6 +362,7 @@
   <node concept="2785BU" id="6Kuwjen0IRs">
     <property role="TrG5h" value="Bericht__uitvoer" />
     <ref role="1Ig6_r" node="6Kuwjen0IOx" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OHT" resolve="restricties mappings" />
     <node concept="1IHXn0" id="6Kuwjen0IRt" role="2785Bw">
       <ref role="1IJyWM" node="6Kuwjen0IOH" resolve="bedrag" />
     </node>
@@ -850,9 +822,48 @@
   <node concept="2785BV" id="6BhEd6$tgG1">
     <property role="TrG5h" value="Berichtdeel_spInvoer" />
     <ref role="1Ig6_r" node="6BhEd6$tgCX" resolve="Berichtdeel" />
+    <ref role="285sCD" node="5bgBVD92OHT" resolve="restricties mappings" />
     <node concept="1IH5HN" id="6BhEd6$tgG2" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" node="6BhEd6$tgDH" resolve="volgnummer" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHT">
+    <property role="TrG5h" value="restricties mappings" />
+    <node concept="3AW6rv" id="6Kuwjen0IXR" role="1HAOa1">
+      <node concept="1EDDfm" id="6Kuwjen0IYf" role="3AW66m">
+        <ref role="1EDDfl" node="6Kuwjen0IPf" resolve="Decimaal4,3" />
+      </node>
+      <node concept="3x25J3" id="6Kuwjen0IY1" role="2KWIQ6">
+        <ref role="3x24DM" node="6Kuwjen0IXF" resolve="bedrag4_3" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="1JRDkcKLFvX" role="1HAOa1">
+      <node concept="1EDDfm" id="1JRDkcKLOX0" role="3AW66m">
+        <ref role="1EDDfl" node="1JRDkcKLyuU" resolve="NummerAlsTekst" />
+      </node>
+      <node concept="3x25J3" id="1JRDkcKLOIH" role="2KWIQ6">
+        <ref role="3x24DM" node="1JRDkcKLJFE" resolve="nummer_tekst" />
+      </node>
+    </node>
+    <node concept="2OB35" id="6Kuwjen0IXF" role="1HAOa1">
+      <property role="TrG5h" value="bedrag4_3" />
+      <node concept="2R$z7" id="6Kuwjen0IXL" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXE5a/decimal" />
+      </node>
+      <node concept="3ytzF" id="6Kuwjen0IXP" role="2OxYR">
+        <property role="3ytzC" value="4" />
+        <property role="3ytzJ" value="3" />
+      </node>
+    </node>
+    <node concept="2OB35" id="1JRDkcKLJFE" role="1HAOa1">
+      <property role="TrG5h" value="nummer_tekst" />
+      <node concept="2R$z7" id="1JRDkcKLLEd" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="1sFm6q" id="1JRDkcKLNqv" role="2OxYR">
+        <property role="1sFm72" value="-?\d+([.,]\d+)?" />
+      </node>
     </node>
   </node>
 </model>

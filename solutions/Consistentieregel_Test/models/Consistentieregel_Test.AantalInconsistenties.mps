@@ -14,6 +14,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -198,6 +201,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -209,7 +213,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -242,6 +246,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="3dMsQ2" id="5X9cwqyjwoB">
@@ -324,6 +329,7 @@
     <property role="2R2JWx" value="alef4475" />
     <property role="3jS_BH" value="http://alef4475.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Aantalinconsistentie" />
+    <ref role="3MXCSl" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
     <node concept="2xwknM" id="5Ts08DJGQ47" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalf" />
@@ -348,19 +354,12 @@
         <ref role="17AE6y" node="2Ybf3Y61zsd" resolve="Consistentieregels" />
       </node>
     </node>
-    <node concept="3AW6rv" id="7dyNCaVSarI" role="21XpMX">
-      <node concept="1EDDeX" id="7dyNCaVSasa" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="7dyNCaVSarY" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
   </node>
   <node concept="2785BV" id="2us5oYOdmme">
     <property role="TrG5h" value="Inhoofd" />
     <property role="3GE5qa" value="" />
     <ref role="1Ig6_r" node="2POA9xci1tu" resolve="Hoofd" />
+    <ref role="285sCD" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
     <node concept="KB4bO" id="69_PH2y4uO4" role="2785Bw">
       <property role="TrG5h" value="deel" />
       <property role="3cd6q_" value="delen" />
@@ -373,6 +372,7 @@
     <property role="3GE5qa" value="" />
     <property role="TrG5h" value="Indeel" />
     <ref role="1Ig6_r" node="2POA9xci2qj" resolve="Deel" />
+    <ref role="285sCD" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
     <node concept="1IH5HN" id="48pvC_Nc5Z" role="2785Bw">
       <ref role="1IJyWM" node="2POA9xci2y3" resolve="waarde1" />
     </node>
@@ -382,6 +382,7 @@
     <property role="3GE5qa" value="" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="2POA9xci1tu" resolve="Hoofd" />
+    <ref role="285sCD" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
   </node>
   <node concept="2bv6Cm" id="2POA9xci0D9">
     <property role="TrG5h" value="consistentiegegevens" />
@@ -606,6 +607,17 @@
     <node concept="3WogBB" id="4xKWB0uM34" role="vfxHU">
       <node concept="17AEQp" id="4xKWB0uM33" role="3WoufU">
         <ref role="17AE6y" node="2Ybf3Y61zsd" resolve="Consistentieregels" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGB">
+    <property role="TrG5h" value="aantalinconsistentie mappings" />
+    <node concept="3AW6rv" id="7dyNCaVSarI" role="1HAOa1">
+      <node concept="1EDDeX" id="7dyNCaVSasa" role="3AW66m">
+        <property role="3GST$d" value="0" />
+      </node>
+      <node concept="2R$z7" id="7dyNCaVSarY" role="2KWIQ6">
+        <property role="2RIz2" value="9VpsLPq63b/long" />
       </node>
     </node>
   </node>

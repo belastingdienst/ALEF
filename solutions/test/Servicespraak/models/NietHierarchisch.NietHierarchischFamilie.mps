@@ -11,6 +11,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342265147481" name="regelspraak.structure.SamengesteldPredicaat" flags="ng" index="28AkDQ">
@@ -173,6 +176,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -184,7 +188,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="4118141430565356530" name="gebruikKeyValuePair" index="3mz50X" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -218,6 +222,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="1mVo5Wy$E9P">
@@ -227,6 +232,7 @@
     <property role="2R2JWx" value="asrtdatrol" />
     <property role="3jS_BH" value="http://alf.asrtdatrol.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Niethierarchischfamilie" />
+    <ref role="3MXCSl" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="2xwknM" id="1mVo5Wy$Enx" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -245,12 +251,6 @@
       </node>
       <node concept="17AEQp" id="4xKWB0uLGx" role="2dhVIB">
         <ref role="17AE6y" node="1mVo5Wy$C9L" resolve="Regels" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="1mVo5Wy$ENh" role="21XpMX">
-      <node concept="THod0" id="1mVo5Wy$END" role="3AW66m" />
-      <node concept="2R$z7" id="1mVo5Wy$ENv" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>
@@ -616,6 +616,7 @@
     <property role="3GE5qa" value="Invoerberichten" />
     <property role="TrG5h" value="Invoerbericht_sp_mi_spWereld" />
     <ref role="1Ig6_r" node="1mVo5Wy$BN2" resolve="Wereld" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="KB4bO" id="1mVo5Wy$DAp" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="persoonin" />
@@ -633,6 +634,7 @@
     <property role="3GE5qa" value="Uitvoerberichten" />
     <property role="TrG5h" value="Uitvoerbericht_sp_mi_spWereld" />
     <ref role="1Ig6_r" node="1mVo5Wy$BN2" resolve="Wereld" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="KBdxu" id="1mVo5Wy$K0v" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="familie" />
@@ -644,6 +646,7 @@
     <property role="3GE5qa" value="Uitvoerberichten" />
     <property role="TrG5h" value="Uitvoerbericht_sp_mi_spFamilie" />
     <ref role="1Ig6_r" node="5f$86OxFZFp" resolve="Familie" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="1IHXn0" id="1mVo5Wy$EDk" role="2785Bw">
       <ref role="1IJyWM" node="5f$86OxFZFO" resolve="familienaam" />
     </node>
@@ -659,6 +662,7 @@
     <property role="3GE5qa" value="Invoerberichten" />
     <property role="TrG5h" value="Invoerbericht_sp_mi_spFamilie" />
     <ref role="1Ig6_r" node="5f$86OxFZFp" resolve="Familie" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="1IH5HN" id="1mVo5Wy$E9d" role="2785Bw">
       <ref role="1IJyWM" node="5f$86OxFZFO" resolve="familienaam" />
     </node>
@@ -674,6 +678,7 @@
     <property role="3GE5qa" value="Invoerberichten" />
     <property role="TrG5h" value="Invoerbericht_sp_mi_spPersoon" />
     <ref role="1Ig6_r" node="5AlZzO3goV0" resolve="Persoon" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="2JY8Sb" id="1mVo5Wy$Dvd" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="1mVo5Wy$Dvn" role="2JYs8z">
@@ -703,6 +708,7 @@
     <property role="3GE5qa" value="Invoerberichten" />
     <property role="TrG5h" value="Invoerbericht_sp_mi_spPersoon_sp_mi_spRelatiereferentie" />
     <ref role="1Ig6_r" node="5AlZzO3goV0" resolve="Persoon" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="2JY8Sb" id="1mVo5Wy$DyF" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="1mVo5Wy$DyP" role="2JYs8z">
@@ -714,6 +720,7 @@
     <property role="3GE5qa" value="Uitvoerberichten" />
     <property role="TrG5h" value="Uitvoerbericht_sp_mi_spPersoon" />
     <ref role="1Ig6_r" node="5AlZzO3goV0" resolve="Persoon" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="2JY8Sb" id="1mVo5Wy$EEf" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="1mVo5Wy$EEt" role="2JYs8z">
@@ -756,6 +763,7 @@
     <property role="3GE5qa" value="Uitvoerberichten" />
     <property role="TrG5h" value="Uitvoerbericht_sp_mi_spPersoon_sp_mi_spRelatiereferentie" />
     <ref role="1Ig6_r" node="5AlZzO3goV0" resolve="Persoon" />
+    <ref role="285sCD" node="5bgBVD92OHE" resolve="niethierarchischfamilie mappings" />
     <node concept="2JY8Sb" id="1mVo5Wy$EEA" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="1mVo5Wy$EEK" role="2JYs8z">
@@ -1476,6 +1484,7 @@
     <property role="3jS_BH" value="http://alf.asrtdatrol.example.org" />
     <property role="3mz50X" value="true" />
     <property role="1CIKbG" value="https://service.example.org/Niethierarchischfamiliekeyvaluepairs" />
+    <ref role="3MXCSl" node="5bgBVD92OHF" resolve="niethierarchischfamiliekeyvaluepairs mappings" />
     <node concept="2xwknM" id="GY9GXAk5Xc" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -1496,7 +1505,19 @@
         <ref role="17AE6y" node="1mVo5Wy$C9L" resolve="Regels" />
       </node>
     </node>
-    <node concept="3AW6rv" id="GY9GXAk5Xf" role="21XpMX">
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHE">
+    <property role="TrG5h" value="niethierarchischfamilie mappings" />
+    <node concept="3AW6rv" id="1mVo5Wy$ENh" role="1HAOa1">
+      <node concept="THod0" id="1mVo5Wy$END" role="3AW66m" />
+      <node concept="2R$z7" id="1mVo5Wy$ENv" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHF">
+    <property role="TrG5h" value="niethierarchischfamiliekeyvaluepairs mappings" />
+    <node concept="3AW6rv" id="GY9GXAk5Xf" role="1HAOa1">
       <node concept="THod0" id="GY9GXAk5Xg" role="3AW66m" />
       <node concept="2R$z7" id="GY9GXAk5Xh" role="2KWIQ6">
         <property role="2RIz2" value="30CduGMXDbm/string" />

@@ -6,7 +6,7 @@
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="19" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="20" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
     <use id="8bc962c0-cb3c-49f0-aa03-23c3bc0304b0" name="testspraak" version="24" />
@@ -176,6 +176,9 @@
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
+      </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
       </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
@@ -611,7 +614,7 @@
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="8244924399861867440" name="servicespraak.structure.ParameterSetRef" flags="ng" index="2nR7yY">
@@ -654,6 +657,7 @@
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
@@ -3675,6 +3679,7 @@
         <property role="2R2JXj" value="abc" />
         <property role="2R2JWx" value="abc" />
         <property role="3jS_BH" value="http://example.org" />
+        <ref role="3MXCSl" node="5bgBVD92OGp" resolve="RekendatumServicex mappings" />
         <node concept="2xwknM" id="12qLgmXu74e" role="2xxADg">
           <property role="TrG5h" value="geefRekendatumTerug" />
           <property role="2xx_q2" value="geefRekendatumTerug" />
@@ -3716,14 +3721,6 @@
           </node>
           <node concept="17AEQp" id="4xKWB0uLFQ" role="2dhVIB">
             <ref role="17AE6y" to="k633:4JrpPWstUSN" resolve="Rekendatum" />
-          </node>
-        </node>
-        <node concept="3AW6rv" id="7eAbk7ZEgG8" role="21XpMX">
-          <node concept="1EDDeX" id="7eAbk7ZEgL4" role="3AW66m">
-            <property role="3GST$d" value="0" />
-          </node>
-          <node concept="2R$z7" id="7eAbk7ZEgGs" role="2KWIQ6">
-            <property role="2RIz2" value="9VpsLPq63b/long" />
           </node>
         </node>
       </node>
@@ -6142,6 +6139,17 @@
           </node>
           <node concept="2ljwA5" id="7BDWnJ7aLY2" role="1nvPAL" />
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGp">
+    <property role="TrG5h" value="RekendatumServicex mappings" />
+    <node concept="3AW6rv" id="7eAbk7ZEgG8" role="1HAOa1">
+      <node concept="1EDDeX" id="7eAbk7ZEgL4" role="3AW66m">
+        <property role="3GST$d" value="0" />
+      </node>
+      <node concept="2R$z7" id="7eAbk7ZEgGs" role="2KWIQ6">
+        <property role="2RIz2" value="9VpsLPq63b/long" />
       </node>
     </node>
   </node>

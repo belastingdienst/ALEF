@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101158189440" name="regelspraak.structure.Regelgroep" flags="ng" index="2bQVlO">
@@ -43,6 +46,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -51,7 +55,7 @@
       <concept id="2142746120988295507" name="servicespraak.structure.Service" flags="ng" index="2kTx5H">
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -83,6 +87,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bQVlO" id="6oLrbQD3JgO">
@@ -115,6 +120,7 @@
     <property role="20Qo_P" value="true" />
     <property role="TrG5h" value="ibm" />
     <ref role="1Ig6_r" node="6oLrbQD3Wjb" resolve="naam" />
+    <ref role="285sCD" node="5bgBVD92OI2" resolve="keuzetest mappings" />
     <node concept="ySD5S" id="6oLrbQD50_N" role="2785Bw">
       <property role="TrG5h" value="Choice" />
       <node concept="1IH5HN" id="6oLrbQD50WN" role="yzhjm">
@@ -131,6 +137,7 @@
   <node concept="2785BU" id="6oLrbQD54TG">
     <property role="TrG5h" value="ubc" />
     <ref role="1Ig6_r" node="6oLrbQD3Wjb" resolve="naam" />
+    <ref role="285sCD" node="5bgBVD92OI2" resolve="keuzetest mappings" />
     <node concept="1IHXn0" id="6oLrbQD58Qw" role="2785Bw">
       <ref role="1IJyWM" node="6oLrbQD42qy" resolve="voornaam" />
     </node>
@@ -145,6 +152,7 @@
     <property role="TrG5h" value="keuzetest" />
     <property role="2R2JXj" value="cho" />
     <property role="2R2JWx" value="cho" />
+    <ref role="3MXCSl" node="5bgBVD92OI2" resolve="keuzetest mappings" />
     <node concept="2xwknM" id="6oLrbQD5g22" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -167,7 +175,10 @@
         <ref role="KGglo" node="6oLrbQD54TG" resolve="ubc" />
       </node>
     </node>
-    <node concept="3AW6rv" id="6oLrbQD5nee" role="21XpMX">
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OI2">
+    <property role="TrG5h" value="keuzetest mappings" />
+    <node concept="3AW6rv" id="6oLrbQD5nee" role="1HAOa1">
       <node concept="THod0" id="6oLrbQD5nWk" role="3AW66m" />
       <node concept="2R$z7" id="6oLrbQD5n_i" role="2KWIQ6">
         <property role="2RIz2" value="30CduGMXDbm/string" />

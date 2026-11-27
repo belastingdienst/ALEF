@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -224,6 +227,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -236,7 +240,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="4118141430565356530" name="gebruikKeyValuePair" index="3mz50X" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -268,6 +272,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="6dJQyM003xm">
@@ -464,6 +469,7 @@
   <node concept="2785BU" id="jrrzpRL3DD">
     <property role="TrG5h" value="uitE" />
     <ref role="1Ig6_r" node="6tFca2bdAjQ" resolve="O" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="KBdxu" id="jrrzpRL3DN" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="3cd6q_" value="Men" />
@@ -476,6 +482,7 @@
     <property role="TrG5h" value="uitO" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="6tFca2bdAjQ" resolve="O" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="1IHXn0" id="1e3s44BPCNa" role="2785Bw">
       <property role="TrG5h" value="aantal" />
       <ref role="1IJyWM" node="2tyX$BEZEbw" resolve="aantal" />
@@ -501,6 +508,7 @@
   <node concept="2785BV" id="1y0txzpUzDe">
     <property role="TrG5h" value="inO" />
     <ref role="1Ig6_r" node="6tFca2bdAjQ" resolve="O" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="KB4bO" id="1y0txzpUzQk" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="inS" />
@@ -512,6 +520,7 @@
   <node concept="2785BV" id="1y0txzpUzNE">
     <property role="TrG5h" value="inS" />
     <ref role="1Ig6_r" node="1$JirMTrdU5" resolve="S" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="1IH5HN" id="1y0txzpUzNW" role="2785Bw">
       <property role="TrG5h" value="bedrag" />
       <ref role="1IJyWM" node="1$JirMTrdUa" resolve="bedrag" />
@@ -532,6 +541,7 @@
     <property role="TrG5h" value="uitP" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="6dJQyM003xn" resolve="P" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="KBdxu" id="1y0txzpUzWG" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="uitO" />
@@ -543,6 +553,7 @@
   <node concept="2785BV" id="7pZG5FVY05L">
     <property role="TrG5h" value="inP" />
     <ref role="1Ig6_r" node="6dJQyM003xn" resolve="P" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="KB4bO" id="1y0txzpUzJf" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="inO" />
@@ -559,6 +570,7 @@
     <property role="OrpbZ" value="1.0.0" />
     <property role="1CIKbG" value="https://service.example.org/alefs1055" />
     <property role="3mz50X" value="true" />
+    <ref role="3MXCSl" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="2xwknM" id="mgbLk8V7gu" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -581,24 +593,11 @@
         <ref role="17AE6y" node="1$JirMSU9Vb" resolve="R" />
       </node>
     </node>
-    <node concept="3AW6rv" id="cAT_YT8XTy" role="21XpMX">
-      <node concept="1EDDeX" id="1e3s44BS4Uy" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="cAT_YT8XT$" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="cAT_YT8XTF" role="21XpMX">
-      <node concept="THod0" id="cAT_YT8XTG" role="3AW66m" />
-      <node concept="2R$z7" id="cAT_YT8XTH" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
   </node>
   <node concept="2785BU" id="2rVcRDosTVI">
     <property role="TrG5h" value="uitM" />
     <ref role="1Ig6_r" node="7$WZY9DGnl_" resolve="M" />
+    <ref role="285sCD" node="5bgBVD92OH_" resolve="S mappings" />
     <node concept="1IHXn0" id="2rVcRDosTVO" role="2785Bw">
       <property role="TrG5h" value="regelnaam" />
       <ref role="1IJyWM" node="7$WZY9DGpbq" resolve="regelnaam" />
@@ -873,6 +872,7 @@
     <property role="3jS_BH" value="https://alefs1061.example.org" />
     <property role="OrpbZ" value="1.0.0" />
     <property role="1CIKbG" value="https://service.example.org/alefs1061" />
+    <ref role="3MXCSl" node="5bgBVD92OHA" resolve="S1061 mappings" />
     <node concept="2xwknM" id="JwG3yy9C_f" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -893,20 +893,6 @@
       </node>
       <node concept="17AEQp" id="JwG3yy9C_i" role="2dhVIB">
         <ref role="17AE6y" node="1$JirMSU9Vb" resolve="R" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="JwG3yy9C_j" role="21XpMX">
-      <node concept="1EDDeX" id="JwG3yy9C_k" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="JwG3yy9C_l" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="JwG3yy9C_m" role="21XpMX">
-      <node concept="THod0" id="JwG3yy9C_n" role="3AW66m" />
-      <node concept="2R$z7" id="JwG3yy9C_o" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>
@@ -1026,6 +1012,40 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OH_">
+    <property role="TrG5h" value="S mappings" />
+    <node concept="3AW6rv" id="cAT_YT8XTy" role="1HAOa1">
+      <node concept="1EDDeX" id="1e3s44BS4Uy" role="3AW66m">
+        <property role="3GST$d" value="0" />
+      </node>
+      <node concept="2R$z7" id="cAT_YT8XT$" role="2KWIQ6">
+        <property role="2RIz2" value="9VpsLPq63b/long" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="cAT_YT8XTF" role="1HAOa1">
+      <node concept="THod0" id="cAT_YT8XTG" role="3AW66m" />
+      <node concept="2R$z7" id="cAT_YT8XTH" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHA">
+    <property role="TrG5h" value="S1061 mappings" />
+    <node concept="3AW6rv" id="JwG3yy9C_j" role="1HAOa1">
+      <node concept="1EDDeX" id="JwG3yy9C_k" role="3AW66m">
+        <property role="3GST$d" value="0" />
+      </node>
+      <node concept="2R$z7" id="JwG3yy9C_l" role="2KWIQ6">
+        <property role="2RIz2" value="9VpsLPq63b/long" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="JwG3yy9C_m" role="1HAOa1">
+      <node concept="THod0" id="JwG3yy9C_n" role="3AW66m" />
+      <node concept="2R$z7" id="JwG3yy9C_o" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>

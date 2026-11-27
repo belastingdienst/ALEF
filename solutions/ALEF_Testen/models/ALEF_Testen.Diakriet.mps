@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342265147481" name="regelspraak.structure.SamengesteldPredicaat" flags="ng" index="28AkDQ">
@@ -214,6 +217,7 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -225,7 +229,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -255,6 +259,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bQVlO" id="1TWd9nRQuiG">
@@ -1206,6 +1211,7 @@
   <node concept="2785BV" id="1TWd9nRQv0y">
     <property role="TrG5h" value="Ib_spMet_spDiakriet" />
     <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
+    <ref role="285sCD" node="5bgBVD92OGi" resolve="sd__alef__diakriet__met__naar__ot__met mappings" />
     <node concept="1IH5HN" id="1TWd9nRQv0z" role="2785Bw">
       <ref role="1IJyWM" node="1TWd9nRQugd" resolve="land met diakriet" />
     </node>
@@ -1213,6 +1219,7 @@
   <node concept="2785BV" id="1TWd9nRQv0B">
     <property role="TrG5h" value="Ib_spZonder_spDiakriet" />
     <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
+    <ref role="285sCD" node="5bgBVD92OGj" resolve="sd__alef__diakriet__met__naar__ot__zonder mappings" />
     <node concept="1IH5HN" id="1TWd9nRQv0C" role="2785Bw">
       <ref role="1IJyWM" node="1TWd9nRQuh8" resolve="land zonder diakriet" />
     </node>
@@ -1224,15 +1231,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__met__naar__ot__met" />
     <property role="3jS_BH" value="https://tokadia1.example.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_met_naar_ot_met" />
-    <node concept="21z$$Y" id="1TWd9nRQv0T" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuTa" resolve="Enum_Landen_md_naar_md" />
-    </node>
-    <node concept="3AW6rv" id="1TWd9nRQv12" role="21XpMX">
-      <node concept="THod0" id="1TWd9nRQv1j" role="3AW66m" />
-      <node concept="2R$z7" id="1TWd9nRQv1f" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGi" resolve="sd__alef__diakriet__met__naar__ot__met mappings" />
     <node concept="2xwknM" id="4pW_K7YB_L$" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_met_naar_ot_met" />
@@ -1264,15 +1263,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__met__naar__ot__zonder" />
     <property role="3jS_BH" value="https://tokadia2.example.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_met_naar_ot_zonder" />
-    <node concept="21z$$Y" id="1TWd9nRQvcq" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuSC" resolve="Enum_Landen_md_naar_zd" />
-    </node>
-    <node concept="3AW6rv" id="1TWd9nRQvcr" role="21XpMX">
-      <node concept="THod0" id="1TWd9nRQvcs" role="3AW66m" />
-      <node concept="2R$z7" id="1TWd9nRQvct" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGj" resolve="sd__alef__diakriet__met__naar__ot__zonder mappings" />
     <node concept="2xwknM" id="4pW_K7YB_L_" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_met_naar_ot_zonder" />
@@ -1304,15 +1295,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__zonder__naar__ot__met" />
     <property role="3jS_BH" value="https://tokadia3.example.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_zonder_naar_ot_met" />
-    <node concept="21z$$Y" id="4OM0jCBJYrY" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuSO" resolve="Enum_Landen_zd_naar_md" />
-    </node>
-    <node concept="3AW6rv" id="4OM0jCBJYrZ" role="21XpMX">
-      <node concept="THod0" id="4OM0jCBJYs0" role="3AW66m" />
-      <node concept="2R$z7" id="4OM0jCBJYs1" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGk" resolve="sd__alef__diakriet__zonder__naar__ot__met mappings" />
     <node concept="2xwknM" id="4pW_K7YB_LB" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_zonder_naar_ot_met" />
@@ -1344,15 +1327,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef__diakriet__zonder__naar__ot__zonder" />
     <property role="3jS_BH" value="http://tokadia4.bexample.org" />
     <property role="1CIKbk" value="rssd_alef_diakriet_zonder_naar_ot_zonder" />
-    <node concept="21z$$Y" id="1TWd9nRQzHk" role="21XpMX">
-      <ref role="21z$$T" node="1TWd9nRQuS4" resolve="Enum_Landen_zd_naar_zd" />
-    </node>
-    <node concept="3AW6rv" id="1TWd9nRQzHl" role="21XpMX">
-      <node concept="THod0" id="1TWd9nRQzHm" role="3AW66m" />
-      <node concept="2R$z7" id="1TWd9nRQzHn" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGl" resolve="sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
     <node concept="2xwknM" id="4pW_K7YB_LA" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef_diakriet_zonder_naar_ot_zonder" />
@@ -1380,6 +1355,7 @@
   <node concept="2785BU" id="1TWd9nRQv0G">
     <property role="TrG5h" value="Ub_spMet_spDiakriet" />
     <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
+    <ref role="285sCD" node="5bgBVD92OGi" resolve="sd__alef__diakriet__met__naar__ot__met mappings" />
     <node concept="1IHXn0" id="1TWd9nRQv0H" role="2785Bw">
       <ref role="1IJyWM" node="1TWd9nRQug_" resolve="tekst" />
     </node>
@@ -1387,8 +1363,57 @@
   <node concept="2785BU" id="1TWd9nRQv0N">
     <property role="TrG5h" value="Ub_spZonder_spDiakriet" />
     <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
+    <ref role="285sCD" node="5bgBVD92OGj" resolve="sd__alef__diakriet__met__naar__ot__zonder mappings" />
     <node concept="1IHXn0" id="1TWd9nRQv0O" role="2785Bw">
       <ref role="1IJyWM" node="1TWd9nRQuha" resolve="tekst" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGi">
+    <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__met mappings" />
+    <node concept="21z$$Y" id="1TWd9nRQv0T" role="1HAOa1">
+      <ref role="21z$$T" node="1TWd9nRQuTa" resolve="Enum_Landen_md_naar_md" />
+    </node>
+    <node concept="3AW6rv" id="1TWd9nRQv12" role="1HAOa1">
+      <node concept="THod0" id="1TWd9nRQv1j" role="3AW66m" />
+      <node concept="2R$z7" id="1TWd9nRQv1f" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGj">
+    <property role="TrG5h" value="sd__alef__diakriet__met__naar__ot__zonder mappings" />
+    <node concept="21z$$Y" id="1TWd9nRQvcq" role="1HAOa1">
+      <ref role="21z$$T" node="1TWd9nRQuSC" resolve="Enum_Landen_md_naar_zd" />
+    </node>
+    <node concept="3AW6rv" id="1TWd9nRQvcr" role="1HAOa1">
+      <node concept="THod0" id="1TWd9nRQvcs" role="3AW66m" />
+      <node concept="2R$z7" id="1TWd9nRQvct" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGk">
+    <property role="TrG5h" value="sd__alef__diakriet__zonder__naar__ot__met mappings" />
+    <node concept="21z$$Y" id="4OM0jCBJYrY" role="1HAOa1">
+      <ref role="21z$$T" node="1TWd9nRQuSO" resolve="Enum_Landen_zd_naar_md" />
+    </node>
+    <node concept="3AW6rv" id="4OM0jCBJYrZ" role="1HAOa1">
+      <node concept="THod0" id="4OM0jCBJYs0" role="3AW66m" />
+      <node concept="2R$z7" id="4OM0jCBJYs1" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGl">
+    <property role="TrG5h" value="sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
+    <node concept="21z$$Y" id="1TWd9nRQzHk" role="1HAOa1">
+      <ref role="21z$$T" node="1TWd9nRQuS4" resolve="Enum_Landen_zd_naar_zd" />
+    </node>
+    <node concept="3AW6rv" id="1TWd9nRQzHl" role="1HAOa1">
+      <node concept="THod0" id="1TWd9nRQzHm" role="3AW66m" />
+      <node concept="2R$z7" id="1TWd9nRQzHn" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
     </node>
   </node>
 </model>

@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -132,6 +135,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -142,7 +146,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -178,6 +182,7 @@
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="5KEE8jisRWU">
@@ -259,14 +264,7 @@
     <property role="2R2JWx" value="dat" />
     <property role="3jS_BH" value="http://date.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Date" />
-    <node concept="3AW6rv" id="5KEE8jisVwf" role="21XpMX">
-      <node concept="1EDDdA" id="5KEE8jisVwt" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="2R$z7" id="5KEE8jisVwo" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGZ" resolve="date mappings" />
     <node concept="2xwknM" id="692EwaiMMY$" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdate" />
@@ -299,6 +297,7 @@
   <node concept="2785BV" id="5KEE8jisSlG">
     <property role="TrG5h" value="Bericht__invoer" />
     <ref role="1Ig6_r" node="5KEE8jisRX2" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OGZ" resolve="date mappings" />
     <node concept="1IH5HN" id="5KEE8jisSlH" role="2785Bw">
       <ref role="1IJyWM" node="5KEE8jisRXi" resolve="datum" />
     </node>
@@ -306,6 +305,7 @@
   <node concept="2785BU" id="5KEE8jisSlL">
     <property role="TrG5h" value="Bericht__uitvoer" />
     <ref role="1Ig6_r" node="5KEE8jisRX2" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OGZ" resolve="date mappings" />
     <node concept="1IHXn0" id="5KEE8jisSlM" role="2785Bw">
       <ref role="1IJyWM" node="5KEE8jisRXi" resolve="datum" />
     </node>
@@ -354,9 +354,21 @@
   </node>
   <node concept="2785BV" id="5KEE8joY5JZ">
     <property role="TrG5h" value="Bericht__parameters" />
+    <ref role="285sCD" node="5bgBVD92OGZ" resolve="date mappings" />
     <node concept="KHk8S" id="5KEE8joY6m4" role="2785Bw">
       <property role="3oJn92" value="true" />
       <ref role="3OFCKU" node="5KEE8joY5sf" resolve="maximale datum" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGZ">
+    <property role="TrG5h" value="date mappings" />
+    <node concept="3AW6rv" id="5KEE8jisVwf" role="1HAOa1">
+      <node concept="1EDDdA" id="5KEE8jisVwt" role="3AW66m">
+        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+      </node>
+      <node concept="2R$z7" id="5KEE8jisVwo" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXElI/date" />
+      </node>
     </node>
   </node>
 </model>

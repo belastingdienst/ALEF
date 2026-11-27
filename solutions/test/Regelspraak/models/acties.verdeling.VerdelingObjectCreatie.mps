@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="9068608409355101349" name="regelspraak.structure.Afronding" flags="ng" index="23ogZD" />
@@ -201,6 +204,7 @@
         <property id="3470082797188803844" name="achterKomma" index="3ytzJ" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -211,8 +215,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
-        <child id="3470082797177933968" name="datatype" index="2P2lV" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -251,6 +254,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="AkS0UnUGNr">
@@ -477,6 +481,7 @@
   <node concept="2785BV" id="AkS0UnVUIA">
     <property role="TrG5h" value="Invoerbericht__spverdeler" />
     <ref role="1Ig6_r" node="AkS0UnUHvZ" resolve="Verdeler" />
+    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
     <node concept="1IH5HN" id="AkS0UnVVvz" role="2785Bw">
       <ref role="1IJyWM" node="AkS0UnUHwj" resolve="te verdelen bedrag" />
     </node>
@@ -490,10 +495,12 @@
   <node concept="2785BV" id="AkS0UnVVx8">
     <property role="TrG5h" value="Invoerbericht__spontvanger" />
     <ref role="1Ig6_r" node="AkS0UnUHxR" resolve="Ontvanger" />
+    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
   </node>
   <node concept="2785BU" id="AkS0UnVWgC">
     <property role="TrG5h" value="Uitvoerbericht__spontvanger" />
     <ref role="1Ig6_r" node="AkS0UnUHxR" resolve="Ontvanger" />
+    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
     <node concept="1IHXn0" id="AkS0UnVWYF" role="2785Bw">
       <ref role="1IJyWM" node="AkS0UnUHyl" resolve="ontvangen bedrag" />
     </node>
@@ -501,6 +508,7 @@
   <node concept="2785BU" id="AkS0UnVX3a">
     <property role="TrG5h" value="Uitvoerbericht__spverdeler" />
     <ref role="1Ig6_r" node="AkS0UnUHvZ" resolve="Verdeler" />
+    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
     <node concept="1IHXn0" id="AkS0UnVXLo" role="2785Bw">
       <ref role="1IJyWM" node="AkS0UnUHwj" resolve="te verdelen bedrag" />
     </node>
@@ -520,27 +528,7 @@
     <property role="2R2JWx" value="voc" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Verdelingobjectcreatieservice" />
-    <node concept="3AW6rv" id="AkS0UnVYGu" role="21XpMX">
-      <node concept="1EDDeX" id="AkS0UnVYHl" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="3x25J3" id="AkS0UnVYJ8" role="2KWIQ6">
-        <ref role="3x24DM" node="AkS0UnVYI_" resolve="decimaal" />
-      </node>
-      <node concept="3AXYWi" id="AkS0UnVYKo" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
-      </node>
-    </node>
-    <node concept="2OB35" id="AkS0UnVYI_" role="2P2lV">
-      <property role="TrG5h" value="decimaal" />
-      <node concept="2R$z7" id="AkS0UnVYJ2" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-      <node concept="3ytzF" id="AkS0UnVYJ6" role="2OxYR">
-        <property role="3ytzC" value="7" />
-        <property role="3ytzJ" value="3" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZn" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsverdelingobjectcreatieservice" />
@@ -625,6 +613,30 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OH$">
+    <property role="TrG5h" value="verdelingobjectcreatieservice mappings" />
+    <node concept="3AW6rv" id="AkS0UnVYGu" role="1HAOa1">
+      <node concept="1EDDeX" id="AkS0UnVYHl" role="3AW66m">
+        <property role="3GST$d" value="-1" />
+      </node>
+      <node concept="3x25J3" id="AkS0UnVYJ8" role="2KWIQ6">
+        <ref role="3x24DM" node="AkS0UnVYI_" resolve="decimaal" />
+      </node>
+      <node concept="3AXYWi" id="AkS0UnVYKo" role="3ADB16">
+        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+      </node>
+    </node>
+    <node concept="2OB35" id="AkS0UnVYI_" role="1HAOa1">
+      <property role="TrG5h" value="decimaal" />
+      <node concept="2R$z7" id="AkS0UnVYJ2" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXE5a/decimal" />
+      </node>
+      <node concept="3ytzF" id="AkS0UnVYJ6" role="2OxYR">
+        <property role="3ytzC" value="7" />
+        <property role="3ytzJ" value="3" />
       </node>
     </node>
   </node>

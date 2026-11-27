@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -115,20 +118,20 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
       <concept id="1482961590271922255" name="servicespraak.structure.Uitvoerberichtmapping" flags="ng" index="2785BU" />
       <concept id="1482961590271922254" name="servicespraak.structure.Invoerberichtmapping" flags="ng" index="2785BV" />
       <concept id="2142746120988295507" name="servicespraak.structure.Service" flags="ng" index="2kTx5H">
-        <property id="7843519150439382605" name="gebruikTimezoneOffsetInUitvoer" index="yc7_h" />
         <property id="167431707442496703" name="versienummer" index="OrpbZ" />
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -154,6 +157,9 @@
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
+      </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3">
+        <property id="474892077338708239" name="useTimezoneOffsetInOutput" index="eZeVr" />
       </concept>
     </language>
   </registry>
@@ -248,11 +254,11 @@
     <property role="TrG5h" value="alefs430__offset__aan" />
     <property role="2R2JXj" value="alf" />
     <property role="2R2JWx" value="offsetuit" />
-    <property role="yc7_h" value="true" />
     <property role="OrpbZ" value="0.0.1" />
     <property role="3jS_BH" value="https://offsetaan.example.org" />
     <property role="1CIKbk" value="rsalefs430_offset_aan" />
     <property role="1CIKbG" value="https://service.example.org/Alefs430__offset__aan" />
+    <ref role="3MXCSl" node="5bgBVD92OGT" resolve="alefs430__offset__aan mappings" />
     <node concept="2xwknM" id="4_DjaD2G_E7" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -271,22 +277,6 @@
       </node>
       <node concept="17AEQp" id="64zdMp1Yoe" role="2dhVIB">
         <ref role="17AE6y" node="4_DjaD2G_hq" resolve="ALEFS430 Regelgroep" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="4_DjaD2G_Ea" role="21XpMX">
-      <node concept="1EDDdA" id="4_DjaD2G_Eb" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="2R$z7" id="4_DjaD2G_Ec" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="4_DjaD2G_Ed" role="21XpMX">
-      <node concept="1EDDdA" id="4_DjaD2G_Ee" role="3AW66m">
-        <property role="1EDDdh" value="2HjUWz6rdAL/TIJDSTIP" />
-      </node>
-      <node concept="2R$z7" id="4_DjaD2G_Ef" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
       </node>
     </node>
   </node>
@@ -337,6 +327,7 @@
     <property role="3jS_BH" value="https://offsetuit.example.org" />
     <property role="1CIKbk" value="rsalefs430_offset_uit" />
     <property role="1CIKbG" value="https://service.example.org/Alefs430__offset__uit" />
+    <ref role="3MXCSl" node="5bgBVD92OGU" resolve="alefs430__offset__uit mappings" />
     <node concept="2xwknM" id="4_DjaD2G_CN" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -355,22 +346,6 @@
       </node>
       <node concept="17AEQp" id="_nmayW7E3n" role="2dhVIB">
         <ref role="17AE6y" node="4_DjaD2G_hq" resolve="ALEFS430 Regelgroep" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="4_DjaD2G_CP" role="21XpMX">
-      <node concept="1EDDdA" id="4_DjaD2G_CX" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="2R$z7" id="4_DjaD2G_CV" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="4_DjaD2G_D7" role="21XpMX">
-      <node concept="1EDDdA" id="4_DjaD2G_Dl" role="3AW66m">
-        <property role="1EDDdh" value="2HjUWz6rdAL/TIJDSTIP" />
-      </node>
-      <node concept="2R$z7" id="4_DjaD2G_Dj" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
       </node>
     </node>
   </node>
@@ -416,6 +391,7 @@
   <node concept="2785BV" id="4_DjaD2G_ux">
     <property role="TrG5h" value="Ib_spDatetime" />
     <ref role="1Ig6_r" node="4_DjaD2G_fy" resolve="ALEFS430Object" />
+    <ref role="285sCD" node="5bgBVD92OGT" resolve="alefs430__offset__aan mappings" />
     <node concept="1IH5HN" id="4_DjaD2G_uy" role="2785Bw">
       <ref role="1IJyWM" node="4_DjaD2G_gp" resolve="invoerDate" />
     </node>
@@ -426,11 +402,51 @@
   <node concept="2785BU" id="4_DjaD2G_C$">
     <property role="TrG5h" value="Ub_spDatetime" />
     <ref role="1Ig6_r" node="4_DjaD2G_fy" resolve="ALEFS430Object" />
+    <ref role="285sCD" node="5bgBVD92OGT" resolve="alefs430__offset__aan mappings" />
     <node concept="1IHXn0" id="4_DjaD2G_C_" role="2785Bw">
       <ref role="1IJyWM" node="4_DjaD2G_gO" resolve="uitvoerDate" />
     </node>
     <node concept="1IHXn0" id="4_DjaD2G_CG" role="2785Bw">
       <ref role="1IJyWM" node="4_DjaD2G_gQ" resolve="uitvoerDateTime" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGT">
+    <property role="TrG5h" value="alefs430__offset__aan mappings" />
+    <property role="eZeVr" value="true" />
+    <node concept="3AW6rv" id="4_DjaD2G_Ea" role="1HAOa1">
+      <node concept="1EDDdA" id="4_DjaD2G_Eb" role="3AW66m">
+        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+      </node>
+      <node concept="2R$z7" id="4_DjaD2G_Ec" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXElI/date" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="4_DjaD2G_Ed" role="1HAOa1">
+      <node concept="1EDDdA" id="4_DjaD2G_Ee" role="3AW66m">
+        <property role="1EDDdh" value="2HjUWz6rdAL/TIJDSTIP" />
+      </node>
+      <node concept="2R$z7" id="4_DjaD2G_Ef" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGU">
+    <property role="TrG5h" value="alefs430__offset__uit mappings" />
+    <node concept="3AW6rv" id="4_DjaD2G_CP" role="1HAOa1">
+      <node concept="1EDDdA" id="4_DjaD2G_CX" role="3AW66m">
+        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+      </node>
+      <node concept="2R$z7" id="4_DjaD2G_CV" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXElI/date" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="4_DjaD2G_D7" role="1HAOa1">
+      <node concept="1EDDdA" id="4_DjaD2G_Dl" role="3AW66m">
+        <property role="1EDDdh" value="2HjUWz6rdAL/TIJDSTIP" />
+      </node>
+      <node concept="2R$z7" id="4_DjaD2G_Dj" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
+      </node>
     </node>
   </node>
 </model>

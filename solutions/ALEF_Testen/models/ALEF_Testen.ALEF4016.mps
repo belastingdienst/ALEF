@@ -11,6 +11,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -185,6 +188,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -197,7 +201,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -236,6 +240,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="18zfqYgGNy7">
@@ -243,6 +248,7 @@
     <property role="20Qo_P" value="true" />
     <property role="3GE5qa" value="Invoerbericht" />
     <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KB4bO" id="18zfqYgGNyb" role="2785Bw">
       <property role="TrG5h" value="Partnerschap" />
       <property role="h6B3z" value="1" />
@@ -266,6 +272,7 @@
     <property role="3GE5qa" value="Invoerbericht" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="18zfqYgGHde" resolve="OT1 Natuurlijk Persoon" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="1IH5HN" id="3DzwRpKUQhW" role="2785Bw">
       <ref role="1IJyWM" node="18zfqYgGHdo" resolve="natuurlijk persoon waarde1" />
     </node>
@@ -278,6 +285,7 @@
     <property role="TrG5h" value="Ib_spPartnerschap" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KB4bO" id="3DzwRpKUPXh" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="h6B3z" value="1" />
@@ -297,6 +305,7 @@
     <property role="3GE5qa" value="Invoerbericht" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="18zfqYgGHeL" resolve="OT1 PartnerschapDerde" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KB4bO" id="3DzwRpKUPZq" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="h6B3Y" value="1" />
@@ -316,6 +325,7 @@
     <property role="3GE5qa" value="Invoerbericht" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="18zfqYgGHem" resolve="OT1 PartnerschapPartner" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KB4bO" id="3DzwRpKUPYj" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="h6B3z" value="1" />
@@ -335,6 +345,7 @@
     <property role="TrG5h" value="Ub_spNatuurlijk_spPersoon" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="18zfqYgGHde" resolve="OT1 Natuurlijk Persoon" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="1IHXn0" id="3DzwRpKUQky" role="2785Bw">
       <ref role="1IJyWM" node="18zfqYgGHdo" resolve="natuurlijk persoon waarde1" />
     </node>
@@ -347,6 +358,7 @@
     <property role="TrG5h" value="Ub_spPartnerschap" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KBdxu" id="3DzwRpKUQmz" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="h6B3z" value="1" />
@@ -366,6 +378,7 @@
     <property role="TrG5h" value="Ub_spPartnerschapderde" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="18zfqYgGHeL" resolve="OT1 PartnerschapDerde" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KBdxu" id="3DzwRpKUQkP" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="h6B3Y" value="1" />
@@ -385,6 +398,7 @@
     <property role="TrG5h" value="Ub_spPartnerschappartner" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="18zfqYgGHem" resolve="OT1 PartnerschapPartner" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KBdxu" id="3DzwRpKUQlK" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="h6B3Y" value="1" />
@@ -404,6 +418,7 @@
     <property role="3GE5qa" value="Uitvoerbericht" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="KBdxu" id="3DzwRpKUQnp" role="2785Bw">
       <property role="TrG5h" value="Partnerschap" />
       <property role="h6B3Y" value="1" />
@@ -702,12 +717,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef4016" />
     <property role="3jS_BH" value="https://toka4016.example.org" />
     <property role="1CIKbk" value="rssd_alef4016" />
-    <node concept="3AW6rv" id="3DzwRpKUPWf" role="21XpMX">
-      <node concept="THod0" id="3DzwRpKUPWD" role="3AW66m" />
-      <node concept="2R$z7" id="3DzwRpKUPWu" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Ls" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef4016" />
@@ -1712,6 +1722,15 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGf">
+    <property role="TrG5h" value="sd__alef4016 mappings" />
+    <node concept="3AW6rv" id="3DzwRpKUPWf" role="1HAOa1">
+      <node concept="THod0" id="3DzwRpKUPWD" role="3AW66m" />
+      <node concept="2R$z7" id="3DzwRpKUPWu" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>

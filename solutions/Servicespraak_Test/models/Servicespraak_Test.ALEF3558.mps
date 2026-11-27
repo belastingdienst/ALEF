@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -245,6 +248,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -257,7 +261,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -299,6 +303,7 @@
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="6ScthJ$ir4x">
@@ -342,6 +347,7 @@
   <node concept="2785BV" id="1wPxSudeR5C">
     <property role="TrG5h" value="Invoer" />
     <ref role="1Ig6_r" node="6ScthJ$ir4z" resolve="Persoon_ouder" />
+    <ref role="285sCD" node="5bgBVD92OGO" resolve="sd__alef3588 mappings" />
     <node concept="1IH5HN" id="1wPxSudeR6b" role="2785Bw">
       <ref role="1IJyWM" node="6ScthJ$ir4P" resolve="naam" />
     </node>
@@ -419,12 +425,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef3588" />
     <property role="3jS_BH" value="https://toka3588.example.org" />
     <property role="1CIKbk" value="rssd_alef3588" />
-    <node concept="3AW6rv" id="6xV2qhOfe8" role="21XpMX">
-      <node concept="THod0" id="6xV2qhOfem" role="3AW66m" />
-      <node concept="2R$z7" id="6xV2qhOfey" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGO" resolve="sd__alef3588 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Ln" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef3588" />
@@ -668,6 +669,7 @@
     <property role="TrG5h" value="Uitvoer1" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="6ScthJ$ir4z" resolve="Persoon_ouder" />
+    <ref role="285sCD" node="5bgBVD92OGO" resolve="sd__alef3588 mappings" />
     <node concept="1IHXn0" id="1wPxSudeR6A" role="2785Bw">
       <ref role="1IJyWM" node="6ScthJ$ir4P" resolve="naam" />
     </node>
@@ -683,6 +685,7 @@
     <property role="TrG5h" value="Uitvoer__nest" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="6ScthJ$ir5w" resolve="Persoon_kind" />
+    <ref role="285sCD" node="5bgBVD92OGO" resolve="sd__alef3588 mappings" />
     <node concept="1IHXn0" id="1wPxSudeR6U" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" node="6ScthJ$ir5x" resolve="naam" />
@@ -1130,6 +1133,15 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGO">
+    <property role="TrG5h" value="sd__alef3588 mappings" />
+    <node concept="3AW6rv" id="6xV2qhOfe8" role="1HAOa1">
+      <node concept="THod0" id="6xV2qhOfem" role="3AW66m" />
+      <node concept="2R$z7" id="6xV2qhOfey" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>

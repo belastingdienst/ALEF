@@ -13,6 +13,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342323205923" name="regelspraak.structure.Aggregatie" flags="ng" index="255MOc">
@@ -322,6 +325,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -332,7 +336,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -369,11 +373,13 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="4QKv1D2XAGC">
     <property role="TrG5h" value="Alefs473_spBoekingsbureau" />
     <ref role="1Ig6_r" node="71sxYXytFBf" resolve="Boekingsbureau" />
+    <ref role="285sCD" node="5bgBVD92OGJ" resolve="alefs473objectextensies mappings" />
     <node concept="1IH5HN" id="4QKv1D2XAJ6" role="2785Bw">
       <ref role="1IJyWM" node="4QKv1D2Xumb" resolve="attribuut a" />
     </node>
@@ -390,6 +396,7 @@
   <node concept="2785BV" id="4QKv1D2XAHp">
     <property role="TrG5h" value="Alefs473_spNatuurlijk_spPersoon" />
     <ref role="1Ig6_r" node="1_0tPsbYsrJ" resolve="Natuurlijke persoon" />
+    <ref role="285sCD" node="5bgBVD92OGJ" resolve="alefs473objectextensies mappings" />
     <node concept="1IH5HN" id="4QKv1D2XALR" role="2785Bw">
       <property role="TrG5h" value="reiskostenPerLandNL" />
       <ref role="1IJyWM" node="71sxYXyv05x" resolve="reiskosten per Land" />
@@ -779,6 +786,7 @@
   <node concept="2785BU" id="4QKv1D2XAOn">
     <property role="TrG5h" value="Alefs473_spUitvoer_spBoekingsbureau" />
     <ref role="1Ig6_r" node="71sxYXytFBf" resolve="Boekingsbureau" />
+    <ref role="285sCD" node="5bgBVD92OGJ" resolve="alefs473objectextensies mappings" />
     <node concept="3fcF_K" id="4QKv1D2XAQ3" role="2785Bw">
       <ref role="3fi62A" node="4QKv1D2XpTp" resolve="omzet in Nederland" />
     </node>
@@ -792,6 +800,7 @@
     <property role="2R2JWx" value="bbb" />
     <property role="3jS_BH" value="https://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Alefs473objectextensies" />
+    <ref role="3MXCSl" node="5bgBVD92OGJ" resolve="alefs473objectextensies mappings" />
     <node concept="2xwknM" id="4QKv1D2XAQK" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -810,23 +819,6 @@
       </node>
       <node concept="17AEQp" id="_nmayW7E3D" role="2dhVIB">
         <ref role="17AE6y" node="ezEcRs3v0Op" resolve="ALEFS473 Flow" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="4QKv1D2XAYd" role="21XpMX">
-      <node concept="1EDDcM" id="4QKv1D2XB05" role="3AW66m" />
-      <node concept="2R$z7" id="4QKv1D2XAZb" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="4QKv1D2XB23" role="21XpMX">
-      <node concept="1EDDfm" id="4QKv1D2XB45" role="3AW66m">
-        <ref role="1EDDfl" node="1_0tPsbY3AQ" resolve="Bedrag" />
-      </node>
-      <node concept="2R$z7" id="4QKv1D2XB39" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-      <node concept="3AXYWi" id="4QKv1D2XB4R" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
       </node>
     </node>
   </node>
@@ -2486,6 +2478,26 @@
     </node>
     <node concept="17AEQp" id="6NGH3_vYG7m" role="3Uzm6K">
       <ref role="17AE6y" node="7ZtkdyxNcuQ" resolve="Omzet van het Boekingsbureau" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGJ">
+    <property role="TrG5h" value="alefs473objectextensies mappings" />
+    <node concept="3AW6rv" id="4QKv1D2XAYd" role="1HAOa1">
+      <node concept="1EDDcM" id="4QKv1D2XB05" role="3AW66m" />
+      <node concept="2R$z7" id="4QKv1D2XAZb" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="4QKv1D2XB23" role="1HAOa1">
+      <node concept="1EDDfm" id="4QKv1D2XB45" role="3AW66m">
+        <ref role="1EDDfl" node="1_0tPsbY3AQ" resolve="Bedrag" />
+      </node>
+      <node concept="2R$z7" id="4QKv1D2XB39" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXE5a/decimal" />
+      </node>
+      <node concept="3AXYWi" id="4QKv1D2XB4R" role="3ASdHf">
+        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+      </node>
     </node>
   </node>
 </model>

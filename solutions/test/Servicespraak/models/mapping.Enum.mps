@@ -9,6 +9,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -145,6 +148,7 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -156,7 +160,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="4118141430565356530" name="gebruikKeyValuePair" index="3mz50X" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -182,6 +186,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="de3ECUV8UK">
@@ -254,6 +259,7 @@
   <node concept="2785BV" id="de3ECUVb7N">
     <property role="TrG5h" value="Bericht__invoer" />
     <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OHX" resolve="enummappingservice mappings" />
     <node concept="1IH5HN" id="de3ECUVbMK" role="2785Bw">
       <ref role="1IJyWM" node="de3ECUV9D$" resolve="bron" />
     </node>
@@ -261,6 +267,7 @@
   <node concept="2785BU" id="de3ECUVbNI">
     <property role="TrG5h" value="Bericht__uitvoer" />
     <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OHX" resolve="enummappingservice mappings" />
     <node concept="1IHXn0" id="de3ECUVcv_" role="2785Bw">
       <ref role="1IJyWM" node="de3ECUV9D$" resolve="bron" />
     </node>
@@ -272,9 +279,7 @@
     <property role="3mz50X" value="true" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Enummappingservice" />
-    <node concept="21z$$Y" id="de3ECUVjmH" role="21XpMX">
-      <ref role="21z$$T" node="de3ECUVanX" resolve="Bron" />
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OHX" resolve="enummappingservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZU" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsenummappingservice" />
@@ -328,6 +333,12 @@
           <node concept="27HnPa" id="de3ECUVeN4" role="27HnPl" />
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHX">
+    <property role="TrG5h" value="enummappingservice mappings" />
+    <node concept="21z$$Y" id="de3ECUVjmH" role="1HAOa1">
+      <ref role="21z$$T" node="de3ECUVanX" resolve="Bron" />
     </node>
   </node>
 </model>

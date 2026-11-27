@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -122,6 +125,7 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -131,7 +135,7 @@
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -160,6 +164,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="aKNFBIB5e4">
@@ -280,6 +285,7 @@
   <node concept="2785BV" id="aKNFBIB5j0">
     <property role="TrG5h" value="invoerRoot" />
     <ref role="1Ig6_r" node="aKNFBIB5e7" resolve="root" />
+    <ref role="285sCD" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
     <node concept="1IH5HN" id="aKNFBIB5j1" role="2785Bw">
       <ref role="1IJyWM" node="aKNFBIB5eh" resolve=" naam" />
     </node>
@@ -299,6 +305,7 @@
   <node concept="2785BV" id="aKNFBIB5jm">
     <property role="TrG5h" value="invoerB" />
     <ref role="1Ig6_r" node="aKNFBIB5gQ" resolve="A" />
+    <ref role="285sCD" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
     <node concept="2JY8Sb" id="aKNFBIB5ll" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="aKNFBIB5ls" role="2JYs8z">
@@ -324,6 +331,7 @@
   <node concept="2785BU" id="aKNFBIB5oL">
     <property role="TrG5h" value="uitvoerRoot" />
     <ref role="1Ig6_r" node="4MAJwhS_CeJ" resolve="uitkomst" />
+    <ref role="285sCD" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
     <node concept="1IHXn0" id="aKNFBIDjRl" role="2785Bw">
       <ref role="1IJyWM" node="4MAJwhS_CeK" resolve=" naam" />
     </node>
@@ -333,6 +341,7 @@
     <property role="2R2JXj" value="sid" />
     <property role="2R2JWx" value="sid" />
     <property role="3jS_BH" value="http://sid.nl" />
+    <ref role="3MXCSl" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
     <node concept="2xwknM" id="aKNFBIB5oQ" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -356,9 +365,6 @@
       <node concept="17AEQp" id="aKNFBIB5xp" role="2dhVIB">
         <ref role="17AE6y" node="aKNFBIB5v$" resolve="servicetestid-regels" />
       </node>
-    </node>
-    <node concept="21z$$Y" id="aKNFBID8rZ" role="21XpMX">
-      <ref role="21z$$T" node="aKNFBID8qH" resolve="sidmapping" />
     </node>
   </node>
   <node concept="2bQVlO" id="aKNFBIB5v$">
@@ -429,6 +435,12 @@
     <node concept="21W8SX" id="aKNFBID8qQ" role="21W0Qb">
       <property role="3pANFR" value="Klasse3" />
       <ref role="21W8SW" node="aKNFBIB5g8" resolve="Klasse3" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHu">
+    <property role="TrG5h" value="ServicetestId mappings" />
+    <node concept="21z$$Y" id="aKNFBID8rZ" role="1HAOa1">
+      <ref role="21z$$T" node="aKNFBID8qH" resolve="sidmapping" />
     </node>
   </node>
 </model>

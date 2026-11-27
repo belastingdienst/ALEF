@@ -5,7 +5,7 @@
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
     <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="19" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="20" />
     <use id="8bc962c0-cb3c-49f0-aa03-23c3bc0304b0" name="testspraak" version="24" />
     <use id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak" version="19" />
     <use id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak" version="2" />
@@ -105,6 +105,9 @@
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
+      </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
       </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
@@ -352,7 +355,7 @@
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -383,6 +386,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -2701,14 +2705,7 @@
         <property role="2R2JXj" value="abc" />
         <property role="2R2JWx" value="abc" />
         <property role="3jS_BH" value="http://example.org/abc" />
-        <node concept="3AW6rv" id="7eAbk7ZEh24" role="21XpMX">
-          <node concept="1EDDeX" id="7eAbk7ZEh72" role="3AW66m">
-            <property role="3GST$d" value="0" />
-          </node>
-          <node concept="2R$z7" id="7eAbk7ZEh3R" role="2KWIQ6">
-            <property role="2RIz2" value="9VpsLPq63b/long" />
-          </node>
-        </node>
+        <ref role="3MXCSl" node="5bgBVD92OGI" resolve="Service mappings" />
         <node concept="7CXmI" id="ZY2AZiApv$" role="lGtFl">
           <node concept="1TM$A" id="ZY2AZiApv_" role="7EUXB">
             <node concept="2PYRI3" id="ZY2AZiDHYA" role="3lydEf">
@@ -2812,6 +2809,17 @@
           </node>
         </node>
         <node concept="1uxNW$" id="5QGe9ffVmK" role="2bv6Cn" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGI">
+    <property role="TrG5h" value="Service mappings" />
+    <node concept="3AW6rv" id="7eAbk7ZEh24" role="1HAOa1">
+      <node concept="1EDDeX" id="7eAbk7ZEh72" role="3AW66m">
+        <property role="3GST$d" value="0" />
+      </node>
+      <node concept="2R$z7" id="7eAbk7ZEh3R" role="2KWIQ6">
+        <property role="2RIz2" value="9VpsLPq63b/long" />
       </node>
     </node>
   </node>

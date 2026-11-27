@@ -16,7 +16,7 @@
     <use id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak" version="19" />
     <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
     <use id="8bc962c0-cb3c-49f0-aa03-23c3bc0304b0" name="testspraak" version="24" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="19" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="20" />
   </languages>
   <imports>
     <import index="dxuu" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:javax.swing(JDK/)" />
@@ -222,6 +222,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342263124657" name="regelspraak.structure.Vergelijking" flags="ng" index="28IAyu">
@@ -585,7 +588,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -617,6 +620,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
@@ -4533,6 +4537,7 @@
                     <property role="2R2JWx" value="vbl" />
                     <property role="1CIKbk" value="volwassen" />
                     <property role="3jS_BH" value="https://voorbeeld.example.org" />
+                    <ref role="3MXCSl" node="5bgBVD92OHz" resolve="Volwassen mappings" />
                     <node concept="2xwknM" id="3q014Qkiuzs" role="2xxADg">
                       <property role="1bH1VB" value="Message" />
                       <property role="2xUFKJ" value="Request" />
@@ -4575,20 +4580,6 @@
                             <ref role="3cqZAo" node="3q014QkkiMF" resolve="inputMapping" />
                           </node>
                         </node>
-                      </node>
-                    </node>
-                    <node concept="3AW6rv" id="3q014QkiuzA" role="21XpMX">
-                      <node concept="1EDDdA" id="3q014QkiuzB" role="3AW66m">
-                        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-                      </node>
-                      <node concept="2R$z7" id="2sjSD3CAQJL" role="2KWIQ6">
-                        <property role="2RIz2" value="30CduGMXElI/date" />
-                      </node>
-                    </node>
-                    <node concept="3AW6rv" id="3q014QkiuzD" role="21XpMX">
-                      <node concept="1EDDcM" id="3q014QkiuzE" role="3AW66m" />
-                      <node concept="2R$z7" id="3q014QkiuzF" role="2KWIQ6">
-                        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
                       </node>
                     </node>
                   </node>
@@ -5049,6 +5040,23 @@
       <node concept="3Tm1VV" id="6xbHq5pDfVP" role="1B3o_S" />
     </node>
     <node concept="3Tm1VV" id="6xbHq5pCVQE" role="1B3o_S" />
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHz">
+    <property role="TrG5h" value="Volwassen mappings" />
+    <node concept="3AW6rv" id="3q014QkiuzA" role="1HAOa1">
+      <node concept="1EDDdA" id="3q014QkiuzB" role="3AW66m">
+        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+      </node>
+      <node concept="2R$z7" id="2sjSD3CAQJL" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXElI/date" />
+      </node>
+    </node>
+    <node concept="3AW6rv" id="3q014QkiuzD" role="1HAOa1">
+      <node concept="1EDDcM" id="3q014QkiuzE" role="3AW66m" />
+      <node concept="2R$z7" id="3q014QkiuzF" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+      </node>
+    </node>
   </node>
 </model>
 

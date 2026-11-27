@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -223,6 +226,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -235,7 +239,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -276,11 +280,13 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="7BHkkBK8XNe">
     <property role="TrG5h" value="Invoer_spKind_spOngeordend" />
     <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IH5HN" id="7BHkkBK8Yke" role="2785Bw">
       <ref role="1IJyWM" node="7PUlhuf5x0M" resolve="kindachternaam" />
     </node>
@@ -291,6 +297,7 @@
   <node concept="2785BV" id="7BHkkBK8Ygw">
     <property role="TrG5h" value="Invoer_spOuder_spOngeordend" />
     <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IH5HN" id="7BHkkBK8Ygx" role="2785Bw">
       <ref role="1IJyWM" node="7BHkkBK8WGX" resolve="ouderachternaam" />
     </node>
@@ -479,12 +486,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef3268" />
     <property role="3jS_BH" value="https://alf.toka3268.example.org" />
     <property role="1CIKbk" value="rssd_alef3268" />
-    <node concept="3AW6rv" id="7PUlhuf5y$P" role="21XpMX">
-      <node concept="THod0" id="7PUlhuf5y_7" role="3AW66m" />
-      <node concept="2R$z7" id="7PUlhuf5y_k" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Lc" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef3268" />
@@ -782,6 +784,7 @@
     <property role="TrG5h" value="Uitvoer_spKind_spGeordend" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="7PUlhuf5zJC" role="2785Bw">
       <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
     </node>
@@ -790,6 +793,7 @@
     <property role="TrG5h" value="Uitvoer_spKind_spGeordend_spMet_spOuder_spGeordend" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="5yO7orpYC_q" role="2785Bw">
       <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
     </node>
@@ -797,6 +801,7 @@
   <node concept="2785BU" id="7BHkkBK8YkA">
     <property role="TrG5h" value="Uitvoer_spKind_spOngeordend" />
     <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="7BHkkBK8YkB" role="2785Bw">
       <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
     </node>
@@ -805,6 +810,7 @@
     <property role="TrG5h" value="Uitvoer_spOuder_spGeordend_spSeq_spMet_spOmsluiting" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="7PUlhuf5zIN" role="2785Bw">
       <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
     </node>
@@ -820,6 +826,7 @@
     <property role="TrG5h" value="Uitvoer_spOuder_spGeordend_spSeq_spZonder_spOmsluiting" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="1$ut2ie0_Of" role="2785Bw">
       <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
     </node>
@@ -833,6 +840,7 @@
   <node concept="2785BU" id="7BHkkBK8Ykv">
     <property role="TrG5h" value="Uitvoer_spOuder_spOngeordend_spAll_spMet_spOmsluiting" />
     <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="7BHkkBK8Ykw" role="2785Bw">
       <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
     </node>
@@ -847,6 +855,7 @@
   <node concept="2785BU" id="1$ut2ie0BSw">
     <property role="TrG5h" value="Uitvoer_spOuder_spOngeordend_spAll_spZonder_spOmsluiting" />
     <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+    <ref role="285sCD" node="5bgBVD92OGM" resolve="sd__alef3268 mappings" />
     <node concept="1IHXn0" id="1$ut2ie0BSx" role="2785Bw">
       <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
     </node>
@@ -1732,6 +1741,15 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGM">
+    <property role="TrG5h" value="sd__alef3268 mappings" />
+    <node concept="3AW6rv" id="7PUlhuf5y$P" role="1HAOa1">
+      <node concept="THod0" id="7PUlhuf5y_7" role="3AW66m" />
+      <node concept="2R$z7" id="7PUlhuf5y_k" role="2KWIQ6">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>

@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -207,6 +210,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -217,7 +221,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -250,11 +254,13 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="1cpfKMxL6Zk">
     <property role="TrG5h" value="Invoer" />
     <ref role="1Ig6_r" node="1cpfKMxL6Q_" resolve="Berekening" />
+    <ref role="285sCD" node="5bgBVD92OHc" resolve="factor mappings" />
     <node concept="1IH5HN" id="1n6yc_JMa_o" role="2785Bw">
       <ref role="1IJyWM" node="1n6yc_JLSrv" resolve="factor" />
       <node concept="1EQTEq" id="1n6yc_JMa_w" role="1IwI06">
@@ -268,6 +274,7 @@
     <property role="2R2JWx" value="tor" />
     <property role="3jS_BH" value="http://factor.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Factor" />
+    <ref role="3MXCSl" node="5bgBVD92OHc" resolve="factor mappings" />
     <node concept="2xwknM" id="1cpfKMxL6Zi" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -286,17 +293,6 @@
       </node>
       <node concept="17AEQp" id="4xKWB0uLFN" role="2dhVIB">
         <ref role="17AE6y" node="1cpfKMxL6Ow" resolve="Regels" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="19tCTJ_A4Oi" role="21XpMX">
-      <node concept="1EDDeX" id="19tCTJ_A4OW" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="2R$z7" id="6qqZC3tJeuf" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6jJ/integer" />
-      </node>
-      <node concept="3AXYWi" id="19tCTJ_A4Ps" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
       </node>
     </node>
   </node>
@@ -759,8 +755,23 @@
   <node concept="2785BU" id="1cpfKMxL6Zl">
     <property role="TrG5h" value="Uitvoer" />
     <ref role="1Ig6_r" node="1cpfKMxL6Q_" resolve="Berekening" />
+    <ref role="285sCD" node="5bgBVD92OHc" resolve="factor mappings" />
     <node concept="1IHXn0" id="1n6yc_JMa_R" role="2785Bw">
       <ref role="1IJyWM" node="1n6yc_JLRxw" resolve="resultaat" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OHc">
+    <property role="TrG5h" value="factor mappings" />
+    <node concept="3AW6rv" id="19tCTJ_A4Oi" role="1HAOa1">
+      <node concept="1EDDeX" id="19tCTJ_A4OW" role="3AW66m">
+        <property role="3GST$d" value="-1" />
+      </node>
+      <node concept="2R$z7" id="6qqZC3tJeuf" role="2KWIQ6">
+        <property role="2RIz2" value="9VpsLPq6jJ/integer" />
+      </node>
+      <node concept="3AXYWi" id="19tCTJ_A4Ps" role="3ADB16">
+        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+      </node>
     </node>
   </node>
 </model>

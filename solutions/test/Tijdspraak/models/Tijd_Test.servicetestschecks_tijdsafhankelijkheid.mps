@@ -24,6 +24,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -67,6 +70,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -79,7 +83,7 @@
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -121,6 +125,7 @@
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="26c003b8-2642-44b1-8d28-63f478da851b" name="servicespraak.tijd">
       <concept id="5228537127969145562" name="servicespraak.tijd.structure.TijdlijnMapping" flags="ng" index="2n1rKa">
@@ -226,6 +231,7 @@
   <node concept="2785BV" id="1YRCzQIoLkR">
     <property role="TrG5h" value="Invoerbericht" />
     <ref role="1Ig6_r" node="1YRCzQIoLgP" resolve="typische object" />
+    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
     <node concept="1IH5HN" id="1YRCzQIoLkS" role="2785Bw">
       <ref role="1IJyWM" node="1YRCzQIoLhc" resolve="invoer_attribuut" />
     </node>
@@ -235,6 +241,7 @@
   </node>
   <node concept="2785BV" id="1YRCzQIoNsO">
     <property role="TrG5h" value="Invoer__parameters" />
+    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
     <node concept="KHk8S" id="1YRCzQIoNsQ" role="2785Bw">
       <property role="3oJn92" value="true" />
       <ref role="3OFCKU" node="1YRCzQIoLjD" resolve="INVOER_PARAMETER" />
@@ -243,6 +250,7 @@
   <node concept="2785BU" id="1YRCzQIoNsV">
     <property role="TrG5h" value="Uitvoerbericht" />
     <ref role="1Ig6_r" node="1YRCzQIoLgP" resolve="typische object" />
+    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
     <node concept="1IHXn0" id="1YRCzQIoNsW" role="2785Bw">
       <ref role="1IJyWM" node="1YRCzQIoLil" resolve="uitvoer_attribuut" />
     </node>
@@ -265,6 +273,7 @@
     <property role="1CIKbG" value="https://service.example.org/Tijdsafhankelijkheid__in__servicetest__service_xsd" />
     <property role="1CIKbz" value="tijdsafhankelijkheid__in__servicetest__service" />
     <property role="1CIKbk" value="rstijdsafhankelijkheid_in_servicetest_service" />
+    <ref role="3MXCSl" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
     <node concept="2xwknM" id="1YRCzQIoNyb" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -292,7 +301,13 @@
         <ref role="17AE6y" node="4xKWB0uLEM" resolve="flow" />
       </node>
     </node>
-    <node concept="2n1rKa" id="1YRCzQIpLr4" role="21XpMX">
+  </node>
+  <node concept="3Uzm6G" id="4xKWB0uLEM">
+    <property role="TrG5h" value="flow" />
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OIa">
+    <property role="TrG5h" value="tijdsafhankelijkheid__in__servicetest__service mappings" />
+    <node concept="2n1rKa" id="1YRCzQIpLr4" role="1HAOa1">
       <node concept="2CXC3Y" id="1YRCzQIpLr5" role="2CXndi">
         <node concept="2R$z7" id="1YRCzQIpLtT" role="2CXneJ">
           <property role="2RIz2" value="30CduGMXElI/date" />
@@ -305,7 +320,7 @@
         </node>
       </node>
     </node>
-    <node concept="2n1rKa" id="1YRCzQIpLyO" role="21XpMX">
+    <node concept="2n1rKa" id="1YRCzQIpLyO" role="1HAOa1">
       <node concept="2CXC3Y" id="1YRCzQIpLyQ" role="2CXndi">
         <property role="2C0H1l" value="true" />
         <node concept="2R$z7" id="1YRCzQIpL$o" role="2CXneJ">
@@ -319,13 +334,13 @@
         </node>
       </node>
     </node>
-    <node concept="3AW6rv" id="1YRCzQIpLMK" role="21XpMX">
+    <node concept="3AW6rv" id="1YRCzQIpLMK" role="1HAOa1">
       <node concept="1EDDcM" id="1YRCzQIpLPR" role="3AW66m" />
       <node concept="2R$z7" id="1YRCzQIpLOs" role="2KWIQ6">
         <property role="2RIz2" value="30CduGMXDSJ/boolean" />
       </node>
     </node>
-    <node concept="3AW6rv" id="1YRCzQIpLSZ" role="21XpMX">
+    <node concept="3AW6rv" id="1YRCzQIpLSZ" role="1HAOa1">
       <node concept="1EDDeX" id="1YRCzQIpLWb" role="3AW66m">
         <property role="3GST$d" value="-1" />
       </node>
@@ -333,9 +348,6 @@
         <property role="2RIz2" value="30CduGMXE5a/decimal" />
       </node>
     </node>
-  </node>
-  <node concept="3Uzm6G" id="4xKWB0uLEM">
-    <property role="TrG5h" value="flow" />
   </node>
 </model>
 

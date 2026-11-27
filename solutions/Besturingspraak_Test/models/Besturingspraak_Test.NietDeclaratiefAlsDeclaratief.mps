@@ -11,6 +11,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342263124657" name="regelspraak.structure.Vergelijking" flags="ng" index="28IAyu">
@@ -221,6 +224,7 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -231,7 +235,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -258,6 +262,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -626,6 +631,7 @@
     <property role="2R2JWx" value="ndc" />
     <property role="3jS_BH" value="http://ndc.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Nietdeclaratiefalsdeclaratief" />
+    <ref role="3MXCSl" node="5bgBVD92OG$" resolve="nietdeclaratiefalsdeclaratief mappings" />
     <node concept="2xwknM" id="692EwaiMMYb" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsnietdeclaratiefalsdeclaratief" />
@@ -649,13 +655,11 @@
         <ref role="KGglo" node="1FhlTMOz5a9" resolve="Bericht__uitvoer" />
       </node>
     </node>
-    <node concept="21z$$Y" id="7E49IyJ3r1g" role="21XpMX">
-      <ref role="21z$$T" node="7E49IyJ3r1c" resolve="Type" />
-    </node>
   </node>
   <node concept="2785BV" id="1FhlTMOz4Mv">
     <property role="TrG5h" value="Bericht__invoer" />
     <ref role="1Ig6_r" node="1FhlTMOwMng" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OG$" resolve="nietdeclaratiefalsdeclaratief mappings" />
     <node concept="1IH5HN" id="1FhlTMOz55v" role="2785Bw">
       <ref role="1IJyWM" node="1FhlTMOwMnr" resolve="type" />
     </node>
@@ -663,6 +667,7 @@
   <node concept="2785BU" id="1FhlTMOz5a9">
     <property role="TrG5h" value="Bericht__uitvoer" />
     <ref role="1Ig6_r" node="1FhlTMOwMng" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OG$" resolve="nietdeclaratiefalsdeclaratief mappings" />
     <node concept="1IHXn0" id="1FhlTMOz5t9" role="2785Bw">
       <ref role="1IJyWM" node="1FhlTMOwMp7" resolve="tekst" />
     </node>
@@ -680,6 +685,12 @@
     <node concept="21W8SX" id="7E49IyJ3r1f" role="21W0Qb">
       <property role="3pANFR" value="B" />
       <ref role="21W8SW" node="1FhlTMOwMox" resolve="B" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OG$">
+    <property role="TrG5h" value="nietdeclaratiefalsdeclaratief mappings" />
+    <node concept="21z$$Y" id="7E49IyJ3r1g" role="1HAOa1">
+      <ref role="21z$$T" node="7E49IyJ3r1c" resolve="Type" />
     </node>
   </node>
 </model>

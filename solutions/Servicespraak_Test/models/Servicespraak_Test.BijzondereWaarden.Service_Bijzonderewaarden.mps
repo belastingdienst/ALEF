@@ -9,6 +9,11 @@
     <import index="sx0l" ref="r:effa0d60-1b35-47ae-a8d6-263b784b2cd0(Servicespraak_Test.BijzondereWaarden.Specificaties_Bijzonderewaarden)" />
   </imports>
   <registry>
+    <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+    </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
       <concept id="6666499814681515200" name="jetbrains.mps.core.xml.structure.XmlFile" flags="ng" index="2pMbU2">
         <child id="6666499814681515201" name="document" index="2pMbU3" />
@@ -75,6 +80,7 @@
         <property id="3470082797188803844" name="achterKomma" index="3ytzJ" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -88,8 +94,7 @@
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
-        <child id="3470082797177933968" name="datatype" index="2P2lV" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -134,12 +139,14 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="H_Fa8ueuEa">
     <property role="TrG5h" value="Getal__invoer" />
     <property role="3GE5qa" value="invoer" />
     <ref role="1Ig6_r" to="sx0l:H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="5bgBVD92OGW" resolve="getal__service mappings" />
     <node concept="1IH5HN" id="H_Fa8ueuEb" role="2785Bw">
       <ref role="1IJyWM" to="sx0l:H_Fa8ueuKp" resolve="invoer_reeelGetal" />
     </node>
@@ -148,6 +155,7 @@
     <property role="TrG5h" value="Getal__uitvoer" />
     <property role="3GE5qa" value="uitvoer" />
     <ref role="1Ig6_r" to="sx0l:H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="5bgBVD92OGW" resolve="getal__service mappings" />
     <node concept="1IHXn0" id="H_Fa8ueuEd" role="2785Bw">
       <ref role="1IJyWM" to="sx0l:H_Fa8ueuKs" resolve="uitvoer_reeelGetal" />
     </node>
@@ -161,27 +169,7 @@
     <property role="3jS_BH" value="http://abc.example.org" />
     <property role="1CIKbk" value="rsgetal_service" />
     <property role="1CIKbG" value="https://service.example.org/Getal__service" />
-    <node concept="2OB35" id="H_Fa8ueuEf" role="2P2lV">
-      <property role="TrG5h" value="myDecimal" />
-      <node concept="2R$z7" id="H_Fa8ueuEj" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-      <node concept="3ytzF" id="H_Fa8ueuEk" role="2OxYR">
-        <property role="3ytzC" value="10" />
-        <property role="3ytzJ" value="3" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="H_Fa8ueuEi" role="21XpMX">
-      <node concept="3x25J3" id="H_Fa8ueuEl" role="2KWIQ6">
-        <ref role="3x24DM" node="H_Fa8ueuEf" resolve="myDecimal" />
-      </node>
-      <node concept="1EDDeX" id="H_Fa8ueuEm" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="3AXYWi" id="H_Fa8ueuEn" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="5bgBVD92OGW" resolve="getal__service mappings" />
     <node concept="2xwknM" id="692EwaiMMYu" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="bijz" />
@@ -1456,6 +1444,30 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5bgBVD92OGW">
+    <property role="TrG5h" value="getal__service mappings" />
+    <node concept="3AW6rv" id="H_Fa8ueuEi" role="1HAOa1">
+      <node concept="3x25J3" id="H_Fa8ueuEl" role="2KWIQ6">
+        <ref role="3x24DM" node="H_Fa8ueuEf" resolve="myDecimal" />
+      </node>
+      <node concept="1EDDeX" id="H_Fa8ueuEm" role="3AW66m">
+        <property role="3GST$d" value="-1" />
+      </node>
+      <node concept="3AXYWi" id="H_Fa8ueuEn" role="3ADB16">
+        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+      </node>
+    </node>
+    <node concept="2OB35" id="H_Fa8ueuEf" role="1HAOa1">
+      <property role="TrG5h" value="myDecimal" />
+      <node concept="2R$z7" id="H_Fa8ueuEj" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXE5a/decimal" />
+      </node>
+      <node concept="3ytzF" id="H_Fa8ueuEk" role="2OxYR">
+        <property role="3ytzC" value="10" />
+        <property role="3ytzJ" value="3" />
       </node>
     </node>
   </node>
