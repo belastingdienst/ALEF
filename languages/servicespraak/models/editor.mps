@@ -7839,7 +7839,7 @@
         <node concept="2aMyGU" id="3kQU8h_zE_1" role="3EZMnx">
           <property role="2aYyza" value="met timezone offset" />
           <property role="2aYyvO" value="zonder timezone offset" />
-          <ref role="1NtTu8" to="ku5w:3kQU8h_zE$T" resolve="gebruikTimezoneOffsetInUitvoer" />
+          <ref role="1NtTu8" to="ku5w:3kQU8h_zE$T" resolve="useTimezoneOffsetInOutput" />
           <ref role="1k5W1q" to="mbb7:5Ja52ut3X8r" resolve="Keuze" />
         </node>
         <node concept="2iRfu4" id="3kQU8h_zE_2" role="2iSdaV" />
@@ -7852,7 +7852,7 @@
               <node concept="2OqwBi" id="6$JypA9b4oU" role="3clFbG">
                 <node concept="pncrf" id="6$JypA9b4oV" role="2Oq$k0" />
                 <node concept="2qgKlT" id="6$JypA9b4oW" role="2OqNvi">
-                  <ref role="37wK5l" to="txb8:6$JypA9b4nC" resolve="gebruiktDateTime" />
+                  <ref role="37wK5l" to="txb8:6$JypA9b4nC" resolve="usesDateTime" />
                 </node>
               </node>
             </node>

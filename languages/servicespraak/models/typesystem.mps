@@ -10150,7 +10150,7 @@
                     <ref role="1M0zk5" node="76do_8ke6ol" resolve="mc" />
                   </node>
                   <node concept="3TrcHB" id="76do_8ke6oH" role="2OqNvi">
-                    <ref role="3TsBF5" to="ku5w:3kQU8h_zE$T" resolve="gebruikTimezoneOffsetInUitvoer" />
+                    <ref role="3TsBF5" to="ku5w:3kQU8h_zE$T" resolve="useTimezoneOffsetInOutput" />
                   </node>
                 </node>
               </node>
@@ -10198,7 +10198,7 @@
               <ref role="1YBMHb" node="76do_8ke6pJ" resolve="mappingContext" />
             </node>
             <node concept="3TrcHB" id="76do_8ke6pQ" role="2OqNvi">
-              <ref role="3TsBF5" to="ku5w:3kQU8h_zE$T" resolve="gebruikTimezoneOffsetInUitvoer" />
+              <ref role="3TsBF5" to="ku5w:3kQU8h_zE$T" resolve="useTimezoneOffsetInOutput" />
             </node>
           </node>
           <node concept="3fqX7Q" id="76do_8ke6pK" role="3uHU7w">
@@ -10207,7 +10207,7 @@
                 <ref role="1YBMHb" node="76do_8ke6pJ" resolve="mappingContext" />
               </node>
               <node concept="2qgKlT" id="76do_8ke6pM" role="2OqNvi">
-                <ref role="37wK5l" to="txb8:6$JypA9b4nC" resolve="gebruiktDateTime" />
+                <ref role="37wK5l" to="txb8:6$JypA9b4nC" resolve="usesDateTime" />
               </node>
             </node>
           </node>
