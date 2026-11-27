@@ -3365,6 +3365,12 @@
         </node>
       </node>
       <node concept="3clFbJ" id="5bfZrEnaDLI" role="3cqZAp">
+        <node concept="2OqwBi" id="5bfZrEnaDLC" role="3clFbw">
+          <node concept="37vLTw" id="5bfZrEnaDLA" role="2Oq$k0">
+            <ref role="3cqZAo" node="5bfZrEnaDLn" resolve="context" />
+          </node>
+          <node concept="3w_OXm" id="5bfZrEnaDLB" role="2OqNvi" />
+        </node>
         <node concept="3clFbS" id="5bfZrEnaDLH" role="3clFbx">
           <node concept="a7r0C" id="5bfZrEnaDLG" role="3cqZAp">
             <node concept="Xl_RD" id="5bfZrEnaDLE" role="a7wSD">
@@ -3374,12 +3380,6 @@
               <ref role="1YBMHb" node="6vAR1Y9EYUZ" resolve="berichtType" />
             </node>
           </node>
-        </node>
-        <node concept="2OqwBi" id="5bfZrEnaDLC" role="3clFbw">
-          <node concept="37vLTw" id="5bfZrEnaDLA" role="2Oq$k0">
-            <ref role="3cqZAo" node="5bfZrEnaDLn" resolve="context" />
-          </node>
-          <node concept="3w_OXm" id="5bfZrEnaDLB" role="2OqNvi" />
         </node>
       </node>
     </node>
@@ -10072,6 +10072,47 @@
               <node concept="2qgKlT" id="76do_8ke6pM" role="2OqNvi">
                 <ref role="37wK5l" to="txb8:6$JypA9b4nC" resolve="usesDateTime" />
               </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="2Gpval" id="44T4L6QHnZk" role="3cqZAp">
+        <node concept="2GrKxI" id="44T4L6QHnZ7" role="2Gsz3X">
+          <property role="TrG5h" value="m" />
+        </node>
+        <node concept="2OqwBi" id="44T4L6QHnZ6" role="2GsD0m">
+          <node concept="1YBJjd" id="44T4L6QHnZ4" role="2Oq$k0">
+            <ref role="1YBMHb" node="76do_8ke6pJ" resolve="mappingContext" />
+          </node>
+          <node concept="2qgKlT" id="44T4L6QHnZ5" role="2OqNvi">
+            <ref role="37wK5l" to="txb8:44T4L6QHnZ3" resolve="conflictingMappings" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="44T4L6QHnZj" role="2LFqv$">
+          <node concept="2MkqsV" id="44T4L6QHnZi" role="3cqZAp">
+            <node concept="3cpWs3" id="44T4L6QHnZg" role="2MkJ7o">
+              <node concept="3cpWs3" id="44T4L6QHnZe" role="3uHU7B">
+                <node concept="Xl_RD" id="44T4L6QHnZ8" role="3uHU7B">
+                  <property role="Xl_RC" value="Gerefereerde mapping contexts op gelijke afstand mappen " />
+                </node>
+                <node concept="2OqwBi" id="44T4L6QHnZd" role="3uHU7w">
+                  <node concept="2OqwBi" id="44T4L6QHnZb" role="2Oq$k0">
+                    <node concept="2GrUjf" id="44T4L6QHnZ9" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="44T4L6QHnZ7" resolve="m" />
+                    </node>
+                    <node concept="2qgKlT" id="44T4L6QHnZa" role="2OqNvi">
+                      <ref role="37wK5l" to="txb8:3aZUpxwI7J7" resolve="internType" />
+                    </node>
+                  </node>
+                  <node concept="2Iv5rx" id="44T4L6QHnZc" role="2OqNvi" />
+                </node>
+              </node>
+              <node concept="Xl_RD" id="44T4L6QHnZf" role="3uHU7w">
+                <property role="Xl_RC" value=" verschillend; voeg in deze mapping context een eigen mapping toe" />
+              </node>
+            </node>
+            <node concept="1YBJjd" id="44T4L6QHnZh" role="1urrMF">
+              <ref role="1YBMHb" node="76do_8ke6pJ" resolve="mappingContext" />
             </node>
           </node>
         </node>
