@@ -263,6 +263,7 @@
   <node concept="2785BV" id="7CG9sYRT7a$">
     <property role="TrG5h" value="Sombericht" />
     <ref role="1Ig6_r" to="lh9b:iGG3mnaPll" resolve="rekensom" />
+    <ref role="285sCD" node="5bgBVD92OGq" resolve="rekenjaarservice mappings" />
     <node concept="1IH5HN" id="iGG3mnaPti" role="2785Bw">
       <property role="TrG5h" value="arg1" />
       <ref role="1IJyWM" to="lh9b:iGG3mnaPlG" resolve="term1" />
@@ -278,6 +279,7 @@
   <node concept="2785BU" id="5zxIGKOmQ$j">
     <property role="TrG5h" value="Resultaat" />
     <ref role="1Ig6_r" to="lh9b:iGG3mnaPll" resolve="rekensom" />
+    <ref role="285sCD" node="5bgBVD92OGq" resolve="rekenjaarservice mappings" />
     <node concept="1IHXn0" id="iGG3mnaPtx" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" to="lh9b:iGG3mnaPqF" resolve="som" />
@@ -300,6 +302,7 @@
   </node>
   <node concept="2785BV" id="2Jc1sTuHfVb">
     <property role="TrG5h" value="Parameters" />
+    <ref role="285sCD" node="5bgBVD92OGq" resolve="rekenjaarservice mappings" />
     <node concept="KHk8S" id="2Jc1sTuHfVc" role="2785Bw">
       <property role="TrG5h" value="booleanparameteronwaar" />
       <ref role="3OFCKU" to="lh9b:4G9oS6RQts3" resolve="BooleanParameterOnwaar" />
@@ -604,7 +607,7 @@
   <node concept="2785BU" id="4JrpPWsvAwE">
     <property role="TrG5h" value="Rekendatumobjectuit" />
     <ref role="1Ig6_r" to="lh9b:4JrpPWstUPk" resolve="RekendatumObject" />
-    <ref role="285sCD" to="99t5:5bgBVD92OGp" resolve="RekendatumServicex mappings" />
+    <ref role="285sCD" node="5bgBVD92OGt" resolve="rekendatumservice mappings" />
     <node concept="1IHXn0" id="4JrpPWsvAwF" role="2785Bw">
       <ref role="1IJyWM" to="lh9b:4JrpPWstUPK" resolve="rekendatum" />
     </node>
@@ -621,7 +624,7 @@
   <node concept="2785BV" id="4JrpPWsyoVr">
     <property role="TrG5h" value="Rekendatumobjectin" />
     <ref role="1Ig6_r" to="lh9b:4JrpPWstUPk" resolve="RekendatumObject" />
-    <ref role="285sCD" to="99t5:5bgBVD92OGp" resolve="RekendatumServicex mappings" />
+    <ref role="285sCD" node="5bgBVD92OGt" resolve="rekendatumservice mappings" />
     <node concept="KB4bO" id="7_INmBZr8IK" role="2785Bw">
       <property role="TrG5h" value="ongebruikt" />
       <property role="h6B3z" value="1" />
@@ -636,6 +639,7 @@
     <property role="1CIKbz" value="alef" />
     <property role="3jS_BH" value="http://kat.box.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Katenboxservice" />
+    <ref role="3MXCSl" node="4wbahPA2aXc" resolve="katenboxservice mappings" />
     <node concept="2xwknM" id="692EwaiMMY6" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rskatenboxservice" />
@@ -661,6 +665,7 @@
   <node concept="2785BV" id="23dbsKQr3LA">
     <property role="TrG5h" value="Katin" />
     <ref role="1Ig6_r" to="lh9b:23dbsKQr3FQ" resolve="Kat" />
+    <ref role="285sCD" node="4wbahPA2aXc" resolve="katenboxservice mappings" />
     <node concept="1IH5HN" id="23dbsKQr3LB" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" to="lh9b:23dbsKQr3G3" resolve="leeftErvoor" />
@@ -675,6 +680,7 @@
   <node concept="2785BU" id="23dbsKQr3LE">
     <property role="TrG5h" value="Katuit" />
     <ref role="1Ig6_r" to="lh9b:23dbsKQr3FQ" resolve="Kat" />
+    <ref role="285sCD" node="4wbahPA2aXc" resolve="katenboxservice mappings" />
     <node concept="1IHXn0" id="23dbsKQr3LF" role="2785Bw">
       <ref role="1IJyWM" to="lh9b:23dbsKQr3ME" resolve="leeftErna" />
     </node>
@@ -712,6 +718,7 @@
     <property role="2R2JWx" value="def" />
     <property role="3jS_BH" value="http://def.example.org/abc" />
     <property role="1CIKbG" value="https://service.example.org/Modern" />
+    <ref role="3MXCSl" node="4wbahPA2aXd" resolve="modern mappings" />
     <node concept="2xwknM" id="692EwaiMMY7" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsmodern" />
@@ -740,6 +747,7 @@
     <property role="TrG5h" value="Modern" />
     <property role="3GE5qa" value="datumtijd" />
     <ref role="1Ig6_r" to="wmcm:yiSfuaSrOg" resolve="Wereld" />
+    <ref role="285sCD" node="4wbahPA2aXd" resolve="modern mappings" />
     <node concept="1IHXn0" id="ZY2AZkMCM3" role="2785Bw">
       <ref role="1IJyWM" to="wmcm:ZY2AZkMzBm" resolve="modern" />
     </node>
@@ -748,6 +756,7 @@
     <property role="TrG5h" value="Tijd" />
     <property role="3GE5qa" value="datumtijd" />
     <ref role="1Ig6_r" to="wmcm:yiSfuaSrOg" resolve="Wereld" />
+    <ref role="285sCD" node="4wbahPA2aXd" resolve="modern mappings" />
     <node concept="1IH5HN" id="yiSfuaSrVa" role="2785Bw">
       <ref role="1IJyWM" to="wmcm:yiSfuaSrOF" resolve="tijd" />
     </node>
@@ -1089,7 +1098,7 @@
   <node concept="2785BV" id="7_INmBZr8L2">
     <property role="TrG5h" value="Ongebruiktin" />
     <ref role="1Ig6_r" to="lh9b:7_INmBZr8KB" resolve="ongebruikt" />
-    <ref role="285sCD" to="99t5:5bgBVD92OGp" resolve="RekendatumServicex mappings" />
+    <ref role="285sCD" node="5bgBVD92OGt" resolve="rekendatumservice mappings" />
     <node concept="1IH5HN" id="7_INmBZr8M4" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" to="lh9b:7_INmBZr8Lj" resolve="verplicht" />
@@ -1098,7 +1107,7 @@
   <node concept="2785BU" id="7_INmBZr8Nz">
     <property role="TrG5h" value="Ongebruiktuit" />
     <ref role="1Ig6_r" to="lh9b:7_INmBZr8KB" resolve="ongebruikt" />
-    <ref role="285sCD" to="99t5:5bgBVD92OGp" resolve="RekendatumServicex mappings" />
+    <ref role="285sCD" node="5bgBVD92OGt" resolve="rekendatumservice mappings" />
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OGq">
     <property role="TrG5h" value="rekenjaarservice mappings" />
@@ -1265,6 +1274,12 @@
     <node concept="21z$$Y" id="13MBsRMPgOq" role="1HAOa1">
       <ref role="21z$$T" node="13MBsRMOyYg" resolve="JN" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aXc">
+    <property role="TrG5h" value="katenboxservice mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aXd">
+    <property role="TrG5h" value="modern mappings" />
   </node>
 </model>
 

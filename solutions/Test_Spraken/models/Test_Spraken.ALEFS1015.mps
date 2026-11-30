@@ -72,6 +72,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -79,6 +80,7 @@
       <concept id="2142746120988295507" name="servicespraak.structure.Service" flags="ng" index="2kTx5H">
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -97,6 +99,7 @@
         <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="1mjJE6eiYHb">
@@ -119,6 +122,7 @@
   <node concept="2785BV" id="1mjJE6ej16E">
     <property role="TrG5h" value="ibm" />
     <ref role="1Ig6_r" node="1mjJE6eiZZF" resolve="object" />
+    <ref role="285sCD" node="4wbahPA2aWO" resolve="ids mappings" />
     <node concept="2JY8Sb" id="1mjJE6ej1$3" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="1mjJE6ej1JS" role="2JYs8z">
@@ -130,6 +134,7 @@
     <property role="TrG5h" value="ids" />
     <property role="2R2JXj" value="ids" />
     <property role="2R2JWx" value="idserv" />
+    <ref role="3MXCSl" node="4wbahPA2aWO" resolve="ids mappings" />
     <node concept="2xwknM" id="1mjJE6ej3Lg" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -167,6 +172,9 @@
         <property role="1GVIAy" value="1" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWO">
+    <property role="TrG5h" value="ids mappings" />
   </node>
 </model>
 

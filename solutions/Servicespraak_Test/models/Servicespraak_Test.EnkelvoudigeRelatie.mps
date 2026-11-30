@@ -120,6 +120,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -130,6 +131,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -157,6 +159,7 @@
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="9g3$lr4kjH">
@@ -216,6 +219,7 @@
   <node concept="2785BV" id="9g3$lr4u_t">
     <property role="TrG5h" value="Bericht__invoer" />
     <ref role="1Ig6_r" node="9g3$lr4kjP" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aW_" resolve="enkelvoudigerelatie mappings" />
     <node concept="KB4bO" id="9g3$lr4u_u" role="2785Bw">
       <property role="TrG5h" value="persoon" />
       <property role="h6B3z" value="1" />
@@ -226,6 +230,7 @@
   <node concept="2785BV" id="9g3$lr4u_C">
     <property role="TrG5h" value="Persoon__invoer" />
     <ref role="1Ig6_r" node="9g3$lr4kk7" resolve="Persoon" />
+    <ref role="285sCD" node="4wbahPA2aW_" resolve="enkelvoudigerelatie mappings" />
     <node concept="1IH5HN" id="9g3$lr4u_D" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" node="9g3$lr4kkB" resolve="naam" />
@@ -234,6 +239,7 @@
   <node concept="2785BU" id="9g3$lr4uA9">
     <property role="TrG5h" value="Bericht__uitvoer" />
     <ref role="1Ig6_r" node="9g3$lr4kjP" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aW_" resolve="enkelvoudigerelatie mappings" />
     <node concept="KBdxu" id="9g3$lr4uAa" role="2785Bw">
       <property role="TrG5h" value="persoon" />
       <property role="h6B3z" value="1" />
@@ -244,6 +250,7 @@
   <node concept="2785BU" id="9g3$lr4uAo">
     <property role="TrG5h" value="Persoon__uitvoer" />
     <ref role="1Ig6_r" node="9g3$lr4kk7" resolve="Persoon" />
+    <ref role="285sCD" node="4wbahPA2aW_" resolve="enkelvoudigerelatie mappings" />
     <node concept="1IHXn0" id="9g3$lr4uAp" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" node="9g3$lr4kkB" resolve="naam" />
@@ -255,6 +262,7 @@
     <property role="2R2JWx" value="evr" />
     <property role="3jS_BH" value="http://evr.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Enkelvoudigerelatie" />
+    <ref role="3MXCSl" node="4wbahPA2aW_" resolve="enkelvoudigerelatie mappings" />
     <node concept="2xwknM" id="692EwaiMMY_" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsenkelvoudigerelatie" />
@@ -340,6 +348,9 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aW_">
+    <property role="TrG5h" value="enkelvoudigerelatie mappings" />
   </node>
 </model>
 

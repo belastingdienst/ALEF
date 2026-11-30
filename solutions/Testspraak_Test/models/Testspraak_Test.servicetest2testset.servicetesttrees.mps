@@ -137,6 +137,7 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -144,6 +145,7 @@
       <concept id="2142746120988295507" name="servicespraak.structure.Service" flags="ng" index="2kTx5H">
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -169,6 +171,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="23WABGScVi4">
@@ -423,6 +426,7 @@
     <property role="TrG5h" value="padcheckservice" />
     <property role="2R2JXj" value="pad" />
     <property role="2R2JWx" value="chk" />
+    <ref role="3MXCSl" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
     <node concept="2xwknM" id="23WABGSepbd" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -445,6 +449,7 @@
   <node concept="2785BV" id="7oFfgdUCRZQ">
     <property role="TrG5h" value="startmapping" />
     <ref role="1Ig6_r" node="23WABGScVi8" resolve="start" />
+    <ref role="285sCD" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
     <node concept="1IH5HN" id="7oFfgdVbydB" role="2785Bw">
       <ref role="1IJyWM" node="23WABGScViX" resolve="startnaam" />
     </node>
@@ -467,6 +472,7 @@
     <property role="TrG5h" value="stapmapping" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="23WABGScVi_" resolve="stap" />
+    <ref role="285sCD" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
     <node concept="1IH5HN" id="7oFfgdUCRZW" role="2785Bw">
       <ref role="1IJyWM" node="23WABGScVj5" resolve="stapnaam" />
       <node concept="2JwNib" id="6CyhYm6bGqj" role="1IwI06">
@@ -491,6 +497,7 @@
   <node concept="2785BV" id="7oFfgdUCS00">
     <property role="TrG5h" value="stopmapping" />
     <ref role="1Ig6_r" node="23WABGScVik" resolve="stop" />
+    <ref role="285sCD" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
     <node concept="1IH5HN" id="7oFfgdUCS01" role="2785Bw">
       <ref role="1IJyWM" node="23WABGScVjd" resolve="stopnaam" />
     </node>
@@ -533,6 +540,9 @@
         <property role="1GVIAy" value="1" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWR">
+    <property role="TrG5h" value="padcheckservice mappings" />
   </node>
 </model>
 

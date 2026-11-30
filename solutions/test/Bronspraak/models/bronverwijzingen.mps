@@ -250,6 +250,7 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -260,6 +261,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="8244924399861867440" name="servicespraak.structure.ParameterSetRef" flags="ng" index="2nR7yY">
@@ -321,6 +323,7 @@
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bQVlO" id="eGWxnN9_KK">
@@ -606,6 +609,7 @@
     <property role="2R2JWx" value="srvmb" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Servicemetbron" />
+    <ref role="3MXCSl" node="4wbahPA2aWT" resolve="servicemetbron mappings" />
     <node concept="2xwknM" id="1cHBqfXWk2M" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -687,6 +691,7 @@
   <node concept="2785BV" id="1cHBqfXWhKh">
     <property role="TrG5h" value="Invoerberichttypemetbron" />
     <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
+    <ref role="285sCD" node="4wbahPA2aWT" resolve="servicemetbron mappings" />
     <node concept="1IH5HN" id="1cHBqfXWhKw" role="2785Bw">
       <ref role="1IJyWM" node="eGWxnN9_LY" resolve="attribuutMetBron" />
       <node concept="1EHZmx" id="1cHBqfXWhKx" role="1Eu5hh">
@@ -797,6 +802,7 @@
   <node concept="2785BU" id="1cHBqfXWhKU">
     <property role="TrG5h" value="Uitvoerberichttypemetbron" />
     <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
+    <ref role="285sCD" node="4wbahPA2aWT" resolve="servicemetbron mappings" />
     <node concept="1IHXn0" id="1cHBqfXWhKV" role="2785Bw">
       <ref role="1IJyWM" node="eGWxnN9_LY" resolve="attribuutMetBron" />
       <node concept="1EHZmx" id="1cHBqfXWhL5" role="1Eu5hh">
@@ -1093,6 +1099,7 @@
   </node>
   <node concept="2785BU" id="62g2Sk90Eqy">
     <property role="TrG5h" value="Uitvoerberichttypeparametermetbron" />
+    <ref role="285sCD" node="4wbahPA2aWT" resolve="servicemetbron mappings" />
     <node concept="35pc1T" id="62g2Sk90EqU" role="lGtFl">
       <node concept="16K2u0" id="62g2Sk90EqV" role="3qQBGW">
         <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277434" />
@@ -1120,6 +1127,7 @@
   </node>
   <node concept="2785BV" id="62g2Sk90EMs">
     <property role="TrG5h" value="Invoerberichttypeparametermetbron" />
+    <ref role="285sCD" node="4wbahPA2aWT" resolve="servicemetbron mappings" />
     <node concept="35pc1T" id="62g2Sk90EMY" role="lGtFl">
       <node concept="16K2u0" id="62g2Sk90EMZ" role="3qQBGW">
         <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338277393" />
@@ -1144,6 +1152,9 @@
         <property role="2dTALi" value="InvoerParameterVeld" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWT">
+    <property role="TrG5h" value="servicemetbron mappings" />
   </node>
 </model>
 

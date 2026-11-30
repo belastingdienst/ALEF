@@ -213,6 +213,7 @@
   </node>
   <node concept="2785BV" id="5Grg3MU8EC_">
     <property role="TrG5h" value="Invoer_spParameters" />
+    <ref role="285sCD" node="5bgBVD92OH6" resolve="service__xml__labels__rekenjaar mappings" />
     <node concept="KHk8S" id="5Grg3MU8ECA" role="2785Bw">
       <ref role="3OFCKU" to="qhha:5Grg3MU8DI7" resolve="GEHEEL_GETAL" />
     </node>

@@ -186,6 +186,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -196,6 +197,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -224,6 +226,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="7NS7Die9hO7">
@@ -331,6 +334,7 @@
     <property role="2R2JWx" value="cea" />
     <property role="3jS_BH" value="http://example.org/cea" />
     <property role="1CIKbG" value="https://service.example.org/Creatieenkelaggregatieservice" />
+    <ref role="3MXCSl" node="4wbahPA2aWr" resolve="creatieenkelaggregatieservice mappings" />
     <node concept="2xwknM" id="692EwaiMMYd" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rscreatieenkelaggregatieservice" />
@@ -507,6 +511,7 @@
   <node concept="2785BV" id="7NS7Die9hOs">
     <property role="TrG5h" value="Invoerbericht" />
     <ref role="1Ig6_r" node="7NS7Die9i5A" resolve="Familie" />
+    <ref role="285sCD" node="4wbahPA2aWr" resolve="creatieenkelaggregatieservice mappings" />
     <node concept="KB4bO" id="7NS7Die9igb" role="2785Bw">
       <property role="TrG5h" value="familielid" />
       <property role="3MPX$Y" value="true" />
@@ -518,6 +523,7 @@
   <node concept="2785BU" id="7NS7Die9hOt">
     <property role="TrG5h" value="Uitvoerbericht" />
     <ref role="1Ig6_r" node="7NS7Die9hPv" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aWr" resolve="creatieenkelaggregatieservice mappings" />
     <node concept="1IHXn0" id="7NS7Die9j3E" role="2785Bw">
       <ref role="1IJyWM" node="7NS7Die9hQO" resolve="totaal inkomen" />
     </node>
@@ -525,9 +531,13 @@
   <node concept="2785BV" id="7NS7Die9igl">
     <property role="TrG5h" value="Invoerpersoon" />
     <ref role="1Ig6_r" node="7NS7Die9hPJ" resolve="Persoon" />
+    <ref role="285sCD" node="4wbahPA2aWr" resolve="creatieenkelaggregatieservice mappings" />
     <node concept="1IH5HN" id="7NS7Die9igm" role="2785Bw">
       <ref role="1IJyWM" node="7NS7Die9hQ1" resolve="inkomen" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWr">
+    <property role="TrG5h" value="creatieenkelaggregatieservice mappings" />
   </node>
 </model>
 

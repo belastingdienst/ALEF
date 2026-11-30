@@ -105,6 +105,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -117,6 +118,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -153,6 +155,7 @@
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="32wVc3Ah0jL">
@@ -163,6 +166,7 @@
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbk" value="rsservice_rol_invoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__rol__invoer" />
+    <ref role="3MXCSl" node="4wbahPA2aWB" resolve="service__rol__invoer mappings" />
     <node concept="2xwknM" id="692EwaiMMYC" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_rol_invoer" />
@@ -217,6 +221,7 @@
   <node concept="2785BV" id="32wVc3Ah0Tx">
     <property role="TrG5h" value="Np_miInvoer" />
     <ref role="1Ig6_r" to="nw2w:32wVc3AgWu1" resolve="Natuurlijk Persoon" />
+    <ref role="285sCD" node="4wbahPA2aWB" resolve="service__rol__invoer mappings" />
     <node concept="1IH5HN" id="32wVc3Ah19H" role="2785Bw">
       <ref role="1IJyWM" to="nw2w:32wVc3AgWu4" resolve="voornaam" />
     </node>
@@ -224,6 +229,7 @@
   <node concept="2785BU" id="32wVc3Ah1iP">
     <property role="TrG5h" value="Np_miUitvoer" />
     <ref role="1Ig6_r" to="nw2w:32wVc3AgWu1" resolve="Natuurlijk Persoon" />
+    <ref role="285sCD" node="4wbahPA2aWB" resolve="service__rol__invoer mappings" />
     <node concept="1IHXn0" id="32wVc3Ah1rR" role="2785Bw">
       <property role="3pKC28" value="true" />
       <ref role="1IJyWM" to="nw2w:32wVc3AgWu4" resolve="voornaam" />
@@ -249,6 +255,7 @@
     <property role="3jS_BH" value="http://abc.example.org" />
     <property role="1CIKbk" value="rsservice_rol_uitvoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__rol__uitvoer" />
+    <ref role="3MXCSl" node="4wbahPA2aWC" resolve="service__rol__uitvoer mappings" />
     <node concept="2xwknM" id="692EwaiMMYD" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_rol_uitvoer" />
@@ -935,6 +942,12 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWB">
+    <property role="TrG5h" value="service__rol__invoer mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWC">
+    <property role="TrG5h" value="service__rol__uitvoer mappings" />
   </node>
 </model>
 

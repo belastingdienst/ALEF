@@ -198,6 +198,7 @@
     <property role="2R2JWx" value="abc" />
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Scrumservice" />
+    <ref role="3MXCSl" node="4wbahPA2aWM" resolve="scrumservice mappings" />
     <node concept="2xwknM" id="692EwaiMMYV" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsscrumservice" />
@@ -225,6 +226,7 @@
   <node concept="2785BV" id="6kW2WtgQXbD">
     <property role="TrG5h" value="Scrumin" />
     <ref role="1Ig6_r" to="89um:4band_pmZnb" resolve="ScrumTeam" />
+    <ref role="285sCD" node="4wbahPA2aWM" resolve="scrumservice mappings" />
     <node concept="1IH5HN" id="6kW2WtgQXbE" role="2785Bw">
       <ref role="1IJyWM" to="89um:4band_pmZnc" resolve="naam" />
     </node>
@@ -232,6 +234,7 @@
   <node concept="2785BU" id="6kW2WtgQXbN">
     <property role="TrG5h" value="Scrumuit" />
     <ref role="1Ig6_r" to="89um:4band_pmZnb" resolve="ScrumTeam" />
+    <ref role="285sCD" node="4wbahPA2aWM" resolve="scrumservice mappings" />
   </node>
   <node concept="2kTx5H" id="5AhNR7aMLrG">
     <property role="TrG5h" value="orderservice" />
@@ -685,6 +688,7 @@
   <node concept="2785BV" id="6ZbqKUYsYYZ">
     <property role="TrG5h" value="Consistentieinbedrijf" />
     <ref role="1Ig6_r" to="89um:LwLqN4Fs2j" resolve="Bedrijf" />
+    <ref role="285sCD" node="5bgBVD92OHe" resolve="orderservice mappings" />
     <node concept="1IH5HN" id="6ZbqKUYsYZ0" role="2785Bw">
       <ref role="1IJyWM" to="89um:LwLqN4Fv4B" resolve="naam" />
     </node>
@@ -1341,6 +1345,7 @@
   <node concept="2785BU" id="17NlC48iQwb">
     <property role="TrG5h" value="Elfproef_miUit" />
     <ref role="1Ig6_r" to="89um:17NlC48iQ7O" resolve="Persoon" />
+    <ref role="285sCD" node="5bgBVD92OHe" resolve="orderservice mappings" />
     <node concept="1IHXn0" id="17NlC48iQwc" role="2785Bw">
       <ref role="1IJyWM" to="89um:17NlC48iQ9p" resolve="bconummer" />
     </node>
@@ -1450,6 +1455,7 @@
   <node concept="2785BV" id="6enI78qqGl7">
     <property role="TrG5h" value="Aangifte__in" />
     <ref role="1Ig6_r" to="89um:6enI78qqFFn" resolve="Aangifte" />
+    <ref role="285sCD" node="4wbahPA2aWN" resolve="meldingvanuitconsistentieregels mappings" />
     <node concept="KB4bO" id="6enI78qqGlx" role="2785Bw">
       <property role="TrG5h" value="Persoon" />
       <property role="3MPX$Y" value="true" />
@@ -1460,6 +1466,7 @@
   <node concept="2785BU" id="6enI78qqGo2">
     <property role="TrG5h" value="Aangifte__uit" />
     <ref role="1Ig6_r" to="89um:6enI78qqFFn" resolve="Aangifte" />
+    <ref role="285sCD" node="4wbahPA2aWN" resolve="meldingvanuitconsistentieregels mappings" />
     <node concept="KBdxu" id="6enI78qqGr5" role="2785Bw">
       <property role="TrG5h" value="Uitworp" />
       <property role="3MPX$Y" value="true" />
@@ -1473,6 +1480,7 @@
     <property role="2R2JWx" value="poc" />
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Meldingvanuitconsistentieregels" />
+    <ref role="3MXCSl" node="4wbahPA2aWN" resolve="meldingvanuitconsistentieregels mappings" />
     <node concept="2xwknM" id="692EwaiMMZe" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsmeldingvanuitconsistentieregels" />
@@ -1500,6 +1508,7 @@
   <node concept="2785BV" id="6enI78qqGm0">
     <property role="TrG5h" value="Persoon__in" />
     <ref role="1Ig6_r" to="89um:6enI78qqFEc" resolve="Persoon" />
+    <ref role="285sCD" node="4wbahPA2aWN" resolve="meldingvanuitconsistentieregels mappings" />
     <node concept="1IH5HN" id="6enI78qqGmq" role="2785Bw">
       <ref role="1IJyWM" to="89um:6enI78qqFEG" resolve="naam" />
     </node>
@@ -1507,6 +1516,7 @@
   <node concept="2785BU" id="6enI78qqGoP">
     <property role="TrG5h" value="Uitworp__uit" />
     <ref role="1Ig6_r" to="89um:6enI78qqFHw" resolve="Uitworp" />
+    <ref role="285sCD" node="4wbahPA2aWN" resolve="meldingvanuitconsistentieregels mappings" />
     <node concept="1IHXn0" id="6enI78qqGpf" role="2785Bw">
       <ref role="1IJyWM" to="89um:6enI78qqFI2" resolve="Code" />
     </node>
@@ -1975,6 +1985,12 @@
         <property role="2RIz2" value="9VpsLPq63b/long" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWM">
+    <property role="TrG5h" value="scrumservice mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWN">
+    <property role="TrG5h" value="meldingvanuitconsistentieregels mappings" />
   </node>
 </model>
 

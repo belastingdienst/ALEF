@@ -129,6 +129,7 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -138,6 +139,7 @@
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -162,6 +164,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="3dMsQ2" id="36dbk9VDi4L">
@@ -228,6 +231,7 @@
     <property role="2R2JXj" value="abc" />
     <property role="2R2JWx" value="def" />
     <property role="3jS_BH" value="http://bla.nl" />
+    <ref role="3MXCSl" node="4wbahPA2aWY" resolve="abc mappings" />
     <node concept="2xwknM" id="36dbk9VDhXA" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -253,6 +257,7 @@
     <property role="TrG5h" value="invoerA" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="36dbk9VDhOY" resolve="A" />
+    <ref role="285sCD" node="4wbahPA2aWY" resolve="abc mappings" />
     <node concept="KB4bO" id="36dbk9VDhW1" role="2785Bw">
       <property role="TrG5h" value="invoerB" />
       <ref role="KGglo" node="36dbk9VDhW0" resolve="invoerB" />
@@ -262,6 +267,7 @@
   <node concept="2785BV" id="36dbk9VDhW0">
     <property role="TrG5h" value="invoerB" />
     <ref role="1Ig6_r" node="36dbk9VDhPl" resolve="B" />
+    <ref role="285sCD" node="4wbahPA2aWY" resolve="abc mappings" />
     <node concept="1IH5HN" id="36dbk9VDhWR" role="2785Bw">
       <ref role="1IJyWM" node="36dbk9VDhPm" resolve="attribuut b" />
     </node>
@@ -277,6 +283,7 @@
     <property role="TrG5h" value="invoerC" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="36dbk9VDhPo" resolve="C" />
+    <ref role="285sCD" node="4wbahPA2aWY" resolve="abc mappings" />
     <node concept="1IH5HN" id="36dbk9VDhWo" role="2785Bw">
       <ref role="1IJyWM" node="36dbk9VDhPp" resolve="attribuut c" />
     </node>
@@ -390,9 +397,13 @@
   <node concept="2785BU" id="36dbk9VDhX$">
     <property role="TrG5h" value="uitvoerA" />
     <ref role="1Ig6_r" node="36dbk9VDhOY" resolve="A" />
+    <ref role="285sCD" node="4wbahPA2aWY" resolve="abc mappings" />
     <node concept="1IHXn0" id="36dbk9VDiBS" role="2785Bw">
       <ref role="1IJyWM" node="36dbk9VDhP9" resolve="attribuut a" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWY">
+    <property role="TrG5h" value="abc mappings" />
   </node>
 </model>
 

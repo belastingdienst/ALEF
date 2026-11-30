@@ -139,6 +139,7 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -152,6 +153,7 @@
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -195,6 +197,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="5LhSaJUelYr">
@@ -544,6 +547,7 @@
     <property role="1CIKbz" value="ks" />
     <property role="1CIKbG" value="https://service.example.org/kiezer" />
     <property role="TrG5h" value="keuzes" />
+    <ref role="3MXCSl" node="4wbahPA2aX4" resolve="keuzes mappings" />
     <node concept="2xwknM" id="2_HNuzYhM9W" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -571,6 +575,7 @@
     <property role="TrG5h" value="Aangifte" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="2_HNuzYhLrV" resolve="aangifte" />
+    <ref role="285sCD" node="4wbahPA2aX4" resolve="keuzes mappings" />
     <node concept="1IH5HN" id="2_HNuzYhMc6" role="2785Bw">
       <ref role="1IJyWM" node="2_HNuzYhLyZ" resolve="factor" />
     </node>
@@ -637,6 +642,7 @@
     <property role="TrG5h" value="Bedrijf" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="5LhSaJUem0Q" resolve="bedrijf" />
+    <ref role="285sCD" node="4wbahPA2aX4" resolve="keuzes mappings" />
     <node concept="1IH5HN" id="2_HNuzYhMbE" role="2785Bw">
       <ref role="1IJyWM" node="2_HNuzYhLva" resolve="naam" />
     </node>
@@ -661,6 +667,7 @@
     <property role="TrG5h" value="Persoon" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="5LhSaJUelYC" resolve="persoon" />
+    <ref role="285sCD" node="4wbahPA2aX4" resolve="keuzes mappings" />
     <node concept="1IH5HN" id="2_HNuzYhMcG" role="2785Bw">
       <ref role="1IJyWM" node="5LhSaJUelZ8" resolve="naam" />
     </node>
@@ -677,6 +684,7 @@
   <node concept="2785BU" id="2_HNuzYhMdX">
     <property role="TrG5h" value="Aanslag" />
     <ref role="1Ig6_r" node="2_HNuzYhLrV" resolve="aangifte" />
+    <ref role="285sCD" node="4wbahPA2aX4" resolve="keuzes mappings" />
     <node concept="1IHXn0" id="2_HNuzYhMdY" role="2785Bw">
       <ref role="1IJyWM" node="2_HNuzYhLsh" resolve="bedrag" />
     </node>
@@ -948,6 +956,7 @@
     <property role="TrG5h" value="rel" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="43IEK1qAgFO" resolve="relatie" />
+    <ref role="285sCD" node="4wbahPA2aX4" resolve="keuzes mappings" />
     <node concept="1IH5HN" id="43IEK1qAgQy" role="2785Bw">
       <ref role="1IJyWM" node="43IEK1qAgG7" resolve="groepnaam" />
     </node>
@@ -966,6 +975,9 @@
         <ref role="1fpn6W" node="43IEK1qAgMp" resolve="zaakrelaties" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX4">
+    <property role="TrG5h" value="keuzes mappings" />
   </node>
 </model>
 

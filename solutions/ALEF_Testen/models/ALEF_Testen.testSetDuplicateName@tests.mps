@@ -192,6 +192,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
       </concept>
       <concept id="1482961590271922254" name="servicespraak.structure.Invoerberichtmapping" flags="ng" index="2785BV" />
@@ -200,6 +201,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -220,6 +222,7 @@
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="1lH9Xt" id="7e8iM601o26">
@@ -468,6 +471,7 @@
     <property role="2R2JWx" value="dys" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Dummyservice" />
+    <ref role="3MXCSl" node="4wbahPA2aXe" resolve="dummyservice mappings" />
     <node concept="2xwknM" id="692EwaiMMXZ" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdummyservice" />
@@ -592,6 +596,7 @@
   <node concept="2785BV" id="6RoaLNAoHQ$">
     <property role="TrG5h" value="Invoer" />
     <ref role="1Ig6_r" node="7e8iM60yvci" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aXe" resolve="dummyservice mappings" />
   </node>
   <node concept="1lH9Xt" id="7cfU9ZNs57Y">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
@@ -773,6 +778,9 @@
   </node>
   <node concept="3Uzm6G" id="4xKWB0uLFw">
     <property role="TrG5h" value="flow" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aXe">
+    <property role="TrG5h" value="dummyservice mappings" />
   </node>
 </model>
 

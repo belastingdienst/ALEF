@@ -488,6 +488,7 @@
   <node concept="2785BU" id="AkS0UnZ5bB">
     <property role="TrG5h" value="Uitvoerbericht_spBericht" />
     <ref role="1Ig6_r" node="AkS0UnYqEF" resolve="Bericht" />
+    <ref role="285sCD" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
     <node concept="KBdxu" id="AkS0UnZ5Vm" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="UitgevoerdeItems" />
@@ -497,6 +498,7 @@
   <node concept="2785BU" id="AkS0UnZ5Xc">
     <property role="TrG5h" value="Uitvoerbericht_spItem" />
     <ref role="1Ig6_r" node="AkS0UnYpKo" resolve="Item" />
+    <ref role="285sCD" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
     <node concept="1IHXn0" id="AkS0UnZ6GV" role="2785Bw">
       <ref role="1IJyWM" node="AkS0UnYpKC" resolve="naam" />
     </node>

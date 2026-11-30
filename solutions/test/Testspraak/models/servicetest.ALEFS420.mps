@@ -84,6 +84,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -95,6 +96,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -120,6 +122,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="1rHMOZlN94M">
@@ -129,6 +132,7 @@
     <property role="3jS_BH" value="http://alefs_420.example.org" />
     <property role="1CIKbk" value="rsalefs_420" />
     <property role="1CIKbG" value="https://service.example.org/Alefs__420" />
+    <ref role="3MXCSl" node="4wbahPA2aX9" resolve="alefs__420 mappings" />
     <node concept="2xwknM" id="1rHMOZlN9bG" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -155,6 +159,7 @@
   <node concept="2785BU" id="1rHMOZlN9dM">
     <property role="TrG5h" value="Xuitmetys" />
     <ref role="1Ig6_r" node="1rHMOZlN9fM" resolve="x" />
+    <ref role="285sCD" node="4wbahPA2aX9" resolve="alefs__420 mappings" />
     <node concept="1IHXn0" id="1rHMOZlQNdz" role="2785Bw">
       <ref role="1IJyWM" node="1rHMOZlQN48" resolve="naam" />
     </node>
@@ -252,6 +257,7 @@
   <node concept="2785BU" id="1rHMOZlQNdL">
     <property role="TrG5h" value="Y" />
     <ref role="1Ig6_r" node="1rHMOZlN9g0" resolve="y" />
+    <ref role="285sCD" node="4wbahPA2aX9" resolve="alefs__420 mappings" />
     <node concept="1IHXn0" id="1rHMOZlQNdO" role="2785Bw">
       <ref role="1IJyWM" node="1rHMOZlQN4x" resolve="soort" />
     </node>
@@ -259,9 +265,13 @@
   <node concept="2785BV" id="1rHMOZlQNec">
     <property role="TrG5h" value="Xin" />
     <ref role="1Ig6_r" node="1rHMOZlN9fM" resolve="x" />
+    <ref role="285sCD" node="4wbahPA2aX9" resolve="alefs__420 mappings" />
     <node concept="1IH5HN" id="1rHMOZlQNed" role="2785Bw">
       <ref role="1IJyWM" node="1rHMOZlQN48" resolve="naam" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX9">
+    <property role="TrG5h" value="alefs__420 mappings" />
   </node>
 </model>
 

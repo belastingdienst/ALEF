@@ -135,6 +135,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -146,6 +147,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="4118141430565356530" name="gebruikKeyValuePair" index="3mz50X" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -173,6 +175,7 @@
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="1TpBiYh8jZ0">
@@ -324,6 +327,7 @@
   <node concept="2785BV" id="1TpBiYh8k6L">
     <property role="TrG5h" value="Dinginbericht" />
     <ref role="1Ig6_r" node="1TpBiYh8jZ4" resolve="ding" />
+    <ref role="285sCD" node="4wbahPA2aWV" resolve="servicemetkenmerken mappings" />
     <node concept="3fcF_Q" id="3kkTUFZpGZz" role="2785Bw">
       <property role="TrG5h" value="aardigeKant" />
       <ref role="3fi62A" node="1TpBiYh8k7W" resolve="aardige kant" />
@@ -335,6 +339,7 @@
   <node concept="2785BU" id="1TpBiYh8k78">
     <property role="TrG5h" value="Dinguitbericht" />
     <ref role="1Ig6_r" node="1TpBiYh8jZ4" resolve="ding" />
+    <ref role="285sCD" node="4wbahPA2aWV" resolve="servicemetkenmerken mappings" />
     <node concept="3fcF_K" id="3kkTUFZpGZ_" role="2785Bw">
       <ref role="3fi62A" node="1TpBiYh8jZB" resolve="leuk" />
     </node>
@@ -345,6 +350,7 @@
     <property role="2R2JWx" value="kenmerk" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Servicemetkenmerken" />
+    <ref role="3MXCSl" node="4wbahPA2aWV" resolve="servicemetkenmerken mappings" />
     <node concept="2xwknM" id="692EwaiMMZu" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservicemetkenmerken" />
@@ -376,6 +382,7 @@
     <property role="3mz50X" value="true" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Servicemetkenmerkenkeyvalue" />
+    <ref role="3MXCSl" node="4wbahPA2aWW" resolve="servicemetkenmerkenkeyvalue mappings" />
     <node concept="2xwknM" id="692EwaiMMZv" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservicemetkenmerkenkeyvalue" />
@@ -399,6 +406,12 @@
         <ref role="17AE6y" node="1TpBiYh8k5h" resolve="kenmerken" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWV">
+    <property role="TrG5h" value="servicemetkenmerken mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWW">
+    <property role="TrG5h" value="servicemetkenmerkenkeyvalue mappings" />
   </node>
 </model>
 

@@ -144,6 +144,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -157,6 +158,7 @@
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -183,6 +185,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -403,6 +406,7 @@
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbk" value="rsgetal_serviceof" />
     <property role="1CIKbG" value="https://service.example.org/Getal__serviceof" />
+    <ref role="3MXCSl" node="4wbahPA2aWz" resolve="getal__serviceof mappings" />
     <node concept="2xwknM" id="692EwaiMMYu" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="bijz" />
@@ -429,6 +433,7 @@
   <node concept="2785BV" id="6mEyVafP2Uk">
     <property role="TrG5h" value="Invoergetallen" />
     <ref role="1Ig6_r" node="H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="4wbahPA2aWz" resolve="getal__serviceof mappings" />
     <node concept="1IH5HN" id="6mEyVafP2Uw" role="2785Bw">
       <ref role="1IJyWM" node="6mEyVafP2Q1" resolve="invoer_integer" />
     </node>
@@ -442,6 +447,7 @@
   <node concept="2785BU" id="6mEyVafP2Xe">
     <property role="TrG5h" value="Uitvoergetallen" />
     <ref role="1Ig6_r" node="H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="4wbahPA2aWz" resolve="getal__serviceof mappings" />
     <node concept="1IHXn0" id="6mEyVafP318" role="2785Bw">
       <ref role="1IJyWM" node="6mEyVafP2Y8" resolve="uitvoer_integer" />
     </node>
@@ -503,6 +509,9 @@
       <property role="TrG5h" value="issue" />
       <property role="2dTALi" value="ALEFS-198" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWz">
+    <property role="TrG5h" value="getal__serviceof mappings" />
   </node>
 </model>
 

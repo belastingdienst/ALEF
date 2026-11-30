@@ -157,6 +157,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -167,6 +168,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -189,11 +191,13 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="38AF0u23b2T">
     <property role="TrG5h" value="Invoer_spBericht" />
     <ref role="1Ig6_r" node="38AF0u23aUV" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aX7" resolve="legevoorspelling mappings" />
     <node concept="1IH5HN" id="38AF0u23cLz" role="2785Bw">
       <ref role="1IJyWM" node="38AF0u23aVh" resolve="geheel getal" />
     </node>
@@ -207,6 +211,7 @@
     <property role="2R2JWx" value="vsp" />
     <property role="3jS_BH" value="http://leg.vsp.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Legevoorspelling" />
+    <ref role="3MXCSl" node="4wbahPA2aX7" resolve="legevoorspelling mappings" />
     <node concept="2xwknM" id="38AF0u23b34" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -256,6 +261,7 @@
   <node concept="2785BU" id="38AF0u23b2U">
     <property role="TrG5h" value="Uitvoer_spBericht" />
     <ref role="1Ig6_r" node="38AF0u23aUV" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aX7" resolve="legevoorspelling mappings" />
     <node concept="1IHXn0" id="38AF0u23b2V" role="2785Bw">
       <ref role="1IJyWM" node="38AF0u23aVh" resolve="geheel getal" />
     </node>
@@ -1212,6 +1218,9 @@
   </node>
   <node concept="2XOHcx" id="38AF0u3rLv8">
     <property role="2XOHcw" value="${alef.home}" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX7">
+    <property role="TrG5h" value="legevoorspelling mappings" />
   </node>
 </model>
 

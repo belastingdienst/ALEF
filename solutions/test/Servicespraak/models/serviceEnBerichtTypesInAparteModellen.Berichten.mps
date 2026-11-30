@@ -16,6 +16,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -32,11 +33,13 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2785BV" id="TYfGhEQTKz">
     <property role="TrG5h" value="Invoer_spApart_spModel" />
     <ref role="1Ig6_r" to="gs1n:2lyXZ1AWTte" resolve="Persoon" />
+    <ref role="285sCD" node="4wbahPA2aX8" resolve="mappings" />
     <node concept="1IH5HN" id="2lyXZ1AWVov" role="2785Bw">
       <ref role="1IJyWM" to="gs1n:2lyXZ1AWTt$" resolve="identificatie" />
     </node>
@@ -47,6 +50,7 @@
   <node concept="2785BU" id="TYfGhEQTMx">
     <property role="TrG5h" value="Berichtuit" />
     <ref role="1Ig6_r" to="gs1n:2lyXZ1AWTpE" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aX8" resolve="mappings" />
     <node concept="1IHXn0" id="2lyXZ1AWVxo" role="2785Bw">
       <ref role="1IJyWM" to="gs1n:2lyXZ1AWTzQ" resolve="identificatie van ontvanger" />
     </node>
@@ -57,6 +61,7 @@
   <node concept="2785BU" id="TYfGhEQTMs">
     <property role="TrG5h" value="Uitvoer_spApart_spModel" />
     <ref role="1Ig6_r" to="gs1n:2lyXZ1AWTte" resolve="Persoon" />
+    <ref role="285sCD" node="4wbahPA2aX8" resolve="mappings" />
     <node concept="1IHXn0" id="2lyXZ1AWVyR" role="2785Bw">
       <ref role="1IJyWM" to="gs1n:2lyXZ1AWTt$" resolve="identificatie" />
     </node>
@@ -69,6 +74,9 @@
       <ref role="KGglo" node="TYfGhEQTMx" resolve="Berichtuit" />
       <ref role="1fpn6W" to="gs1n:2lyXZ1AWTwg" resolve="bericht" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX8">
+    <property role="TrG5h" value="mappings" />
   </node>
 </model>
 

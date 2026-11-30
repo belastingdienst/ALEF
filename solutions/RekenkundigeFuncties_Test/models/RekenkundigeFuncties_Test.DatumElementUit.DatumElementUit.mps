@@ -202,6 +202,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -211,6 +212,7 @@
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -235,6 +237,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="5$y3BAjBXiY">
@@ -1252,6 +1255,7 @@
   <node concept="2785BU" id="2Fgr7r4nVOK">
     <property role="TrG5h" value="Datumelementuituitvoermapping" />
     <ref role="1Ig6_r" node="5$y3BAjBXj6" resolve="testobject" />
+    <ref role="285sCD" node="4wbahPA2aWu" resolve="datumelementuitservice mappings" />
     <node concept="1IHXn0" id="5beC_7ILvdp" role="2785Bw">
       <ref role="1IJyWM" node="5$y3BAjBXl$" resolve="uitvoerDag" />
     </node>
@@ -1277,6 +1281,7 @@
   <node concept="2785BV" id="2Fgr7r4nVOB">
     <property role="TrG5h" value="Datumelementuitinvoermapping" />
     <ref role="1Ig6_r" node="5$y3BAjBXj6" resolve="testobject" />
+    <ref role="285sCD" node="4wbahPA2aWu" resolve="datumelementuitservice mappings" />
     <node concept="1IH5HN" id="2Fgr7r4nVOC" role="2785Bw">
       <ref role="1IJyWM" node="5$y3BAjBXjq" resolve="invoerDatum" />
     </node>
@@ -1289,6 +1294,7 @@
     <property role="2R2JXj" value="alf" />
     <property role="2R2JWx" value="datelemuit" />
     <property role="1CIKbG" value="https://service.example.org/Datumelementuitservice" />
+    <ref role="3MXCSl" node="4wbahPA2aWu" resolve="datumelementuitservice mappings" />
     <node concept="2xwknM" id="5beC_7ILvfs" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -1313,6 +1319,9 @@
         <ref role="17AE6y" node="5$y3BAjBXoM" resolve="DatumElementUit" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWu">
+    <property role="TrG5h" value="datumelementuitservice mappings" />
   </node>
 </model>
 

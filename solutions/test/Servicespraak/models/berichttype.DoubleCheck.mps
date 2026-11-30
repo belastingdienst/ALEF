@@ -136,6 +136,7 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -150,6 +151,7 @@
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -177,6 +179,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="2Uv$UwkKxQn">
@@ -322,6 +325,7 @@
     <property role="1CIKbG" value="https://service.example.org/kiezer" />
     <property role="TrG5h" value="Double" />
     <property role="2QnZO9" value="1.1.0" />
+    <ref role="3MXCSl" node="4wbahPA2aWX" resolve="Double mappings" />
     <node concept="2xwknM" id="2Uv$UwkKxS8" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -350,6 +354,7 @@
     <property role="TrG5h" value="InputObjject" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="2Uv$UwkKxQp" resolve="Object" />
+    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
     <node concept="1IH5HN" id="2Uv$UwkKNVu" role="2785Bw">
       <property role="TrG5h" value="value" />
       <ref role="1IJyWM" node="2Uv$UwkKxQA" resolve="value" />
@@ -370,6 +375,7 @@
   <node concept="2785BV" id="2Uv$UwkKz$N">
     <property role="TrG5h" value="code" />
     <ref role="1Ig6_r" node="2Uv$UwkKxV1" resolve="Code" />
+    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
     <node concept="1IH5HN" id="2Uv$UwkKz$X" role="2785Bw">
       <ref role="1IJyWM" node="2Uv$UwkKxVs" resolve=" code" />
     </node>
@@ -377,6 +383,7 @@
   <node concept="2785BU" id="2Uv$UwkKz_W">
     <property role="TrG5h" value="OutputObject" />
     <ref role="1Ig6_r" node="2Uv$UwkKxQp" resolve="Object" />
+    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
     <node concept="1IHXn0" id="2Uv$UwkKzA7" role="2785Bw">
       <ref role="1IJyWM" node="2Uv$UwkKxQA" resolve="value" />
     </node>
@@ -384,6 +391,7 @@
   <node concept="2785BV" id="2Uv$UwkKNUC">
     <property role="TrG5h" value="persoon" />
     <ref role="1Ig6_r" node="2Uv$UwkKNLk" resolve="Person" />
+    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
     <node concept="1IH5HN" id="2Uv$UwkKNUD" role="2785Bw">
       <property role="TrG5h" value="name" />
       <ref role="1IJyWM" node="2Uv$UwkKNLA" resolve="naam" />
@@ -399,6 +407,7 @@
   <node concept="2785BV" id="2Uv$UwkKNV1">
     <property role="TrG5h" value="NextPersoon" />
     <ref role="1Ig6_r" node="2Uv$UwkKNLU" resolve="NextPersoon" />
+    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
     <node concept="1IH5HN" id="2Uv$UwkKNV2" role="2785Bw">
       <ref role="1IJyWM" node="2Uv$UwkKNMg" resolve="LastName" />
     </node>
@@ -476,6 +485,9 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWX">
+    <property role="TrG5h" value="Double mappings" />
   </node>
 </model>
 

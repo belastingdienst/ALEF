@@ -282,6 +282,7 @@
     <property role="TrG5h" value="Vereniginginref" />
     <property role="3GE5qa" value="in" />
     <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
+    <ref role="285sCD" node="5bgBVD92OHD" resolve="verenigingsleven mappings" />
     <node concept="2JY8Sb" id="61sBFvgiA$2" role="2785Bw">
       <property role="TrG5h" value="naam" />
       <node concept="2R$z7" id="61sBFvgiA$g" role="2JYs8z">

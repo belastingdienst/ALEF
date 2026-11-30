@@ -137,6 +137,7 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -148,6 +149,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -177,6 +179,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="40RIiJTyqqJ">
@@ -186,6 +189,7 @@
     <property role="2QnZO9" value="1.0" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Alef4246" />
+    <ref role="3MXCSl" node="4wbahPA2aWA" resolve="alef4246 mappings" />
     <node concept="2xwknM" id="692EwaiMMYs" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalef4246" />
@@ -214,6 +218,7 @@
     <property role="TrG5h" value="Uitvoerbericht" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="40RIiJTyqNX" resolve="TestObject" />
+    <ref role="285sCD" node="4wbahPA2aWA" resolve="alef4246 mappings" />
     <node concept="KBdxu" id="40RIiJTyqSz" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="ABC" />
@@ -287,6 +292,7 @@
     <property role="TrG5h" value="Abcuitvoer" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="40RIiJTyqOu" resolve="absolutebasisclass" />
+    <ref role="285sCD" node="4wbahPA2aWA" resolve="alef4246 mappings" />
     <node concept="1IHXn0" id="40RIiJTyByn" role="2785Bw">
       <ref role="1IJyWM" node="40RIiJTyqPs" resolve="id" />
     </node>
@@ -346,6 +352,7 @@
     <property role="TrG5h" value="Abcinvoer" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="40RIiJTyqOu" resolve="absolutebasisclass" />
+    <ref role="285sCD" node="4wbahPA2aWA" resolve="alef4246 mappings" />
     <node concept="1IH5HN" id="40RIiJTyByw" role="2785Bw">
       <ref role="1IJyWM" node="40RIiJTyqPs" resolve="id" />
       <node concept="1EQTEq" id="40RIiJTyByC" role="1IwI06">
@@ -357,6 +364,7 @@
     <property role="TrG5h" value="Invoerbericht" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="40RIiJTyqNX" resolve="TestObject" />
+    <ref role="285sCD" node="4wbahPA2aWA" resolve="alef4246 mappings" />
     <node concept="KB4bO" id="40RIiJTyBzv" role="2785Bw">
       <property role="3MPX$Y" value="true" />
       <property role="TrG5h" value="ABCIn" />
@@ -414,9 +422,13 @@
   <node concept="2785BV" id="6ZorcvD$u56">
     <property role="TrG5h" value="Eurosin" />
     <ref role="1Ig6_r" node="6ZorcvD$u20" resolve="xEuros" />
+    <ref role="285sCD" node="4wbahPA2aWA" resolve="alef4246 mappings" />
     <node concept="1IH5HN" id="6ZorcvD$u57" role="2785Bw">
       <ref role="1IJyWM" node="6ZorcvD$u2x" resolve="aantal_euros" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWA">
+    <property role="TrG5h" value="alef4246 mappings" />
   </node>
 </model>
 

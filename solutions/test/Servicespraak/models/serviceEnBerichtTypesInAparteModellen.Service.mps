@@ -139,6 +139,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -161,6 +162,7 @@
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="TYfGhEQTKy">
@@ -169,6 +171,7 @@
     <property role="TrG5h" value="serviceapartmodel" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Serviceapartmodel" />
+    <ref role="3MXCSl" node="4wbahPA2aWU" resolve="serviceapartmodel mappings" />
     <node concept="2xwknM" id="692EwaiMN00" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsserviceapartmodel" />
@@ -345,6 +348,9 @@
       <property role="TrG5h" value="issue" />
       <property role="2dTALi" value="ALEF-2943" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWU">
+    <property role="TrG5h" value="serviceapartmodel mappings" />
   </node>
 </model>
 

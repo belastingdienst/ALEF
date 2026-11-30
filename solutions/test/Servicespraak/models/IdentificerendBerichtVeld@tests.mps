@@ -127,6 +127,7 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -137,6 +138,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -163,6 +165,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="4M8CCxbpbS4">
@@ -193,6 +196,7 @@
   <node concept="2785BV" id="4M8CCxbpgdt">
     <property role="TrG5h" value="Invoerbericht" />
     <ref role="1Ig6_r" node="4M8CCxbpcjb" resolve="Item" />
+    <ref role="285sCD" node="4wbahPA2aX6" resolve="identificerendservice mappings" />
     <node concept="2JY8Sb" id="4M8CCxbpkvD" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="4M8CCxbpkHm" role="2JYs8z">
@@ -209,6 +213,7 @@
     <property role="2R2JWx" value="tst" />
     <property role="3jS_BH" value="http://tst.tst.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Identificerendservice" />
+    <ref role="3MXCSl" node="4wbahPA2aX6" resolve="identificerendservice mappings" />
     <node concept="2xwknM" id="4M8CCxbphXZ" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -363,6 +368,7 @@
   <node concept="2785BU" id="42X_0Ek1pz5">
     <property role="TrG5h" value="uitvoerbericht" />
     <ref role="1Ig6_r" node="4M8CCxbpcjb" resolve="Item" />
+    <ref role="285sCD" node="4wbahPA2aX6" resolve="identificerendservice mappings" />
     <node concept="2JY8Sb" id="42X_0Ek1pz6" role="2785Bw">
       <property role="TrG5h" value="id" />
       <node concept="2R$z7" id="42X_0Ek1pzu" role="2JYs8z">
@@ -372,6 +378,9 @@
     <node concept="1IHXn0" id="42X_0Ek1pzn" role="2785Bw">
       <ref role="1IJyWM" node="4M8CCxbpfmD" resolve="naam" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX6">
+    <property role="TrG5h" value="identificerendservice mappings" />
   </node>
 </model>
 

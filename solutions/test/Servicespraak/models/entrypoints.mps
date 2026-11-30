@@ -146,6 +146,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -157,6 +158,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="4118141430565356530" name="gebruikKeyValuePair" index="3mz50X" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -181,6 +183,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="2I6Ow30bslz">
@@ -318,6 +321,7 @@
     <property role="3GE5qa" value="Complex berichttype" />
     <property role="3jS_BH" value="http://fhs.example.org" />
     <property role="1CIKbG" value="http://example.org/Fitheidservice" />
+    <ref role="3MXCSl" node="4wbahPA2aX2" resolve="fitheidservice mappings" />
     <node concept="2xwknM" id="2I6Ow30bz1t" role="2xxADg">
       <property role="1bH1VB" value="ValidatieMessage" />
       <property role="2xUFKJ" value="ValidatieRequest" />
@@ -360,6 +364,7 @@
   <node concept="2785BV" id="2I6Ow30bxi1">
     <property role="TrG5h" value="Bericht_spInvoer" />
     <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aX2" resolve="fitheidservice mappings" />
     <node concept="1IH5HN" id="2I6Ow30bxCy" role="2785Bw">
       <ref role="1IJyWM" node="2I6Ow30bsIf" resolve="gewicht" />
     </node>
@@ -370,6 +375,7 @@
   <node concept="2785BU" id="2I6Ow30bxKn">
     <property role="TrG5h" value="Bericht_spUitvoer" />
     <ref role="1Ig6_r" node="2I6Ow30bsCr" resolve="Bericht" />
+    <ref role="285sCD" node="4wbahPA2aX2" resolve="fitheidservice mappings" />
     <node concept="1IHXn0" id="2I6Ow30byit" role="2785Bw">
       <property role="TrG5h" value="wKg" />
       <ref role="1IJyWM" node="2I6Ow30btsN" resolve="w/kg" />
@@ -473,6 +479,7 @@
     <property role="3GE5qa" value="Key-value-pairs" />
     <property role="3jS_BH" value="http://fhs.example.org" />
     <property role="1CIKbG" value="http://example.org/Fitheidservicekeyvaluepairs" />
+    <ref role="3MXCSl" node="4wbahPA2aX3" resolve="fitheidservicekeyvaluepairs mappings" />
     <node concept="2xwknM" id="7onPAVHD3B6" role="2xxADg">
       <property role="1bH1VB" value="ValidatieMessage" />
       <property role="2xUFKJ" value="ValidatieRequest" />
@@ -601,6 +608,12 @@
         <property role="1Axj1u" value="true" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX2">
+    <property role="TrG5h" value="fitheidservice mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aX3">
+    <property role="TrG5h" value="fitheidservicekeyvaluepairs mappings" />
   </node>
 </model>
 

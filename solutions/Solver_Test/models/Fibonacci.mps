@@ -200,6 +200,7 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -210,6 +211,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -233,6 +235,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="1LPhCNU5Fzv">
@@ -628,6 +631,7 @@
     <property role="2R2JWx" value="fib" />
     <property role="3jS_BH" value="https://fibonacci.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Fibonacci" />
+    <ref role="3MXCSl" node="4wbahPA2aWJ" resolve="fibonacci mappings" />
     <node concept="2xwknM" id="1LPhCNUWhy5" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -652,6 +656,7 @@
   <node concept="2785BV" id="1LPhCNUWiBV">
     <property role="TrG5h" value="Invoer_spBerekening" />
     <ref role="1Ig6_r" node="1LPhCNU5FPf" resolve="Berekening" />
+    <ref role="285sCD" node="4wbahPA2aWJ" resolve="fibonacci mappings" />
     <node concept="1IH5HN" id="1LPhCNUWjbc" role="2785Bw">
       <ref role="1IJyWM" node="1LPhCNUXv6i" resolve="hoeveelste" />
     </node>
@@ -659,6 +664,7 @@
   <node concept="2785BU" id="1LPhCNUWjfI">
     <property role="TrG5h" value="Uitvoer_spBerekening" />
     <ref role="1Ig6_r" node="1LPhCNU5FPf" resolve="Berekening" />
+    <ref role="285sCD" node="4wbahPA2aWJ" resolve="fibonacci mappings" />
     <node concept="1IHXn0" id="1LPhCNUWj_L" role="2785Bw">
       <ref role="1IJyWM" node="1LPhCNU5GoR" resolve="resultaat" />
     </node>
@@ -671,6 +677,7 @@
   <node concept="2785BU" id="1LPhCNUWjRF">
     <property role="TrG5h" value="Uitvoer_spIteratie" />
     <ref role="1Ig6_r" node="1LPhCNU5Izf" resolve="Iteratie" />
+    <ref role="285sCD" node="4wbahPA2aWJ" resolve="fibonacci mappings" />
     <node concept="1IHXn0" id="1LPhCNUWki8" role="2785Bw">
       <ref role="1IJyWM" node="1LPhCNU68Cb" resolve="iteratie" />
     </node>
@@ -995,6 +1002,9 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWJ">
+    <property role="TrG5h" value="fibonacci mappings" />
   </node>
 </model>
 

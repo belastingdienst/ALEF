@@ -88,6 +88,7 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -99,6 +100,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -134,6 +136,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="7K6Xvv5RjpH">
@@ -384,6 +387,7 @@
     <property role="TrG5h" value="Toplevelinvoer" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="2IowXLI2KOq" resolve="ServiceObject" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IH5HN" id="2IowXLI2L2E" role="2785Bw">
       <ref role="1IJyWM" node="2IowXLI2KSs" resolve="simpelInvoer" />
     </node>
@@ -411,6 +415,7 @@
   <node concept="2785BV" id="7K6Xvv5Rjzt">
     <property role="TrG5h" value="Omsluitendinner" />
     <ref role="1Ig6_r" node="7K6Xvv5Rjx_" resolve="OmsluitendComplex" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IH5HN" id="7K6Xvv5Rjzw" role="2785Bw">
       <ref role="1IJyWM" node="7K6Xvv5RjxV" resolve="andereNaam" />
     </node>
@@ -418,6 +423,7 @@
   <node concept="2785BV" id="7K6Xvv5RjBc">
     <property role="TrG5h" value="Ongeordendcomplex" />
     <ref role="1Ig6_r" node="7K6Xvv5RjBP" resolve="OngeordendComplex" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IH5HN" id="7K6Xvv5RjDZ" role="2785Bw">
       <ref role="1IJyWM" node="7K6Xvv5RjCa" resolve="eersteTestWaarde" />
     </node>
@@ -429,6 +435,7 @@
     <property role="TrG5h" value="Geordendcomplex" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="2IowXLG3B73" resolve="GeordendComplex" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IH5HN" id="2IowXLGcr6E" role="2785Bw">
       <ref role="1IJyWM" node="2IowXLG3B7Y" resolve="testWaarde" />
     </node>
@@ -437,6 +444,7 @@
     <property role="TrG5h" value="Topleveluitvoer" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="2IowXLI2KOq" resolve="ServiceObject" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="2IowXLI2KUx" role="2785Bw">
       <ref role="1IJyWM" node="2IowXLI2KTY" resolve="simpelUitvoer" />
     </node>
@@ -460,6 +468,7 @@
   <node concept="2785BU" id="2IowXLI0hbA">
     <property role="TrG5h" value="Ongeordendcomplexuitvoer" />
     <ref role="1Ig6_r" node="2IowXLI0hdM" resolve="OngeordendComplexUitvoer" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="2IowXLI0u4T" role="2785Bw">
       <ref role="1IJyWM" node="2IowXLI0het" resolve="uitvoerTekst" />
     </node>
@@ -467,6 +476,7 @@
   <node concept="2785BU" id="2IowXLI0hgQ">
     <property role="TrG5h" value="Omsluitenduitvoer" />
     <ref role="1Ig6_r" node="2IowXLI0hho" resolve="OmsluitendUitvoer" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="2IowXLI0jHk" role="2785Bw">
       <ref role="1IJyWM" node="2IowXLI0hid" resolve="subUitvoerTekst" />
     </node>
@@ -475,6 +485,7 @@
     <property role="TrG5h" value="Geordendcomplexuitvoer" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="1TqMadq53Ye" resolve="GeordendComplexUitvoer" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="1TqMadq53Zy" role="2785Bw">
       <ref role="1IJyWM" node="1TqMadq53Ze" resolve="subUitvoerTekstGeordend" />
     </node>
@@ -498,6 +509,7 @@
   <node concept="2785BU" id="1TqMadq542i">
     <property role="TrG5h" value="Omsluitendcomplexuitvoer" />
     <ref role="1Ig6_r" node="1TqMadq540t" resolve="OmsluitendComplexUitvoer" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="1TqMadq542j" role="2785Bw">
       <ref role="1IJyWM" node="1TqMadq541S" resolve="subUitvoerTekstOmsluitend" />
     </node>
@@ -506,6 +518,7 @@
     <property role="TrG5h" value="Innergeordend" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="1kfh67o106v" resolve="InnerGeordend" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="1kfh67o10dH" role="2785Bw">
       <ref role="1IJyWM" node="1kfh67o107C" resolve="innerTekst" />
     </node>
@@ -516,6 +529,7 @@
   <node concept="2785BU" id="1kfh67o10eb">
     <property role="TrG5h" value="Innerongeordend" />
     <ref role="1Ig6_r" node="1kfh67o109f" resolve="InnerOngeordend" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="1kfh67o10ec" role="2785Bw">
       <ref role="1IJyWM" node="1kfh67o10az" resolve="innerTekstO" />
     </node>
@@ -523,6 +537,7 @@
   <node concept="2785BU" id="1kfh67o10AI">
     <property role="TrG5h" value="Inneromsluitend" />
     <ref role="1Ig6_r" node="1kfh67o10c5" resolve="InnerOmsluitend" />
+    <ref role="285sCD" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="1IHXn0" id="1kfh67o10AJ" role="2785Bw">
       <ref role="1IJyWM" node="1kfh67o10dq" resolve="innerTekstOms" />
     </node>
@@ -534,6 +549,7 @@
     <property role="2QnZO9" value="1.0" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Importservicerekenjaar" />
+    <ref role="3MXCSl" node="4wbahPA2aXa" resolve="importservicerekenjaar mappings" />
     <node concept="2xwknM" id="43Cz4$Toyb$" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsxmlimportservice" />
@@ -565,6 +581,7 @@
     <property role="2QnZO9" value="1.0" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Importservicerekendatum" />
+    <ref role="3MXCSl" node="4wbahPA2aXb" resolve="importservicerekendatum mappings" />
     <node concept="2xwknM" id="43Cz4$ToIfx" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsxmlimportservice" />
@@ -2609,6 +2626,12 @@
   </node>
   <node concept="3Uzm6G" id="4xKWB0uLFm">
     <property role="TrG5h" value="flowTest" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aXa">
+    <property role="TrG5h" value="importservicerekenjaar mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aXb">
+    <property role="TrG5h" value="importservicerekendatum mappings" />
   </node>
 </model>
 

@@ -254,6 +254,7 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
+        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -262,6 +263,7 @@
       <concept id="2142746120988295507" name="servicespraak.structure.Service" flags="ng" index="2kTx5H">
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="8244924399861867440" name="servicespraak.structure.ParameterSetRef" flags="ng" index="2nR7yY">
@@ -299,6 +301,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="23WABGScVi4">
@@ -518,6 +521,7 @@
     <property role="TrG5h" value="treecheck" />
     <property role="2R2JXj" value="tre" />
     <property role="2R2JWx" value="chk" />
+    <ref role="3MXCSl" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="2xwknM" id="23WABGSepbd" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -558,6 +562,7 @@
     <property role="TrG5h" value="rootmapping" />
     <property role="20Qo_P" value="true" />
     <ref role="1Ig6_r" node="23WABGScVi8" resolve="root" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IH5HN" id="23WABGSepbf" role="2785Bw">
       <ref role="1IJyWM" node="23WABGScViX" resolve="rootlabel" />
       <node concept="2JwNib" id="6CyhYm2TaIq" role="1IwI06">
@@ -581,6 +586,7 @@
   <node concept="2785BV" id="7oFfgdUoUxd">
     <property role="TrG5h" value="branchmapping" />
     <ref role="1Ig6_r" node="23WABGScVi_" resolve="branch" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IH5HN" id="7oFfgdUoUxn" role="2785Bw">
       <ref role="1IJyWM" node="23WABGScVj5" resolve="branchlabel" />
     </node>
@@ -595,6 +601,7 @@
   <node concept="2785BV" id="7oFfgdUoUxw">
     <property role="TrG5h" value="leafmapping" />
     <ref role="1Ig6_r" node="23WABGScVik" resolve="leaf" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IH5HN" id="7oFfgdUoUxx" role="2785Bw">
       <ref role="1IJyWM" node="23WABGScVjd" resolve="leaflabel" />
     </node>
@@ -602,6 +609,7 @@
   <node concept="2785BU" id="330Rvj6hnnZ">
     <property role="TrG5h" value="uitvoer" />
     <ref role="1Ig6_r" node="23WABGScVi8" resolve="root" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IHXn0" id="330Rvj6hno0" role="2785Bw">
       <ref role="1IJyWM" node="5ZqGdvBBB1m" resolve="resultaat" />
     </node>
@@ -736,6 +744,7 @@
   <node concept="2785BV" id="4V0gIOQvE38">
     <property role="TrG5h" value="locatiemapping" />
     <ref role="1Ig6_r" node="4V0gIOQvE3V" resolve="treelocatie" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IH5HN" id="4V0gIOQvE62" role="2785Bw">
       <ref role="1IJyWM" node="4V0gIOQvE4d" resolve="locatie" />
     </node>
@@ -743,6 +752,7 @@
   <node concept="2785BV" id="34lFc31zKhn">
     <property role="TrG5h" value="resultleafmapping" />
     <ref role="1Ig6_r" node="34lFc31zKdc" resolve="resultleaf" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IH5HN" id="34lFc31zKho" role="2785Bw">
       <ref role="1IJyWM" node="34lFc31zKdd" resolve="leaflabel" />
     </node>
@@ -750,6 +760,7 @@
   <node concept="2785BU" id="4k86tUY_YF7">
     <property role="TrG5h" value="resultbranchmapping" />
     <ref role="1Ig6_r" node="34lFc31zKcS" resolve="resultbranch" />
+    <ref role="285sCD" node="4wbahPA2aWP" resolve="treecheck mappings" />
     <node concept="1IHXn0" id="4k86tUY_YF8" role="2785Bw">
       <ref role="1IJyWM" node="34lFc31zKcT" resolve="branchlabel" />
     </node>
@@ -1196,6 +1207,9 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWP">
+    <property role="TrG5h" value="treecheck mappings" />
   </node>
 </model>
 

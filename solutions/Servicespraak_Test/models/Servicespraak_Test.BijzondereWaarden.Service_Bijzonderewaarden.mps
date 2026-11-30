@@ -202,6 +202,7 @@
     <property role="3jS_BH" value="http://abc.example.org" />
     <property role="1CIKbk" value="rsdatumtijd_service" />
     <property role="1CIKbG" value="https://service.example.org/Datumtijd__service" />
+    <ref role="3MXCSl" node="4wbahPA2aWx" resolve="datumtijd__service mappings" />
     <node concept="2xwknM" id="692EwaiMMYv" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="bijz" />
@@ -229,6 +230,7 @@
     <property role="TrG5h" value="Datumtijd__invoer" />
     <property role="3GE5qa" value="invoer" />
     <ref role="1Ig6_r" to="sx0l:H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="4wbahPA2aWx" resolve="datumtijd__service mappings" />
     <node concept="1IH5HN" id="H_Fa8ueuEs" role="2785Bw">
       <property role="TrG5h" value="invoer_datumtijd" />
       <ref role="1IJyWM" to="sx0l:H_Fa8ueuKq" resolve="invoer_datumTijd" />
@@ -238,6 +240,7 @@
     <property role="TrG5h" value="Datumtijd__uitvoer" />
     <property role="3GE5qa" value="uitvoer" />
     <ref role="1Ig6_r" to="sx0l:H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="4wbahPA2aWx" resolve="datumtijd__service mappings" />
     <node concept="1IHXn0" id="H_Fa8ueuEu" role="2785Bw">
       <ref role="1IJyWM" to="sx0l:H_Fa8ueuKt" resolve="uitvoer_datumTijd" />
     </node>
@@ -250,6 +253,7 @@
     <property role="3jS_BH" value="http://def.example.org" />
     <property role="1CIKbk" value="rsservice_chars_escapen" />
     <property role="1CIKbG" value="https://service.example.org/Service__chars__escapen" />
+    <ref role="3MXCSl" node="4wbahPA2aWy" resolve="service__chars__escapen mappings" />
     <node concept="2xwknM" id="692EwaiMMYw" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_chars_escapen" />
@@ -276,6 +280,7 @@
     <property role="TrG5h" value="Tekstin" />
     <property role="3GE5qa" value="invoer" />
     <ref role="1Ig6_r" to="sx0l:H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="4wbahPA2aWy" resolve="service__chars__escapen mappings" />
     <node concept="1IH5HN" id="6zdgOPsErCf" role="2785Bw">
       <ref role="1IJyWM" to="sx0l:H_Fa8ueXA_" resolve="invoer_Tekst" />
     </node>
@@ -284,6 +289,7 @@
     <property role="TrG5h" value="Tekstuit" />
     <property role="3GE5qa" value="uitvoer" />
     <ref role="1Ig6_r" to="sx0l:H_Fa8ueuKo" resolve="bijzondere waarden" />
+    <ref role="285sCD" node="4wbahPA2aWy" resolve="service__chars__escapen mappings" />
     <node concept="1IHXn0" id="6zdgOPsErCj" role="2785Bw">
       <ref role="1IJyWM" to="sx0l:H_Fa8ueXIz" resolve="uitvoer_Tekst" />
     </node>
@@ -1470,6 +1476,12 @@
         <property role="3ytzJ" value="3" />
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWx">
+    <property role="TrG5h" value="datumtijd__service mappings" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aWy">
+    <property role="TrG5h" value="service__chars__escapen mappings" />
   </node>
 </model>
 
