@@ -4196,7 +4196,7 @@
                 <node concept="3clFbS" id="2cSuEASC8Ob" role="3clFbx">
                   <node concept="2MkqsV" id="2cSuEASCwtm" role="3cqZAp">
                     <node concept="Xl_RD" id="2cSuEASCwAj" role="2MkJ7o">
-                      <property role="Xl_RC" value="Toekenning aan een tijdsafhankelijke eigenschap van gecreerd object is niet toegestaan " />
+                      <property role="Xl_RC" value="Toekenning aan een tijdsafhankelijke eigenschap van gecreëerd object is niet toegestaan " />
                     </node>
                     <node concept="2GrUjf" id="2cSuEATxo6C" role="1urrMF">
                       <ref role="2Gs0qQ" node="2cSuEASC6uI" resolve="init" />
