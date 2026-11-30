@@ -16939,22 +16939,12 @@
                 </node>
                 <node concept="3cpWs6" id="1Of8kFW7L$9" role="3cqZAp" />
               </node>
-              <node concept="1Wc70l" id="1Of8kFW5L$Y" role="3clFbw">
-                <node concept="2OqwBi" id="1Of8kFW5M5b" role="3uHU7w">
-                  <node concept="37vLTw" id="1Of8kFW5LW9" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5K7JCaOInJC" resolve="modelAccess" />
-                  </node>
-                  <node concept="liA8E" id="1Of8kFW5MgX" role="2OqNvi">
-                    <ref role="37wK5l" to="lui2:~ModelAccess.isCommandAction()" resolve="isCommandAction" />
-                  </node>
+              <node concept="2OqwBi" id="5K7JCaOInJW" role="3clFbw">
+                <node concept="37vLTw" id="5K7JCaOInJX" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5K7JCaOInJC" resolve="modelAccess" />
                 </node>
-                <node concept="2OqwBi" id="5K7JCaOInJW" role="3uHU7B">
-                  <node concept="37vLTw" id="5K7JCaOInJX" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5K7JCaOInJC" resolve="modelAccess" />
-                  </node>
-                  <node concept="liA8E" id="5K7JCaOInJY" role="2OqNvi">
-                    <ref role="37wK5l" to="lui2:~ModelAccess.canWrite()" resolve="canWrite" />
-                  </node>
+                <node concept="liA8E" id="5K7JCaOInJY" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.canWrite()" resolve="canWrite" />
                 </node>
               </node>
             </node>
