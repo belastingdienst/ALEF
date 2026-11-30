@@ -3372,9 +3372,9 @@
           <node concept="3w_OXm" id="5bfZrEnaDLB" role="2OqNvi" />
         </node>
         <node concept="3clFbS" id="5bfZrEnaDLH" role="3clFbx">
-          <node concept="a7r0C" id="5bfZrEnaDLG" role="3cqZAp">
-            <node concept="Xl_RD" id="5bfZrEnaDLE" role="a7wSD">
-              <property role="Xl_RC" value="Deze berichtmapping heeft geen mapping context; de velden krijgen standaardmappings" />
+          <node concept="2MkqsV" id="4v2cP2yj7D_" role="3cqZAp">
+            <node concept="Xl_RD" id="4v2cP2yj7DA" role="2MkJ7o">
+              <property role="Xl_RC" value="Deze berichtmapping heeft geen mapping context" />
             </node>
             <node concept="1YBJjd" id="5bfZrEnaDLF" role="1urrMF">
               <ref role="1YBMHb" node="6vAR1Y9EYUZ" resolve="berichtType" />

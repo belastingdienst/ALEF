@@ -23,6 +23,7 @@
     <import index="m234" ref="r:dab861ec-284c-4992-a98c-1e3b9c9dd555(regelspraak.structure)" />
     <import index="3ic2" ref="r:1be64251-a392-4bb4-8ecb-06d30a9277a4(gegevensspraak.structure)" />
     <import index="8l26" ref="r:788951b7-6ce7-4cdf-b16c-b6ef0e226719(gegevensspraak.behavior)" />
+    <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
     <import index="ku5w" ref="r:564b4c06-4df3-411c-8d2f-3714256fe7ba(servicespraak.structure)" implicit="true" />
     <import index="lxx5" ref="r:fc4a1009-2df4-497d-b754-af7772a25efa(gegevensspraak.tijd.structure)" implicit="true" />
@@ -30,7 +31,6 @@
     <import index="kv4l" ref="r:333ffe06-45a6-4a2f-9f2c-e32da362f291(interpreter.debug.behavior)" implicit="true" />
     <import index="dse8" ref="r:bbb1f8ef-a8a5-48ec-918c-331fca20e41c(interpreter.debug.structure)" implicit="true" />
     <import index="mpcu" ref="r:5afbe839-fa62-437e-adcd-87c53b4be95c(servicespraak.tijd.structure)" implicit="true" />
-    <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -2351,26 +2351,12 @@
                     <property role="TrG5h" value="tMap" />
                     <node concept="2jxLKc" id="3S7ul9WHNk6" role="1tU5fm" />
                   </node>
-                  <node concept="2OqwBi" id="3S7ul9WHNk7" role="JncvB">
-                    <node concept="37vLTw" id="3S7ul9WHNk8" role="2Oq$k0">
-                      <ref role="3cqZAo" node="3S7ul9WHNjh" resolve="service" />
+                  <node concept="2OqwBi" id="2psNMiVJsYL" role="JncvB">
+                    <node concept="37vLTw" id="3S7ul9WHNkd" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3S7ul9WHNjv" resolve="veld" />
                     </node>
-                    <node concept="2qgKlT" id="3S7ul9WHNk9" role="2OqNvi">
-                      <ref role="37wK5l" to="txb8:1kY8nd2PBu5" resolve="mappingVoor" />
-                      <node concept="1PxgMI" id="3S7ul9WHNka" role="37wK5m">
-                        <property role="1BlNFB" value="true" />
-                        <node concept="chp4Y" id="3S7ul9WHNkb" role="3oSUPX">
-                          <ref role="cht4Q" to="3ic2:58tBIcSIKOO" resolve="DataType" />
-                        </node>
-                        <node concept="2OqwBi" id="3S7ul9WHNkc" role="1m5AlR">
-                          <node concept="37vLTw" id="3S7ul9WHNkd" role="2Oq$k0">
-                            <ref role="3cqZAo" node="3S7ul9WHNjv" resolve="veld" />
-                          </node>
-                          <node concept="2qgKlT" id="3S7ul9WHNke" role="2OqNvi">
-                            <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
-                          </node>
-                        </node>
-                      </node>
+                    <node concept="2qgKlT" id="2psNMiVJsYK" role="2OqNvi">
+                      <ref role="37wK5l" to="txb8:1$53X1xfB$J" resolve="datatypeMapping" />
                     </node>
                   </node>
                 </node>

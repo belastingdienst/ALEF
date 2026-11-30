@@ -38,7 +38,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="iuxj" ref="r:64db3a92-5968-4a73-b456-34504a2d97a6(jetbrains.mps.core.xml.structure)" />
     <import index="iny8" ref="r:98f2c063-d2b2-4335-9fd7-30b61a727b20(xmlUtils)" />
-    <import index="gphs" ref="5454dbfd-2075-4de0-b85e-fa645eb6957e/java:org.jdom2(com.mbeddr.mpsutil.serializer.xml/)" />
+    <import index="gphs" ref="5454dbfd-2075-4de0-b85e-fa645eb6957e/java:org.jdom2(de.itemis.mps.utils.serializer.xml/)" />
     <import index="z148" ref="r:a023aff8-1871-4910-a2c2-c0c6e0ed9e46(testspraak.plugin)" />
     <import index="28m1" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.time(JDK/)" />
     <import index="4fyb" ref="r:c1f51457-1dd3-44d9-8648-a0a2e4e72bef(immutable)" />
@@ -13299,25 +13299,12 @@
                     <node concept="Jnkvi" id="y87BImg4KX" role="37wK5m">
                       <ref role="1M0zk5" node="y87BImf5bQ" resolve="sv" />
                     </node>
-                    <node concept="2OqwBi" id="y87BImg4KY" role="37wK5m">
-                      <node concept="37vLTw" id="y87BImg4KZ" role="2Oq$k0">
-                        <ref role="3cqZAo" node="y87BImenj$" resolve="service" />
+                    <node concept="2OqwBi" id="2psNMiVJsYD" role="37wK5m">
+                      <node concept="Jnkvi" id="y87BImg4L4" role="2Oq$k0">
+                        <ref role="1M0zk5" node="y87BImf5bQ" resolve="sv" />
                       </node>
-                      <node concept="2qgKlT" id="y87BImg4L0" role="2OqNvi">
-                        <ref role="37wK5l" to="txb8:1kY8nd2PBu5" resolve="mappingVoor" />
-                        <node concept="1PxgMI" id="y87BImg4L1" role="37wK5m">
-                          <node concept="chp4Y" id="y87BImg4L2" role="3oSUPX">
-                            <ref role="cht4Q" to="3ic2:58tBIcSIKOO" resolve="DataType" />
-                          </node>
-                          <node concept="2OqwBi" id="y87BImg4L3" role="1m5AlR">
-                            <node concept="Jnkvi" id="y87BImg4L4" role="2Oq$k0">
-                              <ref role="1M0zk5" node="y87BImf5bQ" resolve="sv" />
-                            </node>
-                            <node concept="2qgKlT" id="y87BImg4L5" role="2OqNvi">
-                              <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
-                            </node>
-                          </node>
-                        </node>
+                      <node concept="2qgKlT" id="2psNMiVJsYC" role="2OqNvi">
+                        <ref role="37wK5l" to="txb8:1$53X1xfB$J" resolve="datatypeMapping" />
                       </node>
                     </node>
                   </node>
@@ -13459,25 +13446,12 @@
                     <node concept="Jnkvi" id="y87BImpPRS" role="37wK5m">
                       <ref role="1M0zk5" node="y87BImpPS1" resolve="sv" />
                     </node>
-                    <node concept="2OqwBi" id="y87BImpPRT" role="37wK5m">
-                      <node concept="37vLTw" id="y87BImpPRU" role="2Oq$k0">
-                        <ref role="3cqZAo" node="y87BImpPS7" resolve="service" />
+                    <node concept="2OqwBi" id="2psNMiVJsYH" role="37wK5m">
+                      <node concept="Jnkvi" id="y87BImpPRZ" role="2Oq$k0">
+                        <ref role="1M0zk5" node="y87BImpPS1" resolve="sv" />
                       </node>
-                      <node concept="2qgKlT" id="y87BImpPRV" role="2OqNvi">
-                        <ref role="37wK5l" to="txb8:1kY8nd2PBu5" resolve="mappingVoor" />
-                        <node concept="1PxgMI" id="y87BImpPRW" role="37wK5m">
-                          <node concept="chp4Y" id="y87BImpPRX" role="3oSUPX">
-                            <ref role="cht4Q" to="3ic2:58tBIcSIKOO" resolve="DataType" />
-                          </node>
-                          <node concept="2OqwBi" id="y87BImpPRY" role="1m5AlR">
-                            <node concept="Jnkvi" id="y87BImpPRZ" role="2Oq$k0">
-                              <ref role="1M0zk5" node="y87BImpPS1" resolve="sv" />
-                            </node>
-                            <node concept="2qgKlT" id="y87BImpPS0" role="2OqNvi">
-                              <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
-                            </node>
-                          </node>
-                        </node>
+                      <node concept="2qgKlT" id="2psNMiVJsYG" role="2OqNvi">
+                        <ref role="37wK5l" to="txb8:1$53X1xfB$J" resolve="datatypeMapping" />
                       </node>
                     </node>
                   </node>
