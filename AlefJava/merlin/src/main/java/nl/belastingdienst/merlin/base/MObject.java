@@ -188,8 +188,8 @@ public class MObject extends MBase implements IMDelegatedExecution, IMPropertyHo
         return roles.computeIfAbsent(roleKey, k -> k.createRole(this));
     }
 
-    public static boolean isRole(MObject object, MRoleKey role) {
-        if (object == null) return false;
+    public static boolean isRole(MObject object, MRoleKey role, boolean ifObjectNull) {
+        if (object == null) return ifObjectNull;
         return object.isRole(role);
     }
 

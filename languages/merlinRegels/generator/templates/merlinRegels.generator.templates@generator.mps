@@ -8295,7 +8295,7 @@
           <node concept="3clFbS" id="66MSbkAIu9I" role="3clF47">
             <node concept="3clFbF" id="428QPkE1bIW" role="3cqZAp">
               <node concept="2YIFZM" id="seu$venQt" role="3clFbG">
-                <ref role="37wK5l" to="jyki:~MObject.isRole(nl.belastingdienst.merlin.base.MObject,nl.belastingdienst.merlin.base.MRoleKey)" resolve="isRole" />
+                <ref role="37wK5l" to="jyki:~MObject.isRole(nl.belastingdienst.merlin.base.MObject,nl.belastingdienst.merlin.base.MRoleKey,boolean)" resolve="isRole" />
                 <ref role="1Pybhc" to="jyki:~MObject" resolve="MObject" />
                 <node concept="37vLTw" id="seu$venQu" role="37wK5m">
                   <ref role="3cqZAo" node="66MSbkAIuac" resolve="z" />
@@ -8474,6 +8474,25 @@
                                   </node>
                                 </node>
                               </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbT" id="3$zKQQDsXQ1" role="37wK5m">
+                  <property role="3clFbU" value="true" />
+                  <node concept="17Uvod" id="3$zKQQDsXQ2" role="lGtFl">
+                    <property role="2qtEX9" value="value" />
+                    <property role="P4ACc" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123137/1068580123138" />
+                    <node concept="3zFVjK" id="3$zKQQDsXQ3" role="3zH0cK">
+                      <node concept="3clFbS" id="3$zKQQDsXQ4" role="2VODD2">
+                        <node concept="3clFbF" id="3$zKQQDsXQ5" role="3cqZAp">
+                          <node concept="2OqwBi" id="3$zKQQDsXQ6" role="3clFbG">
+                            <node concept="30H73N" id="3$zKQQDsXQ7" role="2Oq$k0" />
+                            <node concept="3TrcHB" id="3$zKQQDsXQ8" role="2OqNvi">
+                              <ref role="3TsBF5" to="m234:6E7_KuSgO47" resolve="ontkenning" />
                             </node>
                           </node>
                         </node>
