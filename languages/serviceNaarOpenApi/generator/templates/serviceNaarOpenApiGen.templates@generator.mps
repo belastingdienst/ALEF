@@ -2819,35 +2819,28 @@
                     <node concept="1VAtEI" id="7FaqhRb_xIk" role="2OqNvi" />
                   </node>
                 </node>
-                <node concept="2Gpval" id="6mHJJWlfzzC" role="3cqZAp">
-                  <node concept="2GrKxI" id="6mHJJWlfzzE" role="2Gsz3X">
-                    <property role="TrG5h" value="mappedEnum" />
+                <node concept="2Gpval" id="1TtEWzEH0wI" role="3cqZAp">
+                  <node concept="2GrKxI" id="1TtEWzEH0wJ" role="2Gsz3X">
+                    <property role="TrG5h" value="usedContext" />
                   </node>
-                  <node concept="2OqwBi" id="6mHJJWlf_uR" role="2GsD0m">
-                    <node concept="2OqwBi" id="6mHJJWlf$hK" role="2Oq$k0">
-                      <node concept="2GrUjf" id="6mHJJWlf$2M" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="yiSfubc8yw" resolve="service" />
-                      </node>
-                      <node concept="2qgKlT" id="6mHJJWlf_cX" role="2OqNvi">
-                        <ref role="37wK5l" to="txb8:1kY8nd1VpqP" resolve="datatypeMappings" />
-                      </node>
+                  <node concept="2OqwBi" id="1TtEWzEH0wK" role="2GsD0m">
+                    <node concept="2GrUjf" id="1TtEWzEH0wL" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="yiSfubc8yw" resolve="service" />
                     </node>
-                    <node concept="v3k3i" id="6mHJJWlfAdD" role="2OqNvi">
-                      <node concept="chp4Y" id="6mHJJWlfAeD" role="v3oSu">
-                        <ref role="cht4Q" to="ku5w:659DFnwIiy5" resolve="Enumeratiemapping" />
-                      </node>
+                    <node concept="2qgKlT" id="1TtEWzEH0wM" role="2OqNvi">
+                      <ref role="37wK5l" to="txb8:3SfgHBU36SZ" resolve="usedMappingContexts" />
                     </node>
                   </node>
-                  <node concept="3clFbS" id="6mHJJWlfzzI" role="2LFqv$">
-                    <node concept="3clFbF" id="6mHJJWlfAmK" role="3cqZAp">
-                      <node concept="2OqwBi" id="6mHJJWlfB7q" role="3clFbG">
-                        <node concept="37vLTw" id="6mHJJWlfAmJ" role="2Oq$k0">
+                  <node concept="3clFbS" id="1TtEWzEH0wN" role="2LFqv$">
+                    <node concept="3clFbF" id="1TtEWzEH0wO" role="3cqZAp">
+                      <node concept="2OqwBi" id="1TtEWzEH0wP" role="3clFbG">
+                        <node concept="37vLTw" id="1TtEWzEH0wQ" role="2Oq$k0">
                           <ref role="3cqZAo" node="7FaqhRb$NgI" resolve="berichttypen" />
                         </node>
-                        <node concept="liA8E" id="6mHJJWlfBQz" role="2OqNvi">
+                        <node concept="liA8E" id="1TtEWzEH0wR" role="2OqNvi">
                           <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                          <node concept="2GrUjf" id="6mHJJWlfBXo" role="37wK5m">
-                            <ref role="2Gs0qQ" node="6mHJJWlfzzE" resolve="mappedEnum" />
+                          <node concept="2GrUjf" id="1TtEWzEH0wS" role="37wK5m">
+                            <ref role="2Gs0qQ" node="1TtEWzEH0wJ" resolve="usedContext" />
                           </node>
                         </node>
                       </node>
@@ -3020,55 +3013,33 @@
                     </node>
                   </node>
                 </node>
-                <node concept="2Gpval" id="6mHJJWlfY0O" role="3cqZAp">
-                  <node concept="2GrKxI" id="6mHJJWlfY0Q" role="2Gsz3X">
-                    <property role="TrG5h" value="mRef" />
-                  </node>
-                  <node concept="2OqwBi" id="6mHJJWlg0TF" role="2GsD0m">
-                    <node concept="2OqwBi" id="6mHJJWlfYPC" role="2Oq$k0">
-                      <node concept="2GrUjf" id="6mHJJWlfYAE" role="2Oq$k0">
+                <node concept="3clFbF" id="1TtEWzEH0wT" role="3cqZAp">
+                  <node concept="37vLTI" id="1TtEWzEH0wU" role="3clFbG">
+                    <node concept="1PxgMI" id="1TtEWzEH0wV" role="37vLTx">
+                      <property role="1BlNFB" value="true" />
+                      <node concept="chp4Y" id="1TtEWzEH0wW" role="3oSUPX">
+                        <ref role="cht4Q" to="ku5w:1$53X1IYjvj" resolve="MappingContext" />
+                      </node>
+                      <node concept="3EllGN" id="1TtEWzEH0wX" role="1m5AlR">
+                        <node concept="2OqwBi" id="1TtEWzEH0wY" role="3ElVtu">
+                          <node concept="2GrUjf" id="1TtEWzEH0wZ" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="yiSfubc8yw" resolve="service" />
+                          </node>
+                          <node concept="3TrEf2" id="1TtEWzEH0x0" role="2OqNvi">
+                            <ref role="3Tt5mk" to="ku5w:7zfz_Ycto7h" resolve="mappingContext" />
+                          </node>
+                        </node>
+                        <node concept="37vLTw" id="1TtEWzEH0x1" role="3ElQJh">
+                          <ref role="3cqZAo" node="yiSfubcbV9" resolve="kopieMap" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="1TtEWzEH0x2" role="37vLTJ">
+                      <node concept="2GrUjf" id="1TtEWzEH0x3" role="2Oq$k0">
                         <ref role="2Gs0qQ" node="yiSfubc8yw" resolve="service" />
                       </node>
-                      <node concept="2qgKlT" id="1kY8ndjcVGi" role="2OqNvi">
-                        <ref role="37wK5l" to="txb8:1kY8ndjc7Au" resolve="mappings" />
-                      </node>
-                    </node>
-                    <node concept="v3k3i" id="6mHJJWlg2Of" role="2OqNvi">
-                      <node concept="chp4Y" id="6mHJJWlg2Pd" role="v3oSu">
-                        <ref role="cht4Q" to="ku5w:659DFnwLYYb" resolve="MappedEnumTypeRef" />
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3clFbS" id="6mHJJWlfY0U" role="2LFqv$">
-                    <node concept="3clFbF" id="6mHJJWlg2UF" role="3cqZAp">
-                      <node concept="37vLTI" id="6mHJJWlg41t" role="3clFbG">
-                        <node concept="1PxgMI" id="6mHJJWlg79i" role="37vLTx">
-                          <property role="1BlNFB" value="true" />
-                          <node concept="chp4Y" id="6mHJJWlg7Mj" role="3oSUPX">
-                            <ref role="cht4Q" to="ku5w:659DFnwIiy5" resolve="Enumeratiemapping" />
-                          </node>
-                          <node concept="3EllGN" id="6mHJJWlg58o" role="1m5AlR">
-                            <node concept="2OqwBi" id="6mHJJWlg5n1" role="3ElVtu">
-                              <node concept="2GrUjf" id="6mHJJWlg5d8" role="2Oq$k0">
-                                <ref role="2Gs0qQ" node="6mHJJWlfY0Q" resolve="mRef" />
-                              </node>
-                              <node concept="3TrEf2" id="6mHJJWlg6cU" role="2OqNvi">
-                                <ref role="3Tt5mk" to="ku5w:659DFnwLYYc" resolve="datatype" />
-                              </node>
-                            </node>
-                            <node concept="37vLTw" id="6mHJJWlg4DA" role="3ElQJh">
-                              <ref role="3cqZAo" node="yiSfubcbV9" resolve="kopieMap" />
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="2OqwBi" id="6mHJJWlg2V0" role="37vLTJ">
-                          <node concept="2GrUjf" id="6mHJJWlg2UE" role="2Oq$k0">
-                            <ref role="2Gs0qQ" node="6mHJJWlfY0Q" resolve="mRef" />
-                          </node>
-                          <node concept="3TrEf2" id="6mHJJWlg3JC" role="2OqNvi">
-                            <ref role="3Tt5mk" to="ku5w:659DFnwLYYc" resolve="datatype" />
-                          </node>
-                        </node>
+                      <node concept="3TrEf2" id="1TtEWzEH0x4" role="2OqNvi">
+                        <ref role="3Tt5mk" to="ku5w:7zfz_Ycto7h" resolve="mappingContext" />
                       </node>
                     </node>
                   </node>

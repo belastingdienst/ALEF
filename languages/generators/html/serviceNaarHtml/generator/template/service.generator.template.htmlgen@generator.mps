@@ -113,7 +113,11 @@
       <concept id="1510949579266781519" name="jetbrains.mps.lang.generator.structure.TemplateCallMacro" flags="ln" index="5jKBG">
         <child id="1510949579266801461" name="sourceNodeQuery" index="5jGum" />
       </concept>
+      <concept id="1219952072943" name="jetbrains.mps.lang.generator.structure.DropRootRule" flags="lg" index="aNPBN">
+        <reference id="1219952338328" name="applicableConcept" index="aOQi4" />
+      </concept>
       <concept id="1095416546421" name="jetbrains.mps.lang.generator.structure.MappingConfiguration" flags="ig" index="bUwia">
+        <child id="1219952894531" name="dropRootRule" index="aQYdv" />
         <child id="7473026166162327259" name="dropAttrubuteRule" index="CYSdJ" />
         <child id="1167088157977" name="createRootRule" index="2VS0gm" />
         <child id="1167514678247" name="rootMappingRule" index="3lj3bC" />
@@ -305,6 +309,9 @@
     <node concept="3lhOvk" id="3LBiIJRlWWD" role="3lj3bC">
       <ref role="30HIoZ" to="ku5w:6OISXMHQR$s" resolve="Lijst" />
       <ref role="3lhOvi" node="3LBiIJRlXQq" resolve="map_Lijst" />
+    </node>
+    <node concept="aNPBN" id="5EC6faNPXu7" role="aQYdv">
+      <ref role="aOQi4" to="ku5w:1$53X1IYjvj" resolve="MappingContext" />
     </node>
   </node>
   <node concept="3$kDHP" id="7d7Y6SL$0L4">
