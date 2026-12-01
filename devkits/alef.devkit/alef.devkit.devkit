@@ -41,6 +41,7 @@
     <exported-solution>8270cb09-651a-458a-9f4e-86e3e4423c92(standaardFuncties)</exported-solution>
     <exported-solution>d9eb44be-7dbc-40d2-ae81-5909d4d23337(serviceTest.runtime)</exported-solution>
     <exported-solution>09737df8-57b5-428f-9399-89f414a94263(alef.runtime)</exported-solution>
+    <exported-solution>acfd1be2-3a72-4f5e-b696-4293ba11f845(merlinWasm.runtime)</exported-solution>
   </exported-solutions>
   <generation-plan model="r:f9b683f4-52b2-4921-850d-0d00cf8a2e35(alef@genplan)" />
 </dev-kit>

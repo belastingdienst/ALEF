@@ -80,6 +80,16 @@
 		</dependency>
 		<dependency>
 			<groupId>nl.belastingdienst.brm.alef</groupId>
+			<artifactId>merlin-wasm</artifactId>
+			<version>${project.version}</version>
+		</dependency>
+		<dependency>
+			<groupId>org.teavm</groupId>
+			<artifactId>teavm-jso</artifactId>
+			<version>${teavm.version}</version>
+		</dependency>
+		<dependency>
+			<groupId>nl.belastingdienst.brm.alef</groupId>
 			<artifactId>serviceTestRuntime</artifactId>
 			<version>${project.version}</version>
 		</dependency>
@@ -419,6 +429,23 @@
 							<includeGroupIds>nl.belastingdienst.brm.alef</includeGroupIds>
 							<includeArtifactIds>serviceTestRuntime</includeArtifactIds>
 							<outputDirectory>${project.basedir}/solutions/serviceTest.runtime/lib</outputDirectory>
+							<stripVersion>true</stripVersion>
+							<overWriteReleases>true</overWriteReleases>
+							<overWriteSnapshots>true</overWriteSnapshots>
+							<overWriteIfNewer>true</overWriteIfNewer>
+						</configuration>
+					</execution>
+					<!-- Copy merlin-wasm.jar and teavm-jso.jar to the expected location -->
+					<execution>
+						<id>copy-merlin-wasm-dependencies</id>
+						<phase>compile</phase>
+						<goals>
+							<goal>copy-dependencies</goal>
+						</goals>
+						<configuration>
+							<includeGroupIds>nl.belastingdienst.brm.alef,org.teavm</includeGroupIds>
+							<includeArtifactIds>merlin-wasm,teavm-jso</includeArtifactIds>
+							<outputDirectory>${project.basedir}/languages/merlinWasm.runtime/lib</outputDirectory>
 							<stripVersion>true</stripVersion>
 							<overWriteReleases>true</overWriteReleases>
 							<overWriteSnapshots>true</overWriteSnapshots>

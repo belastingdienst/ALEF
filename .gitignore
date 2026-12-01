@@ -33,6 +33,7 @@ junit*.properties
 /solutions/org.apache.poi/lib/*.jar
 /solutions/org.apache.commons.text/lib/*.jar
 /languages/objecten/lib/*.jar
+/languages/merlinWasm.runtime/lib/*.jar
 /solutions/grmRente.runtime/lib/*.jar
 /solutions/alef.runtime/lid/*.jar
 

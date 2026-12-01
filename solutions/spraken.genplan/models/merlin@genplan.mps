@@ -4,6 +4,7 @@
   <languages>
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="7ab1a6fa-0a11-4b95-9e48-75f363d6cb00" name="jetbrains.mps.lang.generator.plan" version="3" />
+    <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
   </languages>
   <imports>
     <import index="9dt0" ref="r:170245d3-38b9-4123-9a83-6de0106a8d34(algemeen@genplan)" />
@@ -136,6 +137,12 @@
         <node concept="1dCxOk" id="1s__XYVetgv" role="lQKw6">
           <property role="1XweGW" value="0d6c5691-f75e-4e73-8163-0146d28fa4e0" />
           <property role="1XxBO9" value="testNaarUnittest#01" />
+        </node>
+      </node>
+      <node concept="lQKw0" id="1qCVpLRBu6o" role="3uOsAP">
+        <node concept="1dCxOk" id="1qCVpLRBu6p" role="lQKw6">
+          <property role="1XweGW" value="f7d09802-3cd5-4782-be26-b64941d4feb7" />
+          <property role="1XxBO9" value="merlinWasm.generator" />
         </node>
       </node>
     </node>

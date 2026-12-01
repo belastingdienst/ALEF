@@ -33,6 +33,7 @@
 		<jakartaXmlSoapApi.version>3.0.2</jakartaXmlSoapApi.version>
 		<jakartaJwsApi.version>3.0.0</jakartaJwsApi.version>
 		<jakartaWsRsApi.version>4.0.0</jakartaWsRsApi.version>
+		<teavm.version>0.17.0</teavm.version>
     </properties>
 
     <modules>

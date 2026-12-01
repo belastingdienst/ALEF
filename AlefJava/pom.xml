@@ -26,6 +26,7 @@
     <modules>
 		<module>alefRuntime</module>
 		<module>merlin</module>
+		<module>merlin-wasm</module>
 		<module>serviceTestRuntime</module>
 		<module>servicelogger</module>
 		<module>LoggerExample</module>
