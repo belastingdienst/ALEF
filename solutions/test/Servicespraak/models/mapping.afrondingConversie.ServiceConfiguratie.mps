@@ -220,7 +220,7 @@
     <property role="1CIKbz" value="service_afronding_uitvoer" />
     <property role="2R2JXj" value="abc" />
     <property role="2R2JWx" value="abc" />
-    <property role="2QnZO9" value="1.0" />
+    <property role="2QnZO9" value="1.1" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_afronding_op_uitvoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__afronding__op__uitvoer" />
@@ -239,12 +239,12 @@
       <node concept="KB4bO" id="3PGd_Bf$swg" role="2xTiv3">
         <property role="TrG5h" value="invoer_service" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="5eTaUlcpOr3" resolve="Invoermapping" />
+        <ref role="KGglo" node="19ZjHINNogP" resolve="InvoermappingAfrondingOpUitvoer" />
       </node>
       <node concept="KBdxu" id="3PGd_Bf$swh" role="2xTiv2">
         <property role="TrG5h" value="berichtUit" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="5eTaUlcpOrk" resolve="Uitvoermapping" />
+        <ref role="KGglo" node="19ZjHINNogV" resolve="UitvoermappingAfrondingOpUitvoer" />
       </node>
     </node>
   </node>
@@ -1557,6 +1557,46 @@
         <property role="3ytzC" value="4" />
         <property role="3ytzJ" value="1" />
       </node>
+    </node>
+  </node>
+  <node concept="2785BV" id="19ZjHINNogP">
+    <property role="TrG5h" value="InvoermappingAfrondingOpUitvoer" />
+    <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
+    <ref role="285sCD" node="5bgBVD92OI1" resolve="service__afronding__op__uitvoer mappings" />
+    <node concept="1IH5HN" id="19ZjHINNogQ" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:5eTaUlcpOk7" resolve="rekenkundigAfronding" />
+    </node>
+    <node concept="1IH5HN" id="19ZjHINNogR" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$91H" resolve="wegVanNulAfronding" />
+    </node>
+    <node concept="1IH5HN" id="19ZjHINNogS" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$9o3" resolve="richtingNulAfronding" />
+    </node>
+    <node concept="1IH5HN" id="19ZjHINNogT" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$9vf" resolve="naarBovenAfronding" />
+    </node>
+    <node concept="1IH5HN" id="19ZjHINNogU" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$9AF" resolve="naarBenedenAfronding" />
+    </node>
+  </node>
+  <node concept="2785BU" id="19ZjHINNogV">
+    <property role="TrG5h" value="UitvoermappingAfrondingOpUitvoer" />
+    <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
+    <ref role="285sCD" node="5bgBVD92OI1" resolve="service__afronding__op__uitvoer mappings" />
+    <node concept="1IHXn0" id="19ZjHINNogW" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:5eTaUlcpOko" resolve="uitvoer_rekenkundig" />
+    </node>
+    <node concept="1IHXn0" id="19ZjHINNogX" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$97z" resolve="uitvoer_wegVanNul" />
+    </node>
+    <node concept="1IHXn0" id="19ZjHINNogY" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$9Kq" resolve="uitvoer_richtingNul" />
+    </node>
+    <node concept="1IHXn0" id="19ZjHINNogZ" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$9Xy" resolve="uitvoer_naarBoven" />
+    </node>
+    <node concept="1IHXn0" id="19ZjHINNoh0" role="2785Bw">
+      <ref role="1IJyWM" to="qigs:3PGd_Bf$adY" resolve="uitvoer_naarBeneden" />
     </node>
   </node>
 </model>
