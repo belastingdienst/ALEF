@@ -8,7 +8,7 @@ import org.junit.jupiter.params.provider.CsvSource;
 import java.math.BigDecimal;
 import java.util.List;
 
-public class JsonDiffTests {
+class JsonDiffTests {
     @Test
     public void simpleTest() {
         final String json = "{ \"name\": \"simple\" }";
