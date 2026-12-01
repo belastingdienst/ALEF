@@ -1704,6 +1704,12 @@
                       <ref role="ehGHo" to="mpcu:4_w_EeELSlq" resolve="InstantiatedTijdlijnMapping" />
                     </node>
                   </node>
+                  <node concept="37vLTG" id="3T$KrUQMWUN" role="3clF46">
+                    <property role="TrG5h" value="type" />
+                    <node concept="3Tqbb2" id="3T$KrUQNgae" role="1tU5fm">
+                      <ref role="ehGHo" to="3ic2:58tBIcSIKOO" resolve="DataType" />
+                    </node>
+                  </node>
                   <node concept="3clFbS" id="3T$KrUQBWaR" role="3clF47">
                     <node concept="3cpWs6" id="3T$KrUQBWaS" role="3cqZAp">
                       <node concept="2OqwBi" id="3T$KrUQCbtD" role="3cqZAk">
