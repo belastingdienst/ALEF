@@ -56,9 +56,7 @@ public abstract class Request {
     public MObject process(MUniverse universe, ContentParser parser, boolean enterKvPairSection, Class<? extends MObjectType> mainObjectType) throws IOException {
         MObject rootObject = null;
         parser.beginObject();
-        if (enterKvPairSection) {
-            parser.enterKvPairSection();
-        }
+        if (enterKvPairSection) { parser.enterKvPairSection(); }
         Set<String> encounteredFieldNames = new HashSet<>();
         while (parser.peek() != ContentToken.END_OBJECT) {
             final String fieldName = parser.nextName();
@@ -78,11 +76,7 @@ public abstract class Request {
         }
         handleMissingFields(universe, encounteredFieldNames);
         parser.endObject();
-        if (rootObject != null) {
-            return rootObject;
-        } else {
-            return universe.getObjectType(mainObjectType).createObject();
-        }
+        return rootObject != null ? rootObject : universe.getObjectType(mainObjectType).createObject();
     }
 
     private void handleMissingFields(MUniverse universe, Set<String> encounteredFieldNames) {

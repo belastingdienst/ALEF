@@ -216,23 +216,25 @@ public class XmlComparerOnDocs {
                     .filter(n -> !isXmlns(n))
                     .collect(Collectors.toSet());
         }
-        names.forEach(n -> {
-            Node   actAtt   = actAttrs.getNamedItem(n);
-            Node   expAtt   = expAttrs.getNamedItem(n);
-            String actValue = actAtt == null ? null : actAtt.getNodeValue();
-            String expValue = expAtt == null ? null : expAtt.getNodeValue();
-            assert actAtt != null || expAtt != null;
-            assert actValue != null || expValue != null;
-            if (actValue == null) {
-                meldingSet.waardeMist(exp, expAtt, expValue);
-            } else if (expValue == null) {
-                meldingSet.waardeOnverwacht(act, actAtt, actValue);
-            } else if (!actValue.equals(expValue)) {
-                meldingSet.waardeVerschil(act, actAtt, actValue, expValue);
-            } else {
-                meldingSet.waardeOk(act, actAtt, actValue);
-            }
-        });
+        names.forEach(n -> compareNamedNodes(act, exp, n, actAttrs, expAttrs));
+    }
+
+    private void compareNamedNodes(Node act, Node exp, String n, NamedNodeMap actAttrs, NamedNodeMap expAttrs) {
+        Node   actAtt   = actAttrs.getNamedItem(n);
+        Node   expAtt   = expAttrs.getNamedItem(n);
+        String actValue = actAtt == null ? null : actAtt.getNodeValue();
+        String expValue = expAtt == null ? null : expAtt.getNodeValue();
+        assert actAtt != null || expAtt != null;
+        assert actValue != null || expValue != null;
+        if (actValue == null) {
+            meldingSet.waardeMist(exp, expAtt, expValue);
+        } else if (expValue == null) {
+            meldingSet.waardeOnverwacht(act, actAtt, actValue);
+        } else if (!actValue.equals(expValue)) {
+            meldingSet.waardeVerschil(act, actAtt, actValue, expValue);
+        } else {
+            meldingSet.waardeOk(act, actAtt, actValue);
+        }
     }
 
     private static boolean isXmlns(String n) {

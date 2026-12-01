@@ -267,6 +267,42 @@
   </node>
   <node concept="1rXTK1" id="4744M2BI0oj">
     <property role="TrG5h" value="›testdemacht" />
+    <node concept="210ffa" id="5w2l3JE4jXo" role="10_$IM">
+      <property role="TrG5h" value="negatief grondtal breukexponent" />
+      <node concept="4Oh8J" id="5w2l3JE4jXp" role="4Ohb1">
+        <ref role="4Oh8G" node="4744M2BHZOm" resolve="rekenwaarden" />
+        <node concept="3mzBic" id="5w2l3JE4jXq" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="4744M2BI09D" resolve="resultaat" />
+          <node concept="1EQTEq" id="5w2l3JE4jXr" role="3mzBi6">
+            <property role="3e6Tb2" value="16" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="5w2l3JE4jXs" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="21wbCVC0QVt" resolve="geheel" />
+          <node concept="1EQTEq" id="5w2l3JE4jXt" role="3mzBi6">
+            <property role="3e6Tb2" value="16" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5w2l3JE4jXu" role="4Ohaa">
+        <property role="TrG5h" value="test" />
+        <ref role="4OhPH" node="4744M2BHZOm" resolve="rekenwaarden" />
+        <node concept="3_ceKt" id="5w2l3JE4jXv" role="4OhPJ">
+          <ref role="3_ceKs" node="4744M2BHZTi" resolve="waarde1" />
+          <node concept="1EQTEq" id="5w2l3JE4jXw" role="3_ceKu">
+            <property role="3e6Tb2" value="-8" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="5w2l3JE4jXx" role="4OhPJ">
+          <ref role="3_ceKs" node="4744M2BHZUV" resolve="waarde2" />
+          <node concept="1EQTEq" id="5w2l3JE4jXy" role="3_ceKu">
+            <property role="3e6Tb2" value="4/3" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="210ffa" id="4kQjiF_5JAv" role="10_$IM">
       <property role="TrG5h" value="negatieve gehele exponent" />
       <node concept="4Oh8J" id="4kQjiF_5JAw" role="4Ohb1">

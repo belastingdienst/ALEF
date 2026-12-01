@@ -72,49 +72,59 @@ class BigRationalTest {
         assertEquals(4,BigRational.numberOfDecimals(value));
     }
 
-    private void assertPow(String e, String x, String y) {
-        final BigRational b = BigRational.valueOf(x).pow(BigRational.valueOf(y), 6, RoundingMode.HALF_UP);
+    private void assertPow(String e, String x, String y, int digits) {
+        final BigRational b = BigRational.valueOf(x).pow(BigRational.valueOf(y), digits, RoundingMode.HALF_UP);
         assertEquals(new BigRational(e), b);
     }
 
     @Test
     void powNegative_test() {
-        assertPow("-509.211161", "-12.345", "2.48");
+        assertPow("509.211161", "-12.345", "2.48", 6);
     }
 
     @Test
     void powInteger_test() {
-        assertPow("50.950159", "1.14", "30");
+        assertPow("50.950159", "1.14", "30", 6);
     }
 
     @Test
     void powOdd_test() {
-        assertPow("-8", "-2", "3");
+        assertPow("-8", "-2", "3", 1);
     }
 
     @Test
     void powZero_test() {
-        assertPow("1", "-123.456", "0");
+        assertPow("1", "-123.456", "0", 2);
     }
 
     @Test
     void powNegativeInteger_test() {
-        assertPow("0.000001", "10", "-6");
+        assertPow("0.000001", "10", "-6", 6);
     }
 
     @Test
     void powRoot_test() {
-        assertPow("-5", "-125", "1/3");
+        assertPow("-5", "-125", "1/3", 0);
+    }
+
+    @Test
+    void powFraction_test() {
+        assertPow("16", "-8", "4/3", 1);
+    }
+
+    @Test
+    void powRounded_test() {
+        assertPow("1", "665", "1/100000", 0);
     }
 
     @Test
     void powDecimal_test() {
-        assertPow("1.297111", "1.23456", "1.23456");
+        assertPow("1.297111", "1.23456", "1.23456", 6);
     }
 
     @Test
     void powNegativeDecimal_test() {
-        assertPow("0.770944", "1.23456", "-1.23456");
+        assertPow("0.770944", "1.23456", "-1.23456", 6);
     }
 
     // Rounding to tallen (10-, 100-, 1000-tallen) uses a negative number of digits.

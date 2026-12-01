@@ -641,6 +641,35 @@
   </node>
   <node concept="1rXTK1" id="7hdBRZVkG_m">
     <property role="TrG5h" value="Worteltrekken" />
+    <node concept="210ffa" id="33PXX5k0Wux" role="10_$IM">
+      <property role="TrG5h" value="wortel van 0" />
+      <node concept="4Oh8J" id="33PXX5k0Wuy" role="4Ohb1">
+        <ref role="3teO_M" node="33PXX5k0WuP" resolve="w" />
+        <ref role="4Oh8G" node="7hdBRZVkG_U" resolve="WortelExpressie" />
+        <node concept="3mzBic" id="33PXX5k0WuN" role="4Ohbj">
+          <ref role="10Xmnc" node="7hdBRZVkGE$" resolve="wortel_floor" />
+          <node concept="1EQTEq" id="33PXX5k0WuO" role="3mzBi6">
+            <property role="3e6Tb2" value="0" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="33PXX5k16wv" role="4Ohbj">
+          <ref role="10Xmnc" node="4h2CHz6i9kE" resolve="wortel_ceil" />
+          <node concept="1EQTEq" id="33PXX5k16ww" role="3mzBi6">
+            <property role="3e6Tb2" value="0" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="33PXX5k0WuP" role="4Ohaa">
+        <property role="TrG5h" value="w" />
+        <ref role="4OhPH" node="7hdBRZVkG_U" resolve="WortelExpressie" />
+        <node concept="3_ceKt" id="33PXX5k0WuQ" role="4OhPJ">
+          <ref role="3_ceKs" node="7hdBRZVkGAu" resolve="radicand" />
+          <node concept="1EQTEq" id="33PXX5k0WuR" role="3_ceKu">
+            <property role="3e6Tb2" value="0" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="210ffa" id="7hdBRZVkGW2" role="10_$IM">
       <property role="TrG5h" value="wortel van 4" />
       <node concept="4Oh8J" id="7hdBRZVkGW3" role="4Ohb1">

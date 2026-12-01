@@ -1534,14 +1534,14 @@
           <property role="V2jGk" value="-1" />
           <ref role="10Xmnc" node="7zt3MAqlH_$" resolve="resultaat 3" />
           <node concept="1EQTEq" id="2m2VkICTrLH" role="3mzBi6">
-            <property role="3e6Tb2" value="-509,21116069339384963987" />
+            <property role="3e6Tb2" value="509,21116069339384963987" />
           </node>
         </node>
         <node concept="3mzBic" id="4MsSbz2zTQQ" role="4Ohbj">
           <property role="V2jGk" value="-1" />
           <ref role="10Xmnc" node="6vykzoRhiLf" resolve="resultaat 7" />
           <node concept="1EQTEq" id="2m2VkICTrIV" role="3mzBi6">
-            <property role="3e6Tb2" value="-509,2111606934" />
+            <property role="3e6Tb2" value="509,2111606934" />
           </node>
         </node>
       </node>
