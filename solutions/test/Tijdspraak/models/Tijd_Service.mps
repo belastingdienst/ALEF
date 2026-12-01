@@ -27,11 +27,17 @@
         <child id="159216743684800886" name="commentaar" index="3F_iuY" />
       </concept>
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
+        <reference id="1070055650356740564" name="context" index="3vG5w_" />
+      </concept>
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+      <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
+        <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
@@ -2384,22 +2390,6 @@
           </node>
         </node>
       </node>
-    </node>
-  </node>
-  <node concept="21W8SK" id="128EeGR9afU">
-    <property role="3GE5qa" value="service" />
-    <property role="TrG5h" value="mappedEnumeratie" />
-    <ref role="21W8SN" node="128EeGQS6T2" resolve="Enumeratie" />
-    <node concept="2R$z7" id="128EeGR9afY" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="128EeGR9ag1" role="21W0Qb">
-      <property role="3pANFR" value="enum1" />
-      <ref role="21W8SW" node="128EeGQS6Yh" resolve="enum 1" />
-    </node>
-    <node concept="21W8SX" id="128EeGR9ag2" role="21W0Qb">
-      <property role="3pANFR" value="enum2" />
-      <ref role="21W8SW" node="128EeGQS6Yp" resolve="enum 2" />
     </node>
   </node>
   <node concept="2785BU" id="4G1HQWbRPel">
@@ -5375,6 +5365,9 @@
         </node>
       </node>
     </node>
+    <node concept="3vG5wy" id="5EC6faJpLvc" role="3vG5wf">
+      <ref role="3vG5w_" node="5EC6faJpLvb" resolve="gedeelde mappings" />
+    </node>
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OI9">
     <property role="TrG5h" value="tijd__doorgeefluik2 mappings" />
@@ -5462,6 +5455,28 @@
         <node concept="1EQTEq" id="1LB9Q4KbJKk" role="3z9IK">
           <property role="3e6Tb2" value="99999" />
         </node>
+      </node>
+    </node>
+    <node concept="3vG5wy" id="5EC6faJpLvd" role="3vG5wf">
+      <ref role="3vG5w_" node="5EC6faJpLvb" resolve="gedeelde mappings" />
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="5EC6faJpLvb">
+    <property role="TrG5h" value="gedeelde mappings" />
+    <node concept="21W8SK" id="128EeGR9afU" role="1HAOa1">
+      <property role="3GE5qa" value="service" />
+      <property role="TrG5h" value="mappedEnumeratie" />
+      <ref role="21W8SN" node="128EeGQS6T2" resolve="Enumeratie" />
+      <node concept="2R$z7" id="128EeGR9afY" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="128EeGR9ag1" role="21W0Qb">
+        <property role="3pANFR" value="enum1" />
+        <ref role="21W8SW" node="128EeGQS6Yh" resolve="enum 1" />
+      </node>
+      <node concept="21W8SX" id="128EeGR9ag2" role="21W0Qb">
+        <property role="3pANFR" value="enum2" />
+        <ref role="21W8SW" node="128EeGQS6Yp" resolve="enum 2" />
       </node>
     </node>
   </node>

@@ -434,21 +434,6 @@
     <node concept="1uxNW$" id="7i2lE2acJvk" role="2bv6Cn" />
     <node concept="1uxNW$" id="7i2lE2acJwz" role="2bv6Cn" />
   </node>
-  <node concept="21W8SK" id="7i2lE2acJxa">
-    <property role="TrG5h" value="DT_ALEF2786_Constatering" />
-    <ref role="21W8SN" node="7i2lE2acJpa" resolve="soort constatering" />
-    <node concept="2R$z7" id="7i2lE2acJxo" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="7i2lE2acJxr" role="21W0Qb">
-      <property role="3pANFR" value="Con1" />
-      <ref role="21W8SW" node="7i2lE2acJqs" resolve="Con1" />
-    </node>
-    <node concept="21W8SX" id="7i2lE2acJxs" role="21W0Qb">
-      <property role="3pANFR" value="Con2" />
-      <ref role="21W8SW" node="7i2lE2acJqB" resolve="Con2" />
-    </node>
-  </node>
   <node concept="2bQVlO" id="7i2lE2acJxw">
     <property role="TrG5h" value="RG ALEF2786" />
     <node concept="1HSql3" id="7i2lE2acKob" role="1HSqhF">
@@ -1358,6 +1343,21 @@
       <node concept="THod0" id="7i2lE2bRcJS" role="3AW66m" />
       <node concept="2R$z7" id="7i2lE2bRcJB" role="2KWIQ6">
         <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+    <node concept="21W8SK" id="7i2lE2acJxa" role="1HAOa1">
+      <property role="TrG5h" value="DT_ALEF2786_Constatering" />
+      <ref role="21W8SN" node="7i2lE2acJpa" resolve="soort constatering" />
+      <node concept="2R$z7" id="7i2lE2acJxo" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="7i2lE2acJxr" role="21W0Qb">
+        <property role="3pANFR" value="Con1" />
+        <ref role="21W8SW" node="7i2lE2acJqs" resolve="Con1" />
+      </node>
+      <node concept="21W8SX" id="7i2lE2acJxs" role="21W0Qb">
+        <property role="3pANFR" value="Con2" />
+        <ref role="21W8SW" node="7i2lE2acJqB" resolve="Con2" />
       </node>
     </node>
   </node>

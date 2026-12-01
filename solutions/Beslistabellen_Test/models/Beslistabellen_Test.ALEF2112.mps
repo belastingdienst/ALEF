@@ -1637,21 +1637,6 @@
     </node>
     <node concept="1uxNW$" id="5kigRwvFRo$" role="2bv6Cn" />
   </node>
-  <node concept="21W8SK" id="5kigRwvwDf5">
-    <property role="TrG5h" value="ALEF2112_DT" />
-    <ref role="21W8SN" node="5kigRwvwAoO" resolve="Domein1" />
-    <node concept="2R$z7" id="5kigRwvwDfj" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="5kigRwvwDf9" role="21W0Qb">
-      <property role="3pANFR" value="dt_enum_1" />
-      <ref role="21W8SW" node="5kigRwvwApk" resolve="enum1" />
-    </node>
-    <node concept="21W8SX" id="5kigRwvwDfa" role="21W0Qb">
-      <property role="3pANFR" value="dt_enum_2" />
-      <ref role="21W8SW" node="5kigRwvwApS" resolve="enum2" />
-    </node>
-  </node>
   <node concept="2bQVlO" id="5kigRwvwAry">
     <property role="TrG5h" value="ALEF2112_Regelgroep" />
     <node concept="3FGEBu" id="5kigRwvFRBL" role="1HSqhF">
@@ -2055,6 +2040,21 @@
       <node concept="1EDDcM" id="5kigRwvwDgw" role="3AW66m" />
       <node concept="2R$z7" id="5kigRwvwDgo" role="2KWIQ6">
         <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+      </node>
+    </node>
+    <node concept="21W8SK" id="5kigRwvwDf5" role="1HAOa1">
+      <property role="TrG5h" value="ALEF2112_DT" />
+      <ref role="21W8SN" node="5kigRwvwAoO" resolve="Domein1" />
+      <node concept="2R$z7" id="5kigRwvwDfj" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="5kigRwvwDf9" role="21W0Qb">
+        <property role="3pANFR" value="dt_enum_1" />
+        <ref role="21W8SW" node="5kigRwvwApk" resolve="enum1" />
+      </node>
+      <node concept="21W8SX" id="5kigRwvwDfa" role="21W0Qb">
+        <property role="3pANFR" value="dt_enum_2" />
+        <ref role="21W8SW" node="5kigRwvwApS" resolve="enum2" />
       </node>
     </node>
   </node>

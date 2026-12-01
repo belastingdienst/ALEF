@@ -418,29 +418,29 @@
     </node>
     <node concept="1uxNW$" id="aKNFBIDjOC" role="1HSqhF" />
   </node>
-  <node concept="21W8SK" id="aKNFBID8qH">
-    <property role="TrG5h" value="sidmapping" />
-    <ref role="21W8SN" node="aKNFBIB5eL" resolve="ObjectDomein" />
-    <node concept="2R$z7" id="aKNFBID8qM" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="aKNFBID8qO" role="21W0Qb">
-      <property role="3pANFR" value="Klasse1" />
-      <ref role="21W8SW" node="aKNFBIB5fL" resolve="Klasse1" />
-    </node>
-    <node concept="21W8SX" id="aKNFBID8qP" role="21W0Qb">
-      <property role="3pANFR" value="Klasse2" />
-      <ref role="21W8SW" node="aKNFBIB5fV" resolve="Klasse2" />
-    </node>
-    <node concept="21W8SX" id="aKNFBID8qQ" role="21W0Qb">
-      <property role="3pANFR" value="Klasse3" />
-      <ref role="21W8SW" node="aKNFBIB5g8" resolve="Klasse3" />
-    </node>
-  </node>
   <node concept="1RZ3w3" id="5bgBVD92OHu">
     <property role="TrG5h" value="ServicetestId mappings" />
     <node concept="21z$$Y" id="aKNFBID8rZ" role="1HAOa1">
       <ref role="21z$$T" node="aKNFBID8qH" resolve="sidmapping" />
+    </node>
+    <node concept="21W8SK" id="aKNFBID8qH" role="1HAOa1">
+      <property role="TrG5h" value="sidmapping" />
+      <ref role="21W8SN" node="aKNFBIB5eL" resolve="ObjectDomein" />
+      <node concept="2R$z7" id="aKNFBID8qM" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="aKNFBID8qO" role="21W0Qb">
+        <property role="3pANFR" value="Klasse1" />
+        <ref role="21W8SW" node="aKNFBIB5fL" resolve="Klasse1" />
+      </node>
+      <node concept="21W8SX" id="aKNFBID8qP" role="21W0Qb">
+        <property role="3pANFR" value="Klasse2" />
+        <ref role="21W8SW" node="aKNFBIB5fV" resolve="Klasse2" />
+      </node>
+      <node concept="21W8SX" id="aKNFBID8qQ" role="21W0Qb">
+        <property role="3pANFR" value="Klasse3" />
+        <ref role="21W8SW" node="aKNFBIB5g8" resolve="Klasse3" />
+      </node>
     </node>
   </node>
 </model>

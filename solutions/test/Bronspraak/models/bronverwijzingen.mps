@@ -9,6 +9,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -657,37 +660,6 @@
       <property role="2dTALi" value="Service" />
     </node>
   </node>
-  <node concept="21W8SK" id="1cHBqfXVV_t">
-    <property role="TrG5h" value="MappedEnumTypeMetBron" />
-    <ref role="21W8SN" node="1cHBqfXUbkY" resolve="DomeinMetBron" />
-    <node concept="21W8SX" id="1cHBqfXVV_B" role="21W0Qb">
-      <property role="3pANFR" value="Naam" />
-      <ref role="21W8SW" node="1cHBqfXVVF2" resolve="Waarde" />
-      <node concept="35pc1T" id="652HH6jgSMz" role="lGtFl">
-        <node concept="16K2u0" id="652HH6jgSM_" role="3qQBGW">
-          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186599" />
-          <property role="16H$SI" value="Enumeratiewaarde" />
-        </node>
-      </node>
-      <node concept="2dTAK3" id="4tCHsXghYAD" role="2dTRZp">
-        <property role="TrG5h" value="TAG1" />
-        <property role="2dTALi" value="Enumeratiewaarde" />
-      </node>
-    </node>
-    <node concept="2R$z7" id="1cHBqfXVV_z" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="35pc1T" id="1cHBqfXVVFf" role="lGtFl">
-      <node concept="16K2u0" id="1cHBqfXVVFi" role="3qQBGW">
-        <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186589" />
-        <property role="16H$SI" value="MappedEnumType" />
-      </node>
-    </node>
-    <node concept="2dTAK3" id="2v$zA9yLaKj" role="2dTRZp">
-      <property role="TrG5h" value="TAG1" />
-      <property role="2dTALi" value="MappedEnumType" />
-    </node>
-  </node>
   <node concept="2785BV" id="1cHBqfXWhKh">
     <property role="TrG5h" value="Invoerberichttypemetbron" />
     <ref role="1Ig6_r" node="eGWxnN9_LM" resolve="ObjectMetBron" />
@@ -1155,6 +1127,37 @@
   </node>
   <node concept="1RZ3w3" id="4wbahPA2aWT">
     <property role="TrG5h" value="servicemetbron mappings" />
+    <node concept="21W8SK" id="1cHBqfXVV_t" role="1HAOa1">
+      <property role="TrG5h" value="MappedEnumTypeMetBron" />
+      <ref role="21W8SN" node="1cHBqfXUbkY" resolve="DomeinMetBron" />
+      <node concept="21W8SX" id="1cHBqfXVV_B" role="21W0Qb">
+        <property role="3pANFR" value="Naam" />
+        <ref role="21W8SW" node="1cHBqfXVVF2" resolve="Waarde" />
+        <node concept="35pc1T" id="652HH6jgSMz" role="lGtFl">
+          <node concept="16K2u0" id="652HH6jgSM_" role="3qQBGW">
+            <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186599" />
+            <property role="16H$SI" value="Enumeratiewaarde" />
+          </node>
+        </node>
+        <node concept="2dTAK3" id="4tCHsXghYAD" role="2dTRZp">
+          <property role="TrG5h" value="TAG1" />
+          <property role="2dTALi" value="Enumeratiewaarde" />
+        </node>
+      </node>
+      <node concept="2R$z7" id="1cHBqfXVV_z" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="35pc1T" id="1cHBqfXVVFf" role="lGtFl">
+        <node concept="16K2u0" id="1cHBqfXVVFi" role="3qQBGW">
+          <property role="16K2u7" value="http://127.0.0.1:63320/node?ref=r%3A767fe68e-6fe6-49a4-aaaa-dd884f96882d%28bronverwijzingen%29%2F1381933988338186589" />
+          <property role="16H$SI" value="MappedEnumType" />
+        </node>
+      </node>
+      <node concept="2dTAK3" id="2v$zA9yLaKj" role="2dTRZp">
+        <property role="TrG5h" value="TAG1" />
+        <property role="2dTALi" value="MappedEnumType" />
+      </node>
+    </node>
   </node>
 </model>
 

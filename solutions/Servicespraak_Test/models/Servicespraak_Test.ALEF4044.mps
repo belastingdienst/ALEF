@@ -456,49 +456,6 @@
       <ref role="1fpn6W" node="1Kvyv0RfN_S" resolve="kleinkind" />
     </node>
   </node>
-  <node concept="21W8SK" id="3FVRUQEHUNp">
-    <property role="TrG5h" value="Familierol" />
-    <ref role="21W8SN" node="1Kvyv0RfNh$" resolve="Familierol" />
-    <node concept="2R$z7" id="3FVRUQEHWCe" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCh" role="21W0Qb">
-      <property role="3pANFR" value="Opa" />
-      <ref role="21W8SW" node="1Kvyv0RfNjo" resolve="Opa" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCi" role="21W0Qb">
-      <property role="3pANFR" value="Oma" />
-      <ref role="21W8SW" node="1Kvyv0RfNjY" resolve="Oma" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCj" role="21W0Qb">
-      <property role="3pANFR" value="Grootouder" />
-      <ref role="21W8SW" node="1Kvyv0RfNz3" resolve="Grootouder" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCk" role="21W0Qb">
-      <property role="3pANFR" value="Vader" />
-      <ref role="21W8SW" node="1Kvyv0RfNj2" resolve="Vader" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCl" role="21W0Qb">
-      <property role="3pANFR" value="Moeder" />
-      <ref role="21W8SW" node="1Kvyv0RfNks" resolve="Moeder" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCm" role="21W0Qb">
-      <property role="3pANFR" value="Ouder" />
-      <ref role="21W8SW" node="1Kvyv0RfNzE" resolve="Ouder" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCn" role="21W0Qb">
-      <property role="3pANFR" value="Zoon" />
-      <ref role="21W8SW" node="1Kvyv0RfNiy" resolve="Zoon" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCo" role="21W0Qb">
-      <property role="3pANFR" value="Dochter" />
-      <ref role="21W8SW" node="1Kvyv0RfNla" resolve="Dochter" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHWCp" role="21W0Qb">
-      <property role="3pANFR" value="Kind" />
-      <ref role="21W8SW" node="1Kvyv0RfN$l" resolve="Kind" />
-    </node>
-  </node>
   <node concept="3dMsQ2" id="1Kvyv0RfU5i">
     <property role="3dMsO8" value="Familietest" />
     <ref role="2_MxLh" node="4pW_K7Z9RIs" resolve="DecisionService" />
@@ -1408,44 +1365,6 @@
     </node>
     <node concept="1uxNW$" id="1Kvyv0RfNRq" role="2bv6Cn" />
   </node>
-  <node concept="21W8SK" id="3FVRUQEHXfu">
-    <property role="TrG5h" value="Geslacht" />
-    <ref role="21W8SN" node="1Kvyv0RfNwb" resolve="Geslacht" />
-    <node concept="2R$z7" id="3FVRUQEHYtp" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHYKT" role="21W0Qb">
-      <property role="3pANFR" value="Man" />
-      <ref role="21W8SW" node="1Kvyv0RfNy7" resolve="Man" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHYKU" role="21W0Qb">
-      <property role="3pANFR" value="Vrouw" />
-      <ref role="21W8SW" node="1Kvyv0RfNyf" resolve="Vrouw" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHYKV" role="21W0Qb">
-      <property role="3pANFR" value="Anders" />
-      <ref role="21W8SW" node="1Kvyv0RfNyx" resolve="Anders" />
-    </node>
-  </node>
-  <node concept="21W8SK" id="3FVRUQEHZnU">
-    <property role="TrG5h" value="Huisdier" />
-    <ref role="21W8SN" node="1Kvyv0RfNQB" resolve="Dier" />
-    <node concept="2R$z7" id="3FVRUQEHZYT" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHZYW" role="21W0Qb">
-      <property role="3pANFR" value="Hond" />
-      <ref role="21W8SW" node="1Kvyv0RfNSh" resolve="Hond" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHZYX" role="21W0Qb">
-      <property role="3pANFR" value="Kat" />
-      <ref role="21W8SW" node="1Kvyv0RfNSs" resolve="Kat" />
-    </node>
-    <node concept="21W8SX" id="3FVRUQEHZYY" role="21W0Qb">
-      <property role="3pANFR" value="Konijn" />
-      <ref role="21W8SW" node="1Kvyv0RfNSC" resolve="Konijn" />
-    </node>
-  </node>
   <node concept="2785BU" id="1Kvyv0RfU00">
     <property role="TrG5h" value="Huisdieruit" />
     <ref role="1Ig6_r" node="1Kvyv0RfNPs" resolve="Huisdier" />
@@ -2149,6 +2068,87 @@
       <node concept="THod0" id="37jOHKX15hd" role="3AW66m" />
       <node concept="2R$z7" id="37jOHKX15gb" role="2KWIQ6">
         <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+    <node concept="21W8SK" id="3FVRUQEHUNp" role="1HAOa1">
+      <property role="TrG5h" value="Familierol" />
+      <ref role="21W8SN" node="1Kvyv0RfNh$" resolve="Familierol" />
+      <node concept="2R$z7" id="3FVRUQEHWCe" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCh" role="21W0Qb">
+        <property role="3pANFR" value="Opa" />
+        <ref role="21W8SW" node="1Kvyv0RfNjo" resolve="Opa" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCi" role="21W0Qb">
+        <property role="3pANFR" value="Oma" />
+        <ref role="21W8SW" node="1Kvyv0RfNjY" resolve="Oma" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCj" role="21W0Qb">
+        <property role="3pANFR" value="Grootouder" />
+        <ref role="21W8SW" node="1Kvyv0RfNz3" resolve="Grootouder" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCk" role="21W0Qb">
+        <property role="3pANFR" value="Vader" />
+        <ref role="21W8SW" node="1Kvyv0RfNj2" resolve="Vader" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCl" role="21W0Qb">
+        <property role="3pANFR" value="Moeder" />
+        <ref role="21W8SW" node="1Kvyv0RfNks" resolve="Moeder" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCm" role="21W0Qb">
+        <property role="3pANFR" value="Ouder" />
+        <ref role="21W8SW" node="1Kvyv0RfNzE" resolve="Ouder" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCn" role="21W0Qb">
+        <property role="3pANFR" value="Zoon" />
+        <ref role="21W8SW" node="1Kvyv0RfNiy" resolve="Zoon" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCo" role="21W0Qb">
+        <property role="3pANFR" value="Dochter" />
+        <ref role="21W8SW" node="1Kvyv0RfNla" resolve="Dochter" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHWCp" role="21W0Qb">
+        <property role="3pANFR" value="Kind" />
+        <ref role="21W8SW" node="1Kvyv0RfN$l" resolve="Kind" />
+      </node>
+    </node>
+    <node concept="21W8SK" id="3FVRUQEHXfu" role="1HAOa1">
+      <property role="TrG5h" value="Geslacht" />
+      <ref role="21W8SN" node="1Kvyv0RfNwb" resolve="Geslacht" />
+      <node concept="2R$z7" id="3FVRUQEHYtp" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHYKT" role="21W0Qb">
+        <property role="3pANFR" value="Man" />
+        <ref role="21W8SW" node="1Kvyv0RfNy7" resolve="Man" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHYKU" role="21W0Qb">
+        <property role="3pANFR" value="Vrouw" />
+        <ref role="21W8SW" node="1Kvyv0RfNyf" resolve="Vrouw" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHYKV" role="21W0Qb">
+        <property role="3pANFR" value="Anders" />
+        <ref role="21W8SW" node="1Kvyv0RfNyx" resolve="Anders" />
+      </node>
+    </node>
+    <node concept="21W8SK" id="3FVRUQEHZnU" role="1HAOa1">
+      <property role="TrG5h" value="Huisdier" />
+      <ref role="21W8SN" node="1Kvyv0RfNQB" resolve="Dier" />
+      <node concept="2R$z7" id="3FVRUQEHZYT" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHZYW" role="21W0Qb">
+        <property role="3pANFR" value="Hond" />
+        <ref role="21W8SW" node="1Kvyv0RfNSh" resolve="Hond" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHZYX" role="21W0Qb">
+        <property role="3pANFR" value="Kat" />
+        <ref role="21W8SW" node="1Kvyv0RfNSs" resolve="Kat" />
+      </node>
+      <node concept="21W8SX" id="3FVRUQEHZYY" role="21W0Qb">
+        <property role="3pANFR" value="Konijn" />
+        <ref role="21W8SW" node="1Kvyv0RfNSC" resolve="Konijn" />
       </node>
     </node>
   </node>

@@ -672,25 +672,25 @@
       <ref role="1IJyWM" node="1FhlTMOwMp7" resolve="tekst" />
     </node>
   </node>
-  <node concept="21W8SK" id="7E49IyJ3r1c">
-    <property role="TrG5h" value="Type" />
-    <ref role="21W8SN" node="1FhlTMOwMnR" resolve="Type" />
-    <node concept="2R$z7" id="7E49IyJ3r1d" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="7E49IyJ3r1e" role="21W0Qb">
-      <property role="3pANFR" value="A" />
-      <ref role="21W8SW" node="1FhlTMOwMop" resolve="A" />
-    </node>
-    <node concept="21W8SX" id="7E49IyJ3r1f" role="21W0Qb">
-      <property role="3pANFR" value="B" />
-      <ref role="21W8SW" node="1FhlTMOwMox" resolve="B" />
-    </node>
-  </node>
   <node concept="1RZ3w3" id="5bgBVD92OG$">
     <property role="TrG5h" value="nietdeclaratiefalsdeclaratief mappings" />
     <node concept="21z$$Y" id="7E49IyJ3r1g" role="1HAOa1">
       <ref role="21z$$T" node="7E49IyJ3r1c" resolve="Type" />
+    </node>
+    <node concept="21W8SK" id="7E49IyJ3r1c" role="1HAOa1">
+      <property role="TrG5h" value="Type" />
+      <ref role="21W8SN" node="1FhlTMOwMnR" resolve="Type" />
+      <node concept="2R$z7" id="7E49IyJ3r1d" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="7E49IyJ3r1e" role="21W0Qb">
+        <property role="3pANFR" value="A" />
+        <ref role="21W8SW" node="1FhlTMOwMop" resolve="A" />
+      </node>
+      <node concept="21W8SX" id="7E49IyJ3r1f" role="21W0Qb">
+        <property role="3pANFR" value="B" />
+        <ref role="21W8SW" node="1FhlTMOwMox" resolve="B" />
+      </node>
     </node>
   </node>
 </model>

@@ -14,11 +14,17 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
+        <reference id="1070055650356740564" name="context" index="3vG5w_" />
+      </concept>
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+      <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
+        <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
@@ -1578,25 +1584,6 @@
       <ref role="1IJyWM" to="89um:72jBGMaJ$DM" resolve="datumtijd" />
     </node>
   </node>
-  <node concept="21W8SK" id="7E49IyJ3rkk">
-    <property role="TrG5h" value="Enumeratiezondermappeddatatype" />
-    <ref role="21W8SN" to="89um:1_AtOrNUdMp" resolve="EnumeratieZonderMappedDataType" />
-    <node concept="2R$z7" id="7E49IyJ3rkl" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="7E49IyJ3rkm" role="21W0Qb">
-      <property role="3pANFR" value="unMapped1" />
-      <ref role="21W8SW" to="89um:1_AtOrNUedD" resolve="un-Mapped1" />
-    </node>
-    <node concept="21W8SX" id="7E49IyJ3rkn" role="21W0Qb">
-      <property role="3pANFR" value="UnmapPedB" />
-      <ref role="21W8SW" to="89um:1_AtOrNUeis" resolve="Unmap pedB" />
-    </node>
-    <node concept="21W8SX" id="7E49IyJ3rko" role="21W0Qb">
-      <property role="3pANFR" value="unmappedC" />
-      <ref role="21W8SW" to="89um:2vYEUgDWPAq" resolve="un'mapped&quot;C" />
-    </node>
-  </node>
   <node concept="1RZ3w3" id="5bgBVD92OHe">
     <property role="TrG5h" value="orderservice mappings" />
     <node concept="3AW6rv" id="6Ylaq4fwxCm" role="1HAOa1">
@@ -1727,6 +1714,9 @@
         <property role="2RIz2" value="9VpsLPq6bs/double" />
       </node>
     </node>
+    <node concept="3vG5wy" id="5EC6faJpLv1" role="3vG5wf">
+      <ref role="3vG5w_" to="5va0:5EC6faJpLuZ" resolve="gedeelde mappings" />
+    </node>
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OHg">
     <property role="TrG5h" value="alef__400__service mappings" />
@@ -1748,6 +1738,9 @@
       <node concept="2R$z7" id="1FmM_S9Jh1D" role="2KWIQ6">
         <property role="2RIz2" value="9VpsLPq63b/long" />
       </node>
+    </node>
+    <node concept="3vG5wy" id="5EC6faJpLv0" role="3vG5wf">
+      <ref role="3vG5w_" to="5va0:5EC6faJpLuZ" resolve="gedeelde mappings" />
     </node>
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OHh">
@@ -1825,11 +1818,33 @@
         <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
+    <node concept="21W8SK" id="7E49IyJ3rkk" role="1HAOa1">
+      <property role="TrG5h" value="Enumeratiezondermappeddatatype" />
+      <ref role="21W8SN" to="89um:1_AtOrNUdMp" resolve="EnumeratieZonderMappedDataType" />
+      <node concept="2R$z7" id="7E49IyJ3rkl" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="7E49IyJ3rkm" role="21W0Qb">
+        <property role="3pANFR" value="unMapped1" />
+        <ref role="21W8SW" to="89um:1_AtOrNUedD" resolve="un-Mapped1" />
+      </node>
+      <node concept="21W8SX" id="7E49IyJ3rkn" role="21W0Qb">
+        <property role="3pANFR" value="UnmapPedB" />
+        <ref role="21W8SW" to="89um:1_AtOrNUeis" resolve="Unmap pedB" />
+      </node>
+      <node concept="21W8SX" id="7E49IyJ3rko" role="21W0Qb">
+        <property role="3pANFR" value="unmappedC" />
+        <ref role="21W8SW" to="89um:2vYEUgDWPAq" resolve="un'mapped&quot;C" />
+      </node>
+    </node>
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OHk">
     <property role="TrG5h" value="booleanmappingservice mappings" />
     <node concept="21z$$Y" id="3zn7YmyeX_n" role="1HAOa1">
       <ref role="21z$$T" to="5va0:3zn7YmwOc$q" resolve="Mapping_AckNack" />
+    </node>
+    <node concept="3vG5wy" id="5EC6faJpLv2" role="3vG5wf">
+      <ref role="3vG5w_" to="5va0:5EC6faJpLuZ" resolve="gedeelde mappings" />
     </node>
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OHl">

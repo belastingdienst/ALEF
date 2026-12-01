@@ -1220,37 +1220,6 @@
       </node>
     </node>
   </node>
-  <node concept="21W8SK" id="5er0K_cmV0p">
-    <property role="TrG5h" value="relatie" />
-    <ref role="21W8SN" node="71cA9DJB$cw" resolve="type relatie" />
-    <node concept="2R$z7" id="1DLg2uv_UZ0" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="5er0K_cmVfO" role="21W0Qb">
-      <property role="3pANFR" value="echtgenoot" />
-      <ref role="21W8SW" node="71cA9DJB__7" resolve="echtgenoot" />
-    </node>
-    <node concept="21W8SX" id="5er0K_cmVfP" role="21W0Qb">
-      <property role="3pANFR" value="kind" />
-      <ref role="21W8SW" node="71cA9DJCiuM" resolve="kind" />
-    </node>
-    <node concept="21W8SX" id="5er0K_cmVfQ" role="21W0Qb">
-      <property role="3pANFR" value="partner" />
-      <ref role="21W8SW" node="71cA9DJCmWj" resolve="partner" />
-    </node>
-    <node concept="21W8SX" id="5er0K_cmVfR" role="21W0Qb">
-      <property role="3pANFR" value="broerzus" />
-      <ref role="21W8SW" node="71cA9DJCiNK" resolve="broer/zus" />
-    </node>
-    <node concept="21W8SX" id="5er0K_cmVfS" role="21W0Qb">
-      <property role="3pANFR" value="grootouder" />
-      <ref role="21W8SW" node="71cA9DJCiTg" resolve="(groot)ouder" />
-    </node>
-    <node concept="21W8SX" id="5er0K_cmVfT" role="21W0Qb">
-      <property role="3pANFR" value="Anders" />
-      <ref role="21W8SW" node="71cA9DJCk__" resolve="Anders" />
-    </node>
-  </node>
   <node concept="2785BU" id="5er0K_coBqU">
     <property role="TrG5h" value="uitvoer_erfgenaam" />
     <ref role="1Ig6_r" node="71cA9DJBr4y" resolve="erfgenaam" />
@@ -11219,6 +11188,37 @@
     </node>
     <node concept="21z$$Y" id="5er0K_cmWj0" role="1HAOa1">
       <ref role="21z$$T" node="5er0K_cmV0p" resolve="relatie" />
+    </node>
+    <node concept="21W8SK" id="5er0K_cmV0p" role="1HAOa1">
+      <property role="TrG5h" value="relatie" />
+      <ref role="21W8SN" node="71cA9DJB$cw" resolve="type relatie" />
+      <node concept="2R$z7" id="1DLg2uv_UZ0" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="5er0K_cmVfO" role="21W0Qb">
+        <property role="3pANFR" value="echtgenoot" />
+        <ref role="21W8SW" node="71cA9DJB__7" resolve="echtgenoot" />
+      </node>
+      <node concept="21W8SX" id="5er0K_cmVfP" role="21W0Qb">
+        <property role="3pANFR" value="kind" />
+        <ref role="21W8SW" node="71cA9DJCiuM" resolve="kind" />
+      </node>
+      <node concept="21W8SX" id="5er0K_cmVfQ" role="21W0Qb">
+        <property role="3pANFR" value="partner" />
+        <ref role="21W8SW" node="71cA9DJCmWj" resolve="partner" />
+      </node>
+      <node concept="21W8SX" id="5er0K_cmVfR" role="21W0Qb">
+        <property role="3pANFR" value="broerzus" />
+        <ref role="21W8SW" node="71cA9DJCiNK" resolve="broer/zus" />
+      </node>
+      <node concept="21W8SX" id="5er0K_cmVfS" role="21W0Qb">
+        <property role="3pANFR" value="grootouder" />
+        <ref role="21W8SW" node="71cA9DJCiTg" resolve="(groot)ouder" />
+      </node>
+      <node concept="21W8SX" id="5er0K_cmVfT" role="21W0Qb">
+        <property role="3pANFR" value="Anders" />
+        <ref role="21W8SW" node="71cA9DJCk__" resolve="Anders" />
+      </node>
     </node>
   </node>
 </model>

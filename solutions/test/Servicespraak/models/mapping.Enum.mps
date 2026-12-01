@@ -241,21 +241,6 @@
     </node>
     <node concept="1uxNW$" id="de3ECUValb" role="1HSqhF" />
   </node>
-  <node concept="21W8SK" id="de3ECUVanX">
-    <property role="TrG5h" value="Bron" />
-    <ref role="21W8SN" node="de3ECUV9Bg" resolve="Bron" />
-    <node concept="2R$z7" id="de3ECUVb6B" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="de3ECUVb6E" role="21W0Qb">
-      <property role="3pANFR" value="BRIEF" />
-      <ref role="21W8SW" node="de3ECUV9BN" resolve="Brief" />
-    </node>
-    <node concept="21W8SX" id="de3ECUVb6F" role="21W0Qb">
-      <property role="3pANFR" value="EMAIL" />
-      <ref role="21W8SW" node="de3ECUV9C7" resolve="E-mail" />
-    </node>
-  </node>
   <node concept="2785BV" id="de3ECUVb7N">
     <property role="TrG5h" value="Bericht__invoer" />
     <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
@@ -339,6 +324,21 @@
     <property role="TrG5h" value="enummappingservice mappings" />
     <node concept="21z$$Y" id="de3ECUVjmH" role="1HAOa1">
       <ref role="21z$$T" node="de3ECUVanX" resolve="Bron" />
+    </node>
+    <node concept="21W8SK" id="de3ECUVanX" role="1HAOa1">
+      <property role="TrG5h" value="Bron" />
+      <ref role="21W8SN" node="de3ECUV9Bg" resolve="Bron" />
+      <node concept="2R$z7" id="de3ECUVb6B" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="de3ECUVb6E" role="21W0Qb">
+        <property role="3pANFR" value="BRIEF" />
+        <ref role="21W8SW" node="de3ECUV9BN" resolve="Brief" />
+      </node>
+      <node concept="21W8SX" id="de3ECUVb6F" role="21W0Qb">
+        <property role="3pANFR" value="EMAIL" />
+        <ref role="21W8SW" node="de3ECUV9C7" resolve="E-mail" />
+      </node>
     </node>
   </node>
 </model>

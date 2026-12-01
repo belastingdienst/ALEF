@@ -735,21 +735,6 @@
     </node>
     <node concept="1uxNW$" id="4iFU35IB4dB" role="1HSqhF" />
   </node>
-  <node concept="21W8SK" id="4iFU35IATh7">
-    <property role="TrG5h" value="mapping" />
-    <ref role="21W8SN" node="64mv_d6$Niv" resolve="EnumDomein" />
-    <node concept="2R$z7" id="4iFU35IAUck" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="4iFU35IAUcn" role="21W0Qb">
-      <property role="3pANFR" value="extern" />
-      <ref role="21W8SW" node="64mv_d6$NnM" resolve="Intern" />
-    </node>
-    <node concept="21W8SX" id="4iFU35IB4r7" role="21W0Qb">
-      <property role="3pANFR" value="ongebruikt" />
-      <ref role="21W8SW" node="4cF7YWzgnJr" resolve="Ongebruikt" />
-    </node>
-  </node>
   <node concept="1RZ3w3" id="5bgBVD92OGh">
     <property role="TrG5h" value="voerinvoeruit mappings" />
     <node concept="3AW6rv" id="5e52nRBhtIm" role="1HAOa1">
@@ -760,6 +745,21 @@
     </node>
     <node concept="21z$$Y" id="4iFU35IB0Ci" role="1HAOa1">
       <ref role="21z$$T" node="4iFU35IATh7" resolve="mapping" />
+    </node>
+    <node concept="21W8SK" id="4iFU35IATh7" role="1HAOa1">
+      <property role="TrG5h" value="mapping" />
+      <ref role="21W8SN" node="64mv_d6$Niv" resolve="EnumDomein" />
+      <node concept="2R$z7" id="4iFU35IAUck" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="4iFU35IAUcn" role="21W0Qb">
+        <property role="3pANFR" value="extern" />
+        <ref role="21W8SW" node="64mv_d6$NnM" resolve="Intern" />
+      </node>
+      <node concept="21W8SX" id="4iFU35IB4r7" role="21W0Qb">
+        <property role="3pANFR" value="ongebruikt" />
+        <ref role="21W8SW" node="4cF7YWzgnJr" resolve="Ongebruikt" />
+      </node>
     </node>
   </node>
 </model>

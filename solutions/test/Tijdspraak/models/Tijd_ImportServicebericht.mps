@@ -1078,22 +1078,6 @@
       <ref role="1fpn6W" node="11xkn7k4fig" resolve="subdoorgeefluik" />
     </node>
   </node>
-  <node concept="21W8SK" id="11xkn7k4foX">
-    <property role="3GE5qa" value="service" />
-    <property role="TrG5h" value="mappedEnumeratie" />
-    <ref role="21W8SN" node="11xkn7k4fhS" resolve="Enumeratie" />
-    <node concept="2R$z7" id="11xkn7k4foY" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-    <node concept="21W8SX" id="11xkn7k4foZ" role="21W0Qb">
-      <property role="3pANFR" value="enum1" />
-      <ref role="21W8SW" node="11xkn7k4fiC" resolve="enum 1" />
-    </node>
-    <node concept="21W8SX" id="11xkn7k4fp0" role="21W0Qb">
-      <property role="3pANFR" value="enum2" />
-      <ref role="21W8SW" node="11xkn7k4fiD" resolve="enum 2" />
-    </node>
-  </node>
   <node concept="2785BU" id="11xkn7k4fp1">
     <property role="3GE5qa" value="service" />
     <property role="TrG5h" value="Subpakjeuit" />
@@ -3050,6 +3034,22 @@
         <node concept="1EQTEq" id="11xkn7k4flT" role="3z9IK">
           <property role="3e6Tb2" value="99999" />
         </node>
+      </node>
+    </node>
+    <node concept="21W8SK" id="11xkn7k4foX" role="1HAOa1">
+      <property role="3GE5qa" value="service" />
+      <property role="TrG5h" value="mappedEnumeratie" />
+      <ref role="21W8SN" node="11xkn7k4fhS" resolve="Enumeratie" />
+      <node concept="2R$z7" id="11xkn7k4foY" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+      <node concept="21W8SX" id="11xkn7k4foZ" role="21W0Qb">
+        <property role="3pANFR" value="enum1" />
+        <ref role="21W8SW" node="11xkn7k4fiC" resolve="enum 1" />
+      </node>
+      <node concept="21W8SX" id="11xkn7k4fp0" role="21W0Qb">
+        <property role="3pANFR" value="enum2" />
+        <ref role="21W8SW" node="11xkn7k4fiD" resolve="enum 2" />
       </node>
     </node>
   </node>
