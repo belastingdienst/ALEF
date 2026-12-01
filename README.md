@@ -14,7 +14,7 @@ See for more information:
 
 Make sure you have the following dependencies installed on your system:
 
-* OpenJDK 17 or newer.
+* OpenJDK 25 or newer.
 * Maven.
 * Zensical (optional), this is for the documentation
 
@@ -24,7 +24,7 @@ you wil find a distribution for Windows, Linux and MacOS to use.
 ## Developing
 
 1. Make sure you installed the following software on your system:
-   * OpenJDK 17 or newer.
+   * OpenJDK 25 or newer.
    * Maven.
 2. Make sure you install [Jetbrains MPS](http://jetbrains.com/mps/) 
    see the [version-mps.txt](versionMPS.txt) file for the version to use.
