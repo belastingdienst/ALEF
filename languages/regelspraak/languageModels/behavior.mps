@@ -217,6 +217,7 @@
       </concept>
       <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu">
         <property id="1075300953594" name="abstractClass" index="1sVAO0" />
+        <property id="1221565133444" name="isFinal" index="1EXbeo" />
         <child id="1165602531693" name="superclass" index="1zkMxy" />
       </concept>
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
@@ -12382,6 +12383,214 @@
               <node concept="13iPFW" id="1AB2U6gkLqZ" role="2Oq$k0" />
               <node concept="3TrcHB" id="1AB2U6gkM8f" role="2OqNvi">
                 <ref role="3TsBF5" to="m234:4WetKT2PzqF" resolve="hoeAfTeRonden" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="3jTTg$ArFJa" role="13h7CS">
+      <property role="TrG5h" value="isAantalDecimalenSingular" />
+      <node concept="3Tm1VV" id="3jTTg$ArFJb" role="1B3o_S" />
+      <node concept="10P_77" id="3jTTg$ArGcJ" role="3clF45" />
+      <node concept="3clFbS" id="3jTTg$ArFJd" role="3clF47">
+        <node concept="3cpWs6" id="dXdvf$c0NI" role="3cqZAp">
+          <node concept="3clFbC" id="dXdvf$c3rm" role="3cqZAk">
+            <node concept="3cmrfG" id="dXdvf$c46n" role="3uHU7w">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="dXdvf$c17C" role="3uHU7B">
+              <node concept="13iPFW" id="dXdvf$c0Sy" role="2Oq$k0" />
+              <node concept="3TrcHB" id="dXdvf$c1yR" role="2OqNvi">
+                <ref role="3TsBF5" to="m234:6NL0NB_CwIQ" resolve="aantalDecimalen" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="3JRruObwBoN" role="13h7CS">
+      <property role="TrG5h" value="isTallenGeselecteerd" />
+      <node concept="3Tm1VV" id="3JRruObwBoO" role="1B3o_S" />
+      <node concept="10P_77" id="3JRruObwBO6" role="3clF45" />
+      <node concept="3clFbS" id="3JRruObwBoQ" role="3clF47">
+        <node concept="3cpWs6" id="3JRruObwBPd" role="3cqZAp">
+          <node concept="3eOVzh" id="3JRruObwDvN" role="3cqZAk">
+            <node concept="3cmrfG" id="3JRruObwDza" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="2OqwBi" id="3JRruObwC4Z" role="3uHU7B">
+              <node concept="13iPFW" id="3JRruObwBPT" role="2Oq$k0" />
+              <node concept="3TrcHB" id="3JRruObwCsf" role="2OqNvi">
+                <ref role="3TsBF5" to="m234:6NL0NB_CwIQ" resolve="aantalDecimalen" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="2FAlTN$JsW3" role="13h7CS">
+      <property role="TrG5h" value="isGeheelGetalGeselecteerd" />
+      <node concept="3Tm1VV" id="2FAlTN$JsW4" role="1B3o_S" />
+      <node concept="10P_77" id="2FAlTN$JsW5" role="3clF45" />
+      <node concept="3clFbS" id="2FAlTN$JsW6" role="3clF47">
+        <node concept="3cpWs6" id="2FAlTN$JsW7" role="3cqZAp">
+          <node concept="3clFbC" id="2FAlTN$Juac" role="3cqZAk">
+            <node concept="2OqwBi" id="2FAlTN$JsWa" role="3uHU7B">
+              <node concept="13iPFW" id="2FAlTN$JsWb" role="2Oq$k0" />
+              <node concept="3TrcHB" id="2FAlTN$JsWc" role="2OqNvi">
+                <ref role="3TsBF5" to="m234:6NL0NB_CwIQ" resolve="aantalDecimalen" />
+              </node>
+            </node>
+            <node concept="3cmrfG" id="2FAlTN$JsW9" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="2FAlTNNtdSL" role="13h7CS">
+      <property role="TrG5h" value="isDecimalenGeselecteerd" />
+      <node concept="3Tm1VV" id="2FAlTNNtdSM" role="1B3o_S" />
+      <node concept="10P_77" id="2FAlTNNtetz" role="3clF45" />
+      <node concept="3clFbS" id="2FAlTNNtdSO" role="3clF47">
+        <node concept="3cpWs6" id="2FAlTNNteDw" role="3cqZAp">
+          <node concept="3eOSWO" id="2FAlTNNth03" role="3cqZAk">
+            <node concept="3cmrfG" id="2FAlTNNth06" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="2OqwBi" id="2FAlTNNteUv" role="3uHU7B">
+              <node concept="13iPFW" id="2FAlTNNteFp" role="2Oq$k0" />
+              <node concept="3TrcHB" id="2FAlTNNtfTK" role="2OqNvi">
+                <ref role="3TsBF5" to="m234:6NL0NB_CwIQ" resolve="aantalDecimalen" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="2Bo1A47tmW3" role="13h7CS">
+      <property role="TrG5h" value="resultaatDecimalen" />
+      <node concept="3Tm1VV" id="2Bo1A47tmW4" role="1B3o_S" />
+      <node concept="10Oyi0" id="2Bo1A47totB" role="3clF45" />
+      <node concept="3clFbS" id="2Bo1A47tmW6" role="3clF47">
+        <node concept="3SKdUt" id="2Bo1A47tp2t" role="3cqZAp">
+          <node concept="1PaTwC" id="2Bo1A47tp2u" role="1aUNEU">
+            <node concept="3oM_SD" id="2Bo1A47tLYA" role="1PaTwD">
+              <property role="3oM_SC" value="het" />
+            </node>
+            <node concept="3oM_SD" id="5a7KXzTZYyV" role="1PaTwD">
+              <property role="3oM_SC" value="resultaat" />
+            </node>
+            <node concept="3oM_SD" id="5a7KXzTZYD4" role="1PaTwD">
+              <property role="3oM_SC" value="van" />
+            </node>
+            <node concept="3oM_SD" id="5a7KXzTZYDl" role="1PaTwD">
+              <property role="3oM_SC" value="afronding" />
+            </node>
+            <node concept="3oM_SD" id="5a7KXzTZFes" role="1PaTwD">
+              <property role="3oM_SC" value="op" />
+            </node>
+            <node concept="3oM_SD" id="5a7KXzTZFeH" role="1PaTwD">
+              <property role="3oM_SC" value="tallen" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47tpev" role="1PaTwD">
+              <property role="3oM_SC" value="(waar" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A48RK2r" role="1PaTwD">
+              <property role="3oM_SC" value="aantalDecimaen" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47tqZG" role="1PaTwD">
+              <property role="3oM_SC" value="&lt;" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47tr64" role="1PaTwD">
+              <property role="3oM_SC" value="0)" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47trv3" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47tr$V" role="1PaTwD">
+              <property role="3oM_SC" value="altijd" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47trFN" role="1PaTwD">
+              <property role="3oM_SC" value="een" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47trLV" role="1PaTwD">
+              <property role="3oM_SC" value="geheel" />
+            </node>
+            <node concept="3oM_SD" id="2Bo1A47trSj" role="1PaTwD">
+              <property role="3oM_SC" value="getal" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="2Bo1A47tBNH" role="3cqZAp">
+          <node concept="2YIFZM" id="2Bo1A47tvtm" role="3cqZAk">
+            <ref role="37wK5l" to="wyt6:~Math.max(int,int)" resolve="max" />
+            <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+            <node concept="3cmrfG" id="2Bo1A47tvzE" role="37wK5m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="2OqwBi" id="2Bo1A47t$4B" role="37wK5m">
+              <node concept="13iPFW" id="2Bo1A47tz9e" role="2Oq$k0" />
+              <node concept="3TrcHB" id="2Bo1A47t_$k" role="2OqNvi">
+                <ref role="3TsBF5" to="m234:6NL0NB_CwIQ" resolve="aantalDecimalen" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="13i0hz" id="4HmLHo98JDb" role="13h7CS">
+      <property role="TrG5h" value="getAfrondingLabel" />
+      <node concept="3Tm1VV" id="4HmLHo98JDc" role="1B3o_S" />
+      <node concept="17QB3L" id="4HmLHo98Kdx" role="3clF45" />
+      <node concept="3clFbS" id="4HmLHo98JDe" role="3clF47">
+        <node concept="3clFbJ" id="4HmLHo98Kf2" role="3cqZAp">
+          <node concept="3clFbS" id="4HmLHo98Kf4" role="3clFbx">
+            <node concept="3cpWs6" id="4HmLHo98RxN" role="3cqZAp">
+              <node concept="10M0yZ" id="B05gQOLDnH" role="3cqZAk">
+                <ref role="3cqZAo" node="B05gQOLqf5" resolve="TAL" />
+                <ref role="1PxDUh" node="4HmLHo98HKV" resolve="AfrondingLabels" />
+              </node>
+            </node>
+          </node>
+          <node concept="2OqwBi" id="3JRruOfNnRp" role="3clFbw">
+            <node concept="13iPFW" id="3JRruOfNnBq" role="2Oq$k0" />
+            <node concept="2qgKlT" id="3JRruOfNoAJ" role="2OqNvi">
+              <ref role="37wK5l" node="3JRruObwBoN" resolve="isTallenGeselecteerd" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2FAlTN$Jnkb" role="3cqZAp">
+          <node concept="3clFbS" id="2FAlTN$Jnkd" role="3clFbx">
+            <node concept="3cpWs6" id="2FAlTN$Jw3V" role="3cqZAp">
+              <node concept="10M0yZ" id="2FAlTN$Jy3G" role="3cqZAk">
+                <ref role="3cqZAo" node="2FAlTN$Jks1" resolve="GEHEEL_GETAL" />
+                <ref role="1PxDUh" node="4HmLHo98HKV" resolve="AfrondingLabels" />
+              </node>
+            </node>
+          </node>
+          <node concept="2OqwBi" id="2FAlTN$JuZH" role="3clFbw">
+            <node concept="13iPFW" id="2FAlTN$JuJv" role="2Oq$k0" />
+            <node concept="2qgKlT" id="2FAlTN$JvZ7" role="2OqNvi">
+              <ref role="37wK5l" node="2FAlTN$JsW3" resolve="isGeheelGetalGeselecteerd" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="4HmLHo98Tha" role="3cqZAp">
+          <node concept="3K4zz7" id="4HmLHo98VUi" role="3clFbG">
+            <node concept="10M0yZ" id="4HmLHo98Wsg" role="3K4E3e">
+              <ref role="3cqZAo" node="4HmLHo98HTw" resolve="DECIMAAL" />
+              <ref role="1PxDUh" node="4HmLHo98HKV" resolve="AfrondingLabels" />
+            </node>
+            <node concept="10M0yZ" id="4HmLHo98WIG" role="3K4GZi">
+              <ref role="3cqZAo" node="4HmLHo98HUM" resolve="DECIMALEN" />
+              <ref role="1PxDUh" node="4HmLHo98HKV" resolve="AfrondingLabels" />
+            </node>
+            <node concept="2OqwBi" id="4HmLHo98THy" role="3K4Cdx">
+              <node concept="13iPFW" id="4HmLHo98Th8" role="2Oq$k0" />
+              <node concept="2qgKlT" id="4HmLHo98VkD" role="2OqNvi">
+                <ref role="37wK5l" node="3jTTg$ArFJa" resolve="isAantalDecimalenSingular" />
               </node>
             </node>
           </node>
@@ -44056,9 +44265,8 @@
                 </node>
                 <node concept="2OqwBi" id="7PSFuwxfVCg" role="3uHU7B">
                   <node concept="2ShNRf" id="7PSFuwxfSWZ" role="2Oq$k0">
-                    <node concept="HV5vD" id="1qWBFiA4_vk" role="2ShVmc">
-                      <property role="373rjd" value="true" />
-                      <ref role="HV5vE" node="7vvASeMY5X8" resolve="ExpressieComparer" />
+                    <node concept="1pGfFk" id="IehQeL6Sxn" role="2ShVmc">
+                      <ref role="37wK5l" node="7I2GI8t2RNS" resolve="ExpressieComparer" />
                     </node>
                   </node>
                   <node concept="liA8E" id="7PSFuwxfVM0" role="2OqNvi">
@@ -44141,9 +44349,8 @@
                 </node>
                 <node concept="2OqwBi" id="7PSFuwxg48W" role="3uHU7B">
                   <node concept="2ShNRf" id="7PSFuwxg48X" role="2Oq$k0">
-                    <node concept="HV5vD" id="1qWBFiA4_Gz" role="2ShVmc">
-                      <property role="373rjd" value="true" />
-                      <ref role="HV5vE" node="7vvASeMY5X8" resolve="ExpressieComparer" />
+                    <node concept="1pGfFk" id="IehQeL6Sxo" role="2ShVmc">
+                      <ref role="37wK5l" node="7I2GI8t2RNS" resolve="ExpressieComparer" />
                     </node>
                   </node>
                   <node concept="liA8E" id="7PSFuwxg48Z" role="2OqNvi">
@@ -60502,6 +60709,54 @@
     <node concept="13hLZK" id="59pJI3SuYLZ" role="13h7CW">
       <node concept="3clFbS" id="59pJI3SuYM0" role="2VODD2" />
     </node>
+  </node>
+  <node concept="312cEu" id="4HmLHo98HKV">
+    <property role="3GE5qa" value="expressies" />
+    <property role="TrG5h" value="AfrondingLabels" />
+    <property role="1EXbeo" value="true" />
+    <node concept="Wx3nA" id="4HmLHo98HTw" role="jymVt">
+      <property role="TrG5h" value="DECIMAAL" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="4HmLHo98HRn" role="1B3o_S" />
+      <node concept="17QB3L" id="4HmLHo98HTm" role="1tU5fm" />
+      <node concept="Xl_RD" id="4HmLHo98HTX" role="33vP2m">
+        <property role="Xl_RC" value="decimaal" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="4HmLHo98HUM" role="jymVt">
+      <property role="TrG5h" value="DECIMALEN" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="4HmLHo98HUN" role="1B3o_S" />
+      <node concept="17QB3L" id="4HmLHo98HUO" role="1tU5fm" />
+      <node concept="Xl_RD" id="4HmLHo98HUP" role="33vP2m">
+        <property role="Xl_RC" value="decimalen" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="B05gQOLqf5" role="jymVt">
+      <property role="TrG5h" value="TAL" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="B05gQOLqf6" role="1B3o_S" />
+      <node concept="17QB3L" id="B05gQOLqf7" role="1tU5fm" />
+      <node concept="Xl_RD" id="B05gQOLqf8" role="33vP2m">
+        <property role="Xl_RC" value="-tal" />
+      </node>
+    </node>
+    <node concept="Wx3nA" id="2FAlTN$Jks1" role="jymVt">
+      <property role="TrG5h" value="GEHEEL_GETAL" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="2FAlTN$Jkas" role="1B3o_S" />
+      <node concept="17QB3L" id="2FAlTN$JkiM" role="1tU5fm" />
+      <node concept="Xl_RD" id="2FAlTN$JkuU" role="33vP2m">
+        <property role="Xl_RC" value="geheel getal" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="2v83bYNovTG" role="jymVt" />
+    <node concept="3clFbW" id="4HmLHo98I1J" role="jymVt">
+      <node concept="3cqZAl" id="4HmLHo98I1L" role="3clF45" />
+      <node concept="3Tm6S6" id="4HmLHo98I2H" role="1B3o_S" />
+      <node concept="3clFbS" id="4HmLHo98I1N" role="3clF47" />
+    </node>
+    <node concept="3Tm1VV" id="4HmLHo98HKW" role="1B3o_S" />
   </node>
 </model>
 

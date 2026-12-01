@@ -177,10 +177,9 @@ public final class BigRational extends Number implements Comparable<BigRational>
         int nFive = 0;
         if (!BigInteger.ZERO.equals(number)) {
             number = number.abs();
-            BigInteger two = BigInteger.valueOf(2);
             BigInteger[] divideAndRemainder;
             while (!number.equals(BigInteger.ONE)) {
-                divideAndRemainder = number.divideAndRemainder(two);
+                divideAndRemainder = number.divideAndRemainder(BigInteger.TWO);
                 if (divideAndRemainder[1].equals(BigInteger.ZERO)) {
                     nTwo++;
                     number = divideAndRemainder[0];
@@ -360,13 +359,21 @@ public final class BigRational extends Number implements Comparable<BigRational>
     }
     public BigRational divide(long that) { return divide(new BigRational(that)); }
 
+    /**
+     * @param digits digits < 0 means rounding to tens, hundreds, ... (tallen):
+     *               compute with at least 1 extra decimal, round once at the end.
+     */
     public BigRational sqrt(final int digits, final RoundingMode mode) {
         if (signum() < 0) { throw new ArithmeticException("Wortel van negatief getal"); }
-        int genoegDigits = digits + 1;
+        int genoegDigits = Math.max(digits, 0) + 1;
         BigInteger sqrtNumDenPow = sqrt(this.num.multiply(this.den).multiply(BigInteger.TEN.pow(genoegDigits * 2)));
         return new BigRational(sqrtNumDenPow, this.den.multiply(BigInteger.TEN.pow(genoegDigits))).round(digits, mode);
     }
 
+    /**
+     * @param digits digits < 0 means rounding to tens, hundreds, ... (tallen):
+     *               that rounding happens at the end, not in the approximation.
+     */
     public BigRational pow(final BigRational n, final int digits, final RoundingMode mode) {
         try {
             double d = n.doubleValue();
@@ -379,7 +386,8 @@ public final class BigRational extends Number implements Comparable<BigRational>
             final int c = n.compareTo(BigRational.ONE);
             if (!BigInteger.ONE.equals(n.den)) {
                 final BigDecimal g = estimatePow(n, d, c);
-                r = r.newtonRaphson(n.den, g, (negative ? digits * 2 : digits) + 2);
+                final int werkDigits = Math.max(digits, 0);
+                r = r.newtonRaphson(n.den, g, (negative ? werkDigits * 2 : werkDigits) + 2);
                 if (this.num.compareTo(BigInteger.ZERO) < 0 && c > 0 && !n.den.equals(BigInteger.ONE)) { r = r.negate(); }
             }
             if (negative) { r = r.reciprocal(); }

@@ -18,6 +18,8 @@ import java.util.List;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 
+import static org.junit.Assert.assertEquals;
+
 public class ServiceTestCollectorTests {
     @Test
     public void validServiceInfoTest() throws IOException {
@@ -73,6 +75,7 @@ public class ServiceTestCollectorTests {
         int expectedFiles = 1;
 
         final byte[] contents = Platform.extractFromZip(resultZipFile.toFile(), "data.json");
+        Assert.assertNotNull(contents);
         List<ServiceTestSet> testSets = mapper.readValue(contents, new TypeReference<>(){});
         for (ServiceTestSet testSet : testSets) {
             if (!testSet.getXsd().isBlank()) {
@@ -91,7 +94,7 @@ public class ServiceTestCollectorTests {
             }
         }
 
-        Assert.assertEquals(expectedFiles, zipFiles.size());
+        assertEquals(expectedFiles, zipFiles.size());
     }
 
     private List<String> getFilesInZip(Path zipFile) {
