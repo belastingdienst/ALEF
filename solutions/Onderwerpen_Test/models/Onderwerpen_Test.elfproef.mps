@@ -61,8 +61,10 @@
     <language id="8bc962c0-cb3c-49f0-aa03-23c3bc0304b0" name="testspraak">
       <concept id="1132091078824234268" name="testspraak.structure.TestGeval" flags="ng" index="210ffa" />
       <concept id="6527873696160725157" name="testspraak.structure.Resultaat" flags="ng" index="4Oh8J">
+        <property id="6744974776274785192" name="generiekeConsistentieCheck" index="3bjIlU" />
         <reference id="6527873696160725158" name="type" index="4Oh8G" />
         <reference id="1509793566137291853" name="instantie" index="3teO_M" />
+        <child id="2317534982087919137" name="consistent" index="2LNsZC" />
         <child id="5800943020117820044" name="inconsistent" index="1WTDhX" />
       </concept>
       <concept id="6527873696160724962" name="testspraak.structure.Instantie" flags="ng" index="4OhPC">
@@ -382,8 +384,12 @@
         </node>
       </node>
       <node concept="4Oh8J" id="700bXUbGpO0" role="4Ohb1">
+        <property role="3bjIlU" value="true" />
         <ref role="3teO_M" node="700bXUbGoCm" resolve="p1" />
         <ref role="4Oh8G" node="700bXUbFLev" resolve="Persoon" />
+        <node concept="3Up2zE" id="6AVqBT2m$mT" role="2LNsZC">
+          <ref role="3U94AH" node="700bXUbFLgw" resolve="Kinderen hebben een geldig indetificatienummer" />
+        </node>
       </node>
     </node>
   </node>
