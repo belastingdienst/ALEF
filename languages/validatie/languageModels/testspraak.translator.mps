@@ -3693,7 +3693,9 @@
                   <node concept="37vLTw" id="2yZ4n51HbOH" role="37wK5m">
                     <ref role="3cqZAo" node="7ow3x1rtfHx" resolve="verwachting" />
                   </node>
-                  <node concept="10Nm6u" id="2yZ4n51HbOI" role="37wK5m" />
+                  <node concept="37vLTw" id="1gbWAwN8SPH" role="37wK5m">
+                    <ref role="3cqZAo" node="I0uujrO9W4" resolve="actueel" />
+                  </node>
                 </node>
               </node>
             </node>
