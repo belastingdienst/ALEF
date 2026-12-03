@@ -141,6 +141,7 @@ public final class BigRational extends Number implements Comparable<BigRational>
     }
 
     private static BigInteger sqrt(BigInteger x) {
+        if (BigInteger.ZERO.equals(x)) { return x; }
         BigInteger div = BigInteger.ZERO.setBit(x.bitLength() / 2);
         BigInteger div2 = div;
         // Loop until we hit the same value twice in a row, or wind
@@ -352,7 +353,7 @@ public final class BigRational extends Number implements Comparable<BigRational>
     public BigRational subtract(BigRational that) {
         return this.add(that.negate());
     }
-    public BigRational subtract(long that) { return this.add(- that); }
+    public BigRational subtract(long that) { return this.subtract(BigRational.valueOf(that)); }
 
     public BigRational divide(BigRational that) {
         return this.multiply(that.reciprocal());
@@ -376,19 +377,18 @@ public final class BigRational extends Number implements Comparable<BigRational>
      */
     public BigRational pow(final BigRational n, final int digits, final RoundingMode mode) {
         try {
-            double d = n.doubleValue();
+            final double d = n.doubleValue();
             if (d == 0) {
                 if (this.signum() == 0) {throw new ArithmeticException("0 tot de macht 0 is niet gedefinieerd."); }
                 return BigRational.ONE;
             }
             final boolean negative = d < 0;
-            BigRational r = this.powInteger(negative ? n.num.negate() : n.num);
-            final int c = n.compareTo(BigRational.ONE);
+            BigRational r = this.abs().powInteger(negative ? n.num.negate() : n.num);
+            if (this.num.compareTo(BigInteger.ZERO) < 0 && n.num.testBit(0)) { r = r.negate(); }
             if (!BigInteger.ONE.equals(n.den)) {
-                final BigDecimal g = estimatePow(n, d, c);
-                final int werkDigits = Math.max(digits, 0);
-                r = r.newtonRaphson(n.den, g, (negative ? werkDigits * 2 : werkDigits) + 2);
-                if (this.num.compareTo(BigInteger.ZERO) < 0 && c > 0 && !n.den.equals(BigInteger.ONE)) { r = r.negate(); }
+                final BigDecimal g = estimatePow(n, d);
+                final int precision = Math.max(digits, 0);
+                r = r.newtonRaphson(n.den, g, (negative ? precision * 2 : precision) + 2);
             }
             if (negative) { r = r.reciprocal(); }
             return r.round(digits, mode);
@@ -397,11 +397,12 @@ public final class BigRational extends Number implements Comparable<BigRational>
             throw new ArithmeticException(this + " tot de macht " + n + " kan niet berekend worden.");
         }
     }
-    private BigDecimal estimatePow(final BigRational n, final double nAsDouble, final int nComparedToOne ) {
+
+    private BigDecimal estimatePow(final BigRational n, final double nAsDouble) {
         try {
             final double thisAsDouble = this.doubleValue();
-            double thisPowerOfN = Math.pow(Math.abs(thisAsDouble), Math.abs(nAsDouble));
-            return BigDecimal.valueOf(thisAsDouble < 0 && nComparedToOne < 0 && n.den.testBit(0) ? -thisPowerOfN : thisPowerOfN);
+            final double thisPowerOfN = Math.pow(Math.abs(thisAsDouble), Math.abs(nAsDouble));
+            return BigDecimal.valueOf(thisAsDouble < 0 && n.compareTo(BigRational.ONE) < 0 && n.den.testBit(0) ? -thisPowerOfN : thisPowerOfN);
         } catch (NumberFormatException e) {
             // Ignore exception e as we replace it with a Dutch informational message.
             throw new ArithmeticException(this + " tot de macht " + n + " valt niet te schatten (" + nAsDouble + ").");
@@ -409,12 +410,12 @@ public final class BigRational extends Number implements Comparable<BigRational>
     }
 
     private BigRational powInt(final int n) {
-        assert (n >= 0);
+        if (n < 0) { throw new IllegalArgumentException("powInt of negative value"); }
         return new BigRational(this.num.pow(n), this.den.pow(n));
     }
 
     private BigRational powInteger(final BigInteger n) {
-        assert n.signum() >= 0;
+        if (n.signum() < 0) { throw new IllegalArgumentException("powInteger of negative value"); }
         if (MAX_BIG_FOR_POW.compareTo(n) >= 0) {
             return this.powInt(n.intValue());
         } else {
@@ -425,7 +426,7 @@ public final class BigRational extends Number implements Comparable<BigRational>
     }
 
     private static BigDecimal powDecimal(final BigDecimal x, final BigInteger n) {
-        assert n.signum() >= 0;
+        if (n.signum() < 0) { throw new IllegalArgumentException("powDecimal of negative value"); }
         if (MAX_BIG_FOR_POW.compareTo(n) >= 0) {
             return x.pow(n.intValue());
         } else {

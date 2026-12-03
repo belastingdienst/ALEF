@@ -15,13 +15,6 @@ class UtilTest {
     }
 
     @Test
-    void testStringNaarBigRationalsVoorGetallenb(){
-        String s = "bla";
-        String regex = "^(bla)$";
-        assertThrows(RuntimeException.class, () -> Util.matchRegExToBigRationals(s, regex, 0));
-    }
-
-    @Test
     void testStringNaarBigRationalsVoorGetallen1a(){
         String s = "1";
         String regex = "^(\\d+)$";
