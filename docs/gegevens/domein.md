@@ -1,6 +1,6 @@
 # Domeinen
 
-Een **domein** is de definitie van een project-specifiek [datatype](datatype.md) in een objectmodel. Dit kan gebruikt worden voor attributen en [parameters](parameter.md). Een domein wordt geïdentificeerd door een unieke naam en is qua inhoud een gespecificeerde verzameling van mogelijke waarden. Deze gespecificeerde verzameling kan gebaseerd zijn op een standaarddatatype (met uitzondering van de boolean), al dan niet met beperking, of het kan een lijst met mogelijke enumeratiewaarden zijn.
+Een **domein** is de definitie van een project-specifiek [datatype](datatype.md) in een objectmodel. Dit kan gebruikt worden voor attributen en [parameters](parameter.md). Een domein wordt ge&iuml;dentificeerd door een unieke naam en is qua inhoud een gespecificeerde verzameling van mogelijke waarden. Deze gespecificeerde verzameling kan gebaseerd zijn op een standaarddatatype (met uitzondering van de boolean), al dan niet met beperking, of het kan een lijst met mogelijke enumeratiewaarden zijn.
 
 ## Domein op basis van een standaarddatatype
 

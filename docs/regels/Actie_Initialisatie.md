@@ -1,7 +1,7 @@
 # Initialisatie
 
 De Initialisatie is een specifieke variant van de actie [Gelijkstelling](../regels/Actie_Gelijkstelling.md).
-Het taalpatroon verschilt. Een initialisatie gebruikt namelijk "**De/het \<attribuut\> van een \<onderwerpexpressie \> moet geïnitialiseerd worden op \<waarde\>**".
+Het taalpatroon verschilt. Een initialisatie gebruikt namelijk "**De/het \<attribuut\> van een \<onderwerpexpressie \> moet ge&iuml;nitialiseerd worden op \<waarde\>**".
 
 ![Initialisaties](../img/ALEF200_InitialisatieKaal.png)
 

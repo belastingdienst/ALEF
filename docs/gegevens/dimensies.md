@@ -10,8 +10,8 @@ Bij gebruik van dat attribuut dienen dan altijd alle dimensies te worden aangege
 
 Dimensies kunnen op twee manieren in RegelSpraak-regels worden weergegeven.
 
-1. De eerste manier is *na het attribuut met voorzetsel* waarbij gekozen kan worden tussen voorzetsels waaronder *van, in ...*. Bij verwijzing naar het attribuut wordt dan eerst het attribuut genoemd, dan het gedefinieerde voorzetsel, en dan het label van de dimensie. Als we bijvoorbeeld het voorzetsel van definiëren voor de dimensie over jaren, dan spreken we over het *inkomen van huidig jaar*.
-2. De tweede manier is voor *het attribuut als bijvoeglijk naamwoord*. Het label van de dimensie wordt dan direct voor het attribuut geplaatst. Als we dit bijvoorbeeld definiëren voor de dimensie over bruto en netto, dan spreken we over het *bruto inkomen*.
+1. De eerste manier is *na het attribuut met voorzetsel* waarbij gekozen kan worden tussen voorzetsels waaronder *van, in ...*. Bij verwijzing naar het attribuut wordt dan eerst het attribuut genoemd, dan het gedefinieerde voorzetsel, en dan het label van de dimensie. Als we bijvoorbeeld het voorzetsel van defini&euml;ren voor de dimensie over jaren, dan spreken we over het *inkomen van huidig jaar*.
+2. De tweede manier is voor *het attribuut als bijvoeglijk naamwoord*. Het label van de dimensie wordt dan direct voor het attribuut geplaatst. Als we dit bijvoorbeeld defini&euml;ren voor de dimensie over bruto en netto, dan spreken we over het *bruto inkomen*.
 
 ## Voorbeelden
 

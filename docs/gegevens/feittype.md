@@ -10,4 +10,4 @@ Door de verschillende rollen van een feittype in te vullen met instanties van de
 Een vlucht heeft de rol "reis" in relatie tot een natuurlijk persoon.
 Een natuurlijk persoon heeft de rol "passagier" in relatie tot een vlucht.
 
-Een rol kan in deze situatie enkelvoudig of meervoudig zijn. Een enkelvoudige rol kan slechts door een enkele instantie van het bijbehorende objecttype worden geïnstantieerd, terwijl een meervoudige rol door een verzameling van instanties van het bijbehorende objecttype kan worden geïnstantieerd.
+Een rol kan in deze situatie enkelvoudig of meervoudig zijn. Een enkelvoudige rol kan slechts door een enkele instantie van het bijbehorende objecttype worden ge&iuml;nstantieerd, terwijl een meervoudige rol door een verzameling van instanties van het bijbehorende objecttype kan worden ge&iuml;nstantieerd.

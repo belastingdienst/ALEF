@@ -13,7 +13,7 @@ Het woord '**indien**' wordt voor de onderwerpexpressie gezet als de conditie wo
 ![Voorwaardendeel met lege expressie](img/Voorwaarden_Expressie.png)
 
 Dit is de meest generieke manier om een voorwaardendeel te construeren.
-Elementaire voorwaarden hebben maar één enkele conditie passen aan het uiteinde van de zin in RegelSpraak.
+*Elementaire* voorwaarden hebben maar één enkele conditie passen aan het uiteinde van de zin in RegelSpraak.
 Bij samengestelde voorwaarden maakt RegelSpraak standaard gebruik van een lijstweergave. Zie [samengestelde voorwaarden](Voorwaardendeel_samengesteld.md).
 Predicaten hebben een vragende vorm (bv. **gelijk is/zijn aan**) en een stellende vorm (bv. **is/zijn gelijk aan**).
 De vragende vorm staat vóór een predicaat. De stellende vorm wordt ná het werkwoord ingevoegd.
@@ -31,6 +31,8 @@ Dit zijn de kwantificaties die gebruikt kunnen worden:
 * **ten minste** (*één, twee, drie, vier of meer* (genoteerd als getal))
 * **ten hoogste** (*één, twee, drie, vier of meer* (genoteerd als getal))
 * **precies** (*één, twee, drie, vier of meer* (genoteerd als getal))
+
+Merk op dat de termen *enkelvoudig* en *meervoudig* dus verwijzen naar het onderwerp, en de termen *elementair* en *samengesteld* betrekking hebben op het aantal condities.
 
 ### Regels met criterium
 

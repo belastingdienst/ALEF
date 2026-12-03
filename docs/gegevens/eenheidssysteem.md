@@ -6,13 +6,13 @@ Bij berekeningen moet vervolgens wel rekening gehouden worden met eenheden. Zo i
 
 Voordat een eenheid toegekend kan worden aan een attribuut of parameter (met percentage of numeriek datatype) moet deze eerst gespecificeerd worden.
 Een eenheid wordt gespecificeerd met een eenheidssysteem: een eenheidssysteem beschrijft de te gebruiken basiseenheden door middel van een naamwoord, eventueel hun afkorting en/of symbool, en eventueel een omrekenspecificatie waarmee de basiseenheid omgerekend kan worden in een andere basiseenheid uit hetzelfde eenheidssysteem.
-Als we bijvoorbeeld de eenheid Euro willen gaan gebruiken, dan moeten we een eenheidssysteem specificeren waarin de euro een basiseenheid is. Verder kunnen we dan specificeren dat de euro afgekort wordt tot EUR en het symbool € heeft.
+Als we bijvoorbeeld de eenheid Euro willen gaan gebruiken, dan moeten we een eenheidssysteem specificeren waarin de euro een basiseenheid is. Verder kunnen we dan specificeren dat de euro afgekort wordt tot EUR en het symbool &euro; heeft.
 
 ![Eenheidssysteem voor afstand](../img/ALEF200_Eenheidssysteem.png)
 
 Als we de basiseenheid hebben gespecificeerd in een eenheidssysteem, dan kunnen we hem toekennen aan een attribuut of parameter. Dit doen we door *met eenheid* achter het datatype of de domeinnaam te zetten, gevolgd door de naam van de basiseenheid.
 
-**Samengestelde eenheden** kunnen ook gespecificeerd worden. De basiseenheden uit de eenheidssystemen kunnen immers door middel van delingen of vermenigvuldigingen gecombineerd worden. Een snelheid heeft bijvoorbeeld een samengestelde eenheid, veelal het aantal kilometers gedeeld door het aantal uren waardoor kilometers per uur als samengestelde eenheid ontstaat. In het objectmodel kunnen we dit specificeren door een deelstreepje “/” te zetten tussen beide basiseenheden.
+**Samengestelde eenheden** kunnen ook gespecificeerd worden. De basiseenheden uit de eenheidssystemen kunnen immers door middel van delingen of vermenigvuldigingen gecombineerd worden. Een snelheid heeft bijvoorbeeld een samengestelde eenheid, veelal het aantal kilometers gedeeld door het aantal uren waardoor kilometers per uur als samengestelde eenheid ontstaat. In het objectmodel kunnen we dit specificeren door een deelstreepje `/` te zetten tussen beide basiseenheden.
 
 ![Gecombineerde eenheden in een parameterdefinitie](../img/ALEF200_EenheidGecombineerd.png)
 

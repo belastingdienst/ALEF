@@ -46,7 +46,7 @@ Bij een **Boolean** (een datatype gebruikt voor logica) bestaat de verzameling u
 
 ## Datatype Datum-tijd
 
-Een **Datum-tijd** datatype wordt gebruikt voor attributen met datums en eventueel tijden/tijdstippen. Een voorbeeld is geboortedatum of vluchtdatum. Een Datum-tijd attribuut heeft één nadere beperking die aangeeft hoe nauwkeurig een waarde moet zijn:
+Een **Datum-tijd** datatype wordt gebruikt voor attributen met datums en eventueel tijden/tijdstippen. Een voorbeeld is geboortedatum of vluchtdatum. Een Datum-tijd attribuut heeft &#233;&#233;n nadere beperking die aangeeft hoe nauwkeurig een waarde moet zijn:
 
 * **in dagen**
 * **in uren**

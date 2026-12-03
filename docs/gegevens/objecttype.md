@@ -38,8 +38,8 @@ Het gebruik van kenmerken draagt bij aan de leesbaarheid van regels en voorkomt 
 Aan het begin zal een kenmerk er niet zijn (onwaar). Alleen als het kenmerk in de invoer wordt gezet of als er een [kenmerktoekenningsregel](../regels/Actie_Kenmerktoekenning.md) toepasbaar is, zal het betreffende kenmerk waar zijn.
 Een kenmerk lijkt hierdoor op een [Boolean](datatype.md) attribuut maar het is net iets anders:
 
-1. Je zou bijvoorbeeld een attribuut met datatype Boolean *minderjarig* kunnen hebben. Dit attribuut krijgt de waarde *waar* als de leeftijd van de instantie kleiner is dan 18 jaar en de waarde *onwaar* als dat niet het geval is. Zie de figuur voor een illustratie hiervan waarbij dit verwoord kan worden als “indien minderjarig van de persoon gelijk is aan waar”.
-2. Je zou echter ook een kenmerk minderjarig kunnen hebben. Dit kenmerk zal aanwezig zijn bij instanties waarvan de leeftijd kleiner is dan 18 jaar. Zie de figuur voor een illustratie hiervan waarbij dit verwoord kan worden als “indien de persoon minderjarig is”.
+1. Je zou bijvoorbeeld een attribuut met datatype Boolean *minderjarig* kunnen hebben. Dit attribuut krijgt de waarde *waar* als de leeftijd van de instantie kleiner is dan 18 jaar en de waarde *onwaar* als dat niet het geval is. Zie de figuur voor een illustratie hiervan waarbij dit verwoord kan worden als "indien minderjarig van de persoon gelijk is aan waar".
+2. Je zou echter ook een kenmerk minderjarig kunnen hebben. Dit kenmerk zal aanwezig zijn bij instanties waarvan de leeftijd kleiner is dan 18 jaar. Zie de figuur voor een illustratie hiervan waarbij dit verwoord kan worden als "indien de persoon minderjarig is".
 
 ![specificatie_kenmerk](../img/ALEF_OM_boolandkenmerk.png)
 
@@ -49,7 +49,7 @@ Het verschil tussen een attribuut *minderjarig* en een kenmerk *minderjarig* maa
 
 Bij een objecttype kan verder aangegeven worden of het objecttype **bezield** is. Hiermee wordt aangegeven of het betreffende objecttype een levend wezen is. Naar bezielde objecttypen kan vervolgens verwezen worden met een verwijzend voornaam woord 'hij' en een bezittelijk voornaamwoord 'zijn'.
 
- ![Een bezield objecttype](../img/ALEF200_ObjecttypeBezield.png)
+![Een bezield objecttype](../img/ALEF200_ObjecttypeBezield.png)
 
 ## Extensies van objecttypen
 

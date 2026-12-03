@@ -1,19 +1,13 @@
-# Enkele en samengestelde condities
+# Elementaire en samengestelde condities
 
-Als er meerdere zaken gecontroleerd moeten worden, dan spreken we van een samengestelde conditie.
+In een elementaire conditie kan maar een enkele conditie staan.
+Als er meerdere zaken gecontroleerd tegelijk gecontroleerd worden, dan spreken we van een *samengestelde conditie*.
 Om de leesbaarheid en uitdrukking in de natuurlijke taal te bevorderen worden de gebruikte predicaten van samengestelde condities niet (altijd) in een doorlopende zin genoteerd. In RegelSpraak is dat visueel een best groot verschil.
 Het woord '**indien**' wordt voor de onderwerpexpressie gezet als de conditie wordt gebruikt als *voorwaarde*.
 Dit is de meest generieke manier om een voorwaardendeel te construeren.
 Als de conditie gebruikt wordt als *criterium*, dan wordt het woord '**moet**' tussen de onderwerpexpressie en het predicaat gezet, en wordt de infinitief (van de vragende vorm) van het predicaat gebruikt.
 
-## Enkele conditie
-
-Bij een enkele conditie is er slechts &#233;&#233;n predicaat.
-Hiervoor wordt de vragende vorm van het predicaat gebruikt.
-
-![Voorwaardendeel met lege expressie](img/Voorwaarden_Expressie.png)
-
-## Samengestelde conditie
+## Opbouw van samengestelde conditie
 
 Een samengestelde conditie bestaat uit een lijst met meerdere condities. De lijst met condities wordt gespecificeerd door gebruik te maken van bullets (het symbool **&bull;** ), &#233;&#233;n per item in de lijst.
 De lijst moet voorafgegaan worden door de woorden '**er aan (kwantificatie) volgende voorwaarden wordt voldaan:**'. Of, als de condities slechts &#233;&#233;n attribuut controleert, dan staat er '**(onderwerp) aan (kwantificatie) volgende voorwaarden voldoet:**'.
