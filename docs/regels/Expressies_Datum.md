@@ -1,6 +1,6 @@
 # Datum-tijd expressies
 
-Bij het gebruik van regelversies met verschillende perioden kiest [GegevensSpraak](OpbouwRegelSpraakRegel.md) automatisch de regelversie die van toepassing is op de berekening. Voor het gebruik van tijdsafhankelijke variabelen zijn geen aparte expressies nodig. GegevensSpraak bevat wel een aantal expressies die expliciet bedoeld zijn om te rekenen met tijd:
+Bij het gebruik van regelversies met verschillende [perioden](../gegevens/tijdlijn.md) kiest [RegelSpraak](RegelSpraak.md) automatisch de regelversie die van toepassing is op de berekening. Voor het gebruik van [tijdsafhankelijke](../gegevens/tijdlijn.md) variabelen zijn geen aparte expressies nodig. GegevensSpraak bevat wel een aantal expressies die expliciet bedoeld zijn om te rekenen met tijd:
 
 * Datum berekenen met datum plus/min tijdsduur
 * Tijdsduur tussen twee datums bepalen
