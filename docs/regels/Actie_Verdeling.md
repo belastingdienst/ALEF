@@ -81,7 +81,7 @@ Bij meerdere verdelers heeft een verdeling een via [feittypes](../gegevens/feitt
 
 ## Transacties
 
-Een Verdeling die verdeelt vanuit meerdere verdelers heeft ook de optie om transacties toe te voegen via de intentie ***voeg transacties toe***. Dit zijn objecten die gecreëerd worden tijdens de verdeling waarin bekeken kan worden hoeveel een verdeler heeft verdeeld naar een ontvanger. Transacties zijn niet beschikbaar als de verdeling verdeelt vanuit een enkele verdeler.
+Een Verdeling die verdeelt vanuit meerdere verdelers heeft ook de optie om transacties toe te voegen via de intentie ***voeg transacties toe***. Dit zijn objecten die gecre&euml;erd worden tijdens de verdeling waarin bekeken kan worden hoeveel een verdeler heeft verdeeld naar een ontvanger. Transacties zijn niet beschikbaar als de verdeling verdeelt vanuit een enkele verdeler.
 
 ![Verdeling transacties uitvoer](img/VerdelingTransacties.png)
 

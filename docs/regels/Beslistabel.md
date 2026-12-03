@@ -12,7 +12,7 @@ Let op: *In een beslistabel kunnen alleen [gelijkstellingen](Actie_Gelijkstellin
 Deze tabelweergave kan de voorkeur hebben om:
 
 * Gerelateerde en/of gelijksoortige regels gegroepeerd weer te geven.
-* Overzicht te creëren (bijv. ter beoordeling door een materiedeskundige).
+* Overzicht te cre&euml;ren (bijv. ter beoordeling door een materiedeskundige).
 * Te helpen controleren of relevante regels op elkaar aansluiten zonder leemtes te laten.
 
 > *N.B.: Een beslistabel kan in principe ook één regel bevatten, maar in dat geval heeft een beslistabel meestal geen meerwaarde ten opzichte van een normale regel. Kies in dat geval liever voor een gewone regel: het maken van een gewone losse regel is vaak sneller, makkelijker en flexibeler dan het maken van een beslistabel.*

@@ -99,14 +99,14 @@ De [afronding](#afrondingen) kan rechts daarvan worden geplaatst.
 
 Het optellen van twee numerieke waarden in RegelSpraak gebeurt met de operator plus. De types van de eenheden moeten overeenkomen, maar RegelSpraak kan wel automatisch het omrekenen uitvoeren. Bijvoorbeeld als beide eenheden van tijd zijn.
 De operator plus moet staan tussen twee numerieke expressies en levert als resultaat de optelling van de waarden.
-Het aantal decimalen van het resultaat van een optelling is gelijk aan het hoogste aantal decimalen van de opgetelde waarden. Het omrekenen van eenheden kan dit beïnvloeden.
+Het aantal decimalen van het resultaat van een optelling is gelijk aan het hoogste aantal decimalen van de opgetelde waarden. Het omrekenen van eenheden kan dit be&iuml;nvloeden.
 Lege waarden worden behandeld als 0.
 
 ### Verminderen met
 
 Het aftrekken van twee numerieke waarden in RegelSpraak gebeurt met de operators "**min**" of "**verminderd met**". Zet deze tussen de twee waarden.
 Net als bij plus moeten de eenheden overeenkomen of moet omrekenen mogelijk zijn.
-Eveneens is het aantal decimalen van het resultaat van een aftrekking gelijk aan dat van de waarde met de meeste decimalen. Het omrekenen van eenheden kan dit beïnvloeden.
+Eveneens is het aantal decimalen van het resultaat van een aftrekking gelijk aan dat van de waarde met de meeste decimalen. Het omrekenen van eenheden kan dit be&iuml;nvloeden.
 Als de waarde *links* van de operator leeg is, dan is het resultaat ook leeg!
 
 ### Vermenigvuldigen
@@ -115,7 +115,7 @@ Het vermenigvuldigen van twee numerieke waarden in RegelSpraak gebeurt met de op
 Bij vermenigvuldigen is het niet nodig dat de eenheden van de expressies overeenkomen of in elkaar zijn om te rekenen.
 Het resultaat zal altijd een samengestelde eenheid krijgen die bestaat uit het product van de eenheden van die expressies, zoals KiloWatt-uur. Eenheden onder de streep, zoals uur in km/u worden weggestreept bij vermenigvuldigen met die eenheid.
 Het is *niet* mogelijk om een *Percentage* (of expressie met dat als resultaat) te gebruiken in een vermenigvuldiging in RegelSpraak.
-Het aantal decimalen van het resultaat van een vermenigvuldiging is maximaal gelijk aan de som van het aantal decimalen van de gebruikte waarden. Het omrekenen van eenheden kan dit beïnvloeden.
+Het aantal decimalen van het resultaat van een vermenigvuldiging is maximaal gelijk aan de som van het aantal decimalen van de gebruikte waarden. Het omrekenen van eenheden kan dit be&iuml;nvloeden.
 Een lege waarde in een van de operatoren maakt het resultaat altijd 0.
 
 ### Delen door

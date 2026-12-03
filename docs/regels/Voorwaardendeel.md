@@ -83,7 +83,7 @@ Voor het datatype *datum/tijd* zijn er aparte predicaten:
 
 **Let op!** Er is vastgelegd dat "*leeg* gelijk aan *leeg*" geen geldige vergelijking is, omdat de uitkomst geen echte betekenis heeft. (Dit geldt voor alle predicaten)
 Daarom geeft RegelSpraak een foutmelding als dit toch voorkomt.
-Voor [Datatypes](../gegevens/datatype.md) *numeriek* en *percentage* werkt dit anders. Om historische redenen wordt een lege waarde in deze datatypes geïnterpreteerd als 0.
+Voor [Datatypes](../gegevens/datatype.md) *numeriek* en *percentage* werkt dit anders. Om historische redenen wordt een lege waarde in deze datatypes ge&iuml;nterpreteerd als 0.
 
 ### Lege waardes
 
@@ -137,5 +137,5 @@ De hier bedoelde elfproef (er zijn verschillende varianten voor verschillende do
 Hierbij wordt ieder cijfer “gewogen” en bij elkaar opgeteld.
 Gewogen betekent dat een cijfer vermenigvuldigd wordt met een afgesproken waarde, afhankelijk van zijn positie in de cijferreeks.
 Het toekennen van een weging begint bij het laatste cijfer in de reeks: het laatste cijfer in de reeks (het controlecijfer) krijgt een gewicht van –1, het een-na-laatste cijfer een gewicht van 2, het twee-na-laatste cijfer een gewicht van 3, etc.
-Als de gebruikte cijferreeks een geldig BSN is, moet de som hiervan bij delen door 11 (vandaar de naam “elfproef”) een positief geheel getal opleveren en het getal mag niet uitsluitend uit nullen bestaan.
+Als de gebruikte cijferreeks een geldig BSN is, moet de som hiervan bij delen door 11 (vandaar de naam "elfproef") een positief geheel getal opleveren en het getal mag niet uitsluitend uit nullen bestaan.
 De genoemde weging van cijfers bij het toepassen van de elfproef impliceert dat slechts enkele datatypen mogelijk zijn: het datatype *Numeriek (geheel getal)* en Tekst zijn toegestaan, met als kanttekening dat bij het datatype *Tekst* alleen cijfers in de waarde mogen voorkomen (dit kan bijvoorbeeld het geval zijn bij het gebruik van eventuele voor- of achterloopnullen).

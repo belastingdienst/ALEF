@@ -15,5 +15,5 @@ Met de regel in het voorbeeld wordt vastgelegd dat de instanties voor passagier,
 
 De Actie [Objectcreatie](Actie_Objectcreatie.md) wordt gebruikt voor modellen met objecten met afgeleide gegevens. Die zijn via rollen verbonden aan andere instanties die direct gevuld worden met waarden (bijvoorbeeld vanuit de invoer).
 In het voorbeeld voor objectcreatie was dat het OV-tegoed, dat aan de vlucht werd gekoppeld.
-De Actie Feitcreatie is vervolgens nodig om de relatie van de met regels gecreëerde instanties met andere objecten te definiëren.
+De Actie Feitcreatie is vervolgens nodig om de relatie van de met regels gecre&euml;erde instanties met andere objecten te defini&euml;ren.
 Pas daarna heeft de instantie van OV-tegoed een directe link met de persoon die passagier was op de vlucht.
