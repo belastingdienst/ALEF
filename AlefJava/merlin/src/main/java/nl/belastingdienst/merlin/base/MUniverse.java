@@ -82,12 +82,25 @@ public class MUniverse implements IMDelegatedExecution, ViolationCollector {
         }
     }
 
+    /**
+     * @throws IllegalStateException when definition of {@code dayKind} does not exist in the context
+     */
     public boolean dayKindContains(IMDayKind dayKind, LocalDateTime date) {
+        boolean defined = false;
         for (IMContext context : contexten) {
-            if (context.dayKindContains(dayKind, date)) {
-                return true;
+            if (context.definesDayKind(dayKind)) {
+                defined = true;
+                if (context.dayKindContains(dayKind, date)) {
+                    return true;
+                }
             }
+
         }
+
+        if (!defined) {
+            throw new IllegalStateException("Dagsoortdefinitie niet gevonden voor " + dayKind.getName());
+        }
+
         return false;
     }
 
