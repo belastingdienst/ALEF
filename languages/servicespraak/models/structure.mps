@@ -279,7 +279,6 @@
   <node concept="1TIwiD" id="1ikyrmjHd1d">
     <property role="EcuMT" value="1482961590271922253" />
     <property role="TrG5h" value="BerichtType" />
-    <property role="19KtqR" value="true" />
     <property role="R5$K7" value="true" />
     <property role="R5$K2" value="false" />
     <property role="3GE5qa" value="berichttype" />
@@ -288,11 +287,6 @@
       <property role="IQ2ns" value="2657656834086768020" />
       <property role="20kJfa" value="object" />
       <ref role="20lvS9" to="3ic2:$infi2rtPg" resolve="ObjectType" />
-    </node>
-    <node concept="1TJgyj" id="3vlNWgxlJgP" role="1TKVEi">
-      <property role="IQ2ns" value="7769825137704451298" />
-      <property role="20kJfa" value="mappingContext" />
-      <ref role="20lvS9" node="1$53X1IYjvj" resolve="MappingContext" />
     </node>
     <node concept="PrWs8" id="1$53X1IYqV9" role="PzmwI">
       <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
@@ -352,7 +346,6 @@
     <property role="EcuMT" value="1482961590271922255" />
     <property role="TrG5h" value="Uitvoerberichtmapping" />
     <property role="3GE5qa" value="berichttype.uitvoer" />
-    <property role="19KtqR" value="true" />
     <property role="34LRSv" value="Uitvoerberichtmapping" />
     <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
     <node concept="1TJgyj" id="1ikyrmjHfpV" role="1TKVEi">
@@ -370,7 +363,6 @@
     <property role="EcuMT" value="1482961590271922254" />
     <property role="TrG5h" value="Invoerberichtmapping" />
     <property role="3GE5qa" value="berichttype.invoer" />
-    <property role="19KtqR" value="true" />
     <property role="34LRSv" value="Invoerberichtmapping" />
     <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
     <node concept="1TJgyj" id="1ikyrmjHfpR" role="1TKVEi">

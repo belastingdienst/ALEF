@@ -9,6 +9,7 @@
     <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />
+    <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <devkit ref="a2eb3a43-fcc2-4200-80dc-c60110c4862d(jetbrains.mps.devkit.templates)" />
   </languages>
   <imports>
@@ -86,7 +87,7 @@
     <import index="thp" ref="09737df8-57b5-428f-9399-89f414a94263/java:nl.belastingdienst.merlin.base.types(alef.runtime/)" />
     <import index="sjka" ref="09737df8-57b5-428f-9399-89f414a94263/java:jakarta.xml.ws.soap(alef.runtime/)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
-    <import index="tpfs" ref="r:00000000-0000-4000-0000-011c89590514(jetbrains.mps.baseLanguage.regexp.behavior)" implicit="true" />
+    <import index="tpfs" ref="r:00000000-0000-4000-0000-011c89590514(jetbrains.mps.baseLanguage.regexp.behavior)" />
   </imports>
   <registry>
     <language id="13744753-c81f-424a-9c1b-cf8943bf4e86" name="jetbrains.mps.lang.sharedConcepts">
@@ -3868,6 +3869,9 @@
     </node>
     <node concept="aNPBN" id="4qqA65G5owc" role="aQYdv">
       <ref role="aOQi4" to="m234:3B5pq73i0gd" resolve="RegelgroepBundel" />
+    </node>
+    <node concept="aNPBN" id="1U87AbkP_MN" role="aQYdv">
+      <ref role="aOQi4" to="ku5w:1$53X1IYjvj" resolve="MappingContext" />
     </node>
     <node concept="3lhOvk" id="7i1geHF78LW" role="3lj3bC">
       <ref role="30HIoZ" to="ku5w:2a2AOY30XUX" resolve="Entrypoint" />
