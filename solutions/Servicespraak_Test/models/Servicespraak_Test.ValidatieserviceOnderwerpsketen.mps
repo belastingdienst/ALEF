@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -104,7 +107,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -201,32 +203,13 @@
     </node>
     <node concept="1uxNW$" id="h0QVkJ9RZ3" role="1HSqhF" />
   </node>
-  <node concept="2785BV" id="h0QVkJ9S17">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="h0QVkJ9RVy" resolve="Bericht" />
-    <ref role="285sCD" node="4wbahPA2aWG" resolve="validatieserviceonderwerpsketen mappings" />
-    <node concept="KB4bO" id="h0QVkJ9S18" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="bericht" />
-      <ref role="KGglo" node="h0QVkJ9S1e" resolve="Item__invoer" />
-      <ref role="1fpn6W" node="h0QVkJ9RWG" resolve="item" />
-    </node>
-  </node>
-  <node concept="2785BV" id="h0QVkJ9S1e">
-    <property role="TrG5h" value="Item__invoer" />
-    <ref role="1Ig6_r" node="h0QVkJ9RVO" resolve="Item" />
-    <ref role="285sCD" node="4wbahPA2aWG" resolve="validatieserviceonderwerpsketen mappings" />
-    <node concept="1IH5HN" id="h0QVkJ9S1f" role="2785Bw">
-      <ref role="1IJyWM" node="h0QVkJ9RWa" resolve="naam" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="h0QVkJ9S1z">
     <property role="TrG5h" value="validatieserviceonderwerpsketen" />
     <property role="2R2JXj" value="vdo" />
     <property role="2R2JWx" value="vdo" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Validatieserviceonderwerpsketen" />
-    <ref role="3MXCSl" node="4wbahPA2aWG" resolve="validatieserviceonderwerpsketen mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6i1" resolve="validatieserviceonderwerpsketen mappings" />
     <node concept="2xwknM" id="692EwaiMMYJ" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsvalidatieserviceonderwerpsketen" />
@@ -269,8 +252,26 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWG">
+  <node concept="1RZ3w3" id="3zubJMJA6i1">
     <property role="TrG5h" value="validatieserviceonderwerpsketen mappings" />
+    <node concept="2785BV" id="h0QVkJ9S17" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="h0QVkJ9RVy" resolve="Bericht" />
+      <node concept="KB4bO" id="h0QVkJ9S18" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="bericht" />
+        <ref role="KGglo" node="h0QVkJ9S1e" resolve="Item__invoer" />
+        <ref role="1fpn6W" node="h0QVkJ9RWG" resolve="item" />
+      </node>
+    </node>
+    <node concept="2785BV" id="h0QVkJ9S1e" role="1HAOa1">
+      <property role="TrG5h" value="Item__invoer" />
+      <ref role="1Ig6_r" node="h0QVkJ9RVO" resolve="Item" />
+      <node concept="1IH5HN" id="h0QVkJ9S1f" role="2785Bw">
+        <ref role="1IJyWM" node="h0QVkJ9RWa" resolve="naam" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJV" role="1HAOa1" />
   </node>
 </model>
 

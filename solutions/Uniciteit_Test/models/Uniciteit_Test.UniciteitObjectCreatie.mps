@@ -185,7 +185,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -209,6 +208,9 @@
         <property id="3136425091197698285" name="acroniem" index="3EWdbH" />
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -412,32 +414,13 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="AkS0UnYsjt">
-    <property role="TrG5h" value="Invoerbericht_spBericht" />
-    <ref role="1Ig6_r" node="AkS0UnYqEF" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
-    <node concept="KB4bO" id="AkS0UnYt2X" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="InvoerItem" />
-      <ref role="KGglo" node="AkS0UnYtaF" resolve="Invoerbericht_spItem" />
-      <ref role="1fpn6W" node="AkS0UnYqFm" resolve="item" />
-    </node>
-  </node>
-  <node concept="2785BV" id="AkS0UnYtaF">
-    <property role="TrG5h" value="Invoerbericht_spItem" />
-    <ref role="1Ig6_r" node="AkS0UnYpKo" resolve="Item" />
-    <ref role="285sCD" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
-    <node concept="1IH5HN" id="AkS0UnYtSI" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0UnYpKC" resolve="naam" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="AkS0UnYwdk">
     <property role="TrG5h" value="uniciteitobjectcreatieservice" />
     <property role="2R2JXj" value="uoc" />
     <property role="2R2JWx" value="uoc" />
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Uniciteitobjectcreatieservice" />
-    <ref role="3MXCSl" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6TT" resolve="uniciteitobjectcreatieservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZl" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsuniciteitobjectcreatieservice" />
@@ -485,32 +468,54 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="AkS0UnZ5bB">
-    <property role="TrG5h" value="Uitvoerbericht_spBericht" />
-    <ref role="1Ig6_r" node="AkS0UnYqEF" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
-    <node concept="KBdxu" id="AkS0UnZ5Vm" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="UitgevoerdeItems" />
-      <ref role="KGglo" node="AkS0UnZ5Xc" resolve="Uitvoerbericht_spItem" />
-    </node>
-  </node>
-  <node concept="2785BU" id="AkS0UnZ5Xc">
-    <property role="TrG5h" value="Uitvoerbericht_spItem" />
-    <ref role="1Ig6_r" node="AkS0UnYpKo" resolve="Item" />
-    <ref role="285sCD" node="5bgBVD92OHy" resolve="uniciteitobjectcreatieservice mappings" />
-    <node concept="1IHXn0" id="AkS0UnZ6GV" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0UnYpKC" resolve="naam" />
-    </node>
-  </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHy">
+  <node concept="1RZ3w3" id="3zubJMJA6TT">
     <property role="TrG5h" value="uniciteitobjectcreatieservice mappings" />
-    <node concept="3AW6rv" id="AkS0UnYwYK" role="1HAOa1">
-      <node concept="THod0" id="AkS0UnYwYY" role="3AW66m" />
-      <node concept="2R$z7" id="AkS0UnYwYT" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="AkS0UnYsjt" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spBericht" />
+      <ref role="1Ig6_r" node="AkS0UnYqEF" resolve="Bericht" />
+      <node concept="KB4bO" id="AkS0UnYt2X" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="InvoerItem" />
+        <ref role="KGglo" node="AkS0UnYtaF" resolve="Invoerbericht_spItem" />
+        <ref role="1fpn6W" node="AkS0UnYqFm" resolve="item" />
       </node>
     </node>
+    <node concept="2785BV" id="AkS0UnYtaF" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spItem" />
+      <ref role="1Ig6_r" node="AkS0UnYpKo" resolve="Item" />
+      <node concept="1IH5HN" id="AkS0UnYtSI" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0UnYpKC" resolve="naam" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiLg" role="1HAOa1">
+      <node concept="3AW6rv" id="AkS0UnYwYK" role="_mLmy">
+        <node concept="THod0" id="AkS0UnYwYY" role="3AW66m" />
+        <node concept="2R$z7" id="AkS0UnYwYT" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLe" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6TU">
+    <property role="TrG5h" value="mappings" />
+    <node concept="2785BU" id="AkS0UnZ5bB" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spBericht" />
+      <ref role="1Ig6_r" node="AkS0UnYqEF" resolve="Bericht" />
+      <node concept="KBdxu" id="AkS0UnZ5Vm" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="UitgevoerdeItems" />
+        <ref role="KGglo" node="AkS0UnZ5Xc" resolve="Uitvoerbericht_spItem" />
+      </node>
+    </node>
+    <node concept="2785BU" id="AkS0UnZ5Xc" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spItem" />
+      <ref role="1Ig6_r" node="AkS0UnYpKo" resolve="Item" />
+      <node concept="1IHXn0" id="AkS0UnZ6GV" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0UnYpKC" resolve="naam" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLf" role="1HAOa1" />
   </node>
 </model>
 

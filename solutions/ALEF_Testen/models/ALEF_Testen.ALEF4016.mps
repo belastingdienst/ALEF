@@ -188,7 +188,6 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -215,6 +214,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -243,200 +245,6 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="18zfqYgGNy7">
-    <property role="TrG5h" value="Ib_spInvoer" />
-    <property role="20Qo_P" value="true" />
-    <property role="3GE5qa" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KB4bO" id="18zfqYgGNyb" role="2785Bw">
-      <property role="TrG5h" value="Partnerschap" />
-      <property role="h6B3z" value="1" />
-      <property role="h6B3Y" value="1" />
-      <ref role="KGglo" node="3DzwRpKUPWZ" resolve="Ib_spPartnerschap" />
-    </node>
-    <node concept="KB4bO" id="18zfqYgGNyw" role="2785Bw">
-      <property role="TrG5h" value="Partner" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="18zfqYgGNy8" resolve="Ib_spPartnerschappartner" />
-      <ref role="1fpn6W" node="3DzwRpKUQ2V" resolve="partner relatie" />
-    </node>
-    <node concept="KB4bO" id="18zfqYgGNyC" role="2785Bw">
-      <property role="TrG5h" value="Derde" />
-      <ref role="KGglo" node="18zfqYgGNya" resolve="Ib_spPartnerschapderde" />
-      <ref role="1fpn6W" node="3DzwRpKUQ52" resolve="derden relatie" />
-    </node>
-  </node>
-  <node concept="2785BV" id="18zfqYgGNy9">
-    <property role="TrG5h" value="Ib_spNatuurlijk_spPersoon" />
-    <property role="3GE5qa" value="Invoerbericht" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="18zfqYgGHde" resolve="OT1 Natuurlijk Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="1IH5HN" id="3DzwRpKUQhW" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHdo" resolve="natuurlijk persoon waarde1" />
-    </node>
-    <node concept="1IH5HN" id="3DzwRpKUQi3" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHdR" resolve="natuurlijk persoon waarde2" />
-    </node>
-  </node>
-  <node concept="2785BV" id="3DzwRpKUPWZ">
-    <property role="3GE5qa" value="Invoerbericht" />
-    <property role="TrG5h" value="Ib_spPartnerschap" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KB4bO" id="3DzwRpKUPXh" role="2785Bw">
-      <property role="TrG5h" value="Persoon" />
-      <property role="h6B3z" value="1" />
-      <property role="h6B3Y" value="1" />
-      <ref role="1fpn6W" node="18zfqYgGNvc" resolve="persoon o" />
-      <ref role="KGglo" node="18zfqYgGNy9" resolve="Ib_spNatuurlijk_spPersoon" />
-    </node>
-    <node concept="1IH5HN" id="3DzwRpKUPX0" role="2785Bw">
-      <ref role="1IJyWM" node="3DzwRpKUPt2" resolve="partnerschap waarde1" />
-    </node>
-    <node concept="1IH5HN" id="3DzwRpKUPX7" role="2785Bw">
-      <ref role="1IJyWM" node="3DzwRpKUPt4" resolve="partnerschap waarde2" />
-    </node>
-  </node>
-  <node concept="2785BV" id="18zfqYgGNya">
-    <property role="TrG5h" value="Ib_spPartnerschapderde" />
-    <property role="3GE5qa" value="Invoerbericht" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="18zfqYgGHeL" resolve="OT1 PartnerschapDerde" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KB4bO" id="3DzwRpKUPZq" role="2785Bw">
-      <property role="TrG5h" value="Persoon" />
-      <property role="h6B3Y" value="1" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="18zfqYgGNy9" resolve="Ib_spNatuurlijk_spPersoon" />
-      <ref role="1fpn6W" node="3DzwRpKUPME" resolve="persoon d" />
-    </node>
-    <node concept="1IH5HN" id="18zfqYgGNz0" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHeM" resolve="partnerschap derde waarde1" />
-    </node>
-    <node concept="1IH5HN" id="18zfqYgGNzd" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHeO" resolve="partnerschap derde waarde2" />
-    </node>
-  </node>
-  <node concept="2785BV" id="18zfqYgGNy8">
-    <property role="TrG5h" value="Ib_spPartnerschappartner" />
-    <property role="3GE5qa" value="Invoerbericht" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="18zfqYgGHem" resolve="OT1 PartnerschapPartner" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KB4bO" id="3DzwRpKUPYj" role="2785Bw">
-      <property role="TrG5h" value="Persoon" />
-      <property role="h6B3z" value="1" />
-      <property role="h6B3Y" value="1" />
-      <ref role="KGglo" node="18zfqYgGNy9" resolve="Ib_spNatuurlijk_spPersoon" />
-      <ref role="1fpn6W" node="18zfqYgGNwn" resolve="persoon p" />
-    </node>
-    <node concept="1IH5HN" id="18zfqYgGN$n" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHen" resolve="partnerschap partner waarde1" />
-    </node>
-    <node concept="1IH5HN" id="18zfqYgGN$u" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHep" resolve="partnerschap partner waarde2" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3DzwRpKUQkx">
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <property role="TrG5h" value="Ub_spNatuurlijk_spPersoon" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="18zfqYgGHde" resolve="OT1 Natuurlijk Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="1IHXn0" id="3DzwRpKUQky" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHdo" resolve="natuurlijk persoon waarde1" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQkD" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHdR" resolve="natuurlijk persoon waarde2" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3DzwRpKUQmy">
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <property role="TrG5h" value="Ub_spPartnerschap" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KBdxu" id="3DzwRpKUQmz" role="2785Bw">
-      <property role="TrG5h" value="Persoon" />
-      <property role="h6B3z" value="1" />
-      <property role="h6B3Y" value="1" />
-      <ref role="KGglo" node="3DzwRpKUQkx" resolve="Ub_spNatuurlijk_spPersoon" />
-      <ref role="1fpn6W" node="18zfqYgGNvc" resolve="persoon o" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQmS" role="2785Bw">
-      <ref role="1IJyWM" node="3DzwRpKUPt2" resolve="partnerschap waarde1" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQn2" role="2785Bw">
-      <ref role="1IJyWM" node="3DzwRpKUPt4" resolve="partnerschap waarde2" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3DzwRpKUQkO">
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <property role="TrG5h" value="Ub_spPartnerschapderde" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="18zfqYgGHeL" resolve="OT1 PartnerschapDerde" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KBdxu" id="3DzwRpKUQkP" role="2785Bw">
-      <property role="TrG5h" value="Persoon" />
-      <property role="h6B3Y" value="1" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="3DzwRpKUQkx" resolve="Ub_spNatuurlijk_spPersoon" />
-      <ref role="1fpn6W" node="3DzwRpKUPME" resolve="persoon d" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQlu" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHeM" resolve="partnerschap derde waarde1" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQlC" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHeO" resolve="partnerschap derde waarde2" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3DzwRpKUQlJ">
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <property role="TrG5h" value="Ub_spPartnerschappartner" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="18zfqYgGHem" resolve="OT1 PartnerschapPartner" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KBdxu" id="3DzwRpKUQlK" role="2785Bw">
-      <property role="TrG5h" value="Persoon" />
-      <property role="h6B3Y" value="1" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="3DzwRpKUQkx" resolve="Ub_spNatuurlijk_spPersoon" />
-      <ref role="1fpn6W" node="18zfqYgGNwn" resolve="persoon p" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQmh" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHen" resolve="partnerschap partner waarde1" />
-    </node>
-    <node concept="1IHXn0" id="3DzwRpKUQmr" role="2785Bw">
-      <ref role="1IJyWM" node="18zfqYgGHep" resolve="partnerschap partner waarde2" />
-    </node>
-  </node>
-  <node concept="2785BU" id="18zfqYgGOgI">
-    <property role="TrG5h" value="Ub_spUitvoer" />
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
-    <ref role="285sCD" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
-    <node concept="KBdxu" id="3DzwRpKUQnp" role="2785Bw">
-      <property role="TrG5h" value="Partnerschap" />
-      <property role="h6B3Y" value="1" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="3DzwRpKUQmy" resolve="Ub_spPartnerschap" />
-    </node>
-    <node concept="KBdxu" id="3DzwRpKUQnA" role="2785Bw">
-      <property role="TrG5h" value="Partner" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="3DzwRpKUQlJ" resolve="Ub_spPartnerschappartner" />
-      <ref role="1fpn6W" node="3DzwRpKUQ2V" resolve="partner relatie" />
-    </node>
-    <node concept="KBdxu" id="3DzwRpKUQnQ" role="2785Bw">
-      <property role="TrG5h" value="Derde" />
-      <ref role="KGglo" node="3DzwRpKUQkO" resolve="Ub_spPartnerschapderde" />
-      <ref role="1fpn6W" node="3DzwRpKUQ52" resolve="derden relatie" />
-    </node>
-  </node>
   <node concept="2bv6Cm" id="18zfqYgGHdc">
     <property role="TrG5h" value="ALEF4016" />
     <node concept="2bvS6$" id="3DzwRpKUPt1" role="2bv6Cn">
@@ -717,7 +525,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef4016" />
     <property role="3jS_BH" value="https://toka4016.example.org" />
     <property role="1CIKbk" value="rssd_alef4016" />
-    <ref role="3MXCSl" node="5bgBVD92OGf" resolve="sd__alef4016 mappings" />
+    <ref role="3MXCSl" node="3zubJMJA60Y" resolve="sd__alef4016 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Ls" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef4016" />
@@ -1725,14 +1533,201 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGf">
+  <node concept="1RZ3w3" id="3zubJMJA60Y">
     <property role="TrG5h" value="sd__alef4016 mappings" />
-    <node concept="3AW6rv" id="3DzwRpKUPWf" role="1HAOa1">
-      <node concept="THod0" id="3DzwRpKUPWD" role="3AW66m" />
-      <node concept="2R$z7" id="3DzwRpKUPWu" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="18zfqYgGNy7" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spInvoer" />
+      <property role="20Qo_P" value="true" />
+      <property role="3GE5qa" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+      <node concept="KB4bO" id="18zfqYgGNyb" role="2785Bw">
+        <property role="TrG5h" value="Partnerschap" />
+        <property role="h6B3z" value="1" />
+        <property role="h6B3Y" value="1" />
+        <ref role="KGglo" node="3DzwRpKUPWZ" resolve="Ib_spPartnerschap" />
+      </node>
+      <node concept="KB4bO" id="18zfqYgGNyw" role="2785Bw">
+        <property role="TrG5h" value="Partner" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="18zfqYgGNy8" resolve="Ib_spPartnerschappartner" />
+        <ref role="1fpn6W" node="3DzwRpKUQ2V" resolve="partner relatie" />
+      </node>
+      <node concept="KB4bO" id="18zfqYgGNyC" role="2785Bw">
+        <property role="TrG5h" value="Derde" />
+        <ref role="KGglo" node="18zfqYgGNya" resolve="Ib_spPartnerschapderde" />
+        <ref role="1fpn6W" node="3DzwRpKUQ52" resolve="derden relatie" />
       </node>
     </node>
+    <node concept="2785BV" id="18zfqYgGNy9" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spNatuurlijk_spPersoon" />
+      <property role="3GE5qa" value="Invoerbericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="18zfqYgGHde" resolve="OT1 Natuurlijk Persoon" />
+      <node concept="1IH5HN" id="3DzwRpKUQhW" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHdo" resolve="natuurlijk persoon waarde1" />
+      </node>
+      <node concept="1IH5HN" id="3DzwRpKUQi3" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHdR" resolve="natuurlijk persoon waarde2" />
+      </node>
+    </node>
+    <node concept="2785BV" id="3DzwRpKUPWZ" role="1HAOa1">
+      <property role="3GE5qa" value="Invoerbericht" />
+      <property role="TrG5h" value="Ib_spPartnerschap" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+      <node concept="KB4bO" id="3DzwRpKUPXh" role="2785Bw">
+        <property role="TrG5h" value="Persoon" />
+        <property role="h6B3z" value="1" />
+        <property role="h6B3Y" value="1" />
+        <ref role="1fpn6W" node="18zfqYgGNvc" resolve="persoon o" />
+        <ref role="KGglo" node="18zfqYgGNy9" resolve="Ib_spNatuurlijk_spPersoon" />
+      </node>
+      <node concept="1IH5HN" id="3DzwRpKUPX0" role="2785Bw">
+        <ref role="1IJyWM" node="3DzwRpKUPt2" resolve="partnerschap waarde1" />
+      </node>
+      <node concept="1IH5HN" id="3DzwRpKUPX7" role="2785Bw">
+        <ref role="1IJyWM" node="3DzwRpKUPt4" resolve="partnerschap waarde2" />
+      </node>
+    </node>
+    <node concept="2785BV" id="18zfqYgGNya" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spPartnerschapderde" />
+      <property role="3GE5qa" value="Invoerbericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="18zfqYgGHeL" resolve="OT1 PartnerschapDerde" />
+      <node concept="KB4bO" id="3DzwRpKUPZq" role="2785Bw">
+        <property role="TrG5h" value="Persoon" />
+        <property role="h6B3Y" value="1" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="18zfqYgGNy9" resolve="Ib_spNatuurlijk_spPersoon" />
+        <ref role="1fpn6W" node="3DzwRpKUPME" resolve="persoon d" />
+      </node>
+      <node concept="1IH5HN" id="18zfqYgGNz0" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHeM" resolve="partnerschap derde waarde1" />
+      </node>
+      <node concept="1IH5HN" id="18zfqYgGNzd" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHeO" resolve="partnerschap derde waarde2" />
+      </node>
+    </node>
+    <node concept="2785BV" id="18zfqYgGNy8" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spPartnerschappartner" />
+      <property role="3GE5qa" value="Invoerbericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="18zfqYgGHem" resolve="OT1 PartnerschapPartner" />
+      <node concept="KB4bO" id="3DzwRpKUPYj" role="2785Bw">
+        <property role="TrG5h" value="Persoon" />
+        <property role="h6B3z" value="1" />
+        <property role="h6B3Y" value="1" />
+        <ref role="KGglo" node="18zfqYgGNy9" resolve="Ib_spNatuurlijk_spPersoon" />
+        <ref role="1fpn6W" node="18zfqYgGNwn" resolve="persoon p" />
+      </node>
+      <node concept="1IH5HN" id="18zfqYgGN$n" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHen" resolve="partnerschap partner waarde1" />
+      </node>
+      <node concept="1IH5HN" id="18zfqYgGN$u" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHep" resolve="partnerschap partner waarde2" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3DzwRpKUQkx" role="1HAOa1">
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <property role="TrG5h" value="Ub_spNatuurlijk_spPersoon" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="18zfqYgGHde" resolve="OT1 Natuurlijk Persoon" />
+      <node concept="1IHXn0" id="3DzwRpKUQky" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHdo" resolve="natuurlijk persoon waarde1" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQkD" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHdR" resolve="natuurlijk persoon waarde2" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3DzwRpKUQmy" role="1HAOa1">
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <property role="TrG5h" value="Ub_spPartnerschap" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+      <node concept="KBdxu" id="3DzwRpKUQmz" role="2785Bw">
+        <property role="TrG5h" value="Persoon" />
+        <property role="h6B3z" value="1" />
+        <property role="h6B3Y" value="1" />
+        <ref role="KGglo" node="3DzwRpKUQkx" resolve="Ub_spNatuurlijk_spPersoon" />
+        <ref role="1fpn6W" node="18zfqYgGNvc" resolve="persoon o" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQmS" role="2785Bw">
+        <ref role="1IJyWM" node="3DzwRpKUPt2" resolve="partnerschap waarde1" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQn2" role="2785Bw">
+        <ref role="1IJyWM" node="3DzwRpKUPt4" resolve="partnerschap waarde2" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3DzwRpKUQkO" role="1HAOa1">
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <property role="TrG5h" value="Ub_spPartnerschapderde" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="18zfqYgGHeL" resolve="OT1 PartnerschapDerde" />
+      <node concept="KBdxu" id="3DzwRpKUQkP" role="2785Bw">
+        <property role="TrG5h" value="Persoon" />
+        <property role="h6B3Y" value="1" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="3DzwRpKUQkx" resolve="Ub_spNatuurlijk_spPersoon" />
+        <ref role="1fpn6W" node="3DzwRpKUPME" resolve="persoon d" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQlu" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHeM" resolve="partnerschap derde waarde1" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQlC" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHeO" resolve="partnerschap derde waarde2" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3DzwRpKUQlJ" role="1HAOa1">
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <property role="TrG5h" value="Ub_spPartnerschappartner" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="18zfqYgGHem" resolve="OT1 PartnerschapPartner" />
+      <node concept="KBdxu" id="3DzwRpKUQlK" role="2785Bw">
+        <property role="TrG5h" value="Persoon" />
+        <property role="h6B3Y" value="1" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="3DzwRpKUQkx" resolve="Ub_spNatuurlijk_spPersoon" />
+        <ref role="1fpn6W" node="18zfqYgGNwn" resolve="persoon p" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQmh" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHen" resolve="partnerschap partner waarde1" />
+      </node>
+      <node concept="1IHXn0" id="3DzwRpKUQmr" role="2785Bw">
+        <ref role="1IJyWM" node="18zfqYgGHep" resolve="partnerschap partner waarde2" />
+      </node>
+    </node>
+    <node concept="2785BU" id="18zfqYgGOgI" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spUitvoer" />
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="3DzwRpKUPt1" resolve="OT1 Partnerschap" />
+      <node concept="KBdxu" id="3DzwRpKUQnp" role="2785Bw">
+        <property role="TrG5h" value="Partnerschap" />
+        <property role="h6B3Y" value="1" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="3DzwRpKUQmy" resolve="Ub_spPartnerschap" />
+      </node>
+      <node concept="KBdxu" id="3DzwRpKUQnA" role="2785Bw">
+        <property role="TrG5h" value="Partner" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="3DzwRpKUQlJ" resolve="Ub_spPartnerschappartner" />
+        <ref role="1fpn6W" node="3DzwRpKUQ2V" resolve="partner relatie" />
+      </node>
+      <node concept="KBdxu" id="3DzwRpKUQnQ" role="2785Bw">
+        <property role="TrG5h" value="Derde" />
+        <ref role="KGglo" node="3DzwRpKUQkO" resolve="Ub_spPartnerschapderde" />
+        <ref role="1fpn6W" node="3DzwRpKUQ52" resolve="derden relatie" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD1gKxc" role="1HAOa1">
+      <node concept="3AW6rv" id="3DzwRpKUPWf" role="_mLmy">
+        <node concept="THod0" id="3DzwRpKUPWD" role="3AW66m" />
+        <node concept="2R$z7" id="3DzwRpKUPWu" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD1gKxp" role="1HAOa1" />
   </node>
 </model>
 

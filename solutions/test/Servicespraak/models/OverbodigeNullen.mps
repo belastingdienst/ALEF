@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101158189440" name="regelspraak.structure.Regelgroep" flags="ng" index="2bQVlO">
@@ -85,7 +88,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -122,24 +124,13 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="38AF0u23b2T">
-    <property role="TrG5h" value="Invoer_spBericht" />
-    <ref role="1Ig6_r" node="38AF0u23aUV" resolve="Bericht" />
-    <ref role="285sCD" node="4wbahPA2aX1" resolve="overbodigenullen mappings" />
-    <node concept="1IH5HN" id="38AF0u23cLz" role="2785Bw">
-      <ref role="1IJyWM" node="38AF0u23aVh" resolve="geheel getal" />
-    </node>
-    <node concept="1IH5HN" id="XXKFZNeY2Q" role="2785Bw">
-      <ref role="1IJyWM" node="XXKFZNeXVS" resolve="decimale getal" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="38AF0u23b33">
     <property role="TrG5h" value="overbodigenullen" />
     <property role="2R2JXj" value="nul" />
     <property role="2R2JWx" value="nul" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Overbodigenullen" />
-    <ref role="3MXCSl" node="4wbahPA2aX1" resolve="overbodigenullen mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7s7" resolve="overbodigenullen mappings" />
     <node concept="2xwknM" id="38AF0u23b34" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -185,17 +176,6 @@
   <node concept="2bQVlO" id="38AF0u23aVI">
     <property role="TrG5h" value="Regels" />
     <node concept="1uxNW$" id="38AF0u46S_Y" role="1HSqhF" />
-  </node>
-  <node concept="2785BU" id="38AF0u23b2U">
-    <property role="TrG5h" value="Uitvoer_spBericht" />
-    <ref role="1Ig6_r" node="38AF0u23aUV" resolve="Bericht" />
-    <ref role="285sCD" node="4wbahPA2aX1" resolve="overbodigenullen mappings" />
-    <node concept="1IHXn0" id="38AF0u23b2V" role="2785Bw">
-      <ref role="1IJyWM" node="38AF0u23aVh" resolve="geheel getal" />
-    </node>
-    <node concept="1IHXn0" id="XXKFZNeY39" role="2785Bw">
-      <ref role="1IJyWM" node="XXKFZNeXVS" resolve="decimale getal" />
-    </node>
   </node>
   <node concept="3dMsQ2" id="XXKFZPwebB">
     <property role="3dMsO8" value="Overbodige nullen" />
@@ -271,8 +251,29 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aX1">
+  <node concept="1RZ3w3" id="3zubJMJA7s7">
     <property role="TrG5h" value="overbodigenullen mappings" />
+    <node concept="2785BV" id="38AF0u23b2T" role="1HAOa1">
+      <property role="TrG5h" value="Invoer_spBericht" />
+      <ref role="1Ig6_r" node="38AF0u23aUV" resolve="Bericht" />
+      <node concept="1IH5HN" id="38AF0u23cLz" role="2785Bw">
+        <ref role="1IJyWM" node="38AF0u23aVh" resolve="geheel getal" />
+      </node>
+      <node concept="1IH5HN" id="XXKFZNeY2Q" role="2785Bw">
+        <ref role="1IJyWM" node="XXKFZNeXVS" resolve="decimale getal" />
+      </node>
+    </node>
+    <node concept="2785BU" id="38AF0u23b2U" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spBericht" />
+      <ref role="1Ig6_r" node="38AF0u23aUV" resolve="Bericht" />
+      <node concept="1IHXn0" id="38AF0u23b2V" role="2785Bw">
+        <ref role="1IJyWM" node="38AF0u23aVh" resolve="geheel getal" />
+      </node>
+      <node concept="1IHXn0" id="XXKFZNeY39" role="2785Bw">
+        <ref role="1IJyWM" node="XXKFZNeXVS" resolve="decimale getal" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiK7" role="1HAOa1" />
   </node>
 </model>
 

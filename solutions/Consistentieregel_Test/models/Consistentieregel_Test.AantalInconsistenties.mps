@@ -201,7 +201,6 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -227,6 +226,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -329,7 +331,7 @@
     <property role="2R2JWx" value="alef4475" />
     <property role="3jS_BH" value="http://alef4475.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Aantalinconsistentie" />
-    <ref role="3MXCSl" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
+    <ref role="3MXCSl" node="3zubJMJA62B" resolve="aantalinconsistentie mappings" />
     <node concept="2xwknM" id="5Ts08DJGQ47" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalf" />
@@ -354,35 +356,6 @@
         <ref role="17AE6y" node="2Ybf3Y61zsd" resolve="Consistentieregels" />
       </node>
     </node>
-  </node>
-  <node concept="2785BV" id="2us5oYOdmme">
-    <property role="TrG5h" value="Inhoofd" />
-    <property role="3GE5qa" value="" />
-    <ref role="1Ig6_r" node="2POA9xci1tu" resolve="Hoofd" />
-    <ref role="285sCD" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
-    <node concept="KB4bO" id="69_PH2y4uO4" role="2785Bw">
-      <property role="TrG5h" value="deel" />
-      <property role="3cd6q_" value="delen" />
-      <property role="3MPX$Y" value="true" />
-      <ref role="KGglo" node="69_PH2y4uOq" resolve="Indeel" />
-      <ref role="1fpn6W" node="2POA9xci2IB" resolve="deel" />
-    </node>
-  </node>
-  <node concept="2785BV" id="69_PH2y4uOq">
-    <property role="3GE5qa" value="" />
-    <property role="TrG5h" value="Indeel" />
-    <ref role="1Ig6_r" node="2POA9xci2qj" resolve="Deel" />
-    <ref role="285sCD" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
-    <node concept="1IH5HN" id="48pvC_Nc5Z" role="2785Bw">
-      <ref role="1IJyWM" node="2POA9xci2y3" resolve="waarde1" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2us5oYOdmm8">
-    <property role="TrG5h" value="Uit" />
-    <property role="3GE5qa" value="" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2POA9xci1tu" resolve="Hoofd" />
-    <ref role="285sCD" node="5bgBVD92OGB" resolve="aantalinconsistentie mappings" />
   </node>
   <node concept="2bv6Cm" id="2POA9xci0D9">
     <property role="TrG5h" value="consistentiegegevens" />
@@ -610,16 +583,45 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGB">
+  <node concept="1RZ3w3" id="3zubJMJA62B">
     <property role="TrG5h" value="aantalinconsistentie mappings" />
-    <node concept="3AW6rv" id="7dyNCaVSarI" role="1HAOa1">
-      <node concept="1EDDeX" id="7dyNCaVSasa" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="7dyNCaVSarY" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
+    <node concept="2785BV" id="2us5oYOdmme" role="1HAOa1">
+      <property role="TrG5h" value="Inhoofd" />
+      <property role="3GE5qa" value="" />
+      <ref role="1Ig6_r" node="2POA9xci1tu" resolve="Hoofd" />
+      <node concept="KB4bO" id="69_PH2y4uO4" role="2785Bw">
+        <property role="TrG5h" value="deel" />
+        <property role="3cd6q_" value="delen" />
+        <property role="3MPX$Y" value="true" />
+        <ref role="KGglo" node="69_PH2y4uOq" resolve="Indeel" />
+        <ref role="1fpn6W" node="2POA9xci2IB" resolve="deel" />
       </node>
     </node>
+    <node concept="2785BV" id="69_PH2y4uOq" role="1HAOa1">
+      <property role="3GE5qa" value="" />
+      <property role="TrG5h" value="Indeel" />
+      <ref role="1Ig6_r" node="2POA9xci2qj" resolve="Deel" />
+      <node concept="1IH5HN" id="48pvC_Nc5Z" role="2785Bw">
+        <ref role="1IJyWM" node="2POA9xci2y3" resolve="waarde1" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2us5oYOdmm8" role="1HAOa1">
+      <property role="TrG5h" value="Uit" />
+      <property role="3GE5qa" value="" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2POA9xci1tu" resolve="Hoofd" />
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiKz" role="1HAOa1">
+      <node concept="3AW6rv" id="7dyNCaVSarI" role="_mLmy">
+        <node concept="1EDDeX" id="7dyNCaVSasa" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="7dyNCaVSarY" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKy" role="1HAOa1" />
   </node>
 </model>
 

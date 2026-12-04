@@ -107,9 +107,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -125,7 +122,6 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -146,6 +142,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="6943599237798301884" name="servicespraak.structure.IdentificerendBerichtVeld" flags="ng" index="2JY8Sb">
         <child id="6943599237798386836" name="datatype" index="2JYs8z" />
@@ -282,66 +281,12 @@
     <node concept="1uxNW$" id="3wOdKWeCFFD" role="2bv6Cn" />
     <node concept="1uxNW$" id="aKNFBIB5hS" role="2bv6Cn" />
   </node>
-  <node concept="2785BV" id="aKNFBIB5j0">
-    <property role="TrG5h" value="invoerRoot" />
-    <ref role="1Ig6_r" node="aKNFBIB5e7" resolve="root" />
-    <ref role="285sCD" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
-    <node concept="1IH5HN" id="aKNFBIB5j1" role="2785Bw">
-      <ref role="1IJyWM" node="aKNFBIB5eh" resolve=" naam" />
-    </node>
-    <node concept="1IH5HN" id="aKNFBIB5j5" role="2785Bw">
-      <ref role="1IJyWM" node="aKNFBIB5e$" resolve=" waarde" />
-    </node>
-    <node concept="1IH5HN" id="aKNFBIDj9n" role="2785Bw">
-      <ref role="1IJyWM" node="aKNFBIB5o6" resolve="klasse" />
-    </node>
-    <node concept="KB4bO" id="aKNFBIB5je" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="rolB" />
-      <ref role="KGglo" node="aKNFBIB5jm" resolve="invoerB" />
-      <ref role="1fpn6W" node="aKNFBIB5hH" resolve="Arol" />
-    </node>
-  </node>
-  <node concept="2785BV" id="aKNFBIB5jm">
-    <property role="TrG5h" value="invoerB" />
-    <ref role="1Ig6_r" node="aKNFBIB5gQ" resolve="A" />
-    <ref role="285sCD" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
-    <node concept="2JY8Sb" id="aKNFBIB5ll" role="2785Bw">
-      <property role="TrG5h" value="id" />
-      <node concept="2R$z7" id="aKNFBIB5ls" role="2JYs8z">
-        <property role="2RIz2" value="9VpsLPq6jJ/integer" />
-      </node>
-    </node>
-    <node concept="1IH5HN" id="aKNFBIB5jn" role="2785Bw">
-      <ref role="1IJyWM" node="aKNFBIB5gR" resolve=" naam" />
-    </node>
-    <node concept="1IH5HN" id="aKNFBIB5jr" role="2785Bw">
-      <ref role="1IJyWM" node="aKNFBIB5gT" resolve=" waarde" />
-    </node>
-    <node concept="1IH5HN" id="aKNFBIDja7" role="2785Bw">
-      <ref role="1IJyWM" node="aKNFBIB5os" resolve="klasse" />
-    </node>
-    <node concept="KB4bO" id="aKNFBIB5j$" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="child" />
-      <ref role="KGglo" node="aKNFBIB5jm" resolve="invoerB" />
-      <ref role="1fpn6W" node="aKNFBIB5iw" resolve="child" />
-    </node>
-  </node>
-  <node concept="2785BU" id="aKNFBIB5oL">
-    <property role="TrG5h" value="uitvoerRoot" />
-    <ref role="1Ig6_r" node="4MAJwhS_CeJ" resolve="uitkomst" />
-    <ref role="285sCD" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
-    <node concept="1IHXn0" id="aKNFBIDjRl" role="2785Bw">
-      <ref role="1IJyWM" node="4MAJwhS_CeK" resolve=" naam" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="aKNFBIB5oP">
     <property role="TrG5h" value="ServicetestId" />
     <property role="2R2JXj" value="sid" />
     <property role="2R2JWx" value="sid" />
     <property role="3jS_BH" value="http://sid.nl" />
-    <ref role="3MXCSl" node="5bgBVD92OHu" resolve="ServicetestId mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6Ra" resolve="ServicetestId mappings" />
     <node concept="2xwknM" id="aKNFBIB5oQ" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -418,30 +363,81 @@
     </node>
     <node concept="1uxNW$" id="aKNFBIDjOC" role="1HSqhF" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHu">
+  <node concept="1RZ3w3" id="3zubJMJA6Ra">
     <property role="TrG5h" value="ServicetestId mappings" />
-    <node concept="21z$$Y" id="aKNFBID8rZ" role="1HAOa1">
-      <ref role="21z$$T" node="aKNFBID8qH" resolve="sidmapping" />
-    </node>
-    <node concept="21W8SK" id="aKNFBID8qH" role="1HAOa1">
-      <property role="TrG5h" value="sidmapping" />
-      <ref role="21W8SN" node="aKNFBIB5eL" resolve="ObjectDomein" />
-      <node concept="2R$z7" id="aKNFBID8qM" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="aKNFBIB5j0" role="1HAOa1">
+      <property role="TrG5h" value="invoerRoot" />
+      <ref role="1Ig6_r" node="aKNFBIB5e7" resolve="root" />
+      <node concept="1IH5HN" id="aKNFBIB5j1" role="2785Bw">
+        <ref role="1IJyWM" node="aKNFBIB5eh" resolve=" naam" />
       </node>
-      <node concept="21W8SX" id="aKNFBID8qO" role="21W0Qb">
-        <property role="3pANFR" value="Klasse1" />
-        <ref role="21W8SW" node="aKNFBIB5fL" resolve="Klasse1" />
+      <node concept="1IH5HN" id="aKNFBIB5j5" role="2785Bw">
+        <ref role="1IJyWM" node="aKNFBIB5e$" resolve=" waarde" />
       </node>
-      <node concept="21W8SX" id="aKNFBID8qP" role="21W0Qb">
-        <property role="3pANFR" value="Klasse2" />
-        <ref role="21W8SW" node="aKNFBIB5fV" resolve="Klasse2" />
+      <node concept="1IH5HN" id="aKNFBIDj9n" role="2785Bw">
+        <ref role="1IJyWM" node="aKNFBIB5o6" resolve="klasse" />
       </node>
-      <node concept="21W8SX" id="aKNFBID8qQ" role="21W0Qb">
-        <property role="3pANFR" value="Klasse3" />
-        <ref role="21W8SW" node="aKNFBIB5g8" resolve="Klasse3" />
+      <node concept="KB4bO" id="aKNFBIB5je" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="rolB" />
+        <ref role="KGglo" node="aKNFBIB5jm" resolve="invoerB" />
+        <ref role="1fpn6W" node="aKNFBIB5hH" resolve="Arol" />
       </node>
     </node>
+    <node concept="2785BV" id="aKNFBIB5jm" role="1HAOa1">
+      <property role="TrG5h" value="invoerB" />
+      <ref role="1Ig6_r" node="aKNFBIB5gQ" resolve="A" />
+      <node concept="2JY8Sb" id="aKNFBIB5ll" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="aKNFBIB5ls" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLPq6jJ/integer" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="aKNFBIB5jn" role="2785Bw">
+        <ref role="1IJyWM" node="aKNFBIB5gR" resolve=" naam" />
+      </node>
+      <node concept="1IH5HN" id="aKNFBIB5jr" role="2785Bw">
+        <ref role="1IJyWM" node="aKNFBIB5gT" resolve=" waarde" />
+      </node>
+      <node concept="1IH5HN" id="aKNFBIDja7" role="2785Bw">
+        <ref role="1IJyWM" node="aKNFBIB5os" resolve="klasse" />
+      </node>
+      <node concept="KB4bO" id="aKNFBIB5j$" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="child" />
+        <ref role="KGglo" node="aKNFBIB5jm" resolve="invoerB" />
+        <ref role="1fpn6W" node="aKNFBIB5iw" resolve="child" />
+      </node>
+    </node>
+    <node concept="2785BU" id="aKNFBIB5oL" role="1HAOa1">
+      <property role="TrG5h" value="uitvoerRoot" />
+      <ref role="1Ig6_r" node="4MAJwhS_CeJ" resolve="uitkomst" />
+      <node concept="1IHXn0" id="aKNFBIDjRl" role="2785Bw">
+        <ref role="1IJyWM" node="4MAJwhS_CeK" resolve=" naam" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiKQ" role="1HAOa1">
+      <node concept="21W8SK" id="aKNFBID8qH" role="_mLmy">
+        <property role="TrG5h" value="sidmapping" />
+        <ref role="21W8SN" node="aKNFBIB5eL" resolve="ObjectDomein" />
+        <node concept="2R$z7" id="aKNFBID8qM" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="aKNFBID8qO" role="21W0Qb">
+          <property role="3pANFR" value="Klasse1" />
+          <ref role="21W8SW" node="aKNFBIB5fL" resolve="Klasse1" />
+        </node>
+        <node concept="21W8SX" id="aKNFBID8qP" role="21W0Qb">
+          <property role="3pANFR" value="Klasse2" />
+          <ref role="21W8SW" node="aKNFBIB5fV" resolve="Klasse2" />
+        </node>
+        <node concept="21W8SX" id="aKNFBID8qQ" role="21W0Qb">
+          <property role="3pANFR" value="Klasse3" />
+          <ref role="21W8SW" node="aKNFBIB5g8" resolve="Klasse3" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKP" role="1HAOa1" />
   </node>
 </model>
 

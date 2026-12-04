@@ -10,6 +10,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -136,7 +139,6 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -325,7 +327,7 @@
     <property role="1CIKbG" value="https://service.example.org/kiezer" />
     <property role="TrG5h" value="Double" />
     <property role="2QnZO9" value="1.1.0" />
-    <ref role="3MXCSl" node="4wbahPA2aWX" resolve="Double mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sb" resolve="Double mappings" />
     <node concept="2xwknM" id="2Uv$UwkKxS8" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -348,75 +350,6 @@
       <node concept="17AEQp" id="2Uv$UwkKxSb" role="2dhVIB">
         <ref role="17AE6y" node="2Uv$UwkKxRa" resolve="Rules" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="2Uv$UwkKxSc">
-    <property role="TrG5h" value="InputObjject" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="2Uv$UwkKxQp" resolve="Object" />
-    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
-    <node concept="1IH5HN" id="2Uv$UwkKNVu" role="2785Bw">
-      <property role="TrG5h" value="value" />
-      <ref role="1IJyWM" node="2Uv$UwkKxQA" resolve="value" />
-    </node>
-    <node concept="KB4bO" id="2Uv$UwkKNVB" role="2785Bw">
-      <property role="h6B3z" value="1" />
-      <property role="TrG5h" value="person" />
-      <ref role="KGglo" node="2Uv$UwkKNUC" resolve="persoon" />
-      <ref role="1fpn6W" node="2Uv$UwkKNQc" resolve="firstperson" />
-    </node>
-    <node concept="KB4bO" id="2Uv$UwkKNW8" role="2785Bw">
-      <property role="TrG5h" value="nextperson" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="2Uv$UwkKNV1" resolve="NextPersoon" />
-      <ref role="1fpn6W" node="2Uv$UwkKNS0" resolve="nextpersoon" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Uv$UwkKz$N">
-    <property role="TrG5h" value="code" />
-    <ref role="1Ig6_r" node="2Uv$UwkKxV1" resolve="Code" />
-    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
-    <node concept="1IH5HN" id="2Uv$UwkKz$X" role="2785Bw">
-      <ref role="1IJyWM" node="2Uv$UwkKxVs" resolve=" code" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2Uv$UwkKz_W">
-    <property role="TrG5h" value="OutputObject" />
-    <ref role="1Ig6_r" node="2Uv$UwkKxQp" resolve="Object" />
-    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
-    <node concept="1IHXn0" id="2Uv$UwkKzA7" role="2785Bw">
-      <ref role="1IJyWM" node="2Uv$UwkKxQA" resolve="value" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Uv$UwkKNUC">
-    <property role="TrG5h" value="persoon" />
-    <ref role="1Ig6_r" node="2Uv$UwkKNLk" resolve="Person" />
-    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
-    <node concept="1IH5HN" id="2Uv$UwkKNUD" role="2785Bw">
-      <property role="TrG5h" value="name" />
-      <ref role="1IJyWM" node="2Uv$UwkKNLA" resolve="naam" />
-    </node>
-    <node concept="KB4bO" id="2Uv$UwkKNUH" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="3cd6q_" value="codes" />
-      <property role="TrG5h" value="code" />
-      <ref role="KGglo" node="2Uv$UwkKz$N" resolve="code" />
-      <ref role="1fpn6W" node="2Uv$UwkKNNH" resolve="codeA" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Uv$UwkKNV1">
-    <property role="TrG5h" value="NextPersoon" />
-    <ref role="1Ig6_r" node="2Uv$UwkKNLU" resolve="NextPersoon" />
-    <ref role="285sCD" node="4wbahPA2aWX" resolve="Double mappings" />
-    <node concept="1IH5HN" id="2Uv$UwkKNV2" role="2785Bw">
-      <ref role="1IJyWM" node="2Uv$UwkKNMg" resolve="LastName" />
-    </node>
-    <node concept="KB4bO" id="2Uv$UwkKNV6" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="3cd6q_" value="codes" />
-      <property role="TrG5h" value="code" />
-      <ref role="KGglo" node="2Uv$UwkKz$N" resolve="code" />
-      <ref role="1fpn6W" node="2Uv$UwkKxVP" resolve="codeB" />
     </node>
   </node>
   <node concept="3dMsQ2" id="3Kz9AkYHV6_">
@@ -486,8 +419,73 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWX">
+  <node concept="1RZ3w3" id="3zubJMJA7sb">
     <property role="TrG5h" value="Double mappings" />
+    <node concept="2785BV" id="2Uv$UwkKxSc" role="1HAOa1">
+      <property role="TrG5h" value="InputObjject" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="2Uv$UwkKxQp" resolve="Object" />
+      <node concept="1IH5HN" id="2Uv$UwkKNVu" role="2785Bw">
+        <property role="TrG5h" value="value" />
+        <ref role="1IJyWM" node="2Uv$UwkKxQA" resolve="value" />
+      </node>
+      <node concept="KB4bO" id="2Uv$UwkKNVB" role="2785Bw">
+        <property role="h6B3z" value="1" />
+        <property role="TrG5h" value="person" />
+        <ref role="KGglo" node="2Uv$UwkKNUC" resolve="persoon" />
+        <ref role="1fpn6W" node="2Uv$UwkKNQc" resolve="firstperson" />
+      </node>
+      <node concept="KB4bO" id="2Uv$UwkKNW8" role="2785Bw">
+        <property role="TrG5h" value="nextperson" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="2Uv$UwkKNV1" resolve="NextPersoon" />
+        <ref role="1fpn6W" node="2Uv$UwkKNS0" resolve="nextpersoon" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2Uv$UwkKz$N" role="1HAOa1">
+      <property role="TrG5h" value="code" />
+      <ref role="1Ig6_r" node="2Uv$UwkKxV1" resolve="Code" />
+      <node concept="1IH5HN" id="2Uv$UwkKz$X" role="2785Bw">
+        <ref role="1IJyWM" node="2Uv$UwkKxVs" resolve=" code" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2Uv$UwkKz_W" role="1HAOa1">
+      <property role="TrG5h" value="OutputObject" />
+      <ref role="1Ig6_r" node="2Uv$UwkKxQp" resolve="Object" />
+      <node concept="1IHXn0" id="2Uv$UwkKzA7" role="2785Bw">
+        <ref role="1IJyWM" node="2Uv$UwkKxQA" resolve="value" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2Uv$UwkKNUC" role="1HAOa1">
+      <property role="TrG5h" value="persoon" />
+      <ref role="1Ig6_r" node="2Uv$UwkKNLk" resolve="Person" />
+      <node concept="1IH5HN" id="2Uv$UwkKNUD" role="2785Bw">
+        <property role="TrG5h" value="name" />
+        <ref role="1IJyWM" node="2Uv$UwkKNLA" resolve="naam" />
+      </node>
+      <node concept="KB4bO" id="2Uv$UwkKNUH" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="3cd6q_" value="codes" />
+        <property role="TrG5h" value="code" />
+        <ref role="KGglo" node="2Uv$UwkKz$N" resolve="code" />
+        <ref role="1fpn6W" node="2Uv$UwkKNNH" resolve="codeA" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2Uv$UwkKNV1" role="1HAOa1">
+      <property role="TrG5h" value="NextPersoon" />
+      <ref role="1Ig6_r" node="2Uv$UwkKNLU" resolve="NextPersoon" />
+      <node concept="1IH5HN" id="2Uv$UwkKNV2" role="2785Bw">
+        <ref role="1IJyWM" node="2Uv$UwkKNMg" resolve="LastName" />
+      </node>
+      <node concept="KB4bO" id="2Uv$UwkKNV6" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="3cd6q_" value="codes" />
+        <property role="TrG5h" value="code" />
+        <ref role="KGglo" node="2Uv$UwkKz$N" resolve="code" />
+        <ref role="1fpn6W" node="2Uv$UwkKxVP" resolve="codeB" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKk" role="1HAOa1" />
   </node>
 </model>
 

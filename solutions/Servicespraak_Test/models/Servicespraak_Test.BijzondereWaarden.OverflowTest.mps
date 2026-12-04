@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -144,7 +147,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -406,7 +408,7 @@
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbk" value="rsgetal_serviceof" />
     <property role="1CIKbG" value="https://service.example.org/Getal__serviceof" />
-    <ref role="3MXCSl" node="4wbahPA2aWz" resolve="getal__serviceof mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6hI" resolve="getal__serviceof mappings" />
     <node concept="2xwknM" id="692EwaiMMYu" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="bijz" />
@@ -428,34 +430,6 @@
         <property role="h6B3z" value="1" />
         <ref role="KGglo" node="6mEyVafP2Xe" resolve="Uitvoergetallen" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="6mEyVafP2Uk">
-    <property role="TrG5h" value="Invoergetallen" />
-    <ref role="1Ig6_r" node="H_Fa8ueuKo" resolve="bijzondere waarden" />
-    <ref role="285sCD" node="4wbahPA2aWz" resolve="getal__serviceof mappings" />
-    <node concept="1IH5HN" id="6mEyVafP2Uw" role="2785Bw">
-      <ref role="1IJyWM" node="6mEyVafP2Q1" resolve="invoer_integer" />
-    </node>
-    <node concept="1IH5HN" id="6mEyVafP2UI" role="2785Bw">
-      <ref role="1IJyWM" node="6mEyVafP2SN" resolve="invoer_integernegatief" />
-    </node>
-    <node concept="1IH5HN" id="6mEyVafP2UY" role="2785Bw">
-      <ref role="1IJyWM" node="H_Fa8ueuKp" resolve="invoer_reeelGetal" />
-    </node>
-  </node>
-  <node concept="2785BU" id="6mEyVafP2Xe">
-    <property role="TrG5h" value="Uitvoergetallen" />
-    <ref role="1Ig6_r" node="H_Fa8ueuKo" resolve="bijzondere waarden" />
-    <ref role="285sCD" node="4wbahPA2aWz" resolve="getal__serviceof mappings" />
-    <node concept="1IHXn0" id="6mEyVafP318" role="2785Bw">
-      <ref role="1IJyWM" node="6mEyVafP2Y8" resolve="uitvoer_integer" />
-    </node>
-    <node concept="1IHXn0" id="6mEyVafP2Xq" role="2785Bw">
-      <ref role="1IJyWM" node="6mEyVafP2Sy" resolve="uitvoer_integernegatief" />
-    </node>
-    <node concept="1IHXn0" id="6mEyVafP2XC" role="2785Bw">
-      <ref role="1IJyWM" node="H_Fa8ueuKs" resolve="uitvoer_reeelGetal" />
     </node>
   </node>
   <node concept="3dMsQ2" id="6mEyVafP4iI">
@@ -510,8 +484,35 @@
       <property role="2dTALi" value="ALEFS-198" />
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWz">
+  <node concept="1RZ3w3" id="3zubJMJA6hI">
     <property role="TrG5h" value="getal__serviceof mappings" />
+    <node concept="2785BV" id="6mEyVafP2Uk" role="1HAOa1">
+      <property role="TrG5h" value="Invoergetallen" />
+      <ref role="1Ig6_r" node="H_Fa8ueuKo" resolve="bijzondere waarden" />
+      <node concept="1IH5HN" id="6mEyVafP2Uw" role="2785Bw">
+        <ref role="1IJyWM" node="6mEyVafP2Q1" resolve="invoer_integer" />
+      </node>
+      <node concept="1IH5HN" id="6mEyVafP2UI" role="2785Bw">
+        <ref role="1IJyWM" node="6mEyVafP2SN" resolve="invoer_integernegatief" />
+      </node>
+      <node concept="1IH5HN" id="6mEyVafP2UY" role="2785Bw">
+        <ref role="1IJyWM" node="H_Fa8ueuKp" resolve="invoer_reeelGetal" />
+      </node>
+    </node>
+    <node concept="2785BU" id="6mEyVafP2Xe" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoergetallen" />
+      <ref role="1Ig6_r" node="H_Fa8ueuKo" resolve="bijzondere waarden" />
+      <node concept="1IHXn0" id="6mEyVafP318" role="2785Bw">
+        <ref role="1IJyWM" node="6mEyVafP2Y8" resolve="uitvoer_integer" />
+      </node>
+      <node concept="1IHXn0" id="6mEyVafP2Xq" role="2785Bw">
+        <ref role="1IJyWM" node="6mEyVafP2Sy" resolve="uitvoer_integernegatief" />
+      </node>
+      <node concept="1IHXn0" id="6mEyVafP2XC" role="2785Bw">
+        <ref role="1IJyWM" node="H_Fa8ueuKs" resolve="uitvoer_reeelGetal" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKU" role="1HAOa1" />
   </node>
 </model>
 

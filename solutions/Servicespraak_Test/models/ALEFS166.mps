@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -179,7 +182,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -328,48 +330,6 @@
     </node>
     <node concept="1uxNW$" id="10qlxUYZKBE" role="1HSqhF" />
   </node>
-  <node concept="2785BU" id="10qlxUYZKMs">
-    <property role="TrG5h" value="Kind_miUit" />
-    <ref role="1Ig6_r" node="10qlxUYZKze" resolve="Kind" />
-    <ref role="285sCD" node="4wbahPA2aWD" resolve="service mappings" />
-    <node concept="KBdxu" id="10qlxUYZKYj" role="2785Bw">
-      <property role="TrG5h" value="kindergeld" />
-      <property role="h6B3z" value="1" />
-      <property role="h6B3Y" value="1" />
-      <ref role="KGglo" node="10qlxUYZKSp" resolve="Kind_miZakgeld" />
-    </node>
-  </node>
-  <node concept="2785BU" id="10qlxUYZKSp">
-    <property role="TrG5h" value="Kind_miZakgeld" />
-    <ref role="1Ig6_r" node="10qlxUYZKze" resolve="Kind" />
-    <ref role="285sCD" node="4wbahPA2aWD" resolve="service mappings" />
-    <node concept="1IHXn0" id="10qlxUYZKWg" role="2785Bw">
-      <ref role="1IJyWM" node="10qlxUYZK_l" resolve="zakgeld" />
-    </node>
-  </node>
-  <node concept="2785BU" id="10qlxUYZL2w">
-    <property role="TrG5h" value="Ouder_miUit" />
-    <ref role="1Ig6_r" node="10qlxUYZKz5" resolve="Ouder" />
-    <ref role="285sCD" node="4wbahPA2aWD" resolve="service mappings" />
-    <node concept="1IHXn0" id="10qlxUYZLy4" role="2785Bw">
-      <ref role="1IJyWM" node="10qlxUYZK$O" resolve="inkomen" />
-    </node>
-    <node concept="KBdxu" id="10qlxUYZL6n" role="2785Bw">
-      <property role="TrG5h" value="kind" />
-      <property role="3MPX$Y" value="true" />
-      <property role="3cd6q_" value="kinderen" />
-      <ref role="KGglo" node="10qlxUYZKMs" resolve="Kind_miUit" />
-      <ref role="1fpn6W" node="10qlxUYZKzK" resolve="kind" />
-    </node>
-  </node>
-  <node concept="2785BV" id="10qlxUYZLgH">
-    <property role="TrG5h" value="Ouder_miIn" />
-    <ref role="1Ig6_r" node="10qlxUYZKz5" resolve="Ouder" />
-    <ref role="285sCD" node="4wbahPA2aWD" resolve="service mappings" />
-    <node concept="1IH5HN" id="10qlxUYZMeW" role="2785Bw">
-      <ref role="1IJyWM" node="10qlxUYZK$O" resolve="inkomen" />
-    </node>
-  </node>
   <node concept="3dMsQ2" id="10qlxUYZMx9">
     <property role="3dMsO8" value="Test" />
     <ref role="2_MxLh" node="10qlxUYZMIC" resolve="e" />
@@ -433,7 +393,7 @@
     <property role="2R2JWx" value="alefs166" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Service" />
-    <ref role="3MXCSl" node="4wbahPA2aWD" resolve="service mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6hx" resolve="service mappings" />
     <node concept="2xwknM" id="10qlxUYZMIC" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -513,8 +473,47 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWD">
+  <node concept="1RZ3w3" id="3zubJMJA6hx">
     <property role="TrG5h" value="service mappings" />
+    <node concept="2785BU" id="10qlxUYZKMs" role="1HAOa1">
+      <property role="TrG5h" value="Kind_miUit" />
+      <ref role="1Ig6_r" node="10qlxUYZKze" resolve="Kind" />
+      <node concept="KBdxu" id="10qlxUYZKYj" role="2785Bw">
+        <property role="TrG5h" value="kindergeld" />
+        <property role="h6B3z" value="1" />
+        <property role="h6B3Y" value="1" />
+        <ref role="KGglo" node="10qlxUYZKSp" resolve="Kind_miZakgeld" />
+      </node>
+    </node>
+    <node concept="2785BU" id="10qlxUYZKSp" role="1HAOa1">
+      <property role="TrG5h" value="Kind_miZakgeld" />
+      <ref role="1Ig6_r" node="10qlxUYZKze" resolve="Kind" />
+      <node concept="1IHXn0" id="10qlxUYZKWg" role="2785Bw">
+        <ref role="1IJyWM" node="10qlxUYZK_l" resolve="zakgeld" />
+      </node>
+    </node>
+    <node concept="2785BU" id="10qlxUYZL2w" role="1HAOa1">
+      <property role="TrG5h" value="Ouder_miUit" />
+      <ref role="1Ig6_r" node="10qlxUYZKz5" resolve="Ouder" />
+      <node concept="1IHXn0" id="10qlxUYZLy4" role="2785Bw">
+        <ref role="1IJyWM" node="10qlxUYZK$O" resolve="inkomen" />
+      </node>
+      <node concept="KBdxu" id="10qlxUYZL6n" role="2785Bw">
+        <property role="TrG5h" value="kind" />
+        <property role="3MPX$Y" value="true" />
+        <property role="3cd6q_" value="kinderen" />
+        <ref role="KGglo" node="10qlxUYZKMs" resolve="Kind_miUit" />
+        <ref role="1fpn6W" node="10qlxUYZKzK" resolve="kind" />
+      </node>
+    </node>
+    <node concept="2785BV" id="10qlxUYZLgH" role="1HAOa1">
+      <property role="TrG5h" value="Ouder_miIn" />
+      <ref role="1Ig6_r" node="10qlxUYZKz5" resolve="Ouder" />
+      <node concept="1IH5HN" id="10qlxUYZMeW" role="2785Bw">
+        <ref role="1IJyWM" node="10qlxUYZK$O" resolve="inkomen" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiK$" role="1HAOa1" />
   </node>
 </model>
 

@@ -93,7 +93,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -119,6 +118,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -169,7 +171,7 @@
     <property role="2R2JWx" value="dat" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Datetimezone" />
-    <ref role="3MXCSl" node="5bgBVD92OH0" resolve="datetimezone mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6hR" resolve="datetimezone mappings" />
     <node concept="2xwknM" id="7YBcxMEJBrT" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdate" />
@@ -193,28 +195,6 @@
       <node concept="17AEQp" id="4xKWB0uLHy" role="2dhVIB">
         <ref role="17AE6y" node="7YBcxMEJBrq" resolve="Regels" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="7YBcxMEJBrZ">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="7YBcxMEJBrl" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OH0" resolve="datetimezone mappings" />
-    <node concept="1IH5HN" id="7YBcxMEJBs0" role="2785Bw">
-      <ref role="1IJyWM" node="7YBcxMEJBro" resolve="tijdstip" />
-    </node>
-    <node concept="1IH5HN" id="6Tys0Sdi8yL" role="2785Bw">
-      <ref role="1IJyWM" node="6Tys0Sdi8tP" resolve="dag" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7YBcxMEJBs1">
-    <property role="TrG5h" value="Bericht__uitvoer" />
-    <ref role="1Ig6_r" node="7YBcxMEJBrl" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OH0" resolve="datetimezone mappings" />
-    <node concept="1IHXn0" id="7YBcxMEJBs2" role="2785Bw">
-      <ref role="1IJyWM" node="7YBcxMEJBro" resolve="tijdstip" />
-    </node>
-    <node concept="1IHXn0" id="6Tys0Sdi8Bs" role="2785Bw">
-      <ref role="1IJyWM" node="6Tys0Sdi8tP" resolve="dag" />
     </node>
   </node>
   <node concept="3dMsQ2" id="7YBcxMEJBs3">
@@ -398,16 +378,39 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OH0">
+  <node concept="1RZ3w3" id="3zubJMJA6hR">
     <property role="TrG5h" value="datetimezone mappings" />
-    <node concept="3AW6rv" id="7YBcxMEJBrS" role="1HAOa1">
-      <node concept="1EDDdA" id="7YBcxMEJBrU" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+    <node concept="2785BV" id="7YBcxMEJBrZ" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="7YBcxMEJBrl" resolve="Bericht" />
+      <node concept="1IH5HN" id="7YBcxMEJBs0" role="2785Bw">
+        <ref role="1IJyWM" node="7YBcxMEJBro" resolve="tijdstip" />
       </node>
-      <node concept="2R$z7" id="7YBcxMEJBrV" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
+      <node concept="1IH5HN" id="6Tys0Sdi8yL" role="2785Bw">
+        <ref role="1IJyWM" node="6Tys0Sdi8tP" resolve="dag" />
       </node>
     </node>
+    <node concept="2785BU" id="7YBcxMEJBs1" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__uitvoer" />
+      <ref role="1Ig6_r" node="7YBcxMEJBrl" resolve="Bericht" />
+      <node concept="1IHXn0" id="7YBcxMEJBs2" role="2785Bw">
+        <ref role="1IJyWM" node="7YBcxMEJBro" resolve="tijdstip" />
+      </node>
+      <node concept="1IHXn0" id="6Tys0Sdi8Bs" role="2785Bw">
+        <ref role="1IJyWM" node="6Tys0Sdi8tP" resolve="dag" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiKi" role="1HAOa1">
+      <node concept="3AW6rv" id="7YBcxMEJBrS" role="_mLmy">
+        <node concept="1EDDdA" id="7YBcxMEJBrU" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+        </node>
+        <node concept="2R$z7" id="7YBcxMEJBrV" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXElI/date" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKj" role="1HAOa1" />
   </node>
 </model>
 

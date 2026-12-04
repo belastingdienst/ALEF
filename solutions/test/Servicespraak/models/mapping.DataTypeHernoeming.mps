@@ -145,7 +145,6 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -168,6 +167,9 @@
         <property id="3136425091197698285" name="acroniem" index="3EWdbH" />
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -233,7 +235,7 @@
     <property role="2R2JWx" value="her" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Hernoemingservice" />
-    <ref role="3MXCSl" node="5bgBVD92OHV" resolve="hernoemingservice mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sq" resolve="hernoemingservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZS" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rshernoemingservice" />
@@ -252,14 +254,6 @@
       <node concept="17AEQp" id="4xKWB0uLG7" role="2dhVIB">
         <ref role="17AE6y" node="66MSbkudm4a" resolve="Hernoeming regelgroep" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="66MSbkudn78">
-    <property role="TrG5h" value="Hernoeming__invoer" />
-    <ref role="1Ig6_r" node="66MSbkudm1g" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHV" resolve="hernoemingservice mappings" />
-    <node concept="1IH5HN" id="66MSbkudwTw" role="2785Bw">
-      <ref role="1IJyWM" node="66MSbkudwQs" resolve="datum" />
     </node>
   </node>
   <node concept="3dMsQ2" id="66MSbkud_wx">
@@ -368,14 +362,13 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHV">
+  <node concept="1RZ3w3" id="3zubJMJA7sq">
     <property role="TrG5h" value="hernoemingservice mappings" />
-    <node concept="3AW6rv" id="66MSbkudmZJ" role="1HAOa1">
-      <node concept="1EDDdA" id="66MSbkudwNz" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="3x25J3" id="66MSbkudmZS" role="2KWIQ6">
-        <ref role="3x24DM" node="66MSbkudmZD" resolve="ddMMyyyy" />
+    <node concept="2785BV" id="66MSbkudn78" role="1HAOa1">
+      <property role="TrG5h" value="Hernoeming__invoer" />
+      <ref role="1Ig6_r" node="66MSbkudm1g" resolve="Bericht" />
+      <node concept="1IH5HN" id="66MSbkudwTw" role="2785Bw">
+        <ref role="1IJyWM" node="66MSbkudwQs" resolve="datum" />
       </node>
     </node>
     <node concept="2OB35" id="66MSbkudmZD" role="1HAOa1">
@@ -384,6 +377,17 @@
         <property role="2RIz2" value="30CduGMXElI/date" />
       </node>
     </node>
+    <node concept="_mjjl" id="6h58LD4qiJt" role="1HAOa1">
+      <node concept="3AW6rv" id="66MSbkudmZJ" role="_mLmy">
+        <node concept="1EDDdA" id="66MSbkudwNz" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+        </node>
+        <node concept="3x25J3" id="66MSbkudmZS" role="2KWIQ6">
+          <ref role="3x24DM" node="66MSbkudmZD" resolve="ddMMyyyy" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJu" role="1HAOa1" />
   </node>
 </model>
 

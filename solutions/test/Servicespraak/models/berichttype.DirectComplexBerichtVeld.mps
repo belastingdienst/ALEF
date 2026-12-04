@@ -312,7 +312,6 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -341,6 +340,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -1467,37 +1469,6 @@
       <property role="2dTALi" value="ALEF-3268" />
     </node>
   </node>
-  <node concept="2785BV" id="7I8wtsH800e">
-    <property role="TrG5h" value="Balans" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="7NKdV91UqAD" resolve="balans" />
-    <ref role="285sCD" node="5bgBVD92OHG" resolve="directcomplexinv mappings" />
-    <node concept="1IH5HN" id="7I8wtsH800f" role="2785Bw">
-      <property role="TrG5h" value="balansInEuro" />
-      <ref role="1IJyWM" node="7NKdV91UqAE" resolve="balans in euros" />
-    </node>
-    <node concept="KB4bO" id="4Lot8Ef2Mcx" role="2785Bw">
-      <property role="TrG5h" value="inkomsten" />
-      <property role="3cd6q_" value="inkomsten" />
-      <ref role="KGglo" node="7I8wtsH800g" resolve="Inkomsten" />
-      <ref role="1fpn6W" node="7NKdV91UqAW" resolve="inkomsten" />
-    </node>
-    <node concept="KB4bO" id="4Lot8Ef2Mdl" role="2785Bw">
-      <property role="TrG5h" value="uitgaven" />
-      <property role="3cd6q_" value="uitgaven" />
-      <property role="h6B3Y" value="0" />
-      <ref role="KGglo" node="7I8wtsH800k" resolve="Uitgaven" />
-      <ref role="1fpn6W" node="7NKdV91UqAZ" resolve="uitgaven" />
-    </node>
-    <node concept="1IH5HN" id="7I8wtsH800o" role="2785Bw">
-      <property role="TrG5h" value="totaalInkomsten" />
-      <ref role="1IJyWM" node="7NKdV91UqAG" resolve="totaal inkomsten" />
-    </node>
-    <node concept="1IH5HN" id="7I8wtsH800p" role="2785Bw">
-      <property role="TrG5h" value="totaalUitgaven" />
-      <ref role="1IJyWM" node="7NKdV91UqAI" resolve="totaal uitgaven" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="7NKdV91V$4L">
     <property role="TrG5h" value="directcomplexinv" />
     <property role="2R2JXj" value="poc" />
@@ -1507,7 +1478,7 @@
     <property role="2QnZO9" value="1" />
     <property role="OrpbZ" value="1.3.4" />
     <property role="3jS_BH" value="http://example.org" />
-    <ref role="3MXCSl" node="5bgBVD92OHG" resolve="directcomplexinv mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7s9" resolve="directcomplexinv mappings" />
     <node concept="2dTAK3" id="5Ak1qmqzPai" role="2dTRZp">
       <property role="TrG5h" value="issue" />
       <property role="2dTALi" value="ALEF-3268" />
@@ -1535,53 +1506,6 @@
       <node concept="17AEQp" id="4xKWB0uLGi" role="2dhVIB">
         <ref role="17AE6y" node="4xKWB0uLE$" resolve="balansflow" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="7I8wtsH800g">
-    <property role="TrG5h" value="Inkomsten" />
-    <ref role="1Ig6_r" node="7NKdV91UqAK" resolve="inkomsten" />
-    <ref role="285sCD" node="5bgBVD92OHG" resolve="directcomplexinv mappings" />
-    <node concept="1IH5HN" id="7I8wtsH800h" role="2785Bw">
-      <property role="TrG5h" value="bedrag" />
-      <ref role="1IJyWM" node="5wae5hk6GTO" resolve="bedragIn" />
-    </node>
-    <node concept="1IH5HN" id="7I8wtsH800i" role="2785Bw">
-      <property role="TrG5h" value="datum" />
-      <ref role="1IJyWM" node="7NKdV91UqAN" resolve="datum van inkomst" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7I8wtsH800b">
-    <property role="TrG5h" value="Meldingen" />
-    <ref role="1Ig6_r" node="7A5e7mHHzCk" resolve="Melding" />
-    <ref role="285sCD" node="5bgBVD92OHG" resolve="directcomplexinv mappings" />
-    <node concept="1IHXn0" id="7I8wtsH800a" role="2785Bw">
-      <property role="TrG5h" value="melding" />
-      <ref role="1IJyWM" node="7NKdV92d951" resolve="meldingTekst" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7I8wtsH800k">
-    <property role="TrG5h" value="Uitgaven" />
-    <ref role="1Ig6_r" node="7NKdV91UqAP" resolve="uitgaven" />
-    <ref role="285sCD" node="5bgBVD92OHG" resolve="directcomplexinv mappings" />
-    <node concept="1IH5HN" id="7I8wtsH800l" role="2785Bw">
-      <property role="TrG5h" value="bedrag" />
-      <ref role="1IJyWM" node="5wae5hk6GTR" resolve="bedragUit" />
-    </node>
-    <node concept="1IH5HN" id="7I8wtsH800m" role="2785Bw">
-      <property role="TrG5h" value="datum" />
-      <ref role="1IJyWM" node="7NKdV91UqAS" resolve="datum van uitgave" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7I8wtsH800d">
-    <property role="TrG5h" value="Uitvoerbericht" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="7NKdV91UqAD" resolve="balans" />
-    <ref role="285sCD" node="5bgBVD92OHG" resolve="directcomplexinv mappings" />
-    <node concept="KBdxu" id="7I8wtsH800c" role="2785Bw">
-      <property role="TrG5h" value="melding" />
-      <property role="3MPX$Y" value="true" />
-      <ref role="KGglo" node="7I8wtsH800b" resolve="Meldingen" />
-      <ref role="1fpn6W" node="Adh88dfhGh" resolve="melding over balans" />
     </node>
   </node>
   <node concept="3dMsQ2" id="7I8wtsInfs6">
@@ -2419,22 +2343,98 @@
       <ref role="17AE6y" node="5trRRMG2bgj" resolve="Meldingsregels" />
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHG">
+  <node concept="1RZ3w3" id="3zubJMJA7s9">
     <property role="TrG5h" value="directcomplexinv mappings" />
-    <node concept="3AW6rv" id="5wae5hk6TBu" role="1HAOa1">
-      <node concept="1EDDfm" id="7I8wtsImUJo" role="3AW66m">
-        <ref role="1EDDfl" node="7NKdV91UqA_" resolve="Bedrag 9" />
+    <node concept="2785BV" id="7I8wtsH800e" role="1HAOa1">
+      <property role="TrG5h" value="Balans" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="7NKdV91UqAD" resolve="balans" />
+      <node concept="1IH5HN" id="7I8wtsH800f" role="2785Bw">
+        <property role="TrG5h" value="balansInEuro" />
+        <ref role="1IJyWM" node="7NKdV91UqAE" resolve="balans in euros" />
       </node>
-      <node concept="2R$z7" id="7I8wtsImUIZ" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
+      <node concept="KB4bO" id="4Lot8Ef2Mcx" role="2785Bw">
+        <property role="TrG5h" value="inkomsten" />
+        <property role="3cd6q_" value="inkomsten" />
+        <ref role="KGglo" node="7I8wtsH800g" resolve="Inkomsten" />
+        <ref role="1fpn6W" node="7NKdV91UqAW" resolve="inkomsten" />
+      </node>
+      <node concept="KB4bO" id="4Lot8Ef2Mdl" role="2785Bw">
+        <property role="TrG5h" value="uitgaven" />
+        <property role="3cd6q_" value="uitgaven" />
+        <property role="h6B3Y" value="0" />
+        <ref role="KGglo" node="7I8wtsH800k" resolve="Uitgaven" />
+        <ref role="1fpn6W" node="7NKdV91UqAZ" resolve="uitgaven" />
+      </node>
+      <node concept="1IH5HN" id="7I8wtsH800o" role="2785Bw">
+        <property role="TrG5h" value="totaalInkomsten" />
+        <ref role="1IJyWM" node="7NKdV91UqAG" resolve="totaal inkomsten" />
+      </node>
+      <node concept="1IH5HN" id="7I8wtsH800p" role="2785Bw">
+        <property role="TrG5h" value="totaalUitgaven" />
+        <ref role="1IJyWM" node="7NKdV91UqAI" resolve="totaal uitgaven" />
       </node>
     </node>
-    <node concept="3AW6rv" id="5wae5hkg8B7" role="1HAOa1">
-      <node concept="THod0" id="5wae5hkg8VS" role="3AW66m" />
-      <node concept="2R$z7" id="5wae5hkg8NL" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="7I8wtsH800g" role="1HAOa1">
+      <property role="TrG5h" value="Inkomsten" />
+      <ref role="1Ig6_r" node="7NKdV91UqAK" resolve="inkomsten" />
+      <node concept="1IH5HN" id="7I8wtsH800h" role="2785Bw">
+        <property role="TrG5h" value="bedrag" />
+        <ref role="1IJyWM" node="5wae5hk6GTO" resolve="bedragIn" />
+      </node>
+      <node concept="1IH5HN" id="7I8wtsH800i" role="2785Bw">
+        <property role="TrG5h" value="datum" />
+        <ref role="1IJyWM" node="7NKdV91UqAN" resolve="datum van inkomst" />
       </node>
     </node>
+    <node concept="2785BU" id="7I8wtsH800b" role="1HAOa1">
+      <property role="TrG5h" value="Meldingen" />
+      <ref role="1Ig6_r" node="7A5e7mHHzCk" resolve="Melding" />
+      <node concept="1IHXn0" id="7I8wtsH800a" role="2785Bw">
+        <property role="TrG5h" value="melding" />
+        <ref role="1IJyWM" node="7NKdV92d951" resolve="meldingTekst" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7I8wtsH800k" role="1HAOa1">
+      <property role="TrG5h" value="Uitgaven" />
+      <ref role="1Ig6_r" node="7NKdV91UqAP" resolve="uitgaven" />
+      <node concept="1IH5HN" id="7I8wtsH800l" role="2785Bw">
+        <property role="TrG5h" value="bedrag" />
+        <ref role="1IJyWM" node="5wae5hk6GTR" resolve="bedragUit" />
+      </node>
+      <node concept="1IH5HN" id="7I8wtsH800m" role="2785Bw">
+        <property role="TrG5h" value="datum" />
+        <ref role="1IJyWM" node="7NKdV91UqAS" resolve="datum van uitgave" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7I8wtsH800d" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="7NKdV91UqAD" resolve="balans" />
+      <node concept="KBdxu" id="7I8wtsH800c" role="2785Bw">
+        <property role="TrG5h" value="melding" />
+        <property role="3MPX$Y" value="true" />
+        <ref role="KGglo" node="7I8wtsH800b" resolve="Meldingen" />
+        <ref role="1fpn6W" node="Adh88dfhGh" resolve="melding over balans" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiNZ" role="1HAOa1">
+      <node concept="3AW6rv" id="5wae5hk6TBu" role="_mLmy">
+        <node concept="1EDDfm" id="7I8wtsImUJo" role="3AW66m">
+          <ref role="1EDDfl" node="7NKdV91UqA_" resolve="Bedrag 9" />
+        </node>
+        <node concept="2R$z7" id="7I8wtsImUIZ" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="5wae5hkg8B7" role="_mLmy">
+        <node concept="THod0" id="5wae5hkg8VS" role="3AW66m" />
+        <node concept="2R$z7" id="5wae5hkg8NL" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNY" role="1HAOa1" />
   </node>
 </model>
 

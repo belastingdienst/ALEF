@@ -210,7 +210,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -232,6 +231,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -257,24 +259,13 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="1cpfKMxL6Zk">
-    <property role="TrG5h" value="Invoer" />
-    <ref role="1Ig6_r" node="1cpfKMxL6Q_" resolve="Berekening" />
-    <ref role="285sCD" node="5bgBVD92OHb" resolve="recursie mappings" />
-    <node concept="1IH5HN" id="1n6yc_JMa_o" role="2785Bw">
-      <ref role="1IJyWM" node="1n6yc_JLSrv" resolve="factor" />
-      <node concept="1EQTEq" id="1n6yc_JMa_w" role="1IwI06">
-        <property role="3e6Tb2" value="1" />
-      </node>
-    </node>
-  </node>
   <node concept="2kTx5H" id="1cpfKMxL6Qj">
     <property role="TrG5h" value="recursie" />
     <property role="2R2JXj" value="alf" />
     <property role="2R2JWx" value="recursie" />
     <property role="3jS_BH" value="https://recursie.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Recursie" />
-    <ref role="3MXCSl" node="5bgBVD92OHb" resolve="recursie mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6jQ" resolve="recursie mappings" />
     <node concept="2xwknM" id="1cpfKMxL6Zi" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -691,27 +682,39 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="1cpfKMxL6Zl">
-    <property role="TrG5h" value="Uitvoer" />
-    <ref role="1Ig6_r" node="1cpfKMxL6Q_" resolve="Berekening" />
-    <ref role="285sCD" node="5bgBVD92OHb" resolve="recursie mappings" />
-    <node concept="1IHXn0" id="1n6yc_JMa_R" role="2785Bw">
-      <ref role="1IJyWM" node="1n6yc_JLRxw" resolve="resultaat" />
-    </node>
-  </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHb">
+  <node concept="1RZ3w3" id="3zubJMJA6jQ">
     <property role="TrG5h" value="recursie mappings" />
-    <node concept="3AW6rv" id="19tCTJ_A4Oi" role="1HAOa1">
-      <node concept="1EDDeX" id="19tCTJ_A4OW" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="3AXYWi" id="19tCTJ_A4Ps" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
-      </node>
-      <node concept="2R$z7" id="6WVmINT5UvA" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6jJ/integer" />
+    <node concept="2785BV" id="1cpfKMxL6Zk" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <ref role="1Ig6_r" node="1cpfKMxL6Q_" resolve="Berekening" />
+      <node concept="1IH5HN" id="1n6yc_JMa_o" role="2785Bw">
+        <ref role="1IJyWM" node="1n6yc_JLSrv" resolve="factor" />
+        <node concept="1EQTEq" id="1n6yc_JMa_w" role="1IwI06">
+          <property role="3e6Tb2" value="1" />
+        </node>
       </node>
     </node>
+    <node concept="2785BU" id="1cpfKMxL6Zl" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer" />
+      <ref role="1Ig6_r" node="1cpfKMxL6Q_" resolve="Berekening" />
+      <node concept="1IHXn0" id="1n6yc_JMa_R" role="2785Bw">
+        <ref role="1IJyWM" node="1n6yc_JLRxw" resolve="resultaat" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiLC" role="1HAOa1">
+      <node concept="3AW6rv" id="19tCTJ_A4Oi" role="_mLmy">
+        <node concept="1EDDeX" id="19tCTJ_A4OW" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+        </node>
+        <node concept="3AXYWi" id="19tCTJ_A4Ps" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+        </node>
+        <node concept="2R$z7" id="6WVmINT5UvA" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6jJ/integer" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLB" role="1HAOa1" />
   </node>
 </model>
 

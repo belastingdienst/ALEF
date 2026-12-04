@@ -10,8 +10,15 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
+        <reference id="1070055650356740564" name="context" index="3vG5w_" />
+      </concept>
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+      <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
+        <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
     </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
@@ -79,7 +86,6 @@
         <property id="3470082797188803844" name="achterKomma" index="3ytzJ" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -108,6 +114,9 @@
         <reference id="2486720710073441044" name="startFlow" index="2x2$1r" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -142,46 +151,6 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="5eTaUlcpOr3">
-    <property role="TrG5h" value="Invoermapping" />
-    <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
-    <ref role="285sCD" node="5bgBVD92OI0" resolve="service__afronding__op__invoer mappings" />
-    <node concept="1IH5HN" id="3PGd_Bf$az6" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:5eTaUlcpOk7" resolve="rekenkundigAfronding" />
-    </node>
-    <node concept="1IH5HN" id="3PGd_Bf$a$3" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$91H" resolve="wegVanNulAfronding" />
-    </node>
-    <node concept="1IH5HN" id="3PGd_Bf$a$B" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9o3" resolve="richtingNulAfronding" />
-    </node>
-    <node concept="1IH5HN" id="3PGd_Bf$a_r" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9vf" resolve="naarBovenAfronding" />
-    </node>
-    <node concept="1IH5HN" id="3PGd_Bf$a_P" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9AF" resolve="naarBenedenAfronding" />
-    </node>
-  </node>
-  <node concept="2785BU" id="5eTaUlcpOrk">
-    <property role="TrG5h" value="Uitvoermapping" />
-    <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
-    <ref role="285sCD" node="5bgBVD92OI0" resolve="service__afronding__op__invoer mappings" />
-    <node concept="1IHXn0" id="3PGd_Bf$aDV" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:5eTaUlcpOko" resolve="uitvoer_rekenkundig" />
-    </node>
-    <node concept="1IHXn0" id="3PGd_Bf$aEE" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$97z" resolve="uitvoer_wegVanNul" />
-    </node>
-    <node concept="1IHXn0" id="3PGd_Bf$aFs" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9Kq" resolve="uitvoer_richtingNul" />
-    </node>
-    <node concept="1IHXn0" id="3PGd_Bf$aGu" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9Xy" resolve="uitvoer_naarBoven" />
-    </node>
-    <node concept="1IHXn0" id="3PGd_Bf$aGS" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$adY" resolve="uitvoer_naarBeneden" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="5eTaUlcpOrG">
     <property role="TrG5h" value="service__afronding__op__invoer" />
     <property role="2R2JXj" value="abc" />
@@ -191,7 +160,7 @@
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_afronding_op_invoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__afronding__op__invoer" />
-    <ref role="3MXCSl" node="5bgBVD92OI0" resolve="service__afronding__op__invoer mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sw" resolve="service__afronding__op__invoer mappings" />
     <node concept="2xwknM" id="692EwaiMMZY" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="afronding_op_invoer" />
@@ -224,7 +193,7 @@
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_afronding_op_uitvoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__afronding__op__uitvoer" />
-    <ref role="3MXCSl" node="5bgBVD92OI1" resolve="service__afronding__op__uitvoer mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sx" resolve="service__afronding__op__uitvoer mappings" />
     <node concept="2xwknM" id="692EwaiMMZZ" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="afronding_op_uitvoer" />
@@ -239,12 +208,12 @@
       <node concept="KB4bO" id="3PGd_Bf$swg" role="2xTiv3">
         <property role="TrG5h" value="invoer_service" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="19ZjHINNogP" resolve="InvoermappingAfrondingOpUitvoer" />
+        <ref role="KGglo" node="5eTaUlcpOr3" resolve="Invoermapping" />
       </node>
       <node concept="KBdxu" id="3PGd_Bf$swh" role="2xTiv2">
         <property role="TrG5h" value="berichtUit" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="19ZjHINNogV" resolve="UitvoermappingAfrondingOpUitvoer" />
+        <ref role="KGglo" node="3zubJMJA7rS" resolve="Uitvoermapping_service__afronding__op__uitvoer" />
       </node>
     </node>
   </node>
@@ -1378,174 +1347,137 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OI0">
-    <property role="TrG5h" value="service__afronding__op__invoer mappings" />
-    <node concept="3AW6rv" id="5eTaUlcpOrY" role="1HAOa1">
-      <node concept="1EDDfm" id="3PGd_Bf$8Cd" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$8cK" resolve="naarBeneden_in" />
+  <node concept="1RZ3w3" id="3zubJMJA7sv">
+    <property role="TrG5h" value="service__afronding__op__invoer en service__afronding__op__uitvoer mappings" />
+    <node concept="2785BV" id="5eTaUlcpOr3" role="1HAOa1">
+      <property role="TrG5h" value="Invoermapping" />
+      <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
+      <node concept="1IH5HN" id="3PGd_Bf$az6" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:5eTaUlcpOk7" resolve="rekenkundigAfronding" />
       </node>
-      <node concept="2R$z7" id="5eTaUlcpOsx" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
+      <node concept="1IH5HN" id="3PGd_Bf$a$3" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$91H" resolve="wegVanNulAfronding" />
       </node>
-      <node concept="3AXYWi" id="5eTaUlcpOsy" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
+      <node concept="1IH5HN" id="3PGd_Bf$a$B" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9o3" resolve="richtingNulAfronding" />
       </node>
-    </node>
-    <node concept="3AW6rv" id="5eTaUlcpOrZ" role="1HAOa1">
-      <node concept="1EDDfm" id="3PGd_Bf$8Bu" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$88S" resolve="naarBoven_in" />
+      <node concept="1IH5HN" id="3PGd_Bf$a_r" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9vf" resolve="naarBovenAfronding" />
       </node>
-      <node concept="2R$z7" id="5eTaUlcpOs$" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="5eTaUlcpOs_" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
+      <node concept="1IH5HN" id="3PGd_Bf$a_P" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9AF" resolve="naarBenedenAfronding" />
       </node>
     </node>
-    <node concept="3AW6rv" id="5eTaUlcpOs0" role="1HAOa1">
-      <node concept="1EDDfm" id="3PGd_Bf$8Ay" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$7Rv" resolve="richtingNul_in" />
-      </node>
-      <node concept="2R$z7" id="5eTaUlcpOsB" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="5eTaUlcpOsC" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="5eTaUlcpOs1" role="1HAOa1">
-      <node concept="1EDDfm" id="3PGd_Bf$8_b" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$7LA" resolve="wegVanNul_in" />
-      </node>
-      <node concept="2R$z7" id="5eTaUlcpOsE" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="5eTaUlcpOsF" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
+    <node concept="_mjjl" id="6h58LD4qiNR" role="1HAOa1">
+      <node concept="3AW6rv" id="5eTaUlcpOrY" role="_mLmy">
+        <node concept="1EDDfm" id="3PGd_Bf$8Cd" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:3PGd_Bf$8cK" resolve="naarBeneden_in" />
+        </node>
+        <node concept="2R$z7" id="5eTaUlcpOsx" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6bs/double" />
+        </node>
+        <node concept="3AXYWi" id="5eTaUlcpOsy" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
+        </node>
       </node>
     </node>
-    <node concept="3AW6rv" id="5eTaUlcpOs3" role="1HAOa1">
-      <node concept="1EDDfm" id="5eTaUlcpOsI" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:5eTaUlcpOjA" resolve="rekenkundige_in" />
-      </node>
-      <node concept="2R$z7" id="5eTaUlcpOsJ" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="5eTaUlcpOsK" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+    <node concept="_mjjl" id="6h58LD4qiNO" role="1HAOa1">
+      <node concept="3AW6rv" id="5eTaUlcpOrZ" role="_mLmy">
+        <node concept="1EDDfm" id="3PGd_Bf$8Bu" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:3PGd_Bf$88S" resolve="naarBoven_in" />
+        </node>
+        <node concept="2R$z7" id="5eTaUlcpOs$" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6bs/double" />
+        </node>
+        <node concept="3AXYWi" id="5eTaUlcpOs_" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
+        </node>
       </node>
     </node>
+    <node concept="_mjjl" id="6h58LD4qiNK" role="1HAOa1">
+      <node concept="3AW6rv" id="5eTaUlcpOs0" role="_mLmy">
+        <node concept="1EDDfm" id="3PGd_Bf$8Ay" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:3PGd_Bf$7Rv" resolve="richtingNul_in" />
+        </node>
+        <node concept="2R$z7" id="5eTaUlcpOsB" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6bs/double" />
+        </node>
+        <node concept="3AXYWi" id="5eTaUlcpOsC" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="5eTaUlcpOs1" role="_mLmy">
+        <node concept="1EDDfm" id="3PGd_Bf$8_b" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:3PGd_Bf$7LA" resolve="wegVanNul_in" />
+        </node>
+        <node concept="2R$z7" id="5eTaUlcpOsE" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6bs/double" />
+        </node>
+        <node concept="3AXYWi" id="5eTaUlcpOsF" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiNM" role="1HAOa1">
+      <node concept="3AW6rv" id="5eTaUlcpOs3" role="_mLmy">
+        <node concept="1EDDfm" id="5eTaUlcpOsI" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:5eTaUlcpOjA" resolve="rekenkundige_in" />
+        </node>
+        <node concept="2R$z7" id="5eTaUlcpOsJ" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6bs/double" />
+        </node>
+        <node concept="3AXYWi" id="5eTaUlcpOsK" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNQ" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OI1">
+  <node concept="1RZ3w3" id="3zubJMJA7sw">
+    <property role="TrG5h" value="service__afronding__op__invoer mappings" />
+    <node concept="2785BU" id="5eTaUlcpOrk" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoermapping" />
+      <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
+      <node concept="1IHXn0" id="3PGd_Bf$aDV" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:5eTaUlcpOko" resolve="uitvoer_rekenkundig" />
+      </node>
+      <node concept="1IHXn0" id="3PGd_Bf$aEE" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$97z" resolve="uitvoer_wegVanNul" />
+      </node>
+      <node concept="1IHXn0" id="3PGd_Bf$aFs" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9Kq" resolve="uitvoer_richtingNul" />
+      </node>
+      <node concept="1IHXn0" id="3PGd_Bf$aGu" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9Xy" resolve="uitvoer_naarBoven" />
+      </node>
+      <node concept="1IHXn0" id="3PGd_Bf$aGS" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$adY" resolve="uitvoer_naarBeneden" />
+      </node>
+    </node>
+    <node concept="3vG5wy" id="3zubJMJA7sY" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sv" resolve="service__afronding__op__invoer en service__afronding__op__uitvoer mappings" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNT" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sx">
     <property role="TrG5h" value="service__afronding__op__uitvoer mappings" />
-    <node concept="3AW6rv" id="7eAbk7X8ItN" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8ItO" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$8cK" resolve="naarBeneden_in" />
+    <node concept="2785BU" id="3zubJMJA7rS" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoermapping_service__afronding__op__uitvoer" />
+      <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
+      <node concept="1IHXn0" id="3zubJMJA7rT" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:5eTaUlcpOko" resolve="uitvoer_rekenkundig" />
       </node>
-      <node concept="2R$z7" id="7eAbk7X8ItP" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
+      <node concept="1IHXn0" id="3zubJMJA7rU" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$97z" resolve="uitvoer_wegVanNul" />
       </node>
-      <node concept="3AXYWi" id="7eAbk7X8ItQ" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
+      <node concept="1IHXn0" id="3zubJMJA7rV" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9Kq" resolve="uitvoer_richtingNul" />
       </node>
-    </node>
-    <node concept="3AW6rv" id="7eAbk7X8ItR" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8ItS" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$88S" resolve="naarBoven_in" />
+      <node concept="1IHXn0" id="3zubJMJA7rW" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$9Xy" resolve="uitvoer_naarBoven" />
       </node>
-      <node concept="2R$z7" id="7eAbk7X8ItT" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="7eAbk7X8ItU" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7eAbk7X8ItV" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8ItW" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$7Rv" resolve="richtingNul_in" />
-      </node>
-      <node concept="2R$z7" id="7eAbk7X8ItX" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="7eAbk7X8ItY" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7eAbk7X8ItZ" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8Iu0" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:3PGd_Bf$7LA" resolve="wegVanNul_in" />
-      </node>
-      <node concept="2R$z7" id="7eAbk7X8Iu1" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="7eAbk7X8Iu2" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7eAbk7X8Iu3" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8Iu4" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:5eTaUlcpOjA" resolve="rekenkundige_in" />
-      </node>
-      <node concept="2R$z7" id="7eAbk7X8Iu5" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-      <node concept="3AXYWi" id="7eAbk7X8Iu6" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="3PGd_Bf$swi" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8IqH" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:7eAbk7X8IbL" resolve="naarBeneden_uit" />
-      </node>
-      <node concept="3x25J3" id="3PGd_Bf$sFA" role="2KWIQ6">
-        <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
-      </node>
-      <node concept="3AXYWi" id="3PGd_Bf$s$V" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="3PGd_Bf$swm" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8IqS" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:7eAbk7X8I91" resolve="naarBoven_uit" />
-      </node>
-      <node concept="3x25J3" id="3PGd_Bf$sGl" role="2KWIQ6">
-        <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
-      </node>
-      <node concept="3AXYWi" id="3PGd_Bf$sHK" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="3PGd_Bf$swq" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8Ir3" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:7eAbk7X8I6f" resolve="richtingNul_uit" />
-      </node>
-      <node concept="3x25J3" id="3PGd_Bf$sJg" role="2KWIQ6">
-        <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
-      </node>
-      <node concept="3AXYWi" id="3PGd_Bf$sIu" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="3PGd_Bf$swu" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8Ire" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:7eAbk7X8I1J" resolve="wegVanNul_uit" />
-      </node>
-      <node concept="3x25J3" id="3PGd_Bf$sM7" role="2KWIQ6">
-        <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
-      </node>
-      <node concept="3AXYWi" id="3PGd_Bf$sLl" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="3PGd_Bf$swy" role="1HAOa1">
-      <node concept="1EDDfm" id="7eAbk7X8Irp" role="3AW66m">
-        <ref role="1EDDfl" to="qigs:7eAbk7X8HXd" resolve="rekenkundige_uit" />
-      </node>
-      <node concept="3x25J3" id="3PGd_Bf$sNK" role="2KWIQ6">
-        <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
-      </node>
-      <node concept="3AXYWi" id="3PGd_Bf$sOX" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+      <node concept="1IHXn0" id="3zubJMJA7rX" role="2785Bw">
+        <ref role="1IJyWM" to="qigs:3PGd_Bf$adY" resolve="uitvoer_naarBeneden" />
       </node>
     </node>
     <node concept="2OB35" id="3PGd_Bf$sCc" role="1HAOa1">
@@ -1558,46 +1490,71 @@
         <property role="3ytzJ" value="1" />
       </node>
     </node>
-  </node>
-  <node concept="2785BV" id="19ZjHINNogP">
-    <property role="TrG5h" value="InvoermappingAfrondingOpUitvoer" />
-    <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
-    <ref role="285sCD" node="5bgBVD92OI1" resolve="service__afronding__op__uitvoer mappings" />
-    <node concept="1IH5HN" id="19ZjHINNogQ" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:5eTaUlcpOk7" resolve="rekenkundigAfronding" />
+    <node concept="_mjjl" id="6h58LD4qiNL" role="1HAOa1">
+      <node concept="3AW6rv" id="3PGd_Bf$swi" role="_mLmy">
+        <node concept="1EDDfm" id="7eAbk7X8IqH" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:7eAbk7X8IbL" resolve="naarBeneden_uit" />
+        </node>
+        <node concept="3x25J3" id="3PGd_Bf$sFA" role="2KWIQ6">
+          <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
+        </node>
+        <node concept="3AXYWi" id="3PGd_Bf$s$V" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="3PGd_Bf$swm" role="_mLmy">
+        <node concept="1EDDfm" id="7eAbk7X8IqS" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:7eAbk7X8I91" resolve="naarBoven_uit" />
+        </node>
+        <node concept="3x25J3" id="3PGd_Bf$sGl" role="2KWIQ6">
+          <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
+        </node>
+        <node concept="3AXYWi" id="3PGd_Bf$sHK" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
+        </node>
+      </node>
     </node>
-    <node concept="1IH5HN" id="19ZjHINNogR" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$91H" resolve="wegVanNulAfronding" />
+    <node concept="_mjjl" id="6h58LD4qiNN" role="1HAOa1">
+      <node concept="3AW6rv" id="3PGd_Bf$swq" role="_mLmy">
+        <node concept="1EDDfm" id="7eAbk7X8Ir3" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:7eAbk7X8I6f" resolve="richtingNul_uit" />
+        </node>
+        <node concept="3x25J3" id="3PGd_Bf$sJg" role="2KWIQ6">
+          <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
+        </node>
+        <node concept="3AXYWi" id="3PGd_Bf$sIu" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="3PGd_Bf$swu" role="_mLmy">
+        <node concept="1EDDfm" id="7eAbk7X8Ire" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:7eAbk7X8I1J" resolve="wegVanNul_uit" />
+        </node>
+        <node concept="3x25J3" id="3PGd_Bf$sM7" role="2KWIQ6">
+          <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
+        </node>
+        <node concept="3AXYWi" id="3PGd_Bf$sLl" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
+        </node>
+      </node>
     </node>
-    <node concept="1IH5HN" id="19ZjHINNogS" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9o3" resolve="richtingNulAfronding" />
+    <node concept="_mjjl" id="6h58LD4qiNS" role="1HAOa1">
+      <node concept="3AW6rv" id="3PGd_Bf$swy" role="_mLmy">
+        <node concept="1EDDfm" id="7eAbk7X8Irp" role="3AW66m">
+          <ref role="1EDDfl" to="qigs:7eAbk7X8HXd" resolve="rekenkundige_uit" />
+        </node>
+        <node concept="3x25J3" id="3PGd_Bf$sNK" role="2KWIQ6">
+          <ref role="3x24DM" node="3PGd_Bf$sCc" resolve="mijnDecimal" />
+        </node>
+        <node concept="3AXYWi" id="3PGd_Bf$sOX" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+        </node>
+      </node>
     </node>
-    <node concept="1IH5HN" id="19ZjHINNogT" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9vf" resolve="naarBovenAfronding" />
+    <node concept="3vG5wy" id="3zubJMJA7sZ" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sv" resolve="service__afronding__op__invoer en service__afronding__op__uitvoer mappings" />
     </node>
-    <node concept="1IH5HN" id="19ZjHINNogU" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9AF" resolve="naarBenedenAfronding" />
-    </node>
-  </node>
-  <node concept="2785BU" id="19ZjHINNogV">
-    <property role="TrG5h" value="UitvoermappingAfrondingOpUitvoer" />
-    <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
-    <ref role="285sCD" node="5bgBVD92OI1" resolve="service__afronding__op__uitvoer mappings" />
-    <node concept="1IHXn0" id="19ZjHINNogW" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:5eTaUlcpOko" resolve="uitvoer_rekenkundig" />
-    </node>
-    <node concept="1IHXn0" id="19ZjHINNogX" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$97z" resolve="uitvoer_wegVanNul" />
-    </node>
-    <node concept="1IHXn0" id="19ZjHINNogY" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9Kq" resolve="uitvoer_richtingNul" />
-    </node>
-    <node concept="1IHXn0" id="19ZjHINNogZ" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$9Xy" resolve="uitvoer_naarBoven" />
-    </node>
-    <node concept="1IHXn0" id="19ZjHINNoh0" role="2785Bw">
-      <ref role="1IJyWM" to="qigs:3PGd_Bf$adY" resolve="uitvoer_naarBeneden" />
-    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNP" role="1HAOa1" />
   </node>
 </model>
 

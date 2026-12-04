@@ -51,6 +51,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -192,7 +195,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
       </concept>
       <concept id="1482961590271922254" name="servicespraak.structure.Invoerberichtmapping" flags="ng" index="2785BV" />
@@ -593,11 +595,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="6RoaLNAoHQ$">
-    <property role="TrG5h" value="Invoer" />
-    <ref role="1Ig6_r" node="7e8iM60yvci" resolve="Bericht" />
-    <ref role="285sCD" node="4wbahPA2aXe" resolve="dummyservice mappings" />
-  </node>
   <node concept="1lH9Xt" id="7cfU9ZNs57Y">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
     <property role="TrG5h" value="ALEFS462" />
@@ -781,6 +778,11 @@
   </node>
   <node concept="1RZ3w3" id="4wbahPA2aXe">
     <property role="TrG5h" value="dummyservice mappings" />
+    <node concept="2785BV" id="6RoaLNAoHQ$" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <ref role="1Ig6_r" node="7e8iM60yvci" resolve="Bericht" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL1" role="1HAOa1" />
   </node>
 </model>
 

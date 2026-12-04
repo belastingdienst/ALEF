@@ -149,23 +149,23 @@
           <node concept="27HnP5" id="3PGd_Bf$sTl" role="27HnP2">
             <node concept="3dWX$1" id="3PGd_Bf$sTm" role="27HnPe">
               <property role="3dWX$t" value="3.149" />
-              <ref role="3dWXzV" to="283h:19ZjHINNogQ" />
+              <ref role="3dWXzV" to="283h:3PGd_Bf$az6" resolve="rekenkundigafronding" />
             </node>
             <node concept="3dWX$1" id="3PGd_Bf$sTn" role="27HnPe">
               <property role="3dWX$t" value="3.049" />
-              <ref role="3dWXzV" to="283h:19ZjHINNogR" />
+              <ref role="3dWXzV" to="283h:3PGd_Bf$a$3" resolve="wegvannulafronding" />
             </node>
             <node concept="3dWX$1" id="3PGd_Bf$sTo" role="27HnPe">
               <property role="3dWX$t" value="3.199" />
-              <ref role="3dWXzV" to="283h:19ZjHINNogS" />
+              <ref role="3dWXzV" to="283h:3PGd_Bf$a$B" resolve="richtingnulafronding" />
             </node>
             <node concept="3dWX$1" id="3PGd_Bf$sTp" role="27HnPe">
               <property role="3dWX$t" value="3.041" />
-              <ref role="3dWXzV" to="283h:19ZjHINNogT" />
+              <ref role="3dWXzV" to="283h:3PGd_Bf$a_r" resolve="naarbovenafronding" />
             </node>
             <node concept="3dWX$1" id="3PGd_Bf$sTq" role="27HnPe">
               <property role="3dWX$t" value="3.199" />
-              <ref role="3dWXzV" to="283h:19ZjHINNogU" />
+              <ref role="3dWXzV" to="283h:3PGd_Bf$a_P" resolve="naarbenedenafronding" />
             </node>
           </node>
         </node>
@@ -179,23 +179,23 @@
           <node concept="27HnPa" id="3PGd_Bf$sTt" role="27HnPl">
             <node concept="1GVH3N" id="3PGd_Bf$sTu" role="27HnPh">
               <property role="1GVH2a" value="3.1" />
-              <ref role="1GVH3K" to="283h:19ZjHINNogW" />
+              <ref role="1GVH3K" to="283h:3zubJMJA7rT" resolve="uitvoer_rekenkundig" />
             </node>
             <node concept="1GVH3N" id="3PGd_Bf$sTv" role="27HnPh">
               <property role="1GVH2a" value="3.1" />
-              <ref role="1GVH3K" to="283h:19ZjHINNogX" />
+              <ref role="1GVH3K" to="283h:3zubJMJA7rU" resolve="uitvoer_wegvannul" />
             </node>
             <node concept="1GVH3N" id="3PGd_Bf$sTw" role="27HnPh">
               <property role="1GVH2a" value="3.1" />
-              <ref role="1GVH3K" to="283h:19ZjHINNogY" />
+              <ref role="1GVH3K" to="283h:3zubJMJA7rV" resolve="uitvoer_richtingnul" />
             </node>
             <node concept="1GVH3N" id="3PGd_Bf$sTx" role="27HnPh">
               <property role="1GVH2a" value="3.1" />
-              <ref role="1GVH3K" to="283h:19ZjHINNogZ" />
+              <ref role="1GVH3K" to="283h:3zubJMJA7rW" resolve="uitvoer_naarboven" />
             </node>
             <node concept="1GVH3N" id="3PGd_Bf$sTy" role="27HnPh">
               <property role="1GVH2a" value="3.1" />
-              <ref role="1GVH3K" to="283h:19ZjHINNoh0" />
+              <ref role="1GVH3K" to="283h:3zubJMJA7rX" resolve="uitvoer_naarbeneden" />
             </node>
           </node>
         </node>

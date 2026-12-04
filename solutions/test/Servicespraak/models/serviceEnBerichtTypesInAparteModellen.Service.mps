@@ -12,6 +12,12 @@
     <import index="gs1n" ref="r:cc89ebc4-c984-4cbd-a55e-6c35a6a79db7(serviceEnBerichtTypesInAparteModellen.Gegevens)" />
   </imports>
   <registry>
+    <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+    </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
         <reference id="5308348422954265446" name="set" index="17AE6y" />
@@ -171,7 +177,7 @@
     <property role="TrG5h" value="serviceapartmodel" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Serviceapartmodel" />
-    <ref role="3MXCSl" node="4wbahPA2aWU" resolve="serviceapartmodel mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sO" resolve="serviceapartmodel mappings" />
     <node concept="2xwknM" id="692EwaiMN00" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsserviceapartmodel" />
@@ -349,8 +355,9 @@
       <property role="2dTALi" value="ALEF-2943" />
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWU">
+  <node concept="1RZ3w3" id="3zubJMJA7sO">
     <property role="TrG5h" value="serviceapartmodel mappings" />
+    <node concept="1uxNW$" id="6h58LD4qiJT" role="1HAOa1" />
   </node>
 </model>
 

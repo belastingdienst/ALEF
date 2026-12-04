@@ -9,6 +9,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342263111880" name="regelspraak.structure.RolOfKenmerkCheck" flags="ng" index="28IzFB">
@@ -135,7 +138,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -324,33 +326,13 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="1TpBiYh8k6L">
-    <property role="TrG5h" value="Dinginbericht" />
-    <ref role="1Ig6_r" node="1TpBiYh8jZ4" resolve="ding" />
-    <ref role="285sCD" node="4wbahPA2aWV" resolve="servicemetkenmerken mappings" />
-    <node concept="3fcF_Q" id="3kkTUFZpGZz" role="2785Bw">
-      <property role="TrG5h" value="aardigeKant" />
-      <ref role="3fi62A" node="1TpBiYh8k7W" resolve="aardige kant" />
-      <node concept="2Jx4MH" id="3kkTUFZpGZ$" role="3fcF_L">
-        <property role="2Jx4MO" value="true" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="1TpBiYh8k78">
-    <property role="TrG5h" value="Dinguitbericht" />
-    <ref role="1Ig6_r" node="1TpBiYh8jZ4" resolve="ding" />
-    <ref role="285sCD" node="4wbahPA2aWV" resolve="servicemetkenmerken mappings" />
-    <node concept="3fcF_K" id="3kkTUFZpGZ_" role="2785Bw">
-      <ref role="3fi62A" node="1TpBiYh8jZB" resolve="leuk" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="1TpBiYh8jYR">
     <property role="TrG5h" value="servicemetkenmerken" />
     <property role="2R2JXj" value="kmk" />
     <property role="2R2JWx" value="kenmerk" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Servicemetkenmerken" />
-    <ref role="3MXCSl" node="4wbahPA2aWV" resolve="servicemetkenmerken mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sE" resolve="servicemetkenmerken mappings" />
     <node concept="2xwknM" id="692EwaiMMZu" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservicemetkenmerken" />
@@ -382,7 +364,7 @@
     <property role="3mz50X" value="true" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Servicemetkenmerkenkeyvalue" />
-    <ref role="3MXCSl" node="4wbahPA2aWW" resolve="servicemetkenmerkenkeyvalue mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sF" resolve="servicemetkenmerkenkeyvalue mappings" />
     <node concept="2xwknM" id="692EwaiMMZv" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservicemetkenmerkenkeyvalue" />
@@ -407,11 +389,35 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWV">
-    <property role="TrG5h" value="servicemetkenmerken mappings" />
+  <node concept="1RZ3w3" id="3zubJMJA7sa">
+    <property role="TrG5h" value="servicemetkenmerken en servicemetkenmerkenkeyvalue mappings" />
+    <node concept="2785BV" id="1TpBiYh8k6L" role="1HAOa1">
+      <property role="TrG5h" value="Dinginbericht" />
+      <ref role="1Ig6_r" node="1TpBiYh8jZ4" resolve="ding" />
+      <node concept="3fcF_Q" id="3kkTUFZpGZz" role="2785Bw">
+        <property role="TrG5h" value="aardigeKant" />
+        <ref role="3fi62A" node="1TpBiYh8k7W" resolve="aardige kant" />
+        <node concept="2Jx4MH" id="3kkTUFZpGZ$" role="3fcF_L">
+          <property role="2Jx4MO" value="true" />
+        </node>
+      </node>
+    </node>
+    <node concept="2785BU" id="1TpBiYh8k78" role="1HAOa1">
+      <property role="TrG5h" value="Dinguitbericht" />
+      <ref role="1Ig6_r" node="1TpBiYh8jZ4" resolve="ding" />
+      <node concept="3fcF_K" id="3kkTUFZpGZ_" role="2785Bw">
+        <ref role="3fi62A" node="1TpBiYh8jZB" resolve="leuk" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJK" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWW">
+  <node concept="1RZ3w3" id="3zubJMJA7sE">
+    <property role="TrG5h" value="servicemetkenmerken mappings" />
+    <node concept="1uxNW$" id="6h58LD4qiJJ" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sF">
     <property role="TrG5h" value="servicemetkenmerkenkeyvalue mappings" />
+    <node concept="1uxNW$" id="6h58LD4qiJI" role="1HAOa1" />
   </node>
 </model>
 

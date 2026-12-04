@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342323205923" name="regelspraak.structure.Aggregatie" flags="ng" index="255MOc">
@@ -137,7 +140,6 @@
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -426,7 +428,7 @@
     <property role="TrG5h" value="padcheckservice" />
     <property role="2R2JXj" value="pad" />
     <property role="2R2JWx" value="chk" />
-    <ref role="3MXCSl" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6Rb" resolve="padcheckservice mappings" />
     <node concept="2xwknM" id="23WABGSepbd" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -444,62 +446,6 @@
       <node concept="17AEQp" id="daJ8nTG12mR" role="2dhVIB">
         <ref role="17AE6y" node="23WABGScVm6" resolve="padregels" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="7oFfgdUCRZQ">
-    <property role="TrG5h" value="startmapping" />
-    <ref role="1Ig6_r" node="23WABGScVi8" resolve="start" />
-    <ref role="285sCD" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
-    <node concept="1IH5HN" id="7oFfgdVbydB" role="2785Bw">
-      <ref role="1IJyWM" node="23WABGScViX" resolve="startnaam" />
-    </node>
-    <node concept="KB4bO" id="7oFfgdUCRZT" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="eerstestap" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="7oFfgdUCRZV" resolve="stapmapping" />
-      <ref role="1fpn6W" node="23WABGScVjq" resolve="stap" />
-    </node>
-    <node concept="KB4bO" id="7oFfgdUCS4q" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="gelijkstop" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="7oFfgdUCS00" resolve="stopmapping" />
-      <ref role="1fpn6W" node="7oFfgdUCS4t" resolve="stop" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7oFfgdUCRZV">
-    <property role="TrG5h" value="stapmapping" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="23WABGScVi_" resolve="stap" />
-    <ref role="285sCD" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
-    <node concept="1IH5HN" id="7oFfgdUCRZW" role="2785Bw">
-      <ref role="1IJyWM" node="23WABGScVj5" resolve="stapnaam" />
-      <node concept="2JwNib" id="6CyhYm6bGqj" role="1IwI06">
-        <property role="2JwNin" value="defaultstap" />
-      </node>
-    </node>
-    <node concept="KB4bO" id="7oFfgdUCRZY" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="h6B3z" value="1" />
-      <property role="TrG5h" value="stap" />
-      <ref role="KGglo" node="7oFfgdUCRZV" resolve="stapmapping" />
-      <ref role="1fpn6W" node="7oFfgdUCS07" resolve="naar" />
-    </node>
-    <node concept="KB4bO" id="7oFfgdUCS03" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="stop" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="7oFfgdUCS00" resolve="stopmapping" />
-      <ref role="1fpn6W" node="23WABGScVlb" resolve="stop" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7oFfgdUCS00">
-    <property role="TrG5h" value="stopmapping" />
-    <ref role="1Ig6_r" node="23WABGScVik" resolve="stop" />
-    <ref role="285sCD" node="4wbahPA2aWR" resolve="padcheckservice mappings" />
-    <node concept="1IH5HN" id="7oFfgdUCS01" role="2785Bw">
-      <ref role="1IJyWM" node="23WABGScVjd" resolve="stopnaam" />
     </node>
   </node>
   <node concept="3dMsQ2" id="330Rvj4HWZY">
@@ -541,8 +487,62 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWR">
+  <node concept="1RZ3w3" id="3zubJMJA6Rb">
     <property role="TrG5h" value="padcheckservice mappings" />
+    <node concept="2785BV" id="7oFfgdUCRZQ" role="1HAOa1">
+      <property role="TrG5h" value="startmapping" />
+      <ref role="1Ig6_r" node="23WABGScVi8" resolve="start" />
+      <node concept="1IH5HN" id="7oFfgdVbydB" role="2785Bw">
+        <ref role="1IJyWM" node="23WABGScViX" resolve="startnaam" />
+      </node>
+      <node concept="KB4bO" id="7oFfgdUCRZT" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="eerstestap" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="7oFfgdUCRZV" resolve="stapmapping" />
+        <ref role="1fpn6W" node="23WABGScVjq" resolve="stap" />
+      </node>
+      <node concept="KB4bO" id="7oFfgdUCS4q" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="gelijkstop" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="7oFfgdUCS00" resolve="stopmapping" />
+        <ref role="1fpn6W" node="7oFfgdUCS4t" resolve="stop" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7oFfgdUCRZV" role="1HAOa1">
+      <property role="TrG5h" value="stapmapping" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="23WABGScVi_" resolve="stap" />
+      <node concept="1IH5HN" id="7oFfgdUCRZW" role="2785Bw">
+        <ref role="1IJyWM" node="23WABGScVj5" resolve="stapnaam" />
+        <node concept="2JwNib" id="6CyhYm6bGqj" role="1IwI06">
+          <property role="2JwNin" value="defaultstap" />
+        </node>
+      </node>
+      <node concept="KB4bO" id="7oFfgdUCRZY" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="h6B3z" value="1" />
+        <property role="TrG5h" value="stap" />
+        <ref role="KGglo" node="7oFfgdUCRZV" resolve="stapmapping" />
+        <ref role="1fpn6W" node="7oFfgdUCS07" resolve="naar" />
+      </node>
+      <node concept="KB4bO" id="7oFfgdUCS03" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="stop" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="7oFfgdUCS00" resolve="stopmapping" />
+        <ref role="1fpn6W" node="23WABGScVlb" resolve="stop" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7oFfgdUCS00" role="1HAOa1">
+      <property role="TrG5h" value="stopmapping" />
+      <ref role="1Ig6_r" node="23WABGScVik" resolve="stop" />
+      <node concept="1IH5HN" id="7oFfgdUCS01" role="2785Bw">
+        <ref role="1IJyWM" node="23WABGScVjd" resolve="stopnaam" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL0" role="1HAOa1" />
   </node>
 </model>
 

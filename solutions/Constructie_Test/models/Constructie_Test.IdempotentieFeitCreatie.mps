@@ -205,7 +205,6 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -228,6 +227,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -1086,71 +1088,6 @@
       <property role="2dTALi" value="ALEF-4165" />
     </node>
   </node>
-  <node concept="2785BU" id="2Ua9BtgZkFB">
-    <property role="TrG5h" value="Kastuit" />
-    <ref role="1Ig6_r" node="3AJvGYZiDd0" resolve="Kast" />
-    <ref role="285sCD" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
-    <node concept="1IHXn0" id="2Ua9BtgZkFC" role="2785Bw">
-      <ref role="1IJyWM" node="3AJvGYZiDfU" resolve="aantal boeken" />
-    </node>
-    <node concept="KBdxu" id="2Ua9BtgZkG6" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="Boek" />
-      <property role="3cd6q_" value="Boeken" />
-      <ref role="KGglo" node="2Ua9BtgZkGy" resolve="Boekuit" />
-      <ref role="1fpn6W" node="3AJvGYZiDkd" resolve="boek" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Ua9BtgZkGm">
-    <property role="TrG5h" value="Inhoudin" />
-    <ref role="1Ig6_r" node="3AJvGYZiDgm" resolve="Boek" />
-    <ref role="285sCD" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
-    <node concept="1IH5HN" id="2Ua9BtgZkGq" role="2785Bw">
-      <ref role="1IJyWM" node="3AJvGYZiDgW" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2Ua9BtgZkGy">
-    <property role="TrG5h" value="Boekuit" />
-    <ref role="1Ig6_r" node="3AJvGYZiDgm" resolve="Boek" />
-    <ref role="285sCD" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
-    <node concept="1IHXn0" id="2Ua9BtgZkGz" role="2785Bw">
-      <ref role="1IJyWM" node="3AJvGYZiDgW" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Ua9BtgZkGF">
-    <property role="TrG5h" value="Invoer" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="3AJvGYZiDcu" resolve="Hoofdobject" />
-    <ref role="285sCD" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
-    <node concept="KB4bO" id="2Ua9BtgZkGG" role="2785Bw">
-      <property role="TrG5h" value="Kast" />
-      <ref role="KGglo" node="2Ua9BtgZkGO" resolve="Kastin" />
-      <ref role="1fpn6W" node="3AJvGYZiDhm" resolve="bestelde kast" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Ua9BtgZkGO">
-    <property role="TrG5h" value="Kastin" />
-    <ref role="1Ig6_r" node="3AJvGYZiDd0" resolve="Kast" />
-    <ref role="285sCD" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
-    <node concept="KB4bO" id="2Ua9BtgZkGP" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="Inhoud" />
-      <property role="3cd6q_" value="inventaris" />
-      <ref role="KGglo" node="2Ua9BtgZkGm" resolve="Inhoudin" />
-      <ref role="1fpn6W" node="3AJvGYZiDiA" resolve="inhoud" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2Ua9BtgZkHr">
-    <property role="TrG5h" value="Uitvoer" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="3AJvGYZiDcu" resolve="Hoofdobject" />
-    <ref role="285sCD" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
-    <node concept="KBdxu" id="2Ua9BtgZkHs" role="2785Bw">
-      <property role="TrG5h" value="Boekenkast" />
-      <ref role="KGglo" node="2Ua9BtgZkFB" resolve="Kastuit" />
-      <ref role="1fpn6W" node="3AJvGYZiDhm" resolve="bestelde kast" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="2Ua9BtgZkHJ">
     <property role="TrG5h" value="sd__alef4165" />
     <property role="2R2JXj" value="alf" />
@@ -1158,7 +1095,7 @@
     <property role="3jS_BH" value="http://example.org/toka4165" />
     <property role="1CIKbk" value="rssd_alef4165" />
     <property role="1CIKbG" value="https://service.example.org/Sd__alef4165" />
-    <ref role="3MXCSl" node="5bgBVD92OGD" resolve="sd__alef4165 mappings" />
+    <ref role="3MXCSl" node="3zubJMJA63F" resolve="sd__alef4165 mappings" />
     <node concept="2xwknM" id="2Ua9BtgZkHK" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -1302,22 +1239,84 @@
       <property role="2dTALi" value="ALEF-4165" />
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGD">
+  <node concept="1RZ3w3" id="3zubJMJA63F">
     <property role="TrG5h" value="sd__alef4165 mappings" />
-    <node concept="3AW6rv" id="2Ua9BtgZkIZ" role="1HAOa1">
-      <node concept="1EDDeX" id="2Ua9BtgZkJt" role="3AW66m">
-        <property role="3GST$d" value="0" />
+    <node concept="2785BU" id="2Ua9BtgZkFB" role="1HAOa1">
+      <property role="TrG5h" value="Kastuit" />
+      <ref role="1Ig6_r" node="3AJvGYZiDd0" resolve="Kast" />
+      <node concept="1IHXn0" id="2Ua9BtgZkFC" role="2785Bw">
+        <ref role="1IJyWM" node="3AJvGYZiDfU" resolve="aantal boeken" />
       </node>
-      <node concept="2R$z7" id="2Ua9BtgZkJg" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
+      <node concept="KBdxu" id="2Ua9BtgZkG6" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="Boek" />
+        <property role="3cd6q_" value="Boeken" />
+        <ref role="KGglo" node="2Ua9BtgZkGy" resolve="Boekuit" />
+        <ref role="1fpn6W" node="3AJvGYZiDkd" resolve="boek" />
       </node>
     </node>
-    <node concept="3AW6rv" id="2Ua9BtgZkKu" role="1HAOa1">
-      <node concept="THod0" id="2Ua9BtgZkLc" role="3AW66m" />
-      <node concept="2R$z7" id="2Ua9BtgZkKU" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="2Ua9BtgZkGm" role="1HAOa1">
+      <property role="TrG5h" value="Inhoudin" />
+      <ref role="1Ig6_r" node="3AJvGYZiDgm" resolve="Boek" />
+      <node concept="1IH5HN" id="2Ua9BtgZkGq" role="2785Bw">
+        <ref role="1IJyWM" node="3AJvGYZiDgW" resolve="naam" />
       </node>
     </node>
+    <node concept="2785BU" id="2Ua9BtgZkGy" role="1HAOa1">
+      <property role="TrG5h" value="Boekuit" />
+      <ref role="1Ig6_r" node="3AJvGYZiDgm" resolve="Boek" />
+      <node concept="1IHXn0" id="2Ua9BtgZkGz" role="2785Bw">
+        <ref role="1IJyWM" node="3AJvGYZiDgW" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2Ua9BtgZkGF" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="3AJvGYZiDcu" resolve="Hoofdobject" />
+      <node concept="KB4bO" id="2Ua9BtgZkGG" role="2785Bw">
+        <property role="TrG5h" value="Kast" />
+        <ref role="KGglo" node="2Ua9BtgZkGO" resolve="Kastin" />
+        <ref role="1fpn6W" node="3AJvGYZiDhm" resolve="bestelde kast" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2Ua9BtgZkGO" role="1HAOa1">
+      <property role="TrG5h" value="Kastin" />
+      <ref role="1Ig6_r" node="3AJvGYZiDd0" resolve="Kast" />
+      <node concept="KB4bO" id="2Ua9BtgZkGP" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="Inhoud" />
+        <property role="3cd6q_" value="inventaris" />
+        <ref role="KGglo" node="2Ua9BtgZkGm" resolve="Inhoudin" />
+        <ref role="1fpn6W" node="3AJvGYZiDiA" resolve="inhoud" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2Ua9BtgZkHr" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="3AJvGYZiDcu" resolve="Hoofdobject" />
+      <node concept="KBdxu" id="2Ua9BtgZkHs" role="2785Bw">
+        <property role="TrG5h" value="Boekenkast" />
+        <ref role="KGglo" node="2Ua9BtgZkFB" resolve="Kastuit" />
+        <ref role="1fpn6W" node="3AJvGYZiDhm" resolve="bestelde kast" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMI" role="1HAOa1">
+      <node concept="3AW6rv" id="2Ua9BtgZkIZ" role="_mLmy">
+        <node concept="1EDDeX" id="2Ua9BtgZkJt" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="2Ua9BtgZkJg" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="2Ua9BtgZkKu" role="_mLmy">
+        <node concept="THod0" id="2Ua9BtgZkLc" role="3AW66m" />
+        <node concept="2R$z7" id="2Ua9BtgZkKU" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMJ" role="1HAOa1" />
   </node>
 </model>
 

@@ -192,7 +192,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -221,6 +220,9 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -245,44 +247,12 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="5KEE8jisSlG">
-    <property role="TrG5h" value="Bericht_invoer" />
-    <ref role="1Ig6_r" node="5KEE8jisRX2" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHt" resolve="Date mappings" />
-    <node concept="1IH5HN" id="5KEE8jisSlH" role="2785Bw">
-      <ref role="1IJyWM" node="5KEE8jisRXi" resolve="datum" />
-    </node>
-  </node>
-  <node concept="2785BV" id="5KEE8joY5JZ">
-    <property role="TrG5h" value="Bericht_parameters" />
-    <ref role="285sCD" node="5bgBVD92OHt" resolve="Date mappings" />
-    <node concept="KHk8S" id="7iw$7o9WJDj" role="2785Bw">
-      <property role="3oJn92" value="true" />
-      <ref role="3OFCKU" node="7iw$7o9WJwY" resolve="minimale datum" />
-    </node>
-    <node concept="KHk8S" id="5KEE8joY6m4" role="2785Bw">
-      <property role="3oJn92" value="true" />
-      <ref role="3OFCKU" node="5KEE8joY5sf" resolve="maximale datum" />
-    </node>
-    <node concept="KHk8S" id="3IS8RpZCcI" role="2785Bw">
-      <property role="3oJn92" value="true" />
-      <ref role="3OFCKU" node="3IS8RpZC3j" resolve="procentje" />
-    </node>
-  </node>
-  <node concept="2785BU" id="5KEE8jisSlL">
-    <property role="TrG5h" value="Bericht_uitvoer" />
-    <ref role="1Ig6_r" node="5KEE8jisRX2" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHt" resolve="Date mappings" />
-    <node concept="1IHXn0" id="5KEE8jisSlM" role="2785Bw">
-      <ref role="1IJyWM" node="5KEE8jisRXi" resolve="datum" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="5KEE8jisSlF">
     <property role="TrG5h" value="Date" />
     <property role="2R2JXj" value="jav" />
     <property role="2R2JWx" value="dat" />
     <property role="3jS_BH" value="http://date.example.org" />
-    <ref role="3MXCSl" node="5bgBVD92OHt" resolve="Date mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6R7" resolve="Date mappings" />
     <node concept="2xwknM" id="692EwaiMMY$" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdate" />
@@ -595,16 +565,48 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHt">
+  <node concept="1RZ3w3" id="3zubJMJA6R7">
     <property role="TrG5h" value="Date mappings" />
-    <node concept="3AW6rv" id="5KEE8jisVwf" role="1HAOa1">
-      <node concept="1EDDdA" id="5KEE8jisVwt" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="2R$z7" id="5KEE8jisVwo" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
+    <node concept="2785BV" id="5KEE8jisSlG" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_invoer" />
+      <ref role="1Ig6_r" node="5KEE8jisRX2" resolve="Bericht" />
+      <node concept="1IH5HN" id="5KEE8jisSlH" role="2785Bw">
+        <ref role="1IJyWM" node="5KEE8jisRXi" resolve="datum" />
       </node>
     </node>
+    <node concept="2785BV" id="5KEE8joY5JZ" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_parameters" />
+      <node concept="KHk8S" id="7iw$7o9WJDj" role="2785Bw">
+        <property role="3oJn92" value="true" />
+        <ref role="3OFCKU" node="7iw$7o9WJwY" resolve="minimale datum" />
+      </node>
+      <node concept="KHk8S" id="5KEE8joY6m4" role="2785Bw">
+        <property role="3oJn92" value="true" />
+        <ref role="3OFCKU" node="5KEE8joY5sf" resolve="maximale datum" />
+      </node>
+      <node concept="KHk8S" id="3IS8RpZCcI" role="2785Bw">
+        <property role="3oJn92" value="true" />
+        <ref role="3OFCKU" node="3IS8RpZC3j" resolve="procentje" />
+      </node>
+    </node>
+    <node concept="2785BU" id="5KEE8jisSlL" role="1HAOa1">
+      <property role="TrG5h" value="Bericht_uitvoer" />
+      <ref role="1Ig6_r" node="5KEE8jisRX2" resolve="Bericht" />
+      <node concept="1IHXn0" id="5KEE8jisSlM" role="2785Bw">
+        <ref role="1IJyWM" node="5KEE8jisRXi" resolve="datum" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiL8" role="1HAOa1">
+      <node concept="3AW6rv" id="5KEE8jisVwf" role="_mLmy">
+        <node concept="1EDDdA" id="5KEE8jisVwt" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+        </node>
+        <node concept="2R$z7" id="5KEE8jisVwo" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXElI/date" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL7" role="1HAOa1" />
   </node>
 </model>
 

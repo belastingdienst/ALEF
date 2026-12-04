@@ -213,7 +213,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -236,6 +235,9 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -253,29 +255,13 @@
       <concept id="4652774646439134412" name="servicespraak.tijd.structure.UseDefaultTijdlijnMappings" flags="ng" index="3OoNOJ" />
     </language>
   </registry>
-  <node concept="2785BV" id="4LWKRA1C7u3">
-    <property role="TrG5h" value="I" />
-    <ref role="1Ig6_r" node="4LWKRA1C3JT" resolve="OT" />
-    <ref role="285sCD" node="5bgBVD92OI5" resolve="service mappings" />
-    <node concept="1IH5HN" id="4LWKRA1C7yc" role="2785Bw">
-      <ref role="1IJyWM" node="4LWKRA1C4Zp" resolve="Soort" />
-    </node>
-  </node>
-  <node concept="2785BU" id="4LWKRA1C7ut">
-    <property role="TrG5h" value="U" />
-    <ref role="1Ig6_r" node="4LWKRA1C3JT" resolve="OT" />
-    <ref role="285sCD" node="5bgBVD92OI5" resolve="service mappings" />
-    <node concept="1IHXn0" id="4LWKRA1C7Ug" role="2785Bw">
-      <ref role="1IJyWM" node="4LWKRA1C5XL" resolve="Land" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="4LWKRA1C7oF">
     <property role="TrG5h" value="service" />
     <property role="1CIKbG" value="https://service.example.org/ALEFS-208-xsd" />
     <property role="2R2JXj" value="tsl" />
     <property role="2R2JWx" value="verblijf" />
     <property role="3jS_BH" value="https://service.example.org/ALEFS-208-service" />
-    <ref role="3MXCSl" node="5bgBVD92OI5" resolve="service mappings" />
+    <ref role="3MXCSl" node="3zubJMJA87W" resolve="service mappings" />
     <node concept="2xwknM" id="4LWKRA1C7oG" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -521,9 +507,26 @@
     </node>
     <node concept="1uxNW$" id="4LWKRA1C6i1" role="2bv6Cn" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OI5">
+  <node concept="1RZ3w3" id="3zubJMJA87W">
     <property role="TrG5h" value="service mappings" />
-    <node concept="3OoNOJ" id="3gW2G_kB1Yc" role="1HAOa1" />
+    <node concept="2785BV" id="4LWKRA1C7u3" role="1HAOa1">
+      <property role="TrG5h" value="I" />
+      <ref role="1Ig6_r" node="4LWKRA1C3JT" resolve="OT" />
+      <node concept="1IH5HN" id="4LWKRA1C7yc" role="2785Bw">
+        <ref role="1IJyWM" node="4LWKRA1C4Zp" resolve="Soort" />
+      </node>
+    </node>
+    <node concept="2785BU" id="4LWKRA1C7ut" role="1HAOa1">
+      <property role="TrG5h" value="U" />
+      <ref role="1Ig6_r" node="4LWKRA1C3JT" resolve="OT" />
+      <node concept="1IHXn0" id="4LWKRA1C7Ug" role="2785Bw">
+        <ref role="1IJyWM" node="4LWKRA1C5XL" resolve="Land" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiKh" role="1HAOa1">
+      <node concept="3OoNOJ" id="3gW2G_kB1Yc" role="_mLmy" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKg" role="1HAOa1" />
   </node>
 </model>
 

@@ -117,7 +117,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -140,6 +139,9 @@
         <property id="3136425091197698285" name="acroniem" index="3EWdbH" />
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -222,7 +224,7 @@
     <property role="2R2JWx" value="vou" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Validatieouduniek" />
-    <ref role="3MXCSl" node="5bgBVD92OH5" resolve="validatieouduniek mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6i0" resolve="validatieouduniek mappings" />
     <node concept="2xwknM" id="692EwaiMMYI" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsvalidatieouduniek" />
@@ -240,17 +242,6 @@
       <node concept="17AEQp" id="4xKWB0uLGr" role="2dhVIB">
         <ref role="17AE6y" node="h0QVkI_83B" resolve="Regels" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="h0QVkI_892">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="h0QVkI_82h" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OH5" resolve="validatieouduniek mappings" />
-    <node concept="KB4bO" id="h0QVkIBj60" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="item" />
-      <ref role="KGglo" node="h0QVkIBj5R" resolve="Item__invoer" />
-      <ref role="1fpn6W" node="h0QVkIBj4v" resolve="item" />
     </node>
   </node>
   <node concept="3dMsQ2" id="h0QVkI_a7X">
@@ -287,24 +278,36 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="h0QVkIBj5R">
-    <property role="TrG5h" value="Item__invoer" />
-    <ref role="1Ig6_r" node="h0QVkIBj3n" resolve="Item" />
-    <ref role="285sCD" node="5bgBVD92OH5" resolve="validatieouduniek mappings" />
-    <node concept="1IH5HN" id="h0QVkIBj5S" role="2785Bw">
-      <ref role="1IJyWM" node="h0QVkIBj3D" resolve="volgnummer" />
-    </node>
-  </node>
-  <node concept="1RZ3w3" id="5bgBVD92OH5">
+  <node concept="1RZ3w3" id="3zubJMJA6i0">
     <property role="TrG5h" value="validatieouduniek mappings" />
-    <node concept="3AW6rv" id="h0QVkI_a7h" role="1HAOa1">
-      <node concept="2R$z7" id="h0QVkI_a7_" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-      <node concept="1EDDeX" id="h0QVkI_a76" role="3AW66m">
-        <property role="3GST$d" value="0" />
+    <node concept="2785BV" id="h0QVkI_892" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="h0QVkI_82h" resolve="Bericht" />
+      <node concept="KB4bO" id="h0QVkIBj60" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="item" />
+        <ref role="KGglo" node="h0QVkIBj5R" resolve="Item__invoer" />
+        <ref role="1fpn6W" node="h0QVkIBj4v" resolve="item" />
       </node>
     </node>
+    <node concept="2785BV" id="h0QVkIBj5R" role="1HAOa1">
+      <property role="TrG5h" value="Item__invoer" />
+      <ref role="1Ig6_r" node="h0QVkIBj3n" resolve="Item" />
+      <node concept="1IH5HN" id="h0QVkIBj5S" role="2785Bw">
+        <ref role="1IJyWM" node="h0QVkIBj3D" resolve="volgnummer" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiK2" role="1HAOa1">
+      <node concept="3AW6rv" id="h0QVkI_a7h" role="_mLmy">
+        <node concept="2R$z7" id="h0QVkI_a7_" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+        <node concept="1EDDeX" id="h0QVkI_a76" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiK3" role="1HAOa1" />
   </node>
 </model>
 

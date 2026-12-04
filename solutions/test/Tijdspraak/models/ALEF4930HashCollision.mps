@@ -198,7 +198,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -225,6 +224,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -551,48 +553,6 @@
     <node concept="1uxNW$" id="5xOnfv$33DX" role="1HSqhF" />
     <node concept="1uxNW$" id="5xOnfv$330I" role="1HSqhF" />
   </node>
-  <node concept="2785BV" id="6IsH2fhk9bG">
-    <property role="TrG5h" value="Invoermarktkraam" />
-    <property role="3GE5qa" value="Invoer" />
-    <ref role="1Ig6_r" node="6_EZ6YtKGsw" resolve="Marktkraam" />
-    <ref role="285sCD" node="5bgBVD92OI4" resolve="tar__markt__alef4930 mappings" />
-    <node concept="KB4bO" id="6IsH2fhk9GN" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="product" />
-      <ref role="KGglo" node="6IsH2fhk9n7" resolve="Invoerproduct" />
-      <ref role="1fpn6W" node="6_EZ6YtKKbo" resolve="product" />
-    </node>
-  </node>
-  <node concept="2785BV" id="6IsH2fhk9n7">
-    <property role="TrG5h" value="Invoerproduct" />
-    <property role="3GE5qa" value="Invoer" />
-    <ref role="1Ig6_r" node="6_EZ6YtKGzZ" resolve="Product" />
-    <ref role="285sCD" node="5bgBVD92OI4" resolve="tar__markt__alef4930 mappings" />
-    <node concept="1IH5HN" id="6IsH2fhka7w" role="2785Bw">
-      <ref role="1IJyWM" node="6_EZ6YtKGD1" resolve="naam van het product" />
-    </node>
-    <node concept="1IH5HN" id="6IsH2fhka6n" role="2785Bw">
-      <ref role="1IJyWM" node="6_EZ6YtKGDp" resolve="inkoopprijs" />
-    </node>
-    <node concept="1IH5HN" id="6IsH2fhka6U" role="2785Bw">
-      <ref role="1IJyWM" node="6_EZ6YtKGEi" resolve="verkoopprijs" />
-    </node>
-    <node concept="1IH5HN" id="6IsH2fhka7Y" role="2785Bw">
-      <ref role="1IJyWM" node="2A1zq87DYCW" resolve="verkochte hoeveelheid" />
-    </node>
-  </node>
-  <node concept="2785BU" id="6IsH2fhk9bH">
-    <property role="TrG5h" value="Uitvoermarktkraam" />
-    <property role="3GE5qa" value="Uitvoer" />
-    <ref role="1Ig6_r" node="6_EZ6YtKGsw" resolve="Marktkraam" />
-    <ref role="285sCD" node="5bgBVD92OI4" resolve="tar__markt__alef4930 mappings" />
-    <node concept="1IHXn0" id="6IsH2fhk9qD" role="2785Bw">
-      <ref role="1IJyWM" node="6_EZ6YtKGF3" resolve="dagkosten" />
-    </node>
-    <node concept="1IHXn0" id="6IsH2fhk9rf" role="2785Bw">
-      <ref role="1IJyWM" node="6_EZ6YtKGv0" resolve="dagopbrengst" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="6IsH2fhk966">
     <property role="TrG5h" value="tar__markt__alef4930" />
     <property role="2R2JXj" value="alf" />
@@ -603,7 +563,7 @@
     <property role="2QnZO9" value="0.0.1" />
     <property role="3jS_BH" value="http://service.example.org/Tar_markt_alef4930" />
     <property role="1CIKbk" value="rstar_markt_alef4930" />
-    <ref role="3MXCSl" node="5bgBVD92OI4" resolve="tar__markt__alef4930 mappings" />
+    <ref role="3MXCSl" node="3zubJMJA87V" resolve="tar__markt__alef4930 mappings" />
     <node concept="2xwknM" id="6IsH2fhk967" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -819,34 +779,78 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OI4">
+  <node concept="1RZ3w3" id="3zubJMJA87V">
     <property role="TrG5h" value="tar__markt__alef4930 mappings" />
-    <node concept="3AW6rv" id="U3QDgaZDfr" role="1HAOa1">
-      <node concept="1EDDfm" id="U3QDgaZDs6" role="3AW66m">
-        <ref role="1EDDfl" node="U3QDgaZpiy" resolve="Bedrag per dag" />
-      </node>
-      <node concept="2R$z7" id="3gLvretwKt" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2c2r/float" />
-      </node>
-      <node concept="3AXYWi" id="3gLvretwWe" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="6IsH2fhkg0J" role="1HAOa1">
-      <node concept="1EDDeX" id="6IsH2fhkgfz" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="6IsH2fhkg8k" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
+    <node concept="2785BV" id="6IsH2fhk9bG" role="1HAOa1">
+      <property role="TrG5h" value="Invoermarktkraam" />
+      <property role="3GE5qa" value="Invoer" />
+      <ref role="1Ig6_r" node="6_EZ6YtKGsw" resolve="Marktkraam" />
+      <node concept="KB4bO" id="6IsH2fhk9GN" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="product" />
+        <ref role="KGglo" node="6IsH2fhk9n7" resolve="Invoerproduct" />
+        <ref role="1fpn6W" node="6_EZ6YtKKbo" resolve="product" />
       </node>
     </node>
-    <node concept="3AW6rv" id="6IsH2fhkhT3" role="1HAOa1">
-      <node concept="THod0" id="6IsH2fhki9K" role="3AW66m" />
-      <node concept="2R$z7" id="6IsH2fhki1D" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="6IsH2fhk9n7" role="1HAOa1">
+      <property role="TrG5h" value="Invoerproduct" />
+      <property role="3GE5qa" value="Invoer" />
+      <ref role="1Ig6_r" node="6_EZ6YtKGzZ" resolve="Product" />
+      <node concept="1IH5HN" id="6IsH2fhka7w" role="2785Bw">
+        <ref role="1IJyWM" node="6_EZ6YtKGD1" resolve="naam van het product" />
+      </node>
+      <node concept="1IH5HN" id="6IsH2fhka6n" role="2785Bw">
+        <ref role="1IJyWM" node="6_EZ6YtKGDp" resolve="inkoopprijs" />
+      </node>
+      <node concept="1IH5HN" id="6IsH2fhka6U" role="2785Bw">
+        <ref role="1IJyWM" node="6_EZ6YtKGEi" resolve="verkoopprijs" />
+      </node>
+      <node concept="1IH5HN" id="6IsH2fhka7Y" role="2785Bw">
+        <ref role="1IJyWM" node="2A1zq87DYCW" resolve="verkochte hoeveelheid" />
       </node>
     </node>
-    <node concept="3OoNOJ" id="42hYuePppbz" role="1HAOa1" />
+    <node concept="2785BU" id="6IsH2fhk9bH" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoermarktkraam" />
+      <property role="3GE5qa" value="Uitvoer" />
+      <ref role="1Ig6_r" node="6_EZ6YtKGsw" resolve="Marktkraam" />
+      <node concept="1IHXn0" id="6IsH2fhk9qD" role="2785Bw">
+        <ref role="1IJyWM" node="6_EZ6YtKGF3" resolve="dagkosten" />
+      </node>
+      <node concept="1IHXn0" id="6IsH2fhk9rf" role="2785Bw">
+        <ref role="1IJyWM" node="6_EZ6YtKGv0" resolve="dagopbrengst" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiL4" role="1HAOa1">
+      <node concept="3AW6rv" id="U3QDgaZDfr" role="_mLmy">
+        <node concept="1EDDfm" id="U3QDgaZDs6" role="3AW66m">
+          <ref role="1EDDfl" node="U3QDgaZpiy" resolve="Bedrag per dag" />
+        </node>
+        <node concept="2R$z7" id="3gLvretwKt" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2c2r/float" />
+        </node>
+        <node concept="3AXYWi" id="3gLvretwWe" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="6IsH2fhkg0J" role="_mLmy">
+        <node concept="1EDDeX" id="6IsH2fhkgfz" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="6IsH2fhkg8k" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="6IsH2fhkhT3" role="_mLmy">
+        <node concept="THod0" id="6IsH2fhki9K" role="3AW66m" />
+        <node concept="2R$z7" id="6IsH2fhki1D" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiL5" role="1HAOa1">
+      <node concept="3OoNOJ" id="42hYuePppbz" role="_mLmy" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL6" role="1HAOa1" />
   </node>
 </model>
 

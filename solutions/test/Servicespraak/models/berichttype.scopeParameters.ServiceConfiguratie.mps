@@ -10,8 +10,15 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
+        <reference id="1070055650356740564" name="context" index="3vG5w_" />
+      </concept>
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+      <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
+        <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
     </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
@@ -70,7 +77,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -101,6 +107,9 @@
         <child id="2486720710073429038" name="paramset" index="2x2ztx" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -133,28 +142,6 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="3l_Z4YZzWsZ">
-    <property role="TrG5h" value="Invoer" />
-    <ref role="1Ig6_r" to="s0iw:4cyDsonoSlR" resolve="serviceObject_ScopeParameters" />
-    <ref role="285sCD" node="5bgBVD92OHK" resolve="service__zonder__params__in__config mappings" />
-    <node concept="1IH5HN" id="3l_Z4YZzWZ8" role="2785Bw">
-      <ref role="1IJyWM" to="s0iw:4cyDsonoSlV" resolve="invoer_tekst" />
-    </node>
-    <node concept="1IH5HN" id="3l_Z4YZzXgh" role="2785Bw">
-      <ref role="1IJyWM" to="s0iw:4cyDsonoSlW" resolve="invoer_geheelGetal" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3l_Z4YZzXGL">
-    <property role="TrG5h" value="Uitvoer" />
-    <ref role="1Ig6_r" to="s0iw:4cyDsonoSlR" resolve="serviceObject_ScopeParameters" />
-    <ref role="285sCD" node="5bgBVD92OHK" resolve="service__zonder__params__in__config mappings" />
-    <node concept="1IHXn0" id="3l_Z4YZzYqn" role="2785Bw">
-      <ref role="1IJyWM" to="s0iw:4cyDsonoSm2" resolve="uitvoer_tekst" />
-    </node>
-    <node concept="1IHXn0" id="3l_Z4YZzYeU" role="2785Bw">
-      <ref role="1IJyWM" to="s0iw:4cyDsonoSm3" resolve="uitvoer_geheelGetal" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="3l_Z4YZzSZa">
     <property role="TrG5h" value="service__zonder__params__in__config" />
     <property role="2R2JXj" value="abc" />
@@ -163,7 +150,7 @@
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_zonder_params_in_config" />
     <property role="1CIKbG" value="https://service.example.org/Service__zonder__params__in__config" />
-    <ref role="3MXCSl" node="5bgBVD92OHK" resolve="service__zonder__params__in__config mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sI" resolve="service__zonder__params__in__config mappings" />
     <node concept="2xwknM" id="692EwaiMMZz" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_zonder_params_in_config" />
@@ -194,7 +181,7 @@
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_params_in_invoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__params__in__invoer" />
-    <ref role="3MXCSl" node="5bgBVD92OHL" resolve="service__params__in__invoer mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sJ" resolve="service__params__in__invoer mappings" />
     <node concept="2xwknM" id="692EwaiMMZ$" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_params_in_invoer" />
@@ -230,7 +217,7 @@
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_params_in_config" />
     <property role="1CIKbG" value="https://service.example.org/Service__params__in__config" />
-    <ref role="3MXCSl" node="5bgBVD92OHM" resolve="service__params__in__config mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sK" resolve="service__params__in__config mappings" />
     <node concept="2xwknM" id="692EwaiMMZ_" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_params_in_config" />
@@ -270,7 +257,7 @@
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbk" value="rsservice_params_in_config_en_invoer" />
     <property role="1CIKbG" value="https://service.example.org/Service__params__in__config__en__invoer" />
-    <ref role="3MXCSl" node="5bgBVD92OHN" resolve="service__params__in__config__en__invoer mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7sL" resolve="service__params__in__config__en__invoer mappings" />
     <node concept="2xwknM" id="692EwaiMMZD" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservice_params_in_config_en_invoer" />
@@ -305,17 +292,6 @@
       <node concept="2nR7yY" id="692EwaiMMZG" role="2x2ztx">
         <ref role="2nR7yZ" to="s0iw:1IBgDg4t47I" resolve="params in 2019" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="3l_Z4YZ$9uC">
-    <property role="TrG5h" value="Invoer_spParameters" />
-    <ref role="285sCD" node="5bgBVD92OHL" resolve="service__params__in__invoer mappings" />
-    <node concept="KHk8S" id="3l_Z4YZ$9uE" role="2785Bw">
-      <property role="3oJn92" value="true" />
-      <ref role="3OFCKU" to="s0iw:4cyDsonoTiY" resolve="GEHEEL_GETAL" />
-    </node>
-    <node concept="KHk8S" id="3l_Z4YZ$9uF" role="2785Bw">
-      <ref role="3OFCKU" to="s0iw:1v8mUrxeu5U" resolve="TEKST" />
     </node>
   </node>
   <node concept="2P7X8V" id="63YLoD5f6Ue">
@@ -1715,49 +1691,84 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHK">
+  <node concept="1RZ3w3" id="3zubJMJA7sf">
+    <property role="TrG5h" value="service__zonder__params__in__config, service__params__in__invoer, service__params__in__config en service__params__in__config__en__invoer mappings" />
+    <node concept="2785BV" id="3l_Z4YZzWsZ" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <ref role="1Ig6_r" to="s0iw:4cyDsonoSlR" resolve="serviceObject_ScopeParameters" />
+      <node concept="1IH5HN" id="3l_Z4YZzWZ8" role="2785Bw">
+        <ref role="1IJyWM" to="s0iw:4cyDsonoSlV" resolve="invoer_tekst" />
+      </node>
+      <node concept="1IH5HN" id="3l_Z4YZzXgh" role="2785Bw">
+        <ref role="1IJyWM" to="s0iw:4cyDsonoSlW" resolve="invoer_geheelGetal" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3l_Z4YZzXGL" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer" />
+      <ref role="1Ig6_r" to="s0iw:4cyDsonoSlR" resolve="serviceObject_ScopeParameters" />
+      <node concept="1IHXn0" id="3l_Z4YZzYqn" role="2785Bw">
+        <ref role="1IJyWM" to="s0iw:4cyDsonoSm2" resolve="uitvoer_tekst" />
+      </node>
+      <node concept="1IHXn0" id="3l_Z4YZzYeU" role="2785Bw">
+        <ref role="1IJyWM" to="s0iw:4cyDsonoSm3" resolve="uitvoer_geheelGetal" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiOu" role="1HAOa1">
+      <node concept="3AW6rv" id="1FmM_S9JgVW" role="_mLmy">
+        <node concept="1EDDeX" id="1FmM_S9JgVX" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="1FmM_S9JgVV" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiOw" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sg">
+    <property role="TrG5h" value="service__params__in__invoer en service__params__in__config__en__invoer mappings" />
+    <node concept="2785BV" id="3l_Z4YZ$9uC" role="1HAOa1">
+      <property role="TrG5h" value="Invoer_spParameters" />
+      <node concept="KHk8S" id="3l_Z4YZ$9uE" role="2785Bw">
+        <property role="3oJn92" value="true" />
+        <ref role="3OFCKU" to="s0iw:4cyDsonoTiY" resolve="GEHEEL_GETAL" />
+      </node>
+      <node concept="KHk8S" id="3l_Z4YZ$9uF" role="2785Bw">
+        <ref role="3OFCKU" to="s0iw:1v8mUrxeu5U" resolve="TEKST" />
+      </node>
+    </node>
+    <node concept="3vG5wy" id="3zubJMJA7sP" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sf" resolve="service__zonder__params__in__config, service__params__in__invoer, service__params__in__config en service__params__in__config__en__invoer mappings" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiOs" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sI">
     <property role="TrG5h" value="service__zonder__params__in__config mappings" />
-    <node concept="3AW6rv" id="1FmM_S9JgVW" role="1HAOa1">
-      <node concept="1EDDeX" id="1FmM_S9JgVX" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="1FmM_S9JgVV" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
+    <node concept="3vG5wy" id="3zubJMJA7t6" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sf" resolve="service__zonder__params__in__config, service__params__in__invoer, service__params__in__config en service__params__in__config__en__invoer mappings" />
     </node>
+    <node concept="1uxNW$" id="6h58LD4qiOt" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHL">
+  <node concept="1RZ3w3" id="3zubJMJA7sJ">
     <property role="TrG5h" value="service__params__in__invoer mappings" />
-    <node concept="3AW6rv" id="1FmM_S9JgWf" role="1HAOa1">
-      <node concept="1EDDeX" id="1FmM_S9JgWg" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="1FmM_S9JgWe" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
+    <node concept="3vG5wy" id="3zubJMJA7t7" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sf" resolve="service__zonder__params__in__config, service__params__in__invoer, service__params__in__config en service__params__in__config__en__invoer mappings" />
     </node>
+    <node concept="1uxNW$" id="6h58LD4qiOx" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHM">
+  <node concept="1RZ3w3" id="3zubJMJA7sK">
     <property role="TrG5h" value="service__params__in__config mappings" />
-    <node concept="3AW6rv" id="1FmM_S9JgWx" role="1HAOa1">
-      <node concept="1EDDeX" id="1FmM_S9JgWy" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="1FmM_S9JgWw" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
+    <node concept="3vG5wy" id="3zubJMJA7t8" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sf" resolve="service__zonder__params__in__config, service__params__in__invoer, service__params__in__config en service__params__in__config__en__invoer mappings" />
     </node>
+    <node concept="1uxNW$" id="6h58LD4qiOr" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHN">
+  <node concept="1RZ3w3" id="3zubJMJA7sL">
     <property role="TrG5h" value="service__params__in__config__en__invoer mappings" />
-    <node concept="3AW6rv" id="1FmM_S9JgWO" role="1HAOa1">
-      <node concept="1EDDeX" id="1FmM_S9JgWP" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="1FmM_S9JgWN" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
+    <node concept="3vG5wy" id="3zubJMJA7t9" role="3vG5wf">
+      <ref role="3vG5w_" node="3zubJMJA7sf" resolve="service__zonder__params__in__config, service__params__in__invoer, service__params__in__config en service__params__in__config__en__invoer mappings" />
     </node>
+    <node concept="1uxNW$" id="6h58LD4qiOv" role="1HAOa1" />
   </node>
 </model>
 

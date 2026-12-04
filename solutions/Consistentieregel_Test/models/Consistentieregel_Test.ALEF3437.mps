@@ -229,7 +229,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -256,6 +255,9 @@
         <reference id="2486720710073441044" name="startFlow" index="2x2$1r" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -310,14 +312,6 @@
     </node>
     <node concept="3_kdyS" id="2XGe8CFTDNQ" role="2OPmT2">
       <ref role="Qu8KH" node="2XGe8CFTDLd" resolve="OT_ALEF3437" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2XGe8CFTDLV">
-    <property role="TrG5h" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="2XGe8CFTDLd" resolve="OT_ALEF3437" />
-    <ref role="285sCD" node="5bgBVD92OGA" resolve="sd__alef3437 mappings" />
-    <node concept="1IH5HN" id="2XGe8CFTDLW" role="2785Bw">
-      <ref role="1IJyWM" node="2XGe8CFTDLs" resolve="mod_a" />
     </node>
   </node>
   <node concept="2bv6Cm" id="2XGe8CFTDL9">
@@ -477,7 +471,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef3437" />
     <property role="3jS_BH" value="https://toka3437.example.org" />
     <property role="1CIKbk" value="rssd_alef3437" />
-    <ref role="3MXCSl" node="5bgBVD92OGA" resolve="sd__alef3437 mappings" />
+    <ref role="3MXCSl" node="3zubJMJA62A" resolve="sd__alef3437 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Ll" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef3437" />
@@ -790,17 +784,6 @@
           <ref role="3U94AH" node="37KHtm$67JQ" resolve="R_ALEF3437_Uitvoer_is_geen_ongewenste_string" />
         </node>
       </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="2XGe8CFTDM2">
-    <property role="TrG5h" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="2XGe8CFTDLd" resolve="OT_ALEF3437" />
-    <ref role="285sCD" node="5bgBVD92OGA" resolve="sd__alef3437 mappings" />
-    <node concept="1IHXn0" id="2XGe8CFTDM3" role="2785Bw">
-      <ref role="1IJyWM" node="2XGe8CFTDLs" resolve="mod_a" />
-    </node>
-    <node concept="1IHXn0" id="2XGe8CFU44W" role="2785Bw">
-      <ref role="1IJyWM" node="2XGe8CFTDO_" resolve="mod_b" />
     </node>
   </node>
   <node concept="2P7X8V" id="5lQTIkabSXf">
@@ -1222,14 +1205,34 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGA">
+  <node concept="1RZ3w3" id="3zubJMJA62A">
     <property role="TrG5h" value="sd__alef3437 mappings" />
-    <node concept="3AW6rv" id="2XGe8CFTDVB" role="1HAOa1">
-      <node concept="THod0" id="2XGe8CFTDVT" role="3AW66m" />
-      <node concept="2R$z7" id="2XGe8CFTDVM" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="2XGe8CFTDLV" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="2XGe8CFTDLd" resolve="OT_ALEF3437" />
+      <node concept="1IH5HN" id="2XGe8CFTDLW" role="2785Bw">
+        <ref role="1IJyWM" node="2XGe8CFTDLs" resolve="mod_a" />
       </node>
     </node>
+    <node concept="2785BU" id="2XGe8CFTDM2" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="2XGe8CFTDLd" resolve="OT_ALEF3437" />
+      <node concept="1IHXn0" id="2XGe8CFTDM3" role="2785Bw">
+        <ref role="1IJyWM" node="2XGe8CFTDLs" resolve="mod_a" />
+      </node>
+      <node concept="1IHXn0" id="2XGe8CFU44W" role="2785Bw">
+        <ref role="1IJyWM" node="2XGe8CFTDO_" resolve="mod_b" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiM_" role="1HAOa1">
+      <node concept="3AW6rv" id="2XGe8CFTDVB" role="_mLmy">
+        <node concept="THod0" id="2XGe8CFTDVT" role="3AW66m" />
+        <node concept="2R$z7" id="2XGe8CFTDVM" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMB" role="1HAOa1" />
   </node>
 </model>
 

@@ -70,7 +70,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -94,6 +93,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -228,44 +230,6 @@
     </node>
     <node concept="1uxNW$" id="1YRCzQIoLjL" role="2bv6Cn" />
   </node>
-  <node concept="2785BV" id="1YRCzQIoLkR">
-    <property role="TrG5h" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="1YRCzQIoLgP" resolve="typische object" />
-    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
-    <node concept="1IH5HN" id="1YRCzQIoLkS" role="2785Bw">
-      <ref role="1IJyWM" node="1YRCzQIoLhc" resolve="invoer_attribuut" />
-    </node>
-    <node concept="3fcF_Q" id="1YRCzQIoLl0" role="2785Bw">
-      <ref role="3fi62A" node="1YRCzQIoLhP" resolve="invoer_kenmerk" />
-    </node>
-  </node>
-  <node concept="2785BV" id="1YRCzQIoNsO">
-    <property role="TrG5h" value="Invoer__parameters" />
-    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
-    <node concept="KHk8S" id="1YRCzQIoNsQ" role="2785Bw">
-      <property role="3oJn92" value="true" />
-      <ref role="3OFCKU" node="1YRCzQIoLjD" resolve="INVOER_PARAMETER" />
-    </node>
-  </node>
-  <node concept="2785BU" id="1YRCzQIoNsV">
-    <property role="TrG5h" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="1YRCzQIoLgP" resolve="typische object" />
-    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
-    <node concept="1IHXn0" id="1YRCzQIoNsW" role="2785Bw">
-      <ref role="1IJyWM" node="1YRCzQIoLil" resolve="uitvoer_attribuut" />
-    </node>
-    <node concept="3fcF_K" id="1YRCzQIoNt4" role="2785Bw">
-      <ref role="3fi62A" node="1YRCzQIoLj6" resolve="uitvoer_kenmerk" />
-    </node>
-  </node>
-  <node concept="2785BU" id="1YRCzQIoNt9">
-    <property role="TrG5h" value="Uitvoer__parameters" />
-    <ref role="285sCD" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
-    <node concept="3OFBzG" id="1YRCzQIoNta" role="2785Bw">
-      <property role="3OFAkT" value="true" />
-      <ref role="3OFCKU" node="1YRCzQIoLkl" resolve="UITVOER_PARAMETER" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="1YRCzQIoNya">
     <property role="TrG5h" value="tijdsafhankelijkheid__in__servicetest__service" />
     <property role="2R2JXj" value="srv" />
@@ -274,7 +238,7 @@
     <property role="1CIKbG" value="https://service.example.org/Tijdsafhankelijkheid__in__servicetest__service_xsd" />
     <property role="1CIKbz" value="tijdsafhankelijkheid__in__servicetest__service" />
     <property role="1CIKbk" value="rstijdsafhankelijkheid_in_servicetest_service" />
-    <ref role="3MXCSl" node="5bgBVD92OIa" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
+    <ref role="3MXCSl" node="3zubJMJA882" resolve="tijdsafhankelijkheid__in__servicetest__service mappings" />
     <node concept="2xwknM" id="1YRCzQIoNyb" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -306,49 +270,90 @@
   <node concept="3Uzm6G" id="4xKWB0uLEM">
     <property role="TrG5h" value="flow" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OIa">
+  <node concept="1RZ3w3" id="3zubJMJA882">
     <property role="TrG5h" value="tijdsafhankelijkheid__in__servicetest__service mappings" />
-    <node concept="2n1rKa" id="1YRCzQIpLr4" role="1HAOa1">
-      <node concept="2CXC3Y" id="1YRCzQIpLr5" role="2CXndi">
-        <node concept="2R$z7" id="1YRCzQIpLtT" role="2CXneJ">
-          <property role="2RIz2" value="30CduGMXElI/date" />
+    <node concept="2785BV" id="1YRCzQIoLkR" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="1YRCzQIoLgP" resolve="typische object" />
+      <node concept="1IH5HN" id="1YRCzQIoLkS" role="2785Bw">
+        <ref role="1IJyWM" node="1YRCzQIoLhc" resolve="invoer_attribuut" />
+      </node>
+      <node concept="3fcF_Q" id="1YRCzQIoLl0" role="2785Bw">
+        <ref role="3fi62A" node="1YRCzQIoLhP" resolve="invoer_kenmerk" />
+      </node>
+    </node>
+    <node concept="2785BV" id="1YRCzQIoNsO" role="1HAOa1">
+      <property role="TrG5h" value="Invoer__parameters" />
+      <node concept="KHk8S" id="1YRCzQIoNsQ" role="2785Bw">
+        <property role="3oJn92" value="true" />
+        <ref role="3OFCKU" node="1YRCzQIoLjD" resolve="INVOER_PARAMETER" />
+      </node>
+    </node>
+    <node concept="2785BU" id="1YRCzQIoNsV" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="1YRCzQIoLgP" resolve="typische object" />
+      <node concept="1IHXn0" id="1YRCzQIoNsW" role="2785Bw">
+        <ref role="1IJyWM" node="1YRCzQIoLil" resolve="uitvoer_attribuut" />
+      </node>
+      <node concept="3fcF_K" id="1YRCzQIoNt4" role="2785Bw">
+        <ref role="3fi62A" node="1YRCzQIoLj6" resolve="uitvoer_kenmerk" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiKm" role="1HAOa1">
+      <node concept="2n1rKa" id="1YRCzQIpLr4" role="_mLmy">
+        <node concept="2CXC3Y" id="1YRCzQIpLr5" role="2CXndi">
+          <node concept="2R$z7" id="1YRCzQIpLtT" role="2CXneJ">
+            <property role="2RIz2" value="30CduGMXElI/date" />
+          </node>
+        </node>
+        <node concept="1HAryX" id="1YRCzQIpLvY" role="1uZqZG">
+          <node concept="1HAryU" id="1YRCzQIpLvX" role="1HArz7">
+            <property role="1HArza" value="1" />
+            <ref role="2vrkle" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
+          </node>
         </node>
       </node>
-      <node concept="1HAryX" id="1YRCzQIpLvY" role="1uZqZG">
-        <node concept="1HAryU" id="1YRCzQIpLvX" role="1HArz7">
-          <property role="1HArza" value="1" />
-          <ref role="2vrkle" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
+      <node concept="2n1rKa" id="1YRCzQIpLyO" role="_mLmy">
+        <node concept="2CXC3Y" id="1YRCzQIpLyQ" role="2CXndi">
+          <property role="2C0H1l" value="true" />
+          <node concept="2R$z7" id="1YRCzQIpL$o" role="2CXneJ">
+            <property role="2RIz2" value="30CduGMXElI/date" />
+          </node>
+        </node>
+        <node concept="1HAryX" id="1YRCzQIpLJJ" role="1uZqZG">
+          <node concept="1HAryU" id="1YRCzQIpLJI" role="1HArz7">
+            <property role="1HArza" value="1" />
+            <ref role="2vrkle" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
+          </node>
+        </node>
+      </node>
+      <node concept="3AW6rv" id="1YRCzQIpLMK" role="_mLmy">
+        <node concept="1EDDcM" id="1YRCzQIpLPR" role="3AW66m" />
+        <node concept="2R$z7" id="1YRCzQIpLOs" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="1YRCzQIpLSZ" role="_mLmy">
+        <node concept="1EDDeX" id="1YRCzQIpLWb" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+        </node>
+        <node concept="2R$z7" id="1YRCzQIpMwH" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXE5a/decimal" />
         </node>
       </node>
     </node>
-    <node concept="2n1rKa" id="1YRCzQIpLyO" role="1HAOa1">
-      <node concept="2CXC3Y" id="1YRCzQIpLyQ" role="2CXndi">
-        <property role="2C0H1l" value="true" />
-        <node concept="2R$z7" id="1YRCzQIpL$o" role="2CXneJ">
-          <property role="2RIz2" value="30CduGMXElI/date" />
-        </node>
-      </node>
-      <node concept="1HAryX" id="1YRCzQIpLJJ" role="1uZqZG">
-        <node concept="1HAryU" id="1YRCzQIpLJI" role="1HArz7">
-          <property role="1HArza" value="1" />
-          <ref role="2vrkle" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
-        </node>
+    <node concept="1uxNW$" id="6h58LD4qiKl" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA883">
+    <property role="TrG5h" value="mappings" />
+    <node concept="2785BU" id="1YRCzQIoNt9" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer__parameters" />
+      <node concept="3OFBzG" id="1YRCzQIoNta" role="2785Bw">
+        <property role="3OFAkT" value="true" />
+        <ref role="3OFCKU" node="1YRCzQIoLkl" resolve="UITVOER_PARAMETER" />
       </node>
     </node>
-    <node concept="3AW6rv" id="1YRCzQIpLMK" role="1HAOa1">
-      <node concept="1EDDcM" id="1YRCzQIpLPR" role="3AW66m" />
-      <node concept="2R$z7" id="1YRCzQIpLOs" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="1YRCzQIpLSZ" role="1HAOa1">
-      <node concept="1EDDeX" id="1YRCzQIpLWb" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="2R$z7" id="1YRCzQIpMwH" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKn" role="1HAOa1" />
   </node>
 </model>
 

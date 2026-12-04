@@ -633,6 +633,9 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -6141,12 +6144,14 @@
   </node>
   <node concept="1RZ3w3" id="5bgBVD92OGp">
     <property role="TrG5h" value="RekendatumServicex mappings" />
-    <node concept="3AW6rv" id="7eAbk7ZEgG8" role="1HAOa1">
-      <node concept="1EDDeX" id="7eAbk7ZEgL4" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="7eAbk7ZEgGs" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
+    <node concept="_mjjl" id="6h58LD35zIq" role="1HAOa1">
+      <node concept="3AW6rv" id="7eAbk7ZEgG8" role="_mLmy">
+        <node concept="1EDDeX" id="7eAbk7ZEgL4" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="7eAbk7ZEgGs" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
       </node>
     </node>
     <node concept="1uxNW$" id="TBarEQ6QKx" role="1HAOa1" />

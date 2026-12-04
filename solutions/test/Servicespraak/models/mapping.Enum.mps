@@ -130,9 +130,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -148,7 +145,6 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -174,6 +170,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -241,22 +240,6 @@
     </node>
     <node concept="1uxNW$" id="de3ECUValb" role="1HSqhF" />
   </node>
-  <node concept="2785BV" id="de3ECUVb7N">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHX" resolve="enummappingservice mappings" />
-    <node concept="1IH5HN" id="de3ECUVbMK" role="2785Bw">
-      <ref role="1IJyWM" node="de3ECUV9D$" resolve="bron" />
-    </node>
-  </node>
-  <node concept="2785BU" id="de3ECUVbNI">
-    <property role="TrG5h" value="Bericht__uitvoer" />
-    <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OHX" resolve="enummappingservice mappings" />
-    <node concept="1IHXn0" id="de3ECUVcv_" role="2785Bw">
-      <ref role="1IJyWM" node="de3ECUV9D$" resolve="bron" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="de3ECUVcwz">
     <property role="TrG5h" value="enummappingservice" />
     <property role="2R2JXj" value="ems" />
@@ -264,7 +247,7 @@
     <property role="3mz50X" value="true" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Enummappingservice" />
-    <ref role="3MXCSl" node="5bgBVD92OHX" resolve="enummappingservice mappings" />
+    <ref role="3MXCSl" node="3zubJMJA7ss" resolve="enummappingservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZU" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsenummappingservice" />
@@ -320,26 +303,40 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OHX">
+  <node concept="1RZ3w3" id="3zubJMJA7ss">
     <property role="TrG5h" value="enummappingservice mappings" />
-    <node concept="21z$$Y" id="de3ECUVjmH" role="1HAOa1">
-      <ref role="21z$$T" node="de3ECUVanX" resolve="Bron" />
-    </node>
-    <node concept="21W8SK" id="de3ECUVanX" role="1HAOa1">
-      <property role="TrG5h" value="Bron" />
-      <ref role="21W8SN" node="de3ECUV9Bg" resolve="Bron" />
-      <node concept="2R$z7" id="de3ECUVb6B" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-      <node concept="21W8SX" id="de3ECUVb6E" role="21W0Qb">
-        <property role="3pANFR" value="BRIEF" />
-        <ref role="21W8SW" node="de3ECUV9BN" resolve="Brief" />
-      </node>
-      <node concept="21W8SX" id="de3ECUVb6F" role="21W0Qb">
-        <property role="3pANFR" value="EMAIL" />
-        <ref role="21W8SW" node="de3ECUV9C7" resolve="E-mail" />
+    <node concept="2785BV" id="de3ECUVb7N" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
+      <node concept="1IH5HN" id="de3ECUVbMK" role="2785Bw">
+        <ref role="1IJyWM" node="de3ECUV9D$" resolve="bron" />
       </node>
     </node>
+    <node concept="2785BU" id="de3ECUVbNI" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__uitvoer" />
+      <ref role="1Ig6_r" node="de3ECUV9AI" resolve="Bericht" />
+      <node concept="1IHXn0" id="de3ECUVcv_" role="2785Bw">
+        <ref role="1IJyWM" node="de3ECUV9D$" resolve="bron" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiJL" role="1HAOa1">
+      <node concept="21W8SK" id="de3ECUVanX" role="_mLmy">
+        <property role="TrG5h" value="Bron" />
+        <ref role="21W8SN" node="de3ECUV9Bg" resolve="Bron" />
+        <node concept="2R$z7" id="de3ECUVb6B" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="de3ECUVb6E" role="21W0Qb">
+          <property role="3pANFR" value="BRIEF" />
+          <ref role="21W8SW" node="de3ECUV9BN" resolve="Brief" />
+        </node>
+        <node concept="21W8SX" id="de3ECUVb6F" role="21W0Qb">
+          <property role="3pANFR" value="EMAIL" />
+          <ref role="21W8SW" node="de3ECUV9C7" resolve="E-mail" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJM" role="1HAOa1" />
   </node>
 </model>
 

@@ -11,6 +11,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101158189440" name="regelspraak.structure.Regelgroep" flags="ng" index="2bQVlO">
@@ -98,7 +101,6 @@
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -176,29 +178,13 @@
     </node>
     <node concept="1uxNW$" id="3s5saW1gai$" role="1HSqhF" />
   </node>
-  <node concept="2785BV" id="3s5saW1gawV">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="3s5saW1ga9s" resolve="Bericht" />
-    <ref role="285sCD" node="4wbahPA2aWH" resolve="legeregelgroepserivce mappings" />
-    <node concept="1IH5HN" id="3s5saW1gaDo" role="2785Bw">
-      <ref role="1IJyWM" node="3s5saW1ga9C" resolve="getal" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3s5saW1gaDw">
-    <property role="TrG5h" value="Bericht__uitvoer" />
-    <ref role="1Ig6_r" node="3s5saW1ga9s" resolve="Bericht" />
-    <ref role="285sCD" node="4wbahPA2aWH" resolve="legeregelgroepserivce mappings" />
-    <node concept="1IHXn0" id="3s5saW1gaLX" role="2785Bw">
-      <ref role="1IJyWM" node="3s5saW1ga9C" resolve="getal" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="3s5saW1gaM5">
     <property role="TrG5h" value="legeregelgroepserivce" />
     <property role="2R2JXj" value="lrg" />
     <property role="2R2JWx" value="lrg" />
     <property role="3jS_BH" value="http://example.org/lrg" />
     <property role="1CIKbG" value="https://service.example.org/Legeregelgroepserivce" />
-    <ref role="3MXCSl" node="4wbahPA2aWH" resolve="legeregelgroepserivce mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6hV" resolve="legeregelgroepserivce mappings" />
     <node concept="2xwknM" id="692EwaiMMYB" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rslegeregelgroepserivce" />
@@ -256,8 +242,23 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="4wbahPA2aWH">
+  <node concept="1RZ3w3" id="3zubJMJA6hV">
     <property role="TrG5h" value="legeregelgroepserivce mappings" />
+    <node concept="2785BV" id="3s5saW1gawV" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="3s5saW1ga9s" resolve="Bericht" />
+      <node concept="1IH5HN" id="3s5saW1gaDo" role="2785Bw">
+        <ref role="1IJyWM" node="3s5saW1ga9C" resolve="getal" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3s5saW1gaDw" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__uitvoer" />
+      <ref role="1Ig6_r" node="3s5saW1ga9s" resolve="Bericht" />
+      <node concept="1IHXn0" id="3s5saW1gaLX" role="2785Bw">
+        <ref role="1IJyWM" node="3s5saW1ga9C" resolve="getal" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJv" role="1HAOa1" />
   </node>
 </model>
 

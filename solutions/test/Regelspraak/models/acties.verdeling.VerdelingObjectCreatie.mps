@@ -204,7 +204,6 @@
         <property id="3470082797188803844" name="achterKomma" index="3ytzJ" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -229,6 +228,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -478,57 +480,13 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="AkS0UnVUIA">
-    <property role="TrG5h" value="Invoerbericht__spverdeler" />
-    <ref role="1Ig6_r" node="AkS0UnUHvZ" resolve="Verdeler" />
-    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
-    <node concept="1IH5HN" id="AkS0UnVVvz" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0UnUHwj" resolve="te verdelen bedrag" />
-    </node>
-    <node concept="KB4bO" id="AkS0UnX8pr" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="ontvangerInvoer" />
-      <ref role="KGglo" node="AkS0UnVVx8" resolve="Invoerbericht__spontvanger" />
-      <ref role="1fpn6W" node="AkS0UnUHzr" resolve="ontvanger" />
-    </node>
-  </node>
-  <node concept="2785BV" id="AkS0UnVVx8">
-    <property role="TrG5h" value="Invoerbericht__spontvanger" />
-    <ref role="1Ig6_r" node="AkS0UnUHxR" resolve="Ontvanger" />
-    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
-  </node>
-  <node concept="2785BU" id="AkS0UnVWgC">
-    <property role="TrG5h" value="Uitvoerbericht__spontvanger" />
-    <ref role="1Ig6_r" node="AkS0UnUHxR" resolve="Ontvanger" />
-    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
-    <node concept="1IHXn0" id="AkS0UnVWYF" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0UnUHyl" resolve="ontvangen bedrag" />
-    </node>
-  </node>
-  <node concept="2785BU" id="AkS0UnVX3a">
-    <property role="TrG5h" value="Uitvoerbericht__spverdeler" />
-    <ref role="1Ig6_r" node="AkS0UnUHvZ" resolve="Verdeler" />
-    <ref role="285sCD" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
-    <node concept="1IHXn0" id="AkS0UnVXLo" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0UnUHwj" resolve="te verdelen bedrag" />
-    </node>
-    <node concept="1IHXn0" id="AkS0UnVXLd" role="2785Bw">
-      <ref role="1IJyWM" node="AkS0UnUHx6" resolve="restant" />
-    </node>
-    <node concept="KBdxu" id="AkS0UnX8rw" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="ontvangerUitvoer" />
-      <ref role="KGglo" node="AkS0UnVWgC" resolve="Uitvoerbericht__spontvanger" />
-      <ref role="1fpn6W" node="AkS0UnUHzr" resolve="ontvanger" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="AkS0UnVXMZ">
     <property role="TrG5h" value="verdelingobjectcreatieservice" />
     <property role="2R2JXj" value="voc" />
     <property role="2R2JWx" value="voc" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Verdelingobjectcreatieservice" />
-    <ref role="3MXCSl" node="5bgBVD92OH$" resolve="verdelingobjectcreatieservice mappings" />
+    <ref role="3MXCSl" node="3zubJMJA6UF" resolve="verdelingobjectcreatieservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZn" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsverdelingobjectcreatieservice" />
@@ -616,17 +574,46 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OH$">
+  <node concept="1RZ3w3" id="3zubJMJA6UF">
     <property role="TrG5h" value="verdelingobjectcreatieservice mappings" />
-    <node concept="3AW6rv" id="AkS0UnVYGu" role="1HAOa1">
-      <node concept="1EDDeX" id="AkS0UnVYHl" role="3AW66m">
-        <property role="3GST$d" value="-1" />
+    <node concept="2785BV" id="AkS0UnVUIA" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht__spverdeler" />
+      <ref role="1Ig6_r" node="AkS0UnUHvZ" resolve="Verdeler" />
+      <node concept="1IH5HN" id="AkS0UnVVvz" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0UnUHwj" resolve="te verdelen bedrag" />
       </node>
-      <node concept="3x25J3" id="AkS0UnVYJ8" role="2KWIQ6">
-        <ref role="3x24DM" node="AkS0UnVYI_" resolve="decimaal" />
+      <node concept="KB4bO" id="AkS0UnX8pr" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="ontvangerInvoer" />
+        <ref role="KGglo" node="AkS0UnVVx8" resolve="Invoerbericht__spontvanger" />
+        <ref role="1fpn6W" node="AkS0UnUHzr" resolve="ontvanger" />
       </node>
-      <node concept="3AXYWi" id="AkS0UnVYKo" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+    </node>
+    <node concept="2785BV" id="AkS0UnVVx8" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht__spontvanger" />
+      <ref role="1Ig6_r" node="AkS0UnUHxR" resolve="Ontvanger" />
+    </node>
+    <node concept="2785BU" id="AkS0UnVWgC" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht__spontvanger" />
+      <ref role="1Ig6_r" node="AkS0UnUHxR" resolve="Ontvanger" />
+      <node concept="1IHXn0" id="AkS0UnVWYF" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0UnUHyl" resolve="ontvangen bedrag" />
+      </node>
+    </node>
+    <node concept="2785BU" id="AkS0UnVX3a" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht__spverdeler" />
+      <ref role="1Ig6_r" node="AkS0UnUHvZ" resolve="Verdeler" />
+      <node concept="1IHXn0" id="AkS0UnVXLo" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0UnUHwj" resolve="te verdelen bedrag" />
+      </node>
+      <node concept="1IHXn0" id="AkS0UnVXLd" role="2785Bw">
+        <ref role="1IJyWM" node="AkS0UnUHx6" resolve="restant" />
+      </node>
+      <node concept="KBdxu" id="AkS0UnX8rw" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="ontvangerUitvoer" />
+        <ref role="KGglo" node="AkS0UnVWgC" resolve="Uitvoerbericht__spontvanger" />
+        <ref role="1fpn6W" node="AkS0UnUHzr" resolve="ontvanger" />
       </node>
     </node>
     <node concept="2OB35" id="AkS0UnVYI_" role="1HAOa1">
@@ -639,6 +626,20 @@
         <property role="3ytzJ" value="3" />
       </node>
     </node>
+    <node concept="_mjjl" id="6h58LD4qiLk" role="1HAOa1">
+      <node concept="3AW6rv" id="AkS0UnVYGu" role="_mLmy">
+        <node concept="1EDDeX" id="AkS0UnVYHl" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+        </node>
+        <node concept="3x25J3" id="AkS0UnVYJ8" role="2KWIQ6">
+          <ref role="3x24DM" node="AkS0UnVYI_" resolve="decimaal" />
+        </node>
+        <node concept="3AXYWi" id="AkS0UnVYKo" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLj" role="1HAOa1" />
   </node>
 </model>
 

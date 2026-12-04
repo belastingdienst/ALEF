@@ -237,7 +237,6 @@
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
         <property id="8893061456555346227" name="isGeordend" index="20Qo_P" />
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -263,6 +262,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -291,131 +293,6 @@
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="79J9Jplwezh">
-    <property role="TrG5h" value="Alef4026_spIb_spGezin" />
-    <property role="20Qo_P" value="true" />
-    <property role="3GE5qa" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="79J9JplweFq" resolve="Gezin" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IH5HN" id="12hSL8eWKyv" role="2785Bw">
-      <ref role="1IJyWM" node="79J9JplweFL" resolve="achternaam" />
-    </node>
-    <node concept="KB4bO" id="79J9JplweC8" role="2785Bw">
-      <property role="TrG5h" value="lid" />
-      <ref role="KGglo" node="12hSL8eWw7C" resolve="Alef4026_spIb_spPersoon_spFamilillied" />
-      <ref role="1fpn6W" node="12hSL8eWsNs" resolve="Familielid" />
-    </node>
-  </node>
-  <node concept="2785BV" id="12hSL8eWw7C">
-    <property role="TrG5h" value="Alef4026_spIb_spPersoon_spFamilillied" />
-    <property role="3GE5qa" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IH5HN" id="12hSL8eWw7D" role="2785Bw">
-      <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
-      <node concept="2JwNib" id="12hSL8eWJDC" role="1IwI06">
-        <property role="2JwNin" value="ghibli" />
-      </node>
-    </node>
-    <node concept="3fcF_Q" id="7nKwIOgOIVu" role="2785Bw">
-      <ref role="3fi62A" node="12hSL8eWwnE" resolve="vader" />
-      <node concept="2Jx4MH" id="7nKwIOgOIVv" role="3fcF_L" />
-    </node>
-    <node concept="3fcF_Q" id="7nKwIOgOIVw" role="2785Bw">
-      <ref role="3fi62A" node="12hSL8eWwoB" resolve="moeder" />
-      <node concept="2Jx4MH" id="7nKwIOgOIVx" role="3fcF_L" />
-    </node>
-    <node concept="3fcF_Q" id="7nKwIOgOIVy" role="2785Bw">
-      <ref role="3fi62A" node="12hSL8eWwpG" resolve="kind van vader" />
-      <node concept="2Jx4MH" id="7nKwIOgOIVz" role="3fcF_L" />
-    </node>
-    <node concept="3fcF_Q" id="7nKwIOgOIV$" role="2785Bw">
-      <ref role="3fi62A" node="12hSL8eWwqA" resolve="kind van moeder" />
-      <node concept="2Jx4MH" id="7nKwIOgOIV_" role="3fcF_L" />
-    </node>
-  </node>
-  <node concept="2785BU" id="12hSL8eWKnE">
-    <property role="TrG5h" value="Alef4026_spUb_spBloedverwant" />
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IHXn0" id="12hSL8eWKnF" role="2785Bw">
-      <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="12hSL8eWKcG">
-    <property role="TrG5h" value="Alef4026_spUb_spFamilielid" />
-    <property role="20Qo_P" value="true" />
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IHXn0" id="12hSL8eWKeL" role="2785Bw">
-      <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
-    </node>
-    <node concept="KBdxu" id="12hSL8eWKeX" role="2785Bw">
-      <property role="TrG5h" value="partner" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="12hSL8eWKau" resolve="Alef4026_spUb_spPartner" />
-      <ref role="1fpn6W" node="4UCPK$K2Dti" resolve="partner" />
-    </node>
-    <node concept="KBdxu" id="12hSL8eWKgF" role="2785Bw">
-      <property role="TrG5h" value="kind" />
-      <ref role="1fpn6W" node="4UCPK$K2DvR" resolve="kind" />
-      <ref role="KGglo" node="12hSL8eWKlq" resolve="Alef4026_spUb_spKind" />
-    </node>
-    <node concept="KBdxu" id="12hSL8eWKhV" role="2785Bw">
-      <property role="TrG5h" value="ouder" />
-      <ref role="1fpn6W" node="4UCPK$K2DvQ" resolve="ouder" />
-      <ref role="KGglo" node="12hSL8eWKjd" resolve="Alef4026_spUb_spOuder" />
-    </node>
-    <node concept="KBdxu" id="12hSL8eWKqe" role="2785Bw">
-      <property role="TrG5h" value="bloedverwant" />
-      <ref role="1fpn6W" node="4UCPK$K2Duq" resolve="bloedverwant" />
-      <ref role="KGglo" node="12hSL8eWKnE" resolve="Alef4026_spUb_spBloedverwant" />
-    </node>
-  </node>
-  <node concept="2785BU" id="12hSL8eWKwB">
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <property role="TrG5h" value="Alef4026_spUb_spGezin" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="79J9JplweFq" resolve="Gezin" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IHXn0" id="12hSL8eWKwT" role="2785Bw">
-      <ref role="1IJyWM" node="79J9JplweFL" resolve="achternaam" />
-    </node>
-    <node concept="KBdxu" id="12hSL8eWKx0" role="2785Bw">
-      <property role="TrG5h" value="lid" />
-      <ref role="KGglo" node="12hSL8eWKcG" resolve="Alef4026_spUb_spFamilielid" />
-      <ref role="1fpn6W" node="12hSL8eWsNs" resolve="Familielid" />
-    </node>
-  </node>
-  <node concept="2785BU" id="12hSL8eWKlq">
-    <property role="TrG5h" value="Alef4026_spUb_spKind" />
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IHXn0" id="12hSL8eWKlr" role="2785Bw">
-      <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="12hSL8eWKjd">
-    <property role="TrG5h" value="Alef4026_spUb_spOuder" />
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IHXn0" id="12hSL8eWKje" role="2785Bw">
-      <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="12hSL8eWKau">
-    <property role="TrG5h" value="Alef4026_spUb_spPartner" />
-    <property role="3GE5qa" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
-    <ref role="285sCD" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
-    <node concept="1IHXn0" id="12hSL8eWKcz" role="2785Bw">
-      <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
-    </node>
-  </node>
   <node concept="2bv6Cm" id="4UCPK$K2Dtf">
     <property role="TrG5h" value="ALEF4026" />
     <node concept="2bvS6$" id="79J9JplweFq" role="2bv6Cn">
@@ -1704,7 +1581,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef4026" />
     <property role="3jS_BH" value="https://toka4026.example.org" />
     <property role="1CIKbk" value="rssd_alef4026" />
-    <ref role="3MXCSl" node="5bgBVD92OGG" resolve="sd__alef4026 mappings" />
+    <ref role="3MXCSl" node="3zubJMJA64m" resolve="sd__alef4026 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Le" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef4026" />
@@ -1738,20 +1615,142 @@
       <ref role="17AE6y" node="4UCPK$K2Dw_" resolve="ALEF4026" />
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGG">
+  <node concept="1RZ3w3" id="3zubJMJA64m">
     <property role="TrG5h" value="sd__alef4026 mappings" />
-    <node concept="3AW6rv" id="12hSL8eWJEw" role="1HAOa1">
-      <node concept="THod0" id="12hSL8eWJES" role="3AW66m" />
-      <node concept="2R$z7" id="12hSL8eWJEI" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="79J9Jplwezh" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spIb_spGezin" />
+      <property role="20Qo_P" value="true" />
+      <property role="3GE5qa" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="79J9JplweFq" resolve="Gezin" />
+      <node concept="1IH5HN" id="12hSL8eWKyv" role="2785Bw">
+        <ref role="1IJyWM" node="79J9JplweFL" resolve="achternaam" />
+      </node>
+      <node concept="KB4bO" id="79J9JplweC8" role="2785Bw">
+        <property role="TrG5h" value="lid" />
+        <ref role="KGglo" node="12hSL8eWw7C" resolve="Alef4026_spIb_spPersoon_spFamilillied" />
+        <ref role="1fpn6W" node="12hSL8eWsNs" resolve="Familielid" />
       </node>
     </node>
-    <node concept="3AW6rv" id="12hSL8eWJFg" role="1HAOa1">
-      <node concept="1EDDcM" id="12hSL8eWJFG" role="3AW66m" />
-      <node concept="2R$z7" id="12hSL8eWJFz" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+    <node concept="2785BV" id="12hSL8eWw7C" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spIb_spPersoon_spFamilillied" />
+      <property role="3GE5qa" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
+      <node concept="1IH5HN" id="12hSL8eWw7D" role="2785Bw">
+        <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
+        <node concept="2JwNib" id="12hSL8eWJDC" role="1IwI06">
+          <property role="2JwNin" value="ghibli" />
+        </node>
+      </node>
+      <node concept="3fcF_Q" id="7nKwIOgOIVu" role="2785Bw">
+        <ref role="3fi62A" node="12hSL8eWwnE" resolve="vader" />
+        <node concept="2Jx4MH" id="7nKwIOgOIVv" role="3fcF_L" />
+      </node>
+      <node concept="3fcF_Q" id="7nKwIOgOIVw" role="2785Bw">
+        <ref role="3fi62A" node="12hSL8eWwoB" resolve="moeder" />
+        <node concept="2Jx4MH" id="7nKwIOgOIVx" role="3fcF_L" />
+      </node>
+      <node concept="3fcF_Q" id="7nKwIOgOIVy" role="2785Bw">
+        <ref role="3fi62A" node="12hSL8eWwpG" resolve="kind van vader" />
+        <node concept="2Jx4MH" id="7nKwIOgOIVz" role="3fcF_L" />
+      </node>
+      <node concept="3fcF_Q" id="7nKwIOgOIV$" role="2785Bw">
+        <ref role="3fi62A" node="12hSL8eWwqA" resolve="kind van moeder" />
+        <node concept="2Jx4MH" id="7nKwIOgOIV_" role="3fcF_L" />
       </node>
     </node>
+    <node concept="2785BU" id="12hSL8eWKnE" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spUb_spBloedverwant" />
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
+      <node concept="1IHXn0" id="12hSL8eWKnF" role="2785Bw">
+        <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="12hSL8eWKcG" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spUb_spFamilielid" />
+      <property role="20Qo_P" value="true" />
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
+      <node concept="1IHXn0" id="12hSL8eWKeL" role="2785Bw">
+        <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
+      </node>
+      <node concept="KBdxu" id="12hSL8eWKeX" role="2785Bw">
+        <property role="TrG5h" value="partner" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="12hSL8eWKau" resolve="Alef4026_spUb_spPartner" />
+        <ref role="1fpn6W" node="4UCPK$K2Dti" resolve="partner" />
+      </node>
+      <node concept="KBdxu" id="12hSL8eWKgF" role="2785Bw">
+        <property role="TrG5h" value="kind" />
+        <ref role="1fpn6W" node="4UCPK$K2DvR" resolve="kind" />
+        <ref role="KGglo" node="12hSL8eWKlq" resolve="Alef4026_spUb_spKind" />
+      </node>
+      <node concept="KBdxu" id="12hSL8eWKhV" role="2785Bw">
+        <property role="TrG5h" value="ouder" />
+        <ref role="1fpn6W" node="4UCPK$K2DvQ" resolve="ouder" />
+        <ref role="KGglo" node="12hSL8eWKjd" resolve="Alef4026_spUb_spOuder" />
+      </node>
+      <node concept="KBdxu" id="12hSL8eWKqe" role="2785Bw">
+        <property role="TrG5h" value="bloedverwant" />
+        <ref role="1fpn6W" node="4UCPK$K2Duq" resolve="bloedverwant" />
+        <ref role="KGglo" node="12hSL8eWKnE" resolve="Alef4026_spUb_spBloedverwant" />
+      </node>
+    </node>
+    <node concept="2785BU" id="12hSL8eWKwB" role="1HAOa1">
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <property role="TrG5h" value="Alef4026_spUb_spGezin" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="79J9JplweFq" resolve="Gezin" />
+      <node concept="1IHXn0" id="12hSL8eWKwT" role="2785Bw">
+        <ref role="1IJyWM" node="79J9JplweFL" resolve="achternaam" />
+      </node>
+      <node concept="KBdxu" id="12hSL8eWKx0" role="2785Bw">
+        <property role="TrG5h" value="lid" />
+        <ref role="KGglo" node="12hSL8eWKcG" resolve="Alef4026_spUb_spFamilielid" />
+        <ref role="1fpn6W" node="12hSL8eWsNs" resolve="Familielid" />
+      </node>
+    </node>
+    <node concept="2785BU" id="12hSL8eWKlq" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spUb_spKind" />
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
+      <node concept="1IHXn0" id="12hSL8eWKlr" role="2785Bw">
+        <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="12hSL8eWKjd" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spUb_spOuder" />
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
+      <node concept="1IHXn0" id="12hSL8eWKje" role="2785Bw">
+        <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="12hSL8eWKau" role="1HAOa1">
+      <property role="TrG5h" value="Alef4026_spUb_spPartner" />
+      <property role="3GE5qa" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="4UCPK$K2DtE" resolve="Persoon" />
+      <node concept="1IHXn0" id="12hSL8eWKcz" role="2785Bw">
+        <ref role="1IJyWM" node="4UCPK$K2DtT" resolve="naam" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMP" role="1HAOa1">
+      <node concept="3AW6rv" id="12hSL8eWJEw" role="_mLmy">
+        <node concept="THod0" id="12hSL8eWJES" role="3AW66m" />
+        <node concept="2R$z7" id="12hSL8eWJEI" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMO" role="1HAOa1">
+      <node concept="3AW6rv" id="12hSL8eWJFg" role="_mLmy">
+        <node concept="1EDDcM" id="12hSL8eWJFG" role="3AW66m" />
+        <node concept="2R$z7" id="12hSL8eWJFz" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMN" role="1HAOa1" />
   </node>
 </model>
 

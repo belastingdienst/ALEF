@@ -255,9 +255,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -273,7 +270,6 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -300,6 +296,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -334,7 +333,7 @@
     <property role="1CIKbG" value="https://example.org/Alef2112__kenmerk__als__conclusie" />
     <property role="3jS_BH" value="https://aaa.bb.example.org" />
     <property role="1CIKbk" value="rsalef2112_kenmerk_als_conclusie" />
-    <ref role="3MXCSl" node="5bgBVD92OGx" resolve="alef2112__kenmerk__als__conclusie mappings" />
+    <ref role="3MXCSl" node="3zubJMJA61J" resolve="alef2112__kenmerk__als__conclusie mappings" />
     <node concept="2xwknM" id="4pW_K7YB_L7" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalef2112_kenmerk_als_conclusie" />
@@ -957,36 +956,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="5kigRwvwDeF">
-    <property role="TrG5h" value="Alef2112__kenmerk__als__conclusie__ib" />
-    <property role="3GE5qa" value="Kenmerk_Als_Conclusie" />
-    <ref role="1Ig6_r" node="5kigRwvwAnU" resolve="ALEF2112 OT" />
-    <ref role="285sCD" node="5bgBVD92OGx" resolve="alef2112__kenmerk__als__conclusie mappings" />
-    <node concept="1IH5HN" id="5kigRwvwDeH" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvwAqX" resolve="booleanwaarde" />
-    </node>
-    <node concept="1IH5HN" id="5kigRwvwDeU" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvwAqk" resolve="enumwaarde" />
-    </node>
-  </node>
-  <node concept="2785BU" id="5kigRwvwDhx">
-    <property role="TrG5h" value="Alef2112__kenmerk__als__conclusie__ub" />
-    <property role="3GE5qa" value="Kenmerk_Als_Conclusie" />
-    <ref role="1Ig6_r" node="5kigRwvwAnU" resolve="ALEF2112 OT" />
-    <ref role="285sCD" node="5bgBVD92OGx" resolve="alef2112__kenmerk__als__conclusie mappings" />
-    <node concept="3fcF_K" id="7nKwIOgOIVq" role="2785Bw">
-      <ref role="3fi62A" node="5kigRwvwAog" resolve="kenmerk1 enum" />
-    </node>
-    <node concept="3fcF_K" id="7nKwIOgOIVr" role="2785Bw">
-      <ref role="3fi62A" node="5kigRwvwAoy" resolve="kenmerk2 boolean" />
-    </node>
-    <node concept="3fcF_K" id="7nKwIOgOIVs" role="2785Bw">
-      <ref role="3fi62A" node="5kigRwvwAxo" resolve="kenmerk3 enum" />
-    </node>
-    <node concept="3fcF_K" id="7nKwIOgOIVt" role="2785Bw">
-      <ref role="3fi62A" node="5kigRwvwAFb" resolve="kenmerk4 boolean" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="5kigRwvFUVI">
     <property role="3GE5qa" value="Kenmerk_Als_Conditie" />
     <property role="2R2JXj" value="aaa" />
@@ -996,7 +965,7 @@
     <property role="1CIKbG" value="https://example.org/Alef2112__kenmerk__als__conditie" />
     <property role="3jS_BH" value="https://aaa.cc.example.org" />
     <property role="1CIKbk" value="rsalef2112_kenmerk_als_conditie" />
-    <ref role="3MXCSl" node="5bgBVD92OGy" resolve="alef2112__kenmerk__als__conditie mappings" />
+    <ref role="3MXCSl" node="3zubJMJA61K" resolve="alef2112__kenmerk__als__conditie mappings" />
     <node concept="2xwknM" id="4pW_K7YB_L8" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalef2112_kenmerk_als_conditie" />
@@ -1081,27 +1050,6 @@
           <node concept="27HnPa" id="5kigRwvFVft" role="27HnPl" />
         </node>
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="5kigRwvFUWd">
-    <property role="3GE5qa" value="Kenmerk_Als_Conditie" />
-    <property role="TrG5h" value="Alef2112__kenmerk__als__conditie__ib" />
-    <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
-    <ref role="285sCD" node="5bgBVD92OGy" resolve="alef2112__kenmerk__als__conditie mappings" />
-    <node concept="3fcF_Q" id="7nKwIOgOIVp" role="2785Bw">
-      <ref role="3fi62A" node="5kigRwvFRkC" resolve="kenmerk5 " />
-    </node>
-  </node>
-  <node concept="2785BU" id="5kigRwvFUWk">
-    <property role="3GE5qa" value="Kenmerk_Als_Conditie" />
-    <property role="TrG5h" value="Alef2112__kenmerk__als__conditie__ub" />
-    <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
-    <ref role="285sCD" node="5bgBVD92OGy" resolve="alef2112__kenmerk__als__conditie mappings" />
-    <node concept="1IHXn0" id="5kigRwvFUWl" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvFRkI" resolve="k5 booleanwaarde" />
-    </node>
-    <node concept="1IHXn0" id="5kigRwvFUWs" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvFRu5" resolve="k5 bt booleanwaarde" />
     </node>
   </node>
   <node concept="1rXTK1" id="5kigRwvFU1Q">
@@ -1273,7 +1221,7 @@
     <property role="1CIKbG" value="https://example.org/Alef2112__rol__als__conditie" />
     <property role="3jS_BH" value="https://aaa.dd.bexample.org" />
     <property role="1CIKbk" value="rsalef2112_rol_als_conditie" />
-    <ref role="3MXCSl" node="5bgBVD92OGz" resolve="alef2112__rol__als__conditie mappings" />
+    <ref role="3MXCSl" node="3zubJMJA61L" resolve="alef2112__rol__als__conditie mappings" />
     <node concept="2xwknM" id="4pW_K7YB_L9" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalef2112_rol_als_conditie" />
@@ -1523,39 +1471,6 @@
       <node concept="17AEQp" id="_nmayW7E3L" role="3WoufU">
         <ref role="17AE6y" node="5kigRwvwAry" resolve="ALEF2112_Regelgroep" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="5kigRwvHcKm">
-    <property role="3GE5qa" value="Rol_Als_Conditie" />
-    <property role="TrG5h" value="Alef4112__rol__als__conditie__ib__kind" />
-    <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
-    <ref role="285sCD" node="5bgBVD92OGz" resolve="alef2112__rol__als__conditie mappings" />
-    <node concept="KB4bO" id="5kigRwvHcKn" role="2785Bw">
-      <property role="TrG5h" value="ouder" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="5kigRwvHcIK" resolve="Alef4112__rol__als__conditie__ib__ouder" />
-      <ref role="1fpn6W" node="5kigRwvFRo0" resolve="ouder" />
-    </node>
-  </node>
-  <node concept="2785BV" id="5kigRwvHcIK">
-    <property role="3GE5qa" value="Rol_Als_Conditie" />
-    <property role="TrG5h" value="Alef4112__rol__als__conditie__ib__ouder" />
-    <ref role="1Ig6_r" node="5kigRwvwAnU" resolve="ALEF2112 OT" />
-    <ref role="285sCD" node="5bgBVD92OGz" resolve="alef2112__rol__als__conditie mappings" />
-    <node concept="1IH5HN" id="5kigRwvHcIL" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvwAqX" resolve="booleanwaarde" />
-    </node>
-  </node>
-  <node concept="2785BU" id="5kigRwvHcKL">
-    <property role="3GE5qa" value="Rol_Als_Conditie" />
-    <property role="TrG5h" value="Alef4112__rol__als__conditie__ub__kind" />
-    <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
-    <ref role="285sCD" node="5bgBVD92OGz" resolve="alef2112__rol__als__conditie mappings" />
-    <node concept="1IHXn0" id="5kigRwvHcOt" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvFRne" resolve="rol booleanwaarde" />
-    </node>
-    <node concept="1IHXn0" id="5kigRwvHcOD" role="2785Bw">
-      <ref role="1IJyWM" node="5kigRwvFRu$" resolve="rol bt booleanwaarde" />
     </node>
   </node>
   <node concept="2bv6Cm" id="5kigRwvwAnQ">
@@ -2031,50 +1946,135 @@
     </node>
     <node concept="1uxNW$" id="5kigRwvFS47" role="1HSqhF" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGx">
+  <node concept="1RZ3w3" id="3zubJMJA61J">
     <property role="TrG5h" value="alef2112__kenmerk__als__conclusie mappings" />
-    <node concept="21z$$Y" id="5kigRwvwDfN" role="1HAOa1">
-      <ref role="21z$$T" node="5kigRwvwDf5" resolve="ALEF2112_DT" />
-    </node>
-    <node concept="3AW6rv" id="5kigRwvwDg6" role="1HAOa1">
-      <node concept="1EDDcM" id="5kigRwvwDgw" role="3AW66m" />
-      <node concept="2R$z7" id="5kigRwvwDgo" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+    <node concept="2785BV" id="5kigRwvwDeF" role="1HAOa1">
+      <property role="TrG5h" value="Alef2112__kenmerk__als__conclusie__ib" />
+      <property role="3GE5qa" value="Kenmerk_Als_Conclusie" />
+      <ref role="1Ig6_r" node="5kigRwvwAnU" resolve="ALEF2112 OT" />
+      <node concept="1IH5HN" id="5kigRwvwDeH" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvwAqX" resolve="booleanwaarde" />
+      </node>
+      <node concept="1IH5HN" id="5kigRwvwDeU" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvwAqk" resolve="enumwaarde" />
       </node>
     </node>
-    <node concept="21W8SK" id="5kigRwvwDf5" role="1HAOa1">
-      <property role="TrG5h" value="ALEF2112_DT" />
-      <ref role="21W8SN" node="5kigRwvwAoO" resolve="Domein1" />
-      <node concept="2R$z7" id="5kigRwvwDfj" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BU" id="5kigRwvwDhx" role="1HAOa1">
+      <property role="TrG5h" value="Alef2112__kenmerk__als__conclusie__ub" />
+      <property role="3GE5qa" value="Kenmerk_Als_Conclusie" />
+      <ref role="1Ig6_r" node="5kigRwvwAnU" resolve="ALEF2112 OT" />
+      <node concept="3fcF_K" id="7nKwIOgOIVq" role="2785Bw">
+        <ref role="3fi62A" node="5kigRwvwAog" resolve="kenmerk1 enum" />
       </node>
-      <node concept="21W8SX" id="5kigRwvwDf9" role="21W0Qb">
-        <property role="3pANFR" value="dt_enum_1" />
-        <ref role="21W8SW" node="5kigRwvwApk" resolve="enum1" />
+      <node concept="3fcF_K" id="7nKwIOgOIVr" role="2785Bw">
+        <ref role="3fi62A" node="5kigRwvwAoy" resolve="kenmerk2 boolean" />
       </node>
-      <node concept="21W8SX" id="5kigRwvwDfa" role="21W0Qb">
-        <property role="3pANFR" value="dt_enum_2" />
-        <ref role="21W8SW" node="5kigRwvwApS" resolve="enum2" />
+      <node concept="3fcF_K" id="7nKwIOgOIVs" role="2785Bw">
+        <ref role="3fi62A" node="5kigRwvwAxo" resolve="kenmerk3 enum" />
+      </node>
+      <node concept="3fcF_K" id="7nKwIOgOIVt" role="2785Bw">
+        <ref role="3fi62A" node="5kigRwvwAFb" resolve="kenmerk4 boolean" />
       </node>
     </node>
+    <node concept="_mjjl" id="6h58LD4qiNH" role="1HAOa1">
+      <node concept="3AW6rv" id="5kigRwvwDg6" role="_mLmy">
+        <node concept="1EDDcM" id="5kigRwvwDgw" role="3AW66m" />
+        <node concept="2R$z7" id="5kigRwvwDgo" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiNB" role="1HAOa1">
+      <node concept="21W8SK" id="5kigRwvwDf5" role="_mLmy">
+        <property role="TrG5h" value="ALEF2112_DT" />
+        <ref role="21W8SN" node="5kigRwvwAoO" resolve="Domein1" />
+        <node concept="2R$z7" id="5kigRwvwDfj" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="5kigRwvwDf9" role="21W0Qb">
+          <property role="3pANFR" value="dt_enum_1" />
+          <ref role="21W8SW" node="5kigRwvwApk" resolve="enum1" />
+        </node>
+        <node concept="21W8SX" id="5kigRwvwDfa" role="21W0Qb">
+          <property role="3pANFR" value="dt_enum_2" />
+          <ref role="21W8SW" node="5kigRwvwApS" resolve="enum2" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNF" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGy">
+  <node concept="1RZ3w3" id="3zubJMJA61K">
     <property role="TrG5h" value="alef2112__kenmerk__als__conditie mappings" />
-    <node concept="3AW6rv" id="5kigRwvFUY4" role="1HAOa1">
-      <node concept="1EDDcM" id="5kigRwvFUYq" role="3AW66m" />
-      <node concept="2R$z7" id="5kigRwvFUYh" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+    <node concept="2785BV" id="5kigRwvFUWd" role="1HAOa1">
+      <property role="3GE5qa" value="Kenmerk_Als_Conditie" />
+      <property role="TrG5h" value="Alef2112__kenmerk__als__conditie__ib" />
+      <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
+      <node concept="3fcF_Q" id="7nKwIOgOIVp" role="2785Bw">
+        <ref role="3fi62A" node="5kigRwvFRkC" resolve="kenmerk5 " />
       </node>
     </node>
+    <node concept="2785BU" id="5kigRwvFUWk" role="1HAOa1">
+      <property role="3GE5qa" value="Kenmerk_Als_Conditie" />
+      <property role="TrG5h" value="Alef2112__kenmerk__als__conditie__ub" />
+      <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
+      <node concept="1IHXn0" id="5kigRwvFUWl" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvFRkI" resolve="k5 booleanwaarde" />
+      </node>
+      <node concept="1IHXn0" id="5kigRwvFUWs" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvFRu5" resolve="k5 bt booleanwaarde" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiND" role="1HAOa1">
+      <node concept="3AW6rv" id="5kigRwvFUY4" role="_mLmy">
+        <node concept="1EDDcM" id="5kigRwvFUYq" role="3AW66m" />
+        <node concept="2R$z7" id="5kigRwvFUYh" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNE" role="1HAOa1" />
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGz">
+  <node concept="1RZ3w3" id="3zubJMJA61L">
     <property role="TrG5h" value="alef2112__rol__als__conditie mappings" />
-    <node concept="3AW6rv" id="5kigRwvHcQM" role="1HAOa1">
-      <node concept="1EDDcM" id="5kigRwvHcR8" role="3AW66m" />
-      <node concept="2R$z7" id="5kigRwvHcQZ" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+    <node concept="2785BV" id="5kigRwvHcKm" role="1HAOa1">
+      <property role="3GE5qa" value="Rol_Als_Conditie" />
+      <property role="TrG5h" value="Alef4112__rol__als__conditie__ib__kind" />
+      <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
+      <node concept="KB4bO" id="5kigRwvHcKn" role="2785Bw">
+        <property role="TrG5h" value="ouder" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="5kigRwvHcIK" resolve="Alef4112__rol__als__conditie__ib__ouder" />
+        <ref role="1fpn6W" node="5kigRwvFRo0" resolve="ouder" />
       </node>
     </node>
+    <node concept="2785BV" id="5kigRwvHcIK" role="1HAOa1">
+      <property role="3GE5qa" value="Rol_Als_Conditie" />
+      <property role="TrG5h" value="Alef4112__rol__als__conditie__ib__ouder" />
+      <ref role="1Ig6_r" node="5kigRwvwAnU" resolve="ALEF2112 OT" />
+      <node concept="1IH5HN" id="5kigRwvHcIL" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvwAqX" resolve="booleanwaarde" />
+      </node>
+    </node>
+    <node concept="2785BU" id="5kigRwvHcKL" role="1HAOa1">
+      <property role="3GE5qa" value="Rol_Als_Conditie" />
+      <property role="TrG5h" value="Alef4112__rol__als__conditie__ub__kind" />
+      <ref role="1Ig6_r" node="5kigRwvFRkB" resolve="ALEF2112 OT Kind" />
+      <node concept="1IHXn0" id="5kigRwvHcOt" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvFRne" resolve="rol booleanwaarde" />
+      </node>
+      <node concept="1IHXn0" id="5kigRwvHcOD" role="2785Bw">
+        <ref role="1IJyWM" node="5kigRwvFRu$" resolve="rol bt booleanwaarde" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiNC" role="1HAOa1">
+      <node concept="3AW6rv" id="5kigRwvHcQM" role="_mLmy">
+        <node concept="1EDDcM" id="5kigRwvHcR8" role="3AW66m" />
+        <node concept="2R$z7" id="5kigRwvHcQZ" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiNG" role="1HAOa1" />
   </node>
 </model>
 

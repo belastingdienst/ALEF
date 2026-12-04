@@ -255,7 +255,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -284,6 +283,9 @@
         <child id="2486720710073429038" name="paramset" index="2x2ztx" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -1166,7 +1168,7 @@
     <property role="2R2JWx" value="werkdagen" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Werkdagenservice" />
-    <ref role="3MXCSl" node="5bgBVD92OGm" resolve="werkdagenservice mappings" />
+    <ref role="3MXCSl" node="3zubJMJA617" resolve="werkdagenservice mappings" />
     <node concept="2xwknM" id="692EwaiMMXS" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rswerkdagenservice" />
@@ -1192,28 +1194,6 @@
       <node concept="17AEQp" id="4xKWB0uLGj" role="2dhVIB">
         <ref role="17AE6y" node="284lcsCdz2z" resolve="RegelsMetDagsoorten" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="4fkaojx1tYN">
-    <property role="TrG5h" value="Beslissinginvoer" />
-    <ref role="1Ig6_r" node="284lcsCdz36" resolve="Beslissing" />
-    <ref role="285sCD" node="5bgBVD92OGm" resolve="werkdagenservice mappings" />
-    <node concept="1IH5HN" id="4fkaojx1tZV" role="2785Bw">
-      <ref role="1IJyWM" node="284lcsD2Ule" resolve="vervaldag" />
-    </node>
-    <node concept="1IH5HN" id="4fkaojx1vEs" role="2785Bw">
-      <ref role="1IJyWM" node="4fkaojx1u1U" resolve="gegevenTermijn" />
-    </node>
-  </node>
-  <node concept="2785BU" id="4fkaojx1u0c">
-    <property role="TrG5h" value="Beslissinguitvoer" />
-    <ref role="1Ig6_r" node="284lcsCdz36" resolve="Beslissing" />
-    <ref role="285sCD" node="5bgBVD92OGm" resolve="werkdagenservice mappings" />
-    <node concept="1IHXn0" id="4fkaojx1u0d" role="2785Bw">
-      <ref role="1IJyWM" node="284lcsD2Umb" resolve="datum dagtekening" />
-    </node>
-    <node concept="1IHXn0" id="4fkaojx1u0m" role="2785Bw">
-      <ref role="1IJyWM" node="284lcsCdz3M" resolve="berekendeTermijn" />
     </node>
   </node>
   <node concept="3dMsQ2" id="4fkaojx1vNR">
@@ -1682,22 +1662,45 @@
       </node>
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGm">
+  <node concept="1RZ3w3" id="3zubJMJA617">
     <property role="TrG5h" value="werkdagenservice mappings" />
-    <node concept="3AW6rv" id="HofdvQ1U$l" role="1HAOa1">
-      <node concept="1EDDeX" id="5D48PNlX_l6" role="3AW66m">
-        <property role="3GST$d" value="0" />
-        <node concept="PwxsY" id="5D48PNlX_l4" role="PyN7z">
-          <node concept="Pwxi7" id="5D48PNlX_l5" role="Pwxi2">
-            <property role="Pwxi6" value="1" />
-            <ref role="Pwxi0" node="4SRT32z3GYv" resolve="werkdag" />
-          </node>
-        </node>
+    <node concept="2785BV" id="4fkaojx1tYN" role="1HAOa1">
+      <property role="TrG5h" value="Beslissinginvoer" />
+      <ref role="1Ig6_r" node="284lcsCdz36" resolve="Beslissing" />
+      <node concept="1IH5HN" id="4fkaojx1tZV" role="2785Bw">
+        <ref role="1IJyWM" node="284lcsD2Ule" resolve="vervaldag" />
       </node>
-      <node concept="2R$z7" id="HofdvQ1U$n" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
+      <node concept="1IH5HN" id="4fkaojx1vEs" role="2785Bw">
+        <ref role="1IJyWM" node="4fkaojx1u1U" resolve="gegevenTermijn" />
       </node>
     </node>
+    <node concept="2785BU" id="4fkaojx1u0c" role="1HAOa1">
+      <property role="TrG5h" value="Beslissinguitvoer" />
+      <ref role="1Ig6_r" node="284lcsCdz36" resolve="Beslissing" />
+      <node concept="1IHXn0" id="4fkaojx1u0d" role="2785Bw">
+        <ref role="1IJyWM" node="284lcsD2Umb" resolve="datum dagtekening" />
+      </node>
+      <node concept="1IHXn0" id="4fkaojx1u0m" role="2785Bw">
+        <ref role="1IJyWM" node="284lcsCdz3M" resolve="berekendeTermijn" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiH_" role="1HAOa1">
+      <node concept="3AW6rv" id="HofdvQ1U$l" role="_mLmy">
+        <node concept="1EDDeX" id="5D48PNlX_l6" role="3AW66m">
+          <property role="3GST$d" value="0" />
+          <node concept="PwxsY" id="5D48PNlX_l4" role="PyN7z">
+            <node concept="Pwxi7" id="5D48PNlX_l5" role="Pwxi2">
+              <property role="Pwxi6" value="1" />
+              <ref role="Pwxi0" node="4SRT32z3GYv" resolve="werkdag" />
+            </node>
+          </node>
+        </node>
+        <node concept="2R$z7" id="HofdvQ1U$n" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiH2" role="1HAOa1" />
   </node>
 </model>
 

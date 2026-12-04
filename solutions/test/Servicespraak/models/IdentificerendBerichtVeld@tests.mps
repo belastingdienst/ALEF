@@ -50,6 +50,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -127,7 +130,6 @@
         <property id="3470082797177593129" name="predef" index="2RIz2" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -192,20 +194,6 @@
       </node>
     </node>
     <node concept="1uxNW$" id="4M8CCxbpd_p" role="2bv6Cn" />
-  </node>
-  <node concept="2785BV" id="4M8CCxbpgdt">
-    <property role="TrG5h" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="4M8CCxbpcjb" resolve="Item" />
-    <ref role="285sCD" node="4wbahPA2aX6" resolve="identificerendservice mappings" />
-    <node concept="2JY8Sb" id="4M8CCxbpkvD" role="2785Bw">
-      <property role="TrG5h" value="id" />
-      <node concept="2R$z7" id="4M8CCxbpkHm" role="2JYs8z">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-    </node>
-    <node concept="1IH5HN" id="4M8CCxbpkmy" role="2785Bw">
-      <ref role="1IJyWM" node="4M8CCxbpfmD" resolve="naam" />
-    </node>
   </node>
   <node concept="2kTx5H" id="4M8CCxbpgCu">
     <property role="TrG5h" value="identificerendservice" />
@@ -365,22 +353,35 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="42X_0Ek1pz5">
-    <property role="TrG5h" value="uitvoerbericht" />
-    <ref role="1Ig6_r" node="4M8CCxbpcjb" resolve="Item" />
-    <ref role="285sCD" node="4wbahPA2aX6" resolve="identificerendservice mappings" />
-    <node concept="2JY8Sb" id="42X_0Ek1pz6" role="2785Bw">
-      <property role="TrG5h" value="id" />
-      <node concept="2R$z7" id="42X_0Ek1pzu" role="2JYs8z">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-    </node>
-    <node concept="1IHXn0" id="42X_0Ek1pzn" role="2785Bw">
-      <ref role="1IJyWM" node="4M8CCxbpfmD" resolve="naam" />
-    </node>
-  </node>
   <node concept="1RZ3w3" id="4wbahPA2aX6">
     <property role="TrG5h" value="identificerendservice mappings" />
+    <node concept="2785BV" id="4M8CCxbpgdt" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="4M8CCxbpcjb" resolve="Item" />
+      <node concept="2JY8Sb" id="4M8CCxbpkvD" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="4M8CCxbpkHm" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="4M8CCxbpkmy" role="2785Bw">
+        <ref role="1IJyWM" node="4M8CCxbpfmD" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="42X_0Ek1pz5" role="1HAOa1">
+      <property role="TrG5h" value="uitvoerbericht" />
+      <ref role="1Ig6_r" node="4M8CCxbpcjb" resolve="Item" />
+      <node concept="2JY8Sb" id="42X_0Ek1pz6" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="42X_0Ek1pzu" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="1IHXn0" id="42X_0Ek1pzn" role="2785Bw">
+        <ref role="1IJyWM" node="4M8CCxbpfmD" resolve="naam" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLq" role="1HAOa1" />
   </node>
 </model>
 

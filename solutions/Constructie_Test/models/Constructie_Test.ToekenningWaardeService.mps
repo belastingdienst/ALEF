@@ -256,9 +256,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -274,7 +271,6 @@
         <child id="8943333957934572437" name="base" index="2Evv_c" />
       </concept>
       <concept id="1482961590271922253" name="servicespraak.structure.BerichtType" flags="ng" index="2785BS">
-        <reference id="7769825137704451298" name="mappingContext" index="285sCD" />
         <reference id="2657656834086768020" name="object" index="1Ig6_r" />
         <child id="1482961590271922261" name="veld" index="2785Bw" />
       </concept>
@@ -298,6 +294,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -811,7 +810,7 @@
     <property role="3jS_BH" value="http://toka2786.example.org" />
     <property role="1CIKbk" value="rssd_alef2786" />
     <property role="1CIKbG" value="https://service.example.org/Sd__alef2786" />
-    <ref role="3MXCSl" node="5bgBVD92OGE" resolve="sd__alef2786 mappings" />
+    <ref role="3MXCSl" node="3zubJMJA63G" resolve="sd__alef2786 mappings" />
     <node concept="2xwknM" id="7i2lE2bRcEP" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -832,99 +831,6 @@
       <node concept="17AEQp" id="4xKWB0uLGW" role="2dhVIB">
         <ref role="17AE6y" node="7i2lE2acJxw" resolve="RG ALEF2786" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="7i2lE2bRcEZ">
-    <property role="TrG5h" value="Ib_spAlef2786_spBericht" />
-    <ref role="1Ig6_r" node="7i2lE2acJkw" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OGE" resolve="sd__alef2786 mappings" />
-    <node concept="1IH5HN" id="7i2lE2bRcF0" role="2785Bw">
-      <property role="TrG5h" value="berichtnaam" />
-      <ref role="1IJyWM" node="7i2lE2acJli" resolve="berichtnaam" />
-    </node>
-    <node concept="1IH5HN" id="7i2lE2bRcF7" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJlE" resolve="berichtomschrijving" />
-    </node>
-    <node concept="3fcF_Q" id="3kkTUFZpGZp" role="2785Bw">
-      <ref role="3fi62A" node="7i2lE2acJm6" resolve="onderhanden bericht" />
-    </node>
-    <node concept="3fcF_Q" id="3kkTUFZpGZq" role="2785Bw">
-      <ref role="3fi62A" node="7i2lE2acJm$" resolve="meest recente bericht" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7i2lE2bRcFF">
-    <property role="TrG5h" value="Ib_spAlef2786_spNatuurlijk_spPersoon" />
-    <ref role="1Ig6_r" node="7i2lE2acJga" resolve="Natuurlijk persoon" />
-    <ref role="285sCD" node="5bgBVD92OGE" resolve="sd__alef2786 mappings" />
-    <node concept="1IH5HN" id="7i2lE2bRcFG" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJj5" resolve="achternaam" />
-    </node>
-    <node concept="1IH5HN" id="7i2lE2bRcFY" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJiH" resolve="voornaam" />
-    </node>
-    <node concept="1IH5HN" id="7i2lE2bRcGg" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJjX" resolve="straat" />
-    </node>
-    <node concept="KB4bO" id="7i2lE2bRcGo" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="bericht" />
-      <property role="3cd6q_" value="berichten1" />
-      <ref role="KGglo" node="7i2lE2bRcEZ" resolve="Ib_spAlef2786_spBericht" />
-      <ref role="1fpn6W" node="7i2lE2acJrV" resolve="rBericht1" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7i2lE2bRcKc">
-    <property role="TrG5h" value="Ub_spAlef2786_spBericht" />
-    <ref role="1Ig6_r" node="7i2lE2acJkw" resolve="Bericht" />
-    <ref role="285sCD" node="5bgBVD92OGE" resolve="sd__alef2786 mappings" />
-    <node concept="1IHXn0" id="7i2lE2bRcKw" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJli" resolve="berichtnaam" />
-    </node>
-    <node concept="1IHXn0" id="7i2lE2bRcKB" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJlE" resolve="berichtomschrijving" />
-    </node>
-    <node concept="3fcF_K" id="3kkTUFZpGZr" role="2785Bw">
-      <ref role="3fi62A" node="7i2lE2acJm6" resolve="onderhanden bericht" />
-    </node>
-    <node concept="3fcF_K" id="3kkTUFZpGZs" role="2785Bw">
-      <ref role="3fi62A" node="7i2lE2acJm$" resolve="meest recente bericht" />
-    </node>
-    <node concept="KBdxu" id="7i2lE2bRcLg" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="constatering" />
-      <ref role="KGglo" node="7i2lE2bRcKd" resolve="Ub_spAlef2786_spConstatering" />
-      <ref role="1fpn6W" node="7i2lE2acJuA" resolve="rConstatering" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7i2lE2bRcKd">
-    <property role="TrG5h" value="Ub_spAlef2786_spConstatering" />
-    <ref role="1Ig6_r" node="7i2lE2acJnt" resolve="Constatering" />
-    <ref role="285sCD" node="5bgBVD92OGE" resolve="sd__alef2786 mappings" />
-    <node concept="1IHXn0" id="7i2lE2bRcLq" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJoA" resolve="soort constatering" />
-    </node>
-    <node concept="1IHXn0" id="7i2lE2bRcLx" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJr7" resolve="soort constatering tekst" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7i2lE2bRcKe">
-    <property role="TrG5h" value="Ub_spAlef2786_spNatuurlijk_spPersoon" />
-    <ref role="1Ig6_r" node="7i2lE2acJga" resolve="Natuurlijk persoon" />
-    <ref role="285sCD" node="5bgBVD92OGE" resolve="sd__alef2786 mappings" />
-    <node concept="1IHXn0" id="7i2lE2bRcLK" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJiH" resolve="voornaam" />
-    </node>
-    <node concept="1IHXn0" id="7i2lE2bRcLR" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJj5" resolve="achternaam" />
-    </node>
-    <node concept="1IHXn0" id="7i2lE2bRcM6" role="2785Bw">
-      <ref role="1IJyWM" node="7i2lE2acJjX" resolve="straat" />
-    </node>
-    <node concept="KBdxu" id="7i2lE2bRcMe" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="bericht" />
-      <ref role="KGglo" node="7i2lE2bRcKc" resolve="Ub_spAlef2786_spBericht" />
-      <ref role="1fpn6W" node="7i2lE2acJrV" resolve="rBericht1" />
     </node>
   </node>
   <node concept="3dMsQ2" id="7i2lE2bRcQg">
@@ -1328,38 +1234,128 @@
       <property role="2dTALi" value="ALEF-2786" />
     </node>
   </node>
-  <node concept="1RZ3w3" id="5bgBVD92OGE">
+  <node concept="1RZ3w3" id="3zubJMJA63G">
     <property role="TrG5h" value="sd__alef2786 mappings" />
-    <node concept="21z$$Y" id="7i2lE2bRcHl" role="1HAOa1">
-      <ref role="21z$$T" node="7i2lE2acJxa" resolve="DT_ALEF2786_Constatering" />
-    </node>
-    <node concept="3AW6rv" id="7i2lE2bRcHQ" role="1HAOa1">
-      <node concept="1EDDcM" id="7i2lE2bRcIv" role="3AW66m" />
-      <node concept="2R$z7" id="7i2lE2bRcIf" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+    <node concept="2785BV" id="7i2lE2bRcEZ" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spAlef2786_spBericht" />
+      <ref role="1Ig6_r" node="7i2lE2acJkw" resolve="Bericht" />
+      <node concept="1IH5HN" id="7i2lE2bRcF0" role="2785Bw">
+        <property role="TrG5h" value="berichtnaam" />
+        <ref role="1IJyWM" node="7i2lE2acJli" resolve="berichtnaam" />
+      </node>
+      <node concept="1IH5HN" id="7i2lE2bRcF7" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJlE" resolve="berichtomschrijving" />
+      </node>
+      <node concept="3fcF_Q" id="3kkTUFZpGZp" role="2785Bw">
+        <ref role="3fi62A" node="7i2lE2acJm6" resolve="onderhanden bericht" />
+      </node>
+      <node concept="3fcF_Q" id="3kkTUFZpGZq" role="2785Bw">
+        <ref role="3fi62A" node="7i2lE2acJm$" resolve="meest recente bericht" />
       </node>
     </node>
-    <node concept="3AW6rv" id="7i2lE2bRcJ9" role="1HAOa1">
-      <node concept="THod0" id="7i2lE2bRcJS" role="3AW66m" />
-      <node concept="2R$z7" id="7i2lE2bRcJB" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BV" id="7i2lE2bRcFF" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spAlef2786_spNatuurlijk_spPersoon" />
+      <ref role="1Ig6_r" node="7i2lE2acJga" resolve="Natuurlijk persoon" />
+      <node concept="1IH5HN" id="7i2lE2bRcFG" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJj5" resolve="achternaam" />
+      </node>
+      <node concept="1IH5HN" id="7i2lE2bRcFY" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJiH" resolve="voornaam" />
+      </node>
+      <node concept="1IH5HN" id="7i2lE2bRcGg" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJjX" resolve="straat" />
+      </node>
+      <node concept="KB4bO" id="7i2lE2bRcGo" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="bericht" />
+        <property role="3cd6q_" value="berichten1" />
+        <ref role="KGglo" node="7i2lE2bRcEZ" resolve="Ib_spAlef2786_spBericht" />
+        <ref role="1fpn6W" node="7i2lE2acJrV" resolve="rBericht1" />
       </node>
     </node>
-    <node concept="21W8SK" id="7i2lE2acJxa" role="1HAOa1">
-      <property role="TrG5h" value="DT_ALEF2786_Constatering" />
-      <ref role="21W8SN" node="7i2lE2acJpa" resolve="soort constatering" />
-      <node concept="2R$z7" id="7i2lE2acJxo" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
+    <node concept="2785BU" id="7i2lE2bRcKc" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spAlef2786_spBericht" />
+      <ref role="1Ig6_r" node="7i2lE2acJkw" resolve="Bericht" />
+      <node concept="1IHXn0" id="7i2lE2bRcKw" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJli" resolve="berichtnaam" />
       </node>
-      <node concept="21W8SX" id="7i2lE2acJxr" role="21W0Qb">
-        <property role="3pANFR" value="Con1" />
-        <ref role="21W8SW" node="7i2lE2acJqs" resolve="Con1" />
+      <node concept="1IHXn0" id="7i2lE2bRcKB" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJlE" resolve="berichtomschrijving" />
       </node>
-      <node concept="21W8SX" id="7i2lE2acJxs" role="21W0Qb">
-        <property role="3pANFR" value="Con2" />
-        <ref role="21W8SW" node="7i2lE2acJqB" resolve="Con2" />
+      <node concept="3fcF_K" id="3kkTUFZpGZr" role="2785Bw">
+        <ref role="3fi62A" node="7i2lE2acJm6" resolve="onderhanden bericht" />
+      </node>
+      <node concept="3fcF_K" id="3kkTUFZpGZs" role="2785Bw">
+        <ref role="3fi62A" node="7i2lE2acJm$" resolve="meest recente bericht" />
+      </node>
+      <node concept="KBdxu" id="7i2lE2bRcLg" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="constatering" />
+        <ref role="KGglo" node="7i2lE2bRcKd" resolve="Ub_spAlef2786_spConstatering" />
+        <ref role="1fpn6W" node="7i2lE2acJuA" resolve="rConstatering" />
       </node>
     </node>
+    <node concept="2785BU" id="7i2lE2bRcKd" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spAlef2786_spConstatering" />
+      <ref role="1Ig6_r" node="7i2lE2acJnt" resolve="Constatering" />
+      <node concept="1IHXn0" id="7i2lE2bRcLq" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJoA" resolve="soort constatering" />
+      </node>
+      <node concept="1IHXn0" id="7i2lE2bRcLx" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJr7" resolve="soort constatering tekst" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7i2lE2bRcKe" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spAlef2786_spNatuurlijk_spPersoon" />
+      <ref role="1Ig6_r" node="7i2lE2acJga" resolve="Natuurlijk persoon" />
+      <node concept="1IHXn0" id="7i2lE2bRcLK" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJiH" resolve="voornaam" />
+      </node>
+      <node concept="1IHXn0" id="7i2lE2bRcLR" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJj5" resolve="achternaam" />
+      </node>
+      <node concept="1IHXn0" id="7i2lE2bRcM6" role="2785Bw">
+        <ref role="1IJyWM" node="7i2lE2acJjX" resolve="straat" />
+      </node>
+      <node concept="KBdxu" id="7i2lE2bRcMe" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="bericht" />
+        <ref role="KGglo" node="7i2lE2bRcKc" resolve="Ub_spAlef2786_spBericht" />
+        <ref role="1fpn6W" node="7i2lE2acJrV" resolve="rBericht1" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiME" role="1HAOa1">
+      <node concept="3AW6rv" id="7i2lE2bRcHQ" role="_mLmy">
+        <node concept="1EDDcM" id="7i2lE2bRcIv" role="3AW66m" />
+        <node concept="2R$z7" id="7i2lE2bRcIf" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="7i2lE2bRcJ9" role="_mLmy">
+        <node concept="THod0" id="7i2lE2bRcJS" role="3AW66m" />
+        <node concept="2R$z7" id="7i2lE2bRcJB" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMC" role="1HAOa1">
+      <node concept="21W8SK" id="7i2lE2acJxa" role="_mLmy">
+        <property role="TrG5h" value="DT_ALEF2786_Constatering" />
+        <ref role="21W8SN" node="7i2lE2acJpa" resolve="soort constatering" />
+        <node concept="2R$z7" id="7i2lE2acJxo" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="7i2lE2acJxr" role="21W0Qb">
+          <property role="3pANFR" value="Con1" />
+          <ref role="21W8SW" node="7i2lE2acJqs" resolve="Con1" />
+        </node>
+        <node concept="21W8SX" id="7i2lE2acJxs" role="21W0Qb">
+          <property role="3pANFR" value="Con2" />
+          <ref role="21W8SW" node="7i2lE2acJqB" resolve="Con2" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMD" role="1HAOa1" />
   </node>
 </model>
 
