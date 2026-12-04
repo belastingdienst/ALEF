@@ -205,21 +205,22 @@
       <node concept="1Pa9Pv" id="7_JvM83$1jt" role="3FGEBv">
         <node concept="1PaTwC" id="7_JvM83$1ju" role="1PaQFQ">
           <node concept="3oM_SD" id="7_JvM83$1Ov" role="1PaTwD">
-            <property role="3oM_SC" value="Bug:" />
+            <property role="3oM_SC" value="Bug" />
           </node>
           <node concept="3oM_SD" id="7_JvM83$20q" role="1PaTwD">
             <property role="3oM_SC" value="https://github.com/belastingdienst/ALEF/issues/178" />
             <property role="1X82VU" value="https://github.com/belastingdienst/ALEF/issues/178" />
           </node>
-        </node>
-        <node concept="1PaTwC" id="7_JvM83$2$F" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83$2$E" role="1PaTwD">
-            <property role="3oM_SC" value="" />
+          <node concept="3oM_SD" id="143dTpuu8Zt" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuu97q" role="1PaTwD">
+            <property role="3oM_SC" value="gefixt." />
           </node>
         </node>
-        <node concept="1PaTwC" id="7_JvM83$i60" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83$ic4" role="1PaTwD">
-            <property role="3oM_SC" value="Bugreproductie:" />
+        <node concept="1PaTwC" id="7_JvM83$2$F" role="1PaQFQ">
+          <node concept="3oM_SD" id="7p91_TwOaRo" role="1PaTwD">
+            <property role="3oM_SC" value="" />
           </node>
         </node>
         <node concept="1PaTwC" id="7_JvM83$2$N" role="1PaQFQ">
@@ -280,35 +281,11 @@
             <property role="3oM_SC" value="in" />
           </node>
           <node concept="3oM_SD" id="7_JvM83$68l" role="1PaTwD">
-            <property role="3oM_SC" value="scope;" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$7HE" role="1PaTwD">
-            <property role="3oM_SC" value="interpreter" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$8bu" role="1PaTwD">
-            <property role="3oM_SC" value="geeft" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$8hs" role="1PaTwD">
-            <property role="3oM_SC" value="foutmelding" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$8tn" role="1PaTwD">
-            <property role="3oM_SC" value="maar" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$6ek" role="1PaTwD">
-            <property role="3oM_SC" value="java" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$6qf" role="1PaTwD">
-            <property role="3oM_SC" value="test" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$6Aa" role="1PaTwD">
-            <property role="3oM_SC" value="draait" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83$8Pc" role="1PaTwD">
-            <property role="3oM_SC" value="prima." />
+            <property role="3oM_SC" value="scope." />
           </node>
         </node>
-        <node concept="1PaTwC" id="7_JvM83$8Vb" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83$8Va" role="1PaTwD">
+        <node concept="1PaTwC" id="7p91_TwOb3v" role="1PaQFQ">
+          <node concept="3oM_SD" id="7p91_TwOb3u" role="1PaTwD">
             <property role="3oM_SC" value="" />
           </node>
         </node>
@@ -367,72 +344,162 @@
             <property role="3oM_SC" value="in" />
           </node>
           <node concept="3oM_SD" id="7_JvM83LM8$" role="1PaTwD">
-            <property role="3oM_SC" value="scope;" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8_" role="1PaTwD">
-            <property role="3oM_SC" value="interpreter" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8A" role="1PaTwD">
-            <property role="3oM_SC" value="geeft" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8B" role="1PaTwD">
-            <property role="3oM_SC" value="foutmelding" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8C" role="1PaTwD">
-            <property role="3oM_SC" value="maar" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8D" role="1PaTwD">
-            <property role="3oM_SC" value="java" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8E" role="1PaTwD">
-            <property role="3oM_SC" value="test" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8F" role="1PaTwD">
-            <property role="3oM_SC" value="draait" />
-          </node>
-          <node concept="3oM_SD" id="7_JvM83LM8G" role="1PaTwD">
-            <property role="3oM_SC" value="prima." />
+            <property role="3oM_SC" value="scope." />
           </node>
         </node>
-        <node concept="1PaTwC" id="7_JvM83LM8a" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83LM89" role="1PaTwD">
+        <node concept="1PaTwC" id="143dTpuuelu" role="1PaQFQ">
+          <node concept="3oM_SD" id="143dTpuuelt" role="1PaTwD">
             <property role="3oM_SC" value="" />
           </node>
         </node>
-        <node concept="1PaTwC" id="7_JvM83LM20" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83LM1Z" role="1PaTwD">
-            <property role="3oM_SC" value="Er" />
+        <node concept="1PaTwC" id="143dTpuuelM" role="1PaQFQ">
+          <node concept="3oM_SD" id="143dTpuueHQ" role="1PaTwD">
+            <property role="3oM_SC" value="Dan" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$91D" role="1PaTwD">
-            <property role="3oM_SC" value="is" />
+          <node concept="3oM_SD" id="143dTpuueHR" role="1PaTwD">
+            <property role="3oM_SC" value="meldt" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$91F" role="1PaTwD">
-            <property role="3oM_SC" value="inconsistentie" />
+          <node concept="3oM_SD" id="143dTpuueHS" role="1PaTwD">
+            <property role="3oM_SC" value="model" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$9Lk" role="1PaTwD">
-            <property role="3oM_SC" value="tussen" />
+          <node concept="3oM_SD" id="143dTpuueHT" role="1PaTwD">
+            <property role="3oM_SC" value="checker" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$b6t" role="1PaTwD">
+          <node concept="3oM_SD" id="143dTpuueHU" role="1PaTwD">
+            <property role="3oM_SC" value="een" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueHV" role="1PaTwD">
+            <property role="3oM_SC" value="waarschuwing" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuuglL" role="1PaTwD">
+            <property role="3oM_SC" value="zoals:" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueHY" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;Warning:" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueHZ" role="1PaTwD">
+            <property role="3oM_SC" value="Dagsoortdefinitie" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI0" role="1PaTwD">
+            <property role="3oM_SC" value="niet" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI1" role="1PaTwD">
+            <property role="3oM_SC" value="gevonden" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI2" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI3" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI4" role="1PaTwD">
+            <property role="3oM_SC" value="testscope" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI5" role="1PaTwD">
+            <property role="3oM_SC" value="voor:" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI6" role="1PaTwD">
+            <property role="3oM_SC" value="werkdag." />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI7" role="1PaTwD">
+            <property role="3oM_SC" value="Voeg" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI8" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueI9" role="1PaTwD">
+            <property role="3oM_SC" value="regel" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIa" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIb" role="1PaTwD">
+            <property role="3oM_SC" value="regelgroep" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIc" role="1PaTwD">
+            <property role="3oM_SC" value="met" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueId" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIe" role="1PaTwD">
+            <property role="3oM_SC" value="dagsoortdefinitie" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIf" role="1PaTwD">
+            <property role="3oM_SC" value="toe" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIg" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIh" role="1PaTwD">
+            <property role="3oM_SC" value="'te" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIi" role="1PaTwD">
+            <property role="3oM_SC" value="testen';" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIj" role="1PaTwD">
+            <property role="3oM_SC" value="tot" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIk" role="1PaTwD">
+            <property role="3oM_SC" value="die" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIl" role="1PaTwD">
+            <property role="3oM_SC" value="tijd" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIm" role="1PaTwD">
+            <property role="3oM_SC" value="wordt" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIn" role="1PaTwD">
+            <property role="3oM_SC" value="het" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIo" role="1PaTwD">
+            <property role="3oM_SC" value="testgeval" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIp" role="1PaTwD">
+            <property role="3oM_SC" value="niet" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIq" role="1PaTwD">
+            <property role="3oM_SC" value="uitgevoerd.&quot;" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIr" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="143dTpuugPz" role="1PaQFQ">
+          <node concept="3oM_SD" id="143dTpuugPy" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="143dTpuugQU" role="1PaQFQ">
+          <node concept="3oM_SD" id="143dTpuugQT" role="1PaTwD">
+            <property role="3oM_SC" value="Vervolgens" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIs" role="1PaTwD">
+            <property role="3oM_SC" value="draaien" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIt" role="1PaTwD">
             <property role="3oM_SC" value="java" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$bcr" role="1PaTwD">
+          <node concept="3oM_SD" id="143dTpuueIu" role="1PaTwD">
+            <property role="3oM_SC" value="testen" />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIv" role="1PaTwD">
             <property role="3oM_SC" value="en" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$bip" role="1PaTwD">
+          <node concept="3oM_SD" id="143dTpuueIw" role="1PaTwD">
             <property role="3oM_SC" value="interpreter" />
           </node>
-          <node concept="3oM_SD" id="7_JvM83$fcZ" role="1PaTwD">
-            <property role="3oM_SC" value="runtimes." />
+          <node concept="3oM_SD" id="143dTpuueIx" role="1PaTwD">
+            <property role="3oM_SC" value="verder" />
           </node>
-        </node>
-        <node concept="1PaTwC" id="7_JvM83LLCE" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83LLCD" role="1PaTwD">
+          <node concept="3oM_SD" id="143dTpuueIy" role="1PaTwD">
+            <property role="3oM_SC" value="niet." />
+          </node>
+          <node concept="3oM_SD" id="143dTpuueIz" role="1PaTwD">
             <property role="3oM_SC" value="" />
           </node>
-        </node>
-        <node concept="1PaTwC" id="7_JvM83LLCY" role="1PaQFQ">
-          <node concept="3oM_SD" id="7_JvM83LLCX" role="1PaTwD">
-            <property role="3oM_SC" value="." />
+          <node concept="3oM_SD" id="143dTpuueI$" role="1PaTwD">
+            <property role="3oM_SC" value="" />
           </node>
         </node>
       </node>
