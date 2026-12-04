@@ -1380,8 +1380,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiNO" role="1HAOa1">
       <node concept="3AW6rv" id="5eTaUlcpOrZ" role="_mLmy">
         <node concept="1EDDfm" id="3PGd_Bf$8Bu" role="3AW66m">
           <ref role="1EDDfl" to="qigs:3PGd_Bf$88S" resolve="naarBoven_in" />
@@ -1393,8 +1391,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiNK" role="1HAOa1">
       <node concept="3AW6rv" id="5eTaUlcpOs0" role="_mLmy">
         <node concept="1EDDfm" id="3PGd_Bf$8Ay" role="3AW66m">
           <ref role="1EDDfl" to="qigs:3PGd_Bf$7Rv" resolve="richtingNul_in" />
@@ -1417,8 +1413,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiNM" role="1HAOa1">
       <node concept="3AW6rv" id="5eTaUlcpOs3" role="_mLmy">
         <node concept="1EDDfm" id="5eTaUlcpOsI" role="3AW66m">
           <ref role="1EDDfl" to="qigs:5eTaUlcpOjA" resolve="rekenkundige_in" />
@@ -1513,8 +1507,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIr/afgerond_naar_boven" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiNN" role="1HAOa1">
       <node concept="3AW6rv" id="3PGd_Bf$swq" role="_mLmy">
         <node concept="1EDDfm" id="7eAbk7X8Ir3" role="3AW66m">
           <ref role="1EDDfl" to="qigs:7eAbk7X8I6f" resolve="richtingNul_uit" />
@@ -1537,8 +1529,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIF/afgerond_weg_van_nul" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiNS" role="1HAOa1">
       <node concept="3AW6rv" id="3PGd_Bf$swy" role="_mLmy">
         <node concept="1EDDfm" id="7eAbk7X8Irp" role="3AW66m">
           <ref role="1EDDfl" to="qigs:7eAbk7X8HXd" resolve="rekenkundige_uit" />

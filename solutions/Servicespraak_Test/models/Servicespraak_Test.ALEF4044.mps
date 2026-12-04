@@ -2094,8 +2094,6 @@
           <ref role="21W8SW" node="1Kvyv0RfN$l" resolve="Kind" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiMH" role="1HAOa1">
       <node concept="21W8SK" id="3FVRUQEHXfu" role="_mLmy">
         <property role="TrG5h" value="Geslacht" />
         <ref role="21W8SN" node="1Kvyv0RfNwb" resolve="Geslacht" />

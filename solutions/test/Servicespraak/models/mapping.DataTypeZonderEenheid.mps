@@ -449,8 +449,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIl/rekenkundig_afgerond" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiKR" role="1HAOa1">
       <node concept="3AW6rv" id="6_zNmqbPBfn" role="_mLmy">
         <node concept="2R$z7" id="6_zNmqbPBgF" role="2KWIQ6">
           <property role="2RIz2" value="9VpsLPq6bs/double" />

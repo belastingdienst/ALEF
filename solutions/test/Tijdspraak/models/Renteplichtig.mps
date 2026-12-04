@@ -1455,8 +1455,6 @@
           </node>
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiMg" role="1HAOa1">
       <node concept="2n1rKa" id="6jduagf9OSj" role="_mLmy">
         <node concept="2CXC3Y" id="6jduagf9OSl" role="2CXndi">
           <property role="2C0H1l" value="true" />
@@ -1489,8 +1487,6 @@
           <ref role="3x24DM" node="4_w_EeEMkQV" resolve="aantalDgnMnd" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiMh" role="1HAOa1">
       <node concept="3AW6rv" id="aOEqsvKEzS" role="_mLmy">
         <node concept="3Jleaj" id="aOEqsvKEAp" role="3AW66m">
           <property role="3GST$d" value="-1" />

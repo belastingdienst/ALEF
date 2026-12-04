@@ -1659,8 +1659,6 @@
           <property role="2RIz2" value="9VpsLPq6bs/double" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiO6" role="1HAOa1">
       <node concept="3AW6rv" id="7eAbk7ZFTgL" role="_mLmy">
         <node concept="3Jleaj" id="7eAbk7ZFTnc" role="3AW66m">
           <property role="3GST$d" value="-1" />

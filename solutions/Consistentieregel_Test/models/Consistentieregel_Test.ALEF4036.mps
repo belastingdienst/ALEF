@@ -695,8 +695,6 @@
           <property role="2RIz2" value="30CduGMXE5a/decimal" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiLE" role="1HAOa1">
       <node concept="3AW6rv" id="37jOHKWYs19" role="_mLmy">
         <node concept="1EDDdA" id="37jOHKWYs1S" role="3AW66m">
           <property role="1EDDdh" value="58tBIcSIKQf/DAG" />

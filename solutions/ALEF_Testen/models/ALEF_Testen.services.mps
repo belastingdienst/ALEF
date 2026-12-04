@@ -1186,8 +1186,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiM1" role="1HAOa1">
       <node concept="3AW6rv" id="7FaqhRaB2ou" role="_mLmy">
         <node concept="1EDDfm" id="7FaqhRaB2B6" role="3AW66m">
           <ref role="1EDDfl" node="Ur2IQI_abI" resolve="positiefBedrag" />
@@ -1199,8 +1197,6 @@
           <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiLW" role="1HAOa1">
       <node concept="3AW6rv" id="2W6iFUkT_t6" role="_mLmy">
         <node concept="1EDDfm" id="2W6iFUkT_tC" role="3AW66m">
           <ref role="1EDDfl" node="2W6iFUkSI_W" resolve="tussenresultaat" />
@@ -1218,8 +1214,6 @@
           <ref role="3x24DM" node="3bLHA7jYtib" resolve="code" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiLZ" role="1HAOa1">
       <node concept="3AW6rv" id="6Ylaq4fwx_j" role="_mLmy">
         <node concept="1EDDeX" id="6Ylaq4fwx_k" role="3AW66m">
           <property role="3GST$d" value="0" />

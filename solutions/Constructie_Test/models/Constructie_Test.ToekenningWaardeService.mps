@@ -1337,8 +1337,6 @@
           <property role="2RIz2" value="30CduGMXDbm/string" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiMC" role="1HAOa1">
       <node concept="21W8SK" id="7i2lE2acJxa" role="_mLmy">
         <property role="TrG5h" value="DT_ALEF2786_Constatering" />
         <ref role="21W8SN" node="7i2lE2acJpa" resolve="soort constatering" />

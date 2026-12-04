@@ -5512,8 +5512,6 @@
           <property role="2RIz2" value="30CduGMXE5a/decimal" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiOg" role="1HAOa1">
       <node concept="3AW6rv" id="7rXEx6vENXK" role="_mLmy">
         <node concept="1EDDfm" id="7rXEx6vEO72" role="3AW66m">
           <ref role="1EDDfl" node="5dBd1KFtEuC" resolve="BedragInHeleEuros" />
@@ -5530,8 +5528,6 @@
           <property role="2RIz2" value="30CduGMXEu3/dateTime" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiOh" role="1HAOa1">
       <node concept="3AW6rv" id="7MYXgAf1jkt" role="_mLmy">
         <node concept="1EDDdA" id="7MYXgAf1jlv" role="3AW66m">
           <property role="1EDDdh" value="58tBIcSIKQq/MINUUT" />
@@ -5540,11 +5536,7 @@
           <property role="2RIz2" value="30CduGMXEu3/dateTime" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiOc" role="1HAOa1">
       <node concept="3OoNOJ" id="7MYXgAf0nb0" role="_mLmy" />
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiOa" role="1HAOa1">
       <node concept="21W8SK" id="128EeGR9afU" role="_mLmy">
         <property role="3GE5qa" value="service" />
         <property role="TrG5h" value="mappedEnumeratie" />

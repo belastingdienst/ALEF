@@ -1787,8 +1787,6 @@
           <property role="2RIz2" value="30CduGMXElI/date" />
         </node>
       </node>
-    </node>
-    <node concept="_mjjl" id="6h58LD4qiMQ" role="1HAOa1">
       <node concept="3AW6rv" id="5MtHN4teLBj" role="_mLmy">
         <node concept="1EDDfm" id="5MtHN4teLBl" role="3AW66m">
           <ref role="1EDDfl" node="5MtHN4teLxd" resolve="Bedrag" />
