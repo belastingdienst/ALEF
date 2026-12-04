@@ -2287,7 +2287,7 @@
       <node concept="KBdxu" id="1LB9Q4KbJK_" role="2xTiv2">
         <property role="h6B3z" value="1" />
         <property role="TrG5h" value="b-1" />
-        <ref role="KGglo" node="3zubJMJA87g" resolve="Pakjeuit_tijd__doorgeefluik2" />
+        <ref role="KGglo" node="3zubJMJA87g" resolve="Pakjeuit" />
       </node>
       <node concept="KB4bO" id="1LB9Q4KbJKA" role="2xTiv3">
         <property role="TrG5h" value="parameters" />
@@ -2301,7 +2301,7 @@
         <property role="TrG5h" value="b-1" />
         <property role="h6B3z" value="1" />
         <property role="3MPX$Y" value="true" />
-        <ref role="KGglo" node="3zubJMJA87r" resolve="Pakjein_tijd__doorgeefluik2" />
+        <ref role="KGglo" node="3zubJMJA87r" resolve="Pakjein" />
       </node>
       <node concept="17AEQp" id="4xKWB0uLI6" role="2dhVIB">
         <ref role="17AE6y" node="5dBd1KFtEvj" resolve="doorgeefluik" />
@@ -5280,7 +5280,7 @@
     <property role="TrG5h" value="tijd__doorgeefluik2 mappings" />
     <node concept="2785BU" id="3zubJMJA87g" role="1HAOa1">
       <property role="3GE5qa" value="service" />
-      <property role="TrG5h" value="Pakjeuit_tijd__doorgeefluik2" />
+      <property role="TrG5h" value="Pakjeuit" />
       <ref role="1Ig6_r" node="5dBd1KFtEuA" resolve="doorgeefluik" />
       <node concept="1IHXn0" id="3zubJMJA87h" role="2785Bw">
         <property role="TrG5h" value="numeriek-Uitvoer" />
@@ -5322,12 +5322,12 @@
         <property role="3MPX$Y" value="true" />
         <property role="TrG5h" value="SubPakje-Uit" />
         <property role="3cd6q_" value="SubPakjesUit" />
-        <ref role="KGglo" node="3zubJMJA87H" resolve="Subpakjeuit_tijd__doorgeefluik2" />
+        <ref role="KGglo" node="3zubJMJA87H" resolve="Subpakjeuit" />
         <ref role="1fpn6W" node="4G1HQWbRMvQ" resolve="subdoorgeefluik" />
       </node>
     </node>
     <node concept="2785BV" id="3zubJMJA87r" role="1HAOa1">
-      <property role="TrG5h" value="Pakjein_tijd__doorgeefluik2" />
+      <property role="TrG5h" value="Pakjein" />
       <property role="3GE5qa" value="service" />
       <ref role="1Ig6_r" node="5dBd1KFtEuA" resolve="doorgeefluik" />
       <node concept="1IH5HN" id="3zubJMJA87s" role="2785Bw">
@@ -5366,7 +5366,7 @@
         <property role="3MPX$Y" value="true" />
         <property role="TrG5h" value="SubPakje-In" />
         <property role="3cd6q_" value="SubPakjesIn" />
-        <ref role="KGglo" node="3zubJMJA87S" resolve="Subpakjein_tijd__doorgeefluik2" />
+        <ref role="KGglo" node="3zubJMJA87S" resolve="Subpakjein" />
         <ref role="1fpn6W" node="4G1HQWbRMvQ" resolve="subdoorgeefluik" />
       </node>
       <node concept="1s$KCY" id="3zubJMJA87_" role="lGtFl">
@@ -5392,7 +5392,7 @@
     </node>
     <node concept="2785BU" id="3zubJMJA87H" role="1HAOa1">
       <property role="3GE5qa" value="service" />
-      <property role="TrG5h" value="Subpakjeuit_tijd__doorgeefluik2" />
+      <property role="TrG5h" value="Subpakjeuit" />
       <ref role="1Ig6_r" node="4G1HQWbRL5m" resolve="subdoorgeefluik" />
       <node concept="3fcF_K" id="3zubJMJA87I" role="2785Bw">
         <property role="TrG5h" value="subkenmerkUitvoer" />
@@ -5425,7 +5425,7 @@
     </node>
     <node concept="2785BV" id="3zubJMJA87S" role="1HAOa1">
       <property role="3GE5qa" value="service" />
-      <property role="TrG5h" value="Subpakjein_tijd__doorgeefluik2" />
+      <property role="TrG5h" value="Subpakjein" />
       <ref role="1Ig6_r" node="4G1HQWbRL5m" resolve="subdoorgeefluik" />
       <node concept="3fcF_Q" id="3zubJMJA87T" role="2785Bw">
         <property role="TrG5h" value="subkenmerkInvoer" />

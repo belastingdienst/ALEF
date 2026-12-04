@@ -213,7 +213,7 @@
       <node concept="KBdxu" id="3PGd_Bf$swh" role="2xTiv2">
         <property role="TrG5h" value="berichtUit" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA7rS" resolve="Uitvoermapping_service__afronding__op__uitvoer" />
+        <ref role="KGglo" node="3zubJMJA7rS" resolve="Uitvoermapping" />
       </node>
     </node>
   </node>
@@ -1456,7 +1456,7 @@
   <node concept="1RZ3w3" id="3zubJMJA7sx">
     <property role="TrG5h" value="service__afronding__op__uitvoer mappings" />
     <node concept="2785BU" id="3zubJMJA7rS" role="1HAOa1">
-      <property role="TrG5h" value="Uitvoermapping_service__afronding__op__uitvoer" />
+      <property role="TrG5h" value="Uitvoermapping" />
       <ref role="1Ig6_r" to="qigs:5eTaUlcpOj_" resolve="serviceObject" />
       <node concept="1IHXn0" id="3zubJMJA7rT" role="2785Bw">
         <ref role="1IJyWM" to="qigs:5eTaUlcpOko" resolve="uitvoer_rekenkundig" />

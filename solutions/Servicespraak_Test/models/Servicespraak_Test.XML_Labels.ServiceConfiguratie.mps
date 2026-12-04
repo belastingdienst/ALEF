@@ -336,7 +336,7 @@
       <node concept="KBdxu" id="4Y7V1cROHSK" role="2xTiv2">
         <property role="TrG5h" value="uitv_xml_labels" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA6ht" resolve="Uitvoer_service__xml__labels__keyvalue__pairs" />
+        <ref role="KGglo" node="3zubJMJA6ht" resolve="Uitvoer" />
       </node>
       <node concept="2nR7yY" id="692EwaiMMYU" role="2x2ztx">
         <ref role="2nR7yZ" to="qhha:5Grg3MU8DIT" resolve="params in 2020" />
@@ -2616,7 +2616,7 @@
   <node concept="1RZ3w3" id="3zubJMJA6i4">
     <property role="TrG5h" value="service__xml__labels__keyvalue__pairs mappings" />
     <node concept="2785BU" id="3zubJMJA6ht" role="1HAOa1">
-      <property role="TrG5h" value="Uitvoer_service__xml__labels__keyvalue__pairs" />
+      <property role="TrG5h" value="Uitvoer" />
       <ref role="1Ig6_r" to="qhha:5Grg3MU8DI5" resolve="serviceObject_XML_labels" />
       <node concept="1IHXn0" id="3zubJMJA6hu" role="2785Bw">
         <ref role="1IJyWM" to="qhha:5Grg3MU8DIb" resolve="uitvoer_tekst" />

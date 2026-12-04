@@ -339,12 +339,12 @@
       <node concept="KB4bO" id="4_DjaD2G_Ds" role="2xTiv3">
         <property role="TrG5h" value="invoer" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA6hn" resolve="Ib_spDatetime_alefs430__offset__uit" />
+        <ref role="KGglo" node="3zubJMJA6hn" resolve="Ib_spDatetime" />
       </node>
       <node concept="KBdxu" id="4_DjaD2G_D$" role="2xTiv2">
         <property role="TrG5h" value="uitvoer" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA6hq" resolve="Ub_spDatetime_alefs430__offset__uit" />
+        <ref role="KGglo" node="3zubJMJA6hq" resolve="Ub_spDatetime" />
       </node>
       <node concept="17AEQp" id="_nmayW7E3n" role="2dhVIB">
         <ref role="17AE6y" node="4_DjaD2G_hq" resolve="ALEFS430 Regelgroep" />
@@ -436,7 +436,7 @@
   <node concept="1RZ3w3" id="3zubJMJA6hF">
     <property role="TrG5h" value="alefs430__offset__uit mappings" />
     <node concept="2785BV" id="3zubJMJA6hn" role="1HAOa1">
-      <property role="TrG5h" value="Ib_spDatetime_alefs430__offset__uit" />
+      <property role="TrG5h" value="Ib_spDatetime" />
       <ref role="1Ig6_r" node="4_DjaD2G_fy" resolve="ALEFS430Object" />
       <node concept="1IH5HN" id="3zubJMJA6ho" role="2785Bw">
         <ref role="1IJyWM" node="4_DjaD2G_gp" resolve="invoerDate" />
@@ -446,7 +446,7 @@
       </node>
     </node>
     <node concept="2785BU" id="3zubJMJA6hq" role="1HAOa1">
-      <property role="TrG5h" value="Ub_spDatetime_alefs430__offset__uit" />
+      <property role="TrG5h" value="Ub_spDatetime" />
       <ref role="1Ig6_r" node="4_DjaD2G_fy" resolve="ALEFS430Object" />
       <node concept="1IHXn0" id="3zubJMJA6hr" role="2785Bw">
         <ref role="1IJyWM" node="4_DjaD2G_gO" resolve="uitvoerDate" />

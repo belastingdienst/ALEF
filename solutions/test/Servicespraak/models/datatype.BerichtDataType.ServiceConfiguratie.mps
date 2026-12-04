@@ -352,12 +352,12 @@
       <node concept="KB4bO" id="224XLsKJp3q" role="2xTiv3">
         <property role="TrG5h" value="invoer_service" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA7qg" resolve="Invoermapping_service__datatypes__defaultkv" />
+        <ref role="KGglo" node="3zubJMJA7qg" resolve="Invoermapping" />
       </node>
       <node concept="KBdxu" id="224XLsKJp3r" role="2xTiv2">
         <property role="TrG5h" value="berichtUit" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA7rp" resolve="Uitvoermapping_service__datatypes__defaultkv" />
+        <ref role="KGglo" node="3zubJMJA7rp" resolve="Uitvoermapping" />
       </node>
       <node concept="2nR7yY" id="692EwaiMMZM" role="2x2ztx">
         <ref role="2nR7yZ" to="s1a9:1IrOQdQoGGj" resolve="params vanaf 2020" />
@@ -386,7 +386,7 @@
       <node concept="KB4bO" id="rGecKJCrIW" role="2xTiv3">
         <property role="TrG5h" value="invoer_service" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA7qg" resolve="Invoermapping_service__datatypes__defaultkv" />
+        <ref role="KGglo" node="3zubJMJA7qg" resolve="Invoermapping" />
       </node>
       <node concept="KBdxu" id="rGecKJCrIX" role="2xTiv2">
         <property role="TrG5h" value="berichtUit" />
@@ -420,7 +420,7 @@
       <node concept="KB4bO" id="1vTrU7qkc79" role="2xTiv3">
         <property role="TrG5h" value="invoer_service" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA7qg" resolve="Invoermapping_service__datatypes__defaultkv" />
+        <ref role="KGglo" node="3zubJMJA7qg" resolve="Invoermapping" />
       </node>
       <node concept="KBdxu" id="1vTrU7qkc7a" role="2xTiv2">
         <property role="TrG5h" value="berichtUit" />
@@ -4560,7 +4560,7 @@
   <node concept="1RZ3w3" id="3zubJMJA7si">
     <property role="TrG5h" value="service__datatypes__defaultkv, servicesamengesteldinvoerveld en servicetesktspecifiekinvoerveld mappings" />
     <node concept="2785BV" id="3zubJMJA7qg" role="1HAOa1">
-      <property role="TrG5h" value="Invoermapping_service__datatypes__defaultkv" />
+      <property role="TrG5h" value="Invoermapping" />
       <ref role="1Ig6_r" to="s1a9:4cyDsonoSlR" resolve="serviceObject" />
       <node concept="1IH5HN" id="3zubJMJA7qh" role="2785Bw">
         <ref role="1IJyWM" to="s1a9:4cyDsonoSlV" resolve="invoer_tekst" />
@@ -4978,7 +4978,7 @@
   <node concept="1RZ3w3" id="3zubJMJA7sj">
     <property role="TrG5h" value="service__datatypes__defaultkv mappings" />
     <node concept="2785BU" id="3zubJMJA7rp" role="1HAOa1">
-      <property role="TrG5h" value="Uitvoermapping_service__datatypes__defaultkv" />
+      <property role="TrG5h" value="Uitvoermapping" />
       <ref role="1Ig6_r" to="s1a9:4cyDsonoSlR" resolve="serviceObject" />
       <node concept="1IHXn0" id="3zubJMJA7rq" role="2785Bw">
         <ref role="1IJyWM" to="s1a9:4cyDsonoSm2" resolve="uitvoer_tekst" />
