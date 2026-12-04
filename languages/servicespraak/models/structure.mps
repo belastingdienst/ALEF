@@ -1685,5 +1685,20 @@
       <property role="1iqoE4" value="${module}/icons/Lijst.svg" />
     </node>
   </node>
+  <node concept="1TIwiD" id="6h58LD171vf">
+    <property role="EcuMT" value="7225219772854310863" />
+    <property role="TrG5h" value="MappingSectie" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="6h58LD17zpN" role="PzmwI">
+      <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
+    </node>
+    <node concept="1TJgyj" id="6h58LD17zqS" role="1TKVEi">
+      <property role="IQ2ns" value="7225219772854449848" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="mappings" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="4yfvH3whrSV" resolve="IMapping" />
+    </node>
+  </node>
 </model>
 
