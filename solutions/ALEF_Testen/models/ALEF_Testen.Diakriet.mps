@@ -1221,7 +1221,7 @@
       <node concept="KB4bO" id="4OM0jCBJYs2" role="2xTiv3">
         <property role="TrG5h" value="invoer" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA5B0" resolve="Ib_spMet_spDiakriet_sd__alef__diakriet__zonder__naar__ot__met" />
+        <ref role="KGglo" node="3zubJMJA5B0" resolve="Ib_spMet_spDiakriet" />
       </node>
       <node concept="KBdxu" id="4OM0jCBJYs3" role="2xTiv2">
         <property role="TrG5h" value="uitvoer" />
@@ -1253,7 +1253,7 @@
       <node concept="KB4bO" id="1TWd9nRQzHo" role="2xTiv3">
         <property role="TrG5h" value="invoer" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="3zubJMJA5B2" resolve="Ib_spZonder_spDiakriet_sd__alef__diakriet__zonder__naar__ot__zonder" />
+        <ref role="KGglo" node="3zubJMJA5B2" resolve="Ib_spZonder_spDiakriet" />
       </node>
       <node concept="KBdxu" id="1TWd9nRQzHp" role="2xTiv2">
         <property role="TrG5h" value="uitvoer" />
@@ -1303,7 +1303,7 @@
   <node concept="1RZ3w3" id="3zubJMJA612">
     <property role="TrG5h" value="sd__alef__diakriet__zonder__naar__ot__met mappings" />
     <node concept="2785BV" id="3zubJMJA5B0" role="1HAOa1">
-      <property role="TrG5h" value="Ib_spMet_spDiakriet_sd__alef__diakriet__zonder__naar__ot__met" />
+      <property role="TrG5h" value="Ib_spMet_spDiakriet" />
       <ref role="1Ig6_r" node="1TWd9nRQr8o" resolve="OT Landen met diakriet" />
       <node concept="1IH5HN" id="3zubJMJA5B1" role="2785Bw">
         <ref role="1IJyWM" node="1TWd9nRQugd" resolve="land met diakriet" />
@@ -1373,7 +1373,7 @@
   <node concept="1RZ3w3" id="3zubJMJA614">
     <property role="TrG5h" value="sd__alef__diakriet__zonder__naar__ot__zonder mappings" />
     <node concept="2785BV" id="3zubJMJA5B2" role="1HAOa1">
-      <property role="TrG5h" value="Ib_spZonder_spDiakriet_sd__alef__diakriet__zonder__naar__ot__zonder" />
+      <property role="TrG5h" value="Ib_spZonder_spDiakriet" />
       <ref role="1Ig6_r" node="1TWd9nRQuh7" resolve="OT Landen zonder diakriet" />
       <node concept="1IH5HN" id="3zubJMJA5B3" role="2785Bw">
         <ref role="1IJyWM" node="1TWd9nRQuh8" resolve="land zonder diakriet" />
