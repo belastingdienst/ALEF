@@ -7,7 +7,7 @@
     <use id="8bc962c0-cb3c-49f0-aa03-23c3bc0304b0" name="testspraak" version="24" />
     <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
     <use id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak" version="19" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="19" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="20" />
     <use id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak" version="2" />
   </languages>
   <imports>
@@ -51,6 +51,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342261866296" name="regelspraak.structure.ConsistentieRegel" flags="ng" index="28FMkn">
@@ -200,6 +203,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -220,6 +224,7 @@
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="1lH9Xt" id="7e8iM601o26">
@@ -468,6 +473,7 @@
     <property role="2R2JWx" value="dys" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Dummyservice" />
+    <ref role="3MXCSl" node="4wbahPA2aXe" resolve="dummyservice mappings" />
     <node concept="2xwknM" id="692EwaiMMXZ" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdummyservice" />
@@ -588,10 +594,6 @@
         </node>
       </node>
     </node>
-  </node>
-  <node concept="2785BV" id="6RoaLNAoHQ$">
-    <property role="TrG5h" value="Invoer" />
-    <ref role="1Ig6_r" node="7e8iM60yvci" resolve="Bericht" />
   </node>
   <node concept="1lH9Xt" id="7cfU9ZNs57Y">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
@@ -773,6 +775,14 @@
   </node>
   <node concept="3Uzm6G" id="4xKWB0uLFw">
     <property role="TrG5h" value="flow" />
+  </node>
+  <node concept="1RZ3w3" id="4wbahPA2aXe">
+    <property role="TrG5h" value="dummyservice mappings" />
+    <node concept="2785BV" id="6RoaLNAoHQ$" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <ref role="1Ig6_r" node="7e8iM60yvci" resolve="Bericht" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL1" role="1HAOa1" />
   </node>
 </model>
 

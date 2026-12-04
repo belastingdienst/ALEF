@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -235,7 +238,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -249,6 +252,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -276,35 +282,9 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="7BHkkBK8XNe">
-    <property role="TrG5h" value="Invoer_spKind_spOngeordend" />
-    <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
-    <node concept="1IH5HN" id="7BHkkBK8Yke" role="2785Bw">
-      <ref role="1IJyWM" node="7PUlhuf5x0M" resolve="kindachternaam" />
-    </node>
-    <node concept="1IH5HN" id="7BHkkBK8Ykn" role="2785Bw">
-      <ref role="1IJyWM" node="7PUlhuf5x0K" resolve="kindvoornaam" />
-    </node>
-  </node>
-  <node concept="2785BV" id="7BHkkBK8Ygw">
-    <property role="TrG5h" value="Invoer_spOuder_spOngeordend" />
-    <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
-    <node concept="1IH5HN" id="7BHkkBK8Ygx" role="2785Bw">
-      <ref role="1IJyWM" node="7BHkkBK8WGX" resolve="ouderachternaam" />
-    </node>
-    <node concept="1IH5HN" id="7BHkkBK8YgE" role="2785Bw">
-      <ref role="1IJyWM" node="7BHkkBK8WG$" resolve="oudervoornaam" />
-    </node>
-    <node concept="KB4bO" id="7BHkkBK8YgV" role="2785Bw">
-      <property role="TrG5h" value="kind" />
-      <property role="3cd6q_" value="kinderen" />
-      <property role="3MPX$Y" value="true" />
-      <ref role="KGglo" node="7BHkkBK8XNe" resolve="Invoer_spKind_spOngeordend" />
-      <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
-    </node>
-  </node>
   <node concept="2bv6Cm" id="7BHkkBK8WEL">
     <property role="TrG5h" value="OM ALEF3268" />
     <node concept="2bvS6$" id="7BHkkBK8WG9" role="2bv6Cn">
@@ -479,12 +459,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef3268" />
     <property role="3jS_BH" value="https://alf.toka3268.example.org" />
     <property role="1CIKbk" value="rssd_alef3268" />
-    <node concept="3AW6rv" id="7PUlhuf5y$P" role="21XpMX">
-      <node concept="THod0" id="7PUlhuf5y_7" role="3AW66m" />
-      <node concept="2R$z7" id="7PUlhuf5y_k" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA6hy" resolve="sd__alef3268 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Lc" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef3268" />
@@ -776,79 +751,6 @@
           </node>
         </node>
       </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="7PUlhuf5zJB">
-    <property role="TrG5h" value="Uitvoer_spKind_spGeordend" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
-    <node concept="1IHXn0" id="7PUlhuf5zJC" role="2785Bw">
-      <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="5yO7orpYC_p">
-    <property role="TrG5h" value="Uitvoer_spKind_spGeordend_spMet_spOuder_spGeordend" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
-    <node concept="1IHXn0" id="5yO7orpYC_q" role="2785Bw">
-      <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7BHkkBK8YkA">
-    <property role="TrG5h" value="Uitvoer_spKind_spOngeordend" />
-    <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
-    <node concept="1IHXn0" id="7BHkkBK8YkB" role="2785Bw">
-      <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7PUlhuf5zIM">
-    <property role="TrG5h" value="Uitvoer_spOuder_spGeordend_spSeq_spMet_spOmsluiting" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
-    <node concept="1IHXn0" id="7PUlhuf5zIN" role="2785Bw">
-      <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
-    </node>
-    <node concept="KBdxu" id="7PUlhuf5zIO" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="kind" />
-      <property role="3cd6q_" value="kinderen1" />
-      <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
-      <ref role="KGglo" node="7PUlhuf5zJB" resolve="Uitvoer_spKind_spGeordend" />
-    </node>
-  </node>
-  <node concept="2785BU" id="1$ut2ie0_Oe">
-    <property role="TrG5h" value="Uitvoer_spOuder_spGeordend_spSeq_spZonder_spOmsluiting" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
-    <node concept="1IHXn0" id="1$ut2ie0_Of" role="2785Bw">
-      <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
-    </node>
-    <node concept="KBdxu" id="1$ut2ie0_Og" role="2785Bw">
-      <property role="TrG5h" value="kind" />
-      <property role="3cd6q_" value="kinderen2" />
-      <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
-      <ref role="KGglo" node="5yO7orpYC_p" resolve="Uitvoer_spKind_spGeordend_spMet_spOuder_spGeordend" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7BHkkBK8Ykv">
-    <property role="TrG5h" value="Uitvoer_spOuder_spOngeordend_spAll_spMet_spOmsluiting" />
-    <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
-    <node concept="1IHXn0" id="7BHkkBK8Ykw" role="2785Bw">
-      <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
-    </node>
-    <node concept="KBdxu" id="7BHkkBK8YkN" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="kind" />
-      <property role="3cd6q_" value="kinderen3" />
-      <ref role="KGglo" node="7BHkkBK8YkA" resolve="Uitvoer_spKind_spOngeordend" />
-      <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
-    </node>
-  </node>
-  <node concept="2785BU" id="1$ut2ie0BSw">
-    <property role="TrG5h" value="Uitvoer_spOuder_spOngeordend_spAll_spZonder_spOmsluiting" />
-    <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
-    <node concept="1IHXn0" id="1$ut2ie0BSx" role="2785Bw">
-      <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
     </node>
   </node>
   <node concept="2P7X8V" id="54zQl_KaD_I">
@@ -1734,6 +1636,118 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6hy">
+    <property role="TrG5h" value="sd__alef3268 mappings" />
+    <node concept="2785BV" id="7BHkkBK8XNe" role="1HAOa1">
+      <property role="TrG5h" value="Invoer_spKind_spOngeordend" />
+      <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+      <node concept="1IH5HN" id="7BHkkBK8Yke" role="2785Bw">
+        <ref role="1IJyWM" node="7PUlhuf5x0M" resolve="kindachternaam" />
+      </node>
+      <node concept="1IH5HN" id="7BHkkBK8Ykn" role="2785Bw">
+        <ref role="1IJyWM" node="7PUlhuf5x0K" resolve="kindvoornaam" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7BHkkBK8Ygw" role="1HAOa1">
+      <property role="TrG5h" value="Invoer_spOuder_spOngeordend" />
+      <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+      <node concept="1IH5HN" id="7BHkkBK8Ygx" role="2785Bw">
+        <ref role="1IJyWM" node="7BHkkBK8WGX" resolve="ouderachternaam" />
+      </node>
+      <node concept="1IH5HN" id="7BHkkBK8YgE" role="2785Bw">
+        <ref role="1IJyWM" node="7BHkkBK8WG$" resolve="oudervoornaam" />
+      </node>
+      <node concept="KB4bO" id="7BHkkBK8YgV" role="2785Bw">
+        <property role="TrG5h" value="kind" />
+        <property role="3cd6q_" value="kinderen" />
+        <property role="3MPX$Y" value="true" />
+        <ref role="KGglo" node="7BHkkBK8XNe" resolve="Invoer_spKind_spOngeordend" />
+        <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7PUlhuf5zJB" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spKind_spGeordend" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+      <node concept="1IHXn0" id="7PUlhuf5zJC" role="2785Bw">
+        <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="5yO7orpYC_p" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spKind_spGeordend_spMet_spOuder_spGeordend" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+      <node concept="1IHXn0" id="5yO7orpYC_q" role="2785Bw">
+        <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7BHkkBK8YkA" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spKind_spOngeordend" />
+      <ref role="1Ig6_r" node="7PUlhuf5x0J" resolve="persoon kind" />
+      <node concept="1IHXn0" id="7BHkkBK8YkB" role="2785Bw">
+        <ref role="1IJyWM" node="7PUlhuf5x0O" resolve="kindnaam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7PUlhuf5zIM" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spOuder_spGeordend_spSeq_spMet_spOmsluiting" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+      <node concept="1IHXn0" id="7PUlhuf5zIN" role="2785Bw">
+        <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
+      </node>
+      <node concept="KBdxu" id="7PUlhuf5zIO" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="kind" />
+        <property role="3cd6q_" value="kinderen1" />
+        <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
+        <ref role="KGglo" node="7PUlhuf5zJB" resolve="Uitvoer_spKind_spGeordend" />
+      </node>
+    </node>
+    <node concept="2785BU" id="1$ut2ie0_Oe" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spOuder_spGeordend_spSeq_spZonder_spOmsluiting" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+      <node concept="1IHXn0" id="1$ut2ie0_Of" role="2785Bw">
+        <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
+      </node>
+      <node concept="KBdxu" id="1$ut2ie0_Og" role="2785Bw">
+        <property role="TrG5h" value="kind" />
+        <property role="3cd6q_" value="kinderen2" />
+        <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
+        <ref role="KGglo" node="5yO7orpYC_p" resolve="Uitvoer_spKind_spGeordend_spMet_spOuder_spGeordend" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7BHkkBK8Ykv" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spOuder_spOngeordend_spAll_spMet_spOmsluiting" />
+      <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+      <node concept="1IHXn0" id="7BHkkBK8Ykw" role="2785Bw">
+        <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
+      </node>
+      <node concept="KBdxu" id="7BHkkBK8YkN" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="kind" />
+        <property role="3cd6q_" value="kinderen3" />
+        <ref role="KGglo" node="7BHkkBK8YkA" resolve="Uitvoer_spKind_spOngeordend" />
+        <ref role="1fpn6W" node="7BHkkBK8Xbh" resolve="kind" />
+      </node>
+    </node>
+    <node concept="2785BU" id="1$ut2ie0BSw" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer_spOuder_spOngeordend_spAll_spZonder_spOmsluiting" />
+      <ref role="1Ig6_r" node="7BHkkBK8WG9" resolve="persoon ouder" />
+      <node concept="1IHXn0" id="1$ut2ie0BSx" role="2785Bw">
+        <ref role="1IJyWM" node="7BHkkBK8WWW" resolve="oudernaam" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMe" role="1HAOa1">
+      <node concept="3AW6rv" id="7PUlhuf5y$P" role="_mLmy">
+        <node concept="THod0" id="7PUlhuf5y_7" role="3AW66m" />
+        <node concept="2R$z7" id="7PUlhuf5y_k" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMf" role="1HAOa1" />
   </node>
 </model>
 

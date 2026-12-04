@@ -9,6 +9,12 @@
     <import index="plwn" ref="r:b20de7ed-be04-4089-90f9-74387428807b(Testspraak_Test.regels)" />
   </imports>
   <registry>
+    <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+    </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
         <reference id="5308348422954265446" name="set" index="17AE6y" />
@@ -40,7 +46,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="8244924399861867440" name="servicespraak.structure.ParameterSetRef" flags="ng" index="2nR7yY">
@@ -59,6 +65,9 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
+      </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -73,6 +82,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="5JnW6znKGUt">
@@ -81,14 +91,7 @@
     <property role="2R2JWx" value="alef" />
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbk" value="rs001" />
-    <node concept="3AW6rv" id="5JnW6znKGWn" role="21XpMX">
-      <node concept="2R$z7" id="5JnW6znKGW$" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-      <node concept="1EDDeX" id="5JnW6znKGWo" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA6R5" resolve="_0_0_1 mappings" />
     <node concept="2xwknM" id="692EwaiMMZg" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rs001" />
@@ -125,16 +128,30 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="5JnW6znKGV_">
-    <property role="TrG5h" value="Uitvoer" />
-    <ref role="1Ig6_r" to="2pzy:5JnW6znKG_L" resolve="object" />
-    <node concept="1IHXn0" id="5JnW6znKGVA" role="2785Bw">
-      <ref role="1IJyWM" to="2pzy:5JnW6znKGA5" resolve="waarde" />
+  <node concept="1RZ3w3" id="3zubJMJA6R5">
+    <property role="TrG5h" value="_0_0_1 mappings" />
+    <node concept="2785BU" id="5JnW6znKGV_" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer" />
+      <ref role="1Ig6_r" to="2pzy:5JnW6znKG_L" resolve="object" />
+      <node concept="1IHXn0" id="5JnW6znKGVA" role="2785Bw">
+        <ref role="1IJyWM" to="2pzy:5JnW6znKGA5" resolve="waarde" />
+      </node>
     </node>
-  </node>
-  <node concept="2785BV" id="2pvBSZqLkcA">
-    <property role="TrG5h" value="Invoer" />
-    <ref role="1Ig6_r" to="2pzy:5JnW6znKG_L" resolve="object" />
+    <node concept="2785BV" id="2pvBSZqLkcA" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <ref role="1Ig6_r" to="2pzy:5JnW6znKG_L" resolve="object" />
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiJx" role="1HAOa1">
+      <node concept="3AW6rv" id="5JnW6znKGWn" role="_mLmy">
+        <node concept="2R$z7" id="5JnW6znKGW$" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+        <node concept="1EDDeX" id="5JnW6znKGWo" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJy" role="1HAOa1" />
   </node>
 </model>
 

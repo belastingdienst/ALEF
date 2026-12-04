@@ -12,6 +12,12 @@
     <import index="gs1n" ref="r:cc89ebc4-c984-4cbd-a55e-6c35a6a79db7(serviceEnBerichtTypesInAparteModellen.Gegevens)" />
   </imports>
   <registry>
+    <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+    </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
         <reference id="5308348422954265446" name="set" index="17AE6y" />
@@ -139,6 +145,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -161,6 +168,7 @@
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="TYfGhEQTKy">
@@ -169,6 +177,7 @@
     <property role="TrG5h" value="serviceapartmodel" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Serviceapartmodel" />
+    <ref role="3MXCSl" node="3zubJMJA7sO" resolve="serviceapartmodel mappings" />
     <node concept="2xwknM" id="692EwaiMN00" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsserviceapartmodel" />
@@ -345,6 +354,10 @@
       <property role="TrG5h" value="issue" />
       <property role="2dTALi" value="ALEF-2943" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sO">
+    <property role="TrG5h" value="serviceapartmodel mappings" />
+    <node concept="1uxNW$" id="6h58LD4qiJT" role="1HAOa1" />
   </node>
 </model>
 

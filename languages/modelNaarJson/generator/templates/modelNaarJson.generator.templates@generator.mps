@@ -5251,10 +5251,10 @@
                 <node concept="3clFbS" id="QB0O2yzXfi" role="2VODD2">
                   <node concept="3clFbF" id="QB0O2yzXfo" role="3cqZAp">
                     <node concept="2OqwBi" id="QB0O2yzXfj" role="3clFbG">
-                      <node concept="3Tsc0h" id="QB0O2yzXfm" role="2OqNvi">
-                        <ref role="3TtcxE" to="ku5w:659DFnwJ3C8" resolve="mapping" />
-                      </node>
                       <node concept="30H73N" id="QB0O2yzXfn" role="2Oq$k0" />
+                      <node concept="2qgKlT" id="1kY8nd4leVr" role="2OqNvi">
+                        <ref role="37wK5l" to="txb8:1kY8ndjc7Au" resolve="mappings" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -5272,8 +5272,8 @@
                 <node concept="2OqwBi" id="4eEU5$5h7WQ" role="3clFbG">
                   <node concept="2OqwBi" id="4eEU5$5h5aN" role="2Oq$k0">
                     <node concept="30H73N" id="4eEU5$5h4Hq" role="2Oq$k0" />
-                    <node concept="3Tsc0h" id="4eEU5$5h5Jz" role="2OqNvi">
-                      <ref role="3TtcxE" to="ku5w:659DFnwJ3C8" resolve="mapping" />
+                    <node concept="2qgKlT" id="1kY8nd4ljR2" role="2OqNvi">
+                      <ref role="37wK5l" to="txb8:1kY8nd1VpqP" resolve="datatypeMappings" />
                     </node>
                   </node>
                   <node concept="3GX2aA" id="4eEU5$5hdnc" role="2OqNvi" />
@@ -5292,10 +5292,10 @@
                 <node concept="3clFbS" id="QB0O2yzX2m" role="2VODD2">
                   <node concept="3clFbF" id="QB0O2yzX2s" role="3cqZAp">
                     <node concept="2OqwBi" id="QB0O2yzX2n" role="3clFbG">
-                      <node concept="3Tsc0h" id="QB0O2yzX2q" role="2OqNvi">
-                        <ref role="3TtcxE" to="ku5w:30CduGMZ12g" resolve="datatype" />
-                      </node>
                       <node concept="30H73N" id="QB0O2yzX2r" role="2Oq$k0" />
+                      <node concept="2qgKlT" id="1kY8nd1VERI" role="2OqNvi">
+                        <ref role="37wK5l" to="txb8:1kY8nd1Vp27" resolve="datatypes" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -5313,8 +5313,8 @@
                 <node concept="2OqwBi" id="4eEU5$5hebj" role="3clFbG">
                   <node concept="2OqwBi" id="4eEU5$5hdAm" role="2Oq$k0">
                     <node concept="30H73N" id="4eEU5$5hd_O" role="2Oq$k0" />
-                    <node concept="3Tsc0h" id="4eEU5$5hdFE" role="2OqNvi">
-                      <ref role="3TtcxE" to="ku5w:659DFnwJ3C8" resolve="mapping" />
+                    <node concept="2qgKlT" id="1kY8nd4llCm" role="2OqNvi">
+                      <ref role="37wK5l" to="txb8:1kY8nd1Vp27" resolve="datatypes" />
                     </node>
                   </node>
                   <node concept="3GX2aA" id="4eEU5$5hjHq" role="2OqNvi" />
@@ -10470,6 +10470,44 @@
       </node>
     </node>
   </node>
+  <node concept="13MO4I" id="5PA5YHm2QxM">
+    <property role="TrG5h" value="smi_version" />
+    <node concept="MFdtk" id="5PA5YHm2RvL" role="13RCb5">
+      <node concept="MFePr" id="5PA5YHm2RvP" role="MEKKP">
+        <property role="ObZi_" value="smiVersion" />
+        <node concept="MFeIe" id="5PA5YHm2S2W" role="MFez3">
+          <property role="MEZHC" value="1.0" />
+        </node>
+        <node concept="raruj" id="5PA5YHm2UIt" role="lGtFl" />
+      </node>
+      <node concept="MFePr" id="5PA5YHm2RvY" role="MEKKP">
+        <property role="ObZi_" value="alefVersion" />
+        <node concept="MFeIe" id="5PA5YHm2S2V" role="MFez3">
+          <property role="MEZHC" value="version" />
+          <node concept="17Uvod" id="5PA5YHm2S2Y" role="lGtFl">
+            <property role="2qtEX9" value="value" />
+            <property role="P4ACc" value="d65f6f0b-d425-4cdb-985f-4194ffdf3ab2/956750347608253649/956750347608323127" />
+            <node concept="3zFVjK" id="5PA5YHm2S2Z" role="3zH0cK">
+              <node concept="3clFbS" id="5PA5YHm2S30" role="2VODD2">
+                <node concept="3clFbF" id="5PA5YHm2T0H" role="3cqZAp">
+                  <node concept="2OqwBi" id="5PA5YHm2Tza" role="3clFbG">
+                    <node concept="2YIFZM" id="7oMSEbyPqGO" role="2Oq$k0">
+                      <ref role="37wK5l" to="n5dx:7uVlf5cRzHW" resolve="getRunningVersion" />
+                      <ref role="1Pybhc" to="n5dx:4mHXsdSBby3" resolve="AlefVersion" />
+                    </node>
+                    <node concept="liA8E" id="5PA5YHm2TY$" role="2OqNvi">
+                      <ref role="37wK5l" to="n5dx:6ARx8rAi9hX" resolve="mainVersion" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="raruj" id="5PA5YHm2UIu" role="lGtFl" />
+      </node>
+    </node>
+  </node>
   <node concept="jVnub" id="1H1Oc_Juix5">
     <property role="3GE5qa" value="servicespraak" />
     <property role="TrG5h" value="reduce_Lijst" />
@@ -10553,44 +10591,6 @@
             </node>
           </node>
         </node>
-      </node>
-    </node>
-  </node>
-  <node concept="13MO4I" id="5PA5YHm2QxM">
-    <property role="TrG5h" value="smi_version" />
-    <node concept="MFdtk" id="5PA5YHm2RvL" role="13RCb5">
-      <node concept="MFePr" id="5PA5YHm2RvP" role="MEKKP">
-        <property role="ObZi_" value="smiVersion" />
-        <node concept="MFeIe" id="5PA5YHm2S2W" role="MFez3">
-          <property role="MEZHC" value="1.0" />
-        </node>
-        <node concept="raruj" id="5PA5YHm2UIt" role="lGtFl" />
-      </node>
-      <node concept="MFePr" id="5PA5YHm2RvY" role="MEKKP">
-        <property role="ObZi_" value="alefVersion" />
-        <node concept="MFeIe" id="5PA5YHm2S2V" role="MFez3">
-          <property role="MEZHC" value="version" />
-          <node concept="17Uvod" id="5PA5YHm2S2Y" role="lGtFl">
-            <property role="2qtEX9" value="value" />
-            <property role="P4ACc" value="d65f6f0b-d425-4cdb-985f-4194ffdf3ab2/956750347608253649/956750347608323127" />
-            <node concept="3zFVjK" id="5PA5YHm2S2Z" role="3zH0cK">
-              <node concept="3clFbS" id="5PA5YHm2S30" role="2VODD2">
-                <node concept="3clFbF" id="5PA5YHm2T0H" role="3cqZAp">
-                  <node concept="2OqwBi" id="5PA5YHm2Tza" role="3clFbG">
-                    <node concept="2YIFZM" id="7oMSEbyPqGO" role="2Oq$k0">
-                      <ref role="37wK5l" to="n5dx:7uVlf5cRzHW" resolve="getRunningVersion" />
-                      <ref role="1Pybhc" to="n5dx:4mHXsdSBby3" resolve="AlefVersion" />
-                    </node>
-                    <node concept="liA8E" id="5PA5YHm2TY$" role="2OqNvi">
-                      <ref role="37wK5l" to="n5dx:6ARx8rAi9hX" resolve="mainVersion" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="raruj" id="5PA5YHm2UIu" role="lGtFl" />
       </node>
     </node>
   </node>

@@ -9,6 +9,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -216,6 +219,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -243,6 +247,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="7NS7DigiY1C">
@@ -398,6 +403,7 @@
     <property role="2R2JWx" value="cma" />
     <property role="3jS_BH" value="http://example.org/cma" />
     <property role="1CIKbG" value="https://service.example.org/Creatiemeeraggregatieservice" />
+    <ref role="3MXCSl" node="3zubJMJA63E" resolve="creatiemeeraggregatieservice mappings" />
     <node concept="2xwknM" id="692EwaiMMYe" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rscreatiemeeraggregatieservice" />
@@ -526,27 +532,31 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="7NS7DigiY2X">
-    <property role="TrG5h" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="7NS7DigiY1H" resolve="Bericht" />
-    <node concept="KB4bO" id="7NS7DigiY2Y" role="2785Bw">
-      <property role="TrG5h" value="persoon" />
-      <property role="3MPX$Y" value="true" />
-      <property role="3cd6q_" value="personen" />
-      <ref role="KGglo" node="7NS7DigiY31" resolve="Invoerpersoon" />
-      <ref role="1fpn6W" node="7NS7DigiY1T" resolve="persoon" />
+  <node concept="1RZ3w3" id="3zubJMJA63E">
+    <property role="TrG5h" value="creatiemeeraggregatieservice mappings" />
+    <node concept="2785BV" id="7NS7DigiY2X" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="7NS7DigiY1H" resolve="Bericht" />
+      <node concept="KB4bO" id="7NS7DigiY2Y" role="2785Bw">
+        <property role="TrG5h" value="persoon" />
+        <property role="3MPX$Y" value="true" />
+        <property role="3cd6q_" value="personen" />
+        <ref role="KGglo" node="7NS7DigiY31" resolve="Invoerpersoon" />
+        <ref role="1fpn6W" node="7NS7DigiY1T" resolve="persoon" />
+      </node>
     </node>
-  </node>
-  <node concept="2785BU" id="7NS7DigiY2Z">
-    <property role="TrG5h" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="7NS7DigiY1H" resolve="Bericht" />
-    <node concept="1IHXn0" id="7NS7DigiY30" role="2785Bw">
-      <ref role="1IJyWM" node="7NS7DigiY1P" resolve="totaal aantal inkomens" />
+    <node concept="2785BU" id="7NS7DigiY2Z" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="7NS7DigiY1H" resolve="Bericht" />
+      <node concept="1IHXn0" id="7NS7DigiY30" role="2785Bw">
+        <ref role="1IJyWM" node="7NS7DigiY1P" resolve="totaal aantal inkomens" />
+      </node>
     </node>
-  </node>
-  <node concept="2785BV" id="7NS7DigiY31">
-    <property role="TrG5h" value="Invoerpersoon" />
-    <ref role="1Ig6_r" node="7NS7DigiY1D" resolve="Persoon" />
+    <node concept="2785BV" id="7NS7DigiY31" role="1HAOa1">
+      <property role="TrG5h" value="Invoerpersoon" />
+      <ref role="1Ig6_r" node="7NS7DigiY1D" resolve="Persoon" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKu" role="1HAOa1" />
   </node>
 </model>
 

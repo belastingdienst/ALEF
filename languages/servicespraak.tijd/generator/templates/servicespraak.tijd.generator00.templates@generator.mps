@@ -21,7 +21,6 @@
     <import index="8l26" ref="r:788951b7-6ce7-4cdf-b16c-b6ef0e226719(gegevensspraak.behavior)" />
     <import index="lk45" ref="r:a645875d-0bfd-4bd7-8349-f9817f82931e(servicespraak.tijd.behavior)" />
     <import index="wopc" ref="r:0fe109e6-fd90-4779-8e5b-5fe7192b2468(xml.schema.structure)" />
-    <import index="3ic2" ref="r:1be64251-a392-4bb4-8ecb-06d30a9277a4(gegevensspraak.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="13744753-c81f-424a-9c1b-cf8943bf4e86" name="jetbrains.mps.lang.sharedConcepts">
@@ -529,24 +528,10 @@
                             <node concept="3Tqbb2" id="6Mb_0yfYSdY" role="1tU5fm">
                               <ref role="ehGHo" to="ku5w:3bLHA7k0E_x" resolve="IDataTypeMapping" />
                             </node>
-                            <node concept="2OqwBi" id="6Mb_0yfYSdZ" role="33vP2m">
-                              <node concept="v3LJS" id="6Mb_0yfYSe0" role="2Oq$k0">
-                                <ref role="v3LJV" node="4VR_uuzShpM" resolve="service" />
-                              </node>
-                              <node concept="2qgKlT" id="6Mb_0yfYSe1" role="2OqNvi">
-                                <ref role="37wK5l" to="txb8:3aZUpxwHW6G" resolve="mappingVoor" />
-                                <node concept="1PxgMI" id="6Mb_0yfYSe2" role="37wK5m">
-                                  <property role="1BlNFB" value="true" />
-                                  <node concept="chp4Y" id="6Mb_0yfYSe3" role="3oSUPX">
-                                    <ref role="cht4Q" to="3ic2:58tBIcSIKOO" resolve="DataType" />
-                                  </node>
-                                  <node concept="2OqwBi" id="6Mb_0yfYSe4" role="1m5AlR">
-                                    <node concept="30H73N" id="6Mb_0yfYSe5" role="2Oq$k0" />
-                                    <node concept="2qgKlT" id="6Mb_0yfYSe6" role="2OqNvi">
-                                      <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
-                                    </node>
-                                  </node>
-                                </node>
+                            <node concept="2OqwBi" id="2psNMiVJsYO" role="33vP2m">
+                              <node concept="30H73N" id="6Mb_0yfYSe5" role="2Oq$k0" />
+                              <node concept="2qgKlT" id="2psNMiVJsYN" role="2OqNvi">
+                                <ref role="37wK5l" to="txb8:1$53X1xfB$J" resolve="datatypeMapping" />
                               </node>
                             </node>
                           </node>

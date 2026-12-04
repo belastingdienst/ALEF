@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -221,6 +224,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -250,6 +254,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="7NS7Dii4L6Z">
@@ -426,6 +431,7 @@
     <property role="2R2JWx" value="cvs" />
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Creatievariabelenservice" />
+    <ref role="3MXCSl" node="3zubJMJA6U1" resolve="creatievariabelenservice mappings" />
     <node concept="2xwknM" id="692EwaiMMZm" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rscreatievariabelenservice" />
@@ -448,23 +454,6 @@
       <node concept="17AEQp" id="4xKWB0uLGp" role="2dhVIB">
         <ref role="17AE6y" node="7NS7Dii4L72" resolve="Regels" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="7NS7Dii4MDB">
-    <property role="TrG5h" value="Invoerbericht" />
-    <ref role="1Ig6_r" node="7NS7Dii4M02" resolve="Bericht" />
-    <node concept="3fcF_Q" id="3kkTUFZpGZy" role="2785Bw">
-      <ref role="3fi62A" node="7NS7Dii4M4d" resolve="verzonden" />
-    </node>
-  </node>
-  <node concept="2785BU" id="7NS7Dii4MDC">
-    <property role="TrG5h" value="Uitvoerbericht" />
-    <ref role="1Ig6_r" node="7NS7Dii4M02" resolve="Bericht" />
-    <node concept="KBdxu" id="7NS7Dii4S_3" role="2785Bw">
-      <property role="TrG5h" value="waarde" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="7NS7Dii4S$U" resolve="Uitvoerwaarde" />
-      <ref role="1fpn6W" node="7NS7Dii4RLn" resolve="uitvoer" />
     </node>
   </node>
   <node concept="1rXTK1" id="7NS7Dii4ML4">
@@ -621,12 +610,33 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="7NS7Dii4S$U">
-    <property role="TrG5h" value="Uitvoerwaarde" />
-    <ref role="1Ig6_r" node="7NS7Dii4M3d" resolve="Uitvoer" />
-    <node concept="1IHXn0" id="7NS7Dii4S$V" role="2785Bw">
-      <ref role="1IJyWM" node="7NS7Dii4M3F" resolve="resultaat" />
+  <node concept="1RZ3w3" id="3zubJMJA6U1">
+    <property role="TrG5h" value="creatievariabelenservice mappings" />
+    <node concept="2785BV" id="7NS7Dii4MDB" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht" />
+      <ref role="1Ig6_r" node="7NS7Dii4M02" resolve="Bericht" />
+      <node concept="3fcF_Q" id="3kkTUFZpGZy" role="2785Bw">
+        <ref role="3fi62A" node="7NS7Dii4M4d" resolve="verzonden" />
+      </node>
     </node>
+    <node concept="2785BU" id="7NS7Dii4MDC" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht" />
+      <ref role="1Ig6_r" node="7NS7Dii4M02" resolve="Bericht" />
+      <node concept="KBdxu" id="7NS7Dii4S_3" role="2785Bw">
+        <property role="TrG5h" value="waarde" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="7NS7Dii4S$U" resolve="Uitvoerwaarde" />
+        <ref role="1fpn6W" node="7NS7Dii4RLn" resolve="uitvoer" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7NS7Dii4S$U" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerwaarde" />
+      <ref role="1Ig6_r" node="7NS7Dii4M3d" resolve="Uitvoer" />
+      <node concept="1IHXn0" id="7NS7Dii4S$V" role="2785Bw">
+        <ref role="1IJyWM" node="7NS7Dii4M3F" resolve="resultaat" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL2" role="1HAOa1" />
   </node>
 </model>
 

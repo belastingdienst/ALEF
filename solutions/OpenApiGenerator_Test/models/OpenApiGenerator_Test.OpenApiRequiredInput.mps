@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342323205923" name="regelspraak.structure.Aggregatie" flags="ng" index="255MOc">
@@ -124,7 +127,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -136,6 +139,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -161,6 +167,7 @@
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="4bypX55x4qd">
@@ -170,6 +177,7 @@
     <property role="3jS_BH" value="http://test.example.org" />
     <property role="2QnZO9" value="1.0.0" />
     <property role="1CIKbG" value="https://service.example.org/Testservice" />
+    <ref role="3MXCSl" node="3zubJMJA65w" resolve="testservice mappings" />
     <node concept="2xwknM" id="1U5Aao4ey34" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -192,12 +200,6 @@
       </node>
       <node concept="17AEQp" id="4xKWB0uLFT" role="2dhVIB">
         <ref role="17AE6y" node="4bypX55x4q6" resolve="Regels" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7LEkeOidiwl" role="21XpMX">
-      <node concept="1EDDcM" id="7LEkeOidixI" role="3AW66m" />
-      <node concept="2R$z7" id="7LEkeOidix4" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDSJ/boolean" />
       </node>
     </node>
   </node>
@@ -343,62 +345,74 @@
     </node>
     <node concept="1uxNW$" id="4bypX55x52Q" role="1HSqhF" />
   </node>
-  <node concept="2785BV" id="4bypX55x4F5">
-    <property role="TrG5h" value="Invoerobject" />
-    <ref role="1Ig6_r" node="4bypX55x4lo" resolve="Object" />
-    <node concept="1IH5HN" id="4bypX55x4Fb" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" node="4bypX55x4me" resolve="code" />
+  <node concept="1RZ3w3" id="3zubJMJA65w">
+    <property role="TrG5h" value="testservice mappings" />
+    <node concept="2785BV" id="4bypX55x4F5" role="1HAOa1">
+      <property role="TrG5h" value="Invoerobject" />
+      <ref role="1Ig6_r" node="4bypX55x4lo" resolve="Object" />
+      <node concept="1IH5HN" id="4bypX55x4Fb" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" node="4bypX55x4me" resolve="code" />
+      </node>
+      <node concept="1IH5HN" id="4bypX55x4FC" role="2785Bw">
+        <ref role="1IJyWM" node="4bypX55x4lR" resolve="type" />
+      </node>
+      <node concept="1IH5HN" id="4bypX55x4FH" role="2785Bw">
+        <ref role="1IJyWM" node="4bypX55x4mw" resolve="omschrijving" />
+      </node>
     </node>
-    <node concept="1IH5HN" id="4bypX55x4FC" role="2785Bw">
-      <ref role="1IJyWM" node="4bypX55x4lR" resolve="type" />
+    <node concept="2785BV" id="4bypX55x4S8" role="1HAOa1">
+      <property role="TrG5h" value="Invoermens" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="4bypX55x4jd" resolve="Mens" />
+      <node concept="1IH5HN" id="4bypX55x4Sf" role="2785Bw">
+        <ref role="1IJyWM" node="4bypX55x4ke" resolve="leeftijd" />
+      </node>
+      <node concept="1IH5HN" id="4bypX55x4SG" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" node="4bypX55x4jA" resolve="naam" />
+      </node>
+      <node concept="KB4bO" id="4bypX55x4Yi" role="2785Bw">
+        <property role="TrG5h" value="object" />
+        <property role="h6B3Y" value="1" />
+        <ref role="KGglo" node="4bypX55x4F5" resolve="Invoerobject" />
+        <ref role="1fpn6W" node="4bypX55x4pB" resolve="object" />
+      </node>
+      <node concept="KB4bO" id="4bypX55x4Zz" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="gehuurdObject" />
+        <property role="3cd6q_" value="gehuurdeObjecten" />
+        <ref role="KGglo" node="4bypX55x4F5" resolve="Invoerobject" />
+        <ref role="1fpn6W" node="4bypX55x4YF" resolve="gehuurd object" />
+      </node>
     </node>
-    <node concept="1IH5HN" id="4bypX55x4FH" role="2785Bw">
-      <ref role="1IJyWM" node="4bypX55x4mw" resolve="omschrijving" />
+    <node concept="2785BU" id="4bypX55x511" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoermens" />
+      <ref role="1Ig6_r" node="4bypX55x4jd" resolve="Mens" />
+      <node concept="1IHXn0" id="4bypX55x517" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" node="4bypX55x4jA" resolve="naam" />
+      </node>
+      <node concept="1IHXn0" id="4bypX55x51b" role="2785Bw">
+        <ref role="1IJyWM" node="4bypX55x4ke" resolve="leeftijd" />
+      </node>
+      <node concept="3fcF_K" id="4bypX55x5x8" role="2785Bw">
+        <ref role="3fi62A" node="4bypX55x55d" resolve="volwassen" />
+      </node>
+      <node concept="1IHXn0" id="4bypX55x5xe" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" node="4bypX55x58V" resolve="aantal objecten in bezit" />
+      </node>
     </node>
-  </node>
-  <node concept="2785BV" id="4bypX55x4S8">
-    <property role="TrG5h" value="Invoermens" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="4bypX55x4jd" resolve="Mens" />
-    <node concept="1IH5HN" id="4bypX55x4Sf" role="2785Bw">
-      <ref role="1IJyWM" node="4bypX55x4ke" resolve="leeftijd" />
+    <node concept="_mjjl" id="6h58LD4qiKE" role="1HAOa1">
+      <node concept="3AW6rv" id="7LEkeOidiwl" role="_mLmy">
+        <node concept="1EDDcM" id="7LEkeOidixI" role="3AW66m" />
+        <node concept="2R$z7" id="7LEkeOidix4" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
     </node>
-    <node concept="1IH5HN" id="4bypX55x4SG" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" node="4bypX55x4jA" resolve="naam" />
-    </node>
-    <node concept="KB4bO" id="4bypX55x4Yi" role="2785Bw">
-      <property role="TrG5h" value="object" />
-      <property role="h6B3Y" value="1" />
-      <ref role="KGglo" node="4bypX55x4F5" resolve="Invoerobject" />
-      <ref role="1fpn6W" node="4bypX55x4pB" resolve="object" />
-    </node>
-    <node concept="KB4bO" id="4bypX55x4Zz" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="gehuurdObject" />
-      <property role="3cd6q_" value="gehuurdeObjecten" />
-      <ref role="KGglo" node="4bypX55x4F5" resolve="Invoerobject" />
-      <ref role="1fpn6W" node="4bypX55x4YF" resolve="gehuurd object" />
-    </node>
-  </node>
-  <node concept="2785BU" id="4bypX55x511">
-    <property role="TrG5h" value="Uitvoermens" />
-    <ref role="1Ig6_r" node="4bypX55x4jd" resolve="Mens" />
-    <node concept="1IHXn0" id="4bypX55x517" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" node="4bypX55x4jA" resolve="naam" />
-    </node>
-    <node concept="1IHXn0" id="4bypX55x51b" role="2785Bw">
-      <ref role="1IJyWM" node="4bypX55x4ke" resolve="leeftijd" />
-    </node>
-    <node concept="3fcF_K" id="4bypX55x5x8" role="2785Bw">
-      <ref role="3fi62A" node="4bypX55x55d" resolve="volwassen" />
-    </node>
-    <node concept="1IHXn0" id="4bypX55x5xe" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" node="4bypX55x58V" resolve="aantal objecten in bezit" />
-    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKF" role="1HAOa1" />
   </node>
 </model>
 

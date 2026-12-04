@@ -9,6 +9,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -113,7 +116,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -127,6 +130,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="6943599237798301884" name="servicespraak.structure.IdentificerendBerichtVeld" flags="ng" index="2JY8Sb">
         <child id="6943599237798386836" name="datatype" index="2JYs8z" />
@@ -150,24 +156,9 @@
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
-  <node concept="2785BV" id="61sBFvfYRWJ">
-    <property role="TrG5h" value="Persoonin" />
-    <property role="3GE5qa" value="in" />
-    <ref role="1Ig6_r" node="61sBFvfYSBE" resolve="persoon" />
-    <node concept="2JY8Sb" id="61sBFvfYSHy" role="2785Bw">
-      <property role="TrG5h" value="naam" />
-      <node concept="2R$z7" id="61sBFvfYSHA" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-    <node concept="1IH5HN" id="180rIYkT_Qt" role="2785Bw">
-      <property role="TrG5h" value="geboortedatum" />
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" node="180rIYkT_PB" resolve="geboortedatum" />
-    </node>
-  </node>
   <node concept="2bv6Cm" id="61sBFvfYScY">
     <property role="TrG5h" value="Niet-Hierarchisch" />
     <node concept="2bvS6$" id="61sBFvgiFud" role="2bv6Cn">
@@ -253,70 +244,6 @@
     </node>
     <node concept="1uxNW$" id="61sBFvgiAXq" role="2bv6Cn" />
   </node>
-  <node concept="2785BU" id="61sBFvgi_Zi">
-    <property role="TrG5h" value="Persoonuit" />
-    <property role="3GE5qa" value="uit" />
-    <ref role="1Ig6_r" node="61sBFvfYSBE" resolve="persoon" />
-    <node concept="2JY8Sb" id="61sBFvgiAfz" role="2785Bw">
-      <property role="TrG5h" value="naam" />
-      <node concept="2R$z7" id="61sBFvgiAfL" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-    <node concept="KBdxu" id="61sBFvgmwhj" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="vereniging" />
-      <property role="3cd6q_" value="verenigingenUit" />
-      <ref role="KGglo" node="61sBFvgjYvd" resolve="Vereniginguit" />
-      <ref role="1fpn6W" node="61sBFvfYSCD" resolve="vereniging" />
-    </node>
-  </node>
-  <node concept="2785BV" id="61sBFvgiAht">
-    <property role="TrG5h" value="Vereniginginref" />
-    <property role="3GE5qa" value="in" />
-    <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
-    <node concept="2JY8Sb" id="61sBFvgiA$2" role="2785Bw">
-      <property role="TrG5h" value="naam" />
-      <node concept="2R$z7" id="61sBFvgiA$g" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="61sBFvgiACd">
-    <property role="TrG5h" value="Verenigingin" />
-    <property role="3GE5qa" value="in" />
-    <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
-    <node concept="2JY8Sb" id="61sBFvgiAUM" role="2785Bw">
-      <property role="TrG5h" value="naam" />
-      <node concept="2R$z7" id="61sBFvgiBlO" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-    <node concept="KB4bO" id="61sBFvgiB2E" role="2785Bw">
-      <property role="TrG5h" value="voorzitter" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="61sBFvgiB2Z" resolve="Persooninref" />
-      <ref role="1fpn6W" node="61sBFvgiAX3" resolve="voorzitter" />
-    </node>
-    <node concept="KB4bO" id="61sBFvgjY5v" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="lid" />
-      <property role="3cd6q_" value="leden" />
-      <ref role="KGglo" node="61sBFvgiB2Z" resolve="Persooninref" />
-      <ref role="1fpn6W" node="61sBFvfYSCC" resolve="lid" />
-    </node>
-  </node>
-  <node concept="2785BV" id="61sBFvgiB2Z">
-    <property role="TrG5h" value="Persooninref" />
-    <property role="3GE5qa" value="in" />
-    <ref role="1Ig6_r" node="61sBFvfYSBE" resolve="persoon" />
-    <node concept="2JY8Sb" id="61sBFvgiBko" role="2785Bw">
-      <property role="TrG5h" value="naam" />
-      <node concept="2R$z7" id="61sBFvgiBk$" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-  </node>
   <node concept="2kTx5H" id="61sBFvgiF7x">
     <property role="TrG5h" value="verenigingsleven" />
     <property role="2R2JXj" value="vpv" />
@@ -324,14 +251,7 @@
     <property role="1CIKbk" value="rsverenigingsleven" />
     <property role="3jS_BH" value="http://example.org" />
     <property role="1CIKbG" value="https://service.example.org/Verenigingsleven" />
-    <node concept="3AW6rv" id="180rIYm961l" role="21XpMX">
-      <node concept="1EDDdA" id="180rIYm962p" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="2R$z7" id="180rIYm962S" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA7s4" resolve="verenigingsleven mappings" />
     <node concept="2xwknM" id="692EwaiMMZs" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsverenigingsleven" />
@@ -355,45 +275,6 @@
       </node>
       <node concept="17AEQp" id="4xKWB0uLH$" role="2dhVIB">
         <ref role="17AE6y" node="4xKWB0uLFf" resolve="wereldflow" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="61sBFvgiG60">
-    <property role="TrG5h" value="Wereldin" />
-    <property role="20Qo_P" value="true" />
-    <property role="3GE5qa" value="in" />
-    <ref role="1Ig6_r" node="61sBFvgiFud" resolve="wereld" />
-    <node concept="KB4bO" id="61sBFvgiGnp" role="2785Bw">
-      <property role="TrG5h" value="persoon" />
-      <ref role="KGglo" node="61sBFvfYRWJ" resolve="Persoonin" />
-      <ref role="1fpn6W" node="61sBFvgiFvi" resolve="persoon" />
-    </node>
-    <node concept="KB4bO" id="61sBFvgiGnJ" role="2785Bw">
-      <property role="TrG5h" value="vereniging" />
-      <ref role="KGglo" node="61sBFvgiACd" resolve="Verenigingin" />
-      <ref role="1fpn6W" node="61sBFvgiFxe" resolve="vereniging" />
-    </node>
-  </node>
-  <node concept="2785BU" id="61sBFvgjYdu">
-    <property role="TrG5h" value="Werelduit" />
-    <property role="3GE5qa" value="uit" />
-    <ref role="1Ig6_r" node="61sBFvgiFud" resolve="wereld" />
-    <node concept="KBdxu" id="61sBFvgjYuR" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="persoon" />
-      <property role="3cd6q_" value="personenUit" />
-      <ref role="KGglo" node="61sBFvgi_Zi" resolve="Persoonuit" />
-      <ref role="1fpn6W" node="61sBFvgiFvi" resolve="persoon" />
-    </node>
-  </node>
-  <node concept="2785BU" id="61sBFvgjYvd">
-    <property role="TrG5h" value="Vereniginguit" />
-    <property role="3GE5qa" value="uit" />
-    <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
-    <node concept="2JY8Sb" id="61sBFvgjYMU" role="2785Bw">
-      <property role="TrG5h" value="naam" />
-      <node concept="2R$z7" id="180rIYmf5Fm" role="2JYs8z">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>
@@ -513,6 +394,143 @@
   </node>
   <node concept="3Uzm6G" id="4xKWB0uLFf">
     <property role="TrG5h" value="wereldflow" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7s4">
+    <property role="TrG5h" value="verenigingsleven mappings" />
+    <node concept="2785BV" id="61sBFvfYRWJ" role="1HAOa1">
+      <property role="TrG5h" value="Persoonin" />
+      <property role="3GE5qa" value="in" />
+      <ref role="1Ig6_r" node="61sBFvfYSBE" resolve="persoon" />
+      <node concept="2JY8Sb" id="61sBFvfYSHy" role="2785Bw">
+        <property role="TrG5h" value="naam" />
+        <node concept="2R$z7" id="61sBFvfYSHA" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="180rIYkT_Qt" role="2785Bw">
+        <property role="TrG5h" value="geboortedatum" />
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" node="180rIYkT_PB" resolve="geboortedatum" />
+      </node>
+    </node>
+    <node concept="2785BU" id="61sBFvgi_Zi" role="1HAOa1">
+      <property role="TrG5h" value="Persoonuit" />
+      <property role="3GE5qa" value="uit" />
+      <ref role="1Ig6_r" node="61sBFvfYSBE" resolve="persoon" />
+      <node concept="2JY8Sb" id="61sBFvgiAfz" role="2785Bw">
+        <property role="TrG5h" value="naam" />
+        <node concept="2R$z7" id="61sBFvgiAfL" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+      <node concept="KBdxu" id="61sBFvgmwhj" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="vereniging" />
+        <property role="3cd6q_" value="verenigingenUit" />
+        <ref role="KGglo" node="61sBFvgjYvd" resolve="Vereniginguit" />
+        <ref role="1fpn6W" node="61sBFvfYSCD" resolve="vereniging" />
+      </node>
+    </node>
+    <node concept="2785BV" id="61sBFvgiACd" role="1HAOa1">
+      <property role="TrG5h" value="Verenigingin" />
+      <property role="3GE5qa" value="in" />
+      <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
+      <node concept="2JY8Sb" id="61sBFvgiAUM" role="2785Bw">
+        <property role="TrG5h" value="naam" />
+        <node concept="2R$z7" id="61sBFvgiBlO" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+      <node concept="KB4bO" id="61sBFvgiB2E" role="2785Bw">
+        <property role="TrG5h" value="voorzitter" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="61sBFvgiB2Z" resolve="Persooninref" />
+        <ref role="1fpn6W" node="61sBFvgiAX3" resolve="voorzitter" />
+      </node>
+      <node concept="KB4bO" id="61sBFvgjY5v" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="lid" />
+        <property role="3cd6q_" value="leden" />
+        <ref role="KGglo" node="61sBFvgiB2Z" resolve="Persooninref" />
+        <ref role="1fpn6W" node="61sBFvfYSCC" resolve="lid" />
+      </node>
+    </node>
+    <node concept="2785BV" id="61sBFvgiB2Z" role="1HAOa1">
+      <property role="TrG5h" value="Persooninref" />
+      <property role="3GE5qa" value="in" />
+      <ref role="1Ig6_r" node="61sBFvfYSBE" resolve="persoon" />
+      <node concept="2JY8Sb" id="61sBFvgiBko" role="2785Bw">
+        <property role="TrG5h" value="naam" />
+        <node concept="2R$z7" id="61sBFvgiBk$" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="2785BV" id="61sBFvgiG60" role="1HAOa1">
+      <property role="TrG5h" value="Wereldin" />
+      <property role="20Qo_P" value="true" />
+      <property role="3GE5qa" value="in" />
+      <ref role="1Ig6_r" node="61sBFvgiFud" resolve="wereld" />
+      <node concept="KB4bO" id="61sBFvgiGnp" role="2785Bw">
+        <property role="TrG5h" value="persoon" />
+        <ref role="KGglo" node="61sBFvfYRWJ" resolve="Persoonin" />
+        <ref role="1fpn6W" node="61sBFvgiFvi" resolve="persoon" />
+      </node>
+      <node concept="KB4bO" id="61sBFvgiGnJ" role="2785Bw">
+        <property role="TrG5h" value="vereniging" />
+        <ref role="KGglo" node="61sBFvgiACd" resolve="Verenigingin" />
+        <ref role="1fpn6W" node="61sBFvgiFxe" resolve="vereniging" />
+      </node>
+    </node>
+    <node concept="2785BU" id="61sBFvgjYdu" role="1HAOa1">
+      <property role="TrG5h" value="Werelduit" />
+      <property role="3GE5qa" value="uit" />
+      <ref role="1Ig6_r" node="61sBFvgiFud" resolve="wereld" />
+      <node concept="KBdxu" id="61sBFvgjYuR" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="persoon" />
+        <property role="3cd6q_" value="personenUit" />
+        <ref role="KGglo" node="61sBFvgi_Zi" resolve="Persoonuit" />
+        <ref role="1fpn6W" node="61sBFvgiFvi" resolve="persoon" />
+      </node>
+    </node>
+    <node concept="2785BU" id="61sBFvgjYvd" role="1HAOa1">
+      <property role="TrG5h" value="Vereniginguit" />
+      <property role="3GE5qa" value="uit" />
+      <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
+      <node concept="2JY8Sb" id="61sBFvgjYMU" role="2785Bw">
+        <property role="TrG5h" value="naam" />
+        <node concept="2R$z7" id="180rIYmf5Fm" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiLl" role="1HAOa1">
+      <node concept="3AW6rv" id="180rIYm961l" role="_mLmy">
+        <node concept="1EDDdA" id="180rIYm962p" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+        </node>
+        <node concept="2R$z7" id="180rIYm962S" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXElI/date" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLn" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7s5">
+    <property role="TrG5h" value="mappings" />
+    <node concept="2785BV" id="61sBFvgiAht" role="1HAOa1">
+      <property role="TrG5h" value="Vereniginginref" />
+      <property role="3GE5qa" value="in" />
+      <ref role="1Ig6_r" node="61sBFvfYSBW" resolve="vereniging" />
+      <node concept="2JY8Sb" id="61sBFvgiA$2" role="2785Bw">
+        <property role="TrG5h" value="naam" />
+        <node concept="2R$z7" id="61sBFvgiA$g" role="2JYs8z">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLm" role="1HAOa1" />
   </node>
 </model>
 

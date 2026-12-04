@@ -16,6 +16,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="7850059172684106637" name="regelspraak.structure.Afronden" flags="ng" index="29kKyO">
@@ -134,9 +137,6 @@
       </concept>
     </language>
     <language id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak">
-      <concept id="7010317595069378443" name="servicespraak.structure.MappedEnumTypeRef" flags="ng" index="21z$$Y">
-        <reference id="7010317595069378444" name="datatype" index="21z$$T" />
-      </concept>
       <concept id="7010317595068409989" name="servicespraak.structure.Enumeratiemapping" flags="ng" index="21W8SK">
         <reference id="7010317595068409990" name="domein" index="21W8SN" />
         <child id="7010317595068443454" name="waardeMapping" index="21W0Qb" />
@@ -180,8 +180,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692076" name="namespacePrefix" index="1CIKbz" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
-        <child id="3470082797177933968" name="datatype" index="2P2lV" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="8244924399861867440" name="servicespraak.structure.ParameterSetRef" flags="ng" index="2nR7yY">
@@ -201,6 +200,9 @@
         <child id="2486720710073429038" name="paramset" index="2x2ztx" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -237,6 +239,7 @@
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -255,65 +258,13 @@
       </concept>
     </language>
   </registry>
-  <node concept="2785BV" id="7CG9sYRT7a$">
-    <property role="TrG5h" value="Sombericht" />
-    <ref role="1Ig6_r" to="lh9b:iGG3mnaPll" resolve="rekensom" />
-    <node concept="1IH5HN" id="iGG3mnaPti" role="2785Bw">
-      <property role="TrG5h" value="arg1" />
-      <ref role="1IJyWM" to="lh9b:iGG3mnaPlG" resolve="term1" />
-    </node>
-    <node concept="1IH5HN" id="iGG3mnaPto" role="2785Bw">
-      <property role="TrG5h" value="arg2" />
-      <ref role="1IJyWM" to="lh9b:iGG3mnaPnt" resolve="term2" />
-      <node concept="1EQTEq" id="26u9bJfpe2_" role="1IwI06">
-        <property role="3e6Tb2" value="42" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="5zxIGKOmQ$j">
-    <property role="TrG5h" value="Resultaat" />
-    <ref role="1Ig6_r" to="lh9b:iGG3mnaPll" resolve="rekensom" />
-    <node concept="1IHXn0" id="iGG3mnaPtx" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" to="lh9b:iGG3mnaPqF" resolve="som" />
-    </node>
-  </node>
-  <node concept="21W8SK" id="659DFnwN9Uf">
-    <property role="TrG5h" value="Indicatie" />
-    <ref role="21W8SN" to="lh9b:659DFnwNa3G" resolve="Indicatie" />
-    <node concept="21W8SX" id="659DFnwNa81" role="21W0Qb">
-      <property role="3pANFR" value="J" />
-      <ref role="21W8SW" to="lh9b:659DFnwNa6N" resolve="wel" />
-    </node>
-    <node concept="21W8SX" id="659DFnwNa8n" role="21W0Qb">
-      <property role="3pANFR" value="N" />
-      <ref role="21W8SW" to="lh9b:659DFnwNa7f" resolve="niet" />
-    </node>
-    <node concept="2R$z7" id="6MpaocakF$X" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
-    </node>
-  </node>
-  <node concept="2785BV" id="2Jc1sTuHfVb">
-    <property role="TrG5h" value="Parameters" />
-    <node concept="KHk8S" id="2Jc1sTuHfVc" role="2785Bw">
-      <property role="TrG5h" value="booleanparameteronwaar" />
-      <ref role="3OFCKU" to="lh9b:4G9oS6RQts3" resolve="BooleanParameterOnwaar" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="785x_zVIKbS">
     <property role="TrG5h" value="rekenjaarservice" />
     <property role="2R2JXj" value="rjs" />
     <property role="2R2JWx" value="rjs" />
     <property role="3jS_BH" value="http://example.org/ReJaSe" />
     <property role="1CIKbG" value="https://service.example.org/Rekenjaarservice" />
-    <node concept="3AW6rv" id="6Ylaq4fwx_$" role="21XpMX">
-      <node concept="1EDDeX" id="6Ylaq4fwx__" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="6Ylaq4fwx_A" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA61a" resolve="rekenjaarservice mappings" />
     <node concept="2xwknM" id="692EwaiMMY0" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsrekenjaarservice" />
@@ -338,28 +289,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="785x_zVIKef">
-    <property role="TrG5h" value="Rekenjaarin" />
-    <ref role="1Ig6_r" to="lh9b:nDGAovbkzL" resolve="BelastingJaarTestData" />
-    <node concept="1IH5HN" id="785x_zVIKei" role="2785Bw">
-      <property role="TrG5h" value="bjfixedin" />
-      <ref role="1IJyWM" to="lh9b:nDGAovbkBC" resolve="bjFixedIn" />
-    </node>
-  </node>
-  <node concept="2785BU" id="785x_zVIKey">
-    <property role="TrG5h" value="Rekenjaaruit" />
-    <ref role="1Ig6_r" to="lh9b:nDGAovbkzL" resolve="BelastingJaarTestData" />
-    <node concept="1IHXn0" id="785x_zVIKn2" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:785x_zVIKgm" resolve="bjMinUit" />
-    </node>
-    <node concept="1IHXn0" id="5AoT_BqknTv" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:5AoT_Bqk4M8" resolve="bjPlusUit" />
-    </node>
-    <node concept="1IHXn0" id="785x_zVIKeJ" role="2785Bw">
-      <property role="TrG5h" value="bjwaardeuit" />
-      <ref role="1IJyWM" to="lh9b:nDGAovbk$C" resolve="bjWaarde" />
-    </node>
-  </node>
   <node concept="3MLgNT" id="4tqDviaaFje">
     <property role="TrG5h" value="NumsMetEenheidFlow" />
     <node concept="1Fci4u" id="4tqDviaaFjf" role="1Fci2$">
@@ -368,23 +297,6 @@
     </node>
     <node concept="3_kdyS" id="3DPnffTvv19" role="2OPmT2">
       <ref role="Qu8KH" to="lh9b:5j9VKD7_Wek" resolve="Rekening" />
-    </node>
-  </node>
-  <node concept="2785BV" id="3k03OkiiUsr">
-    <property role="TrG5h" value="Delingdoornulin" />
-    <ref role="1Ig6_r" to="lh9b:4sGtn6E0HbE" resolve="DelenObject" />
-    <node concept="1IH5HN" id="3k03OkiiUss" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:4sGtn6E0HbS" resolve="somVanEenDerdesABS" />
-      <node concept="1EQTEq" id="3k03OkiiUsu" role="1IwI06">
-        <property role="3e6Tb2" value="0" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="3k03OkiiUsG">
-    <property role="TrG5h" value="Delingdoornuluit" />
-    <ref role="1Ig6_r" to="lh9b:4sGtn6E0HbE" resolve="DelenObject" />
-    <node concept="1IHXn0" id="3k03OkiiUsH" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:4sGtn6E2F2J" resolve="somVanEenDerdes" />
     </node>
   </node>
   <node concept="3MLgNT" id="3k03OkiiUsJ">
@@ -408,14 +320,7 @@
     <property role="2R2JWx" value="dldn" />
     <property role="1CIKbz" value="alef" />
     <property role="3jS_BH" value="https://example.org" />
-    <node concept="3AW6rv" id="6Ylaq4fwx_P" role="21XpMX">
-      <node concept="1EDDeX" id="6Ylaq4fwx_Q" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="2R$z7" id="6Ylaq4fwx_R" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq6bs/double" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA61b" resolve="delendoornulservice mappings" />
     <node concept="2xwknM" id="692EwaiMMY1" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdelendoornulservice" />
@@ -448,20 +353,7 @@
     <property role="2R2JWx" value="def" />
     <property role="3jS_BH" value="http://abc.def.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Datumformatservice" />
-    <node concept="3AW6rv" id="7eAbk7ZBnXN" role="21XpMX">
-      <node concept="2R$z7" id="7eAbk7ZBnZ$" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-      <node concept="1EDDeX" id="5D48PNlX_mz" role="3AW66m">
-        <property role="3GST$d" value="0" />
-        <node concept="PwxsY" id="5D48PNlX_mx" role="PyN7z">
-          <node concept="Pwxi7" id="5D48PNlX_my" role="Pwxi2">
-            <property role="Pwxi6" value="1" />
-            <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
-          </node>
-        </node>
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA61c" resolve="datumformatservice mappings" />
     <node concept="2xwknM" id="692EwaiMMY3" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsdatumformatservice" />
@@ -481,26 +373,6 @@
         <property role="TrG5h" value="resultaat" />
         <property role="h6B3z" value="1" />
         <ref role="KGglo" node="12bKpblNKke" resolve="Datumresultaat" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="12bKpblNKh$">
-    <property role="3GE5qa" value="datumformatmigratie" />
-    <property role="TrG5h" value="Datummetduur" />
-    <ref role="1Ig6_r" to="lh9b:12bKpblNKaX" resolve="Periode" />
-    <node concept="1IH5HN" id="12bKpblNKh_" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:12bKpblNKbn" resolve="begindatum" />
-    </node>
-    <node concept="1IH5HN" id="12bKpblNKhE" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:12bKpblNKfQ" resolve="duur" />
-      <node concept="1EQTEq" id="5D48PNlX_mA" role="1IwI06">
-        <property role="3e6Tb2" value="0" />
-        <node concept="PwxsY" id="5D48PNlX_m$" role="1jdwn1">
-          <node concept="Pwxi7" id="5D48PNlX_m_" role="Pwxi2">
-            <property role="Pwxi6" value="1" />
-            <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
-          </node>
-        </node>
       </node>
     </node>
   </node>
@@ -559,43 +431,13 @@
       <ref role="Qu8KH" to="lh9b:12bKpblNKaX" resolve="Periode" />
     </node>
   </node>
-  <node concept="2785BU" id="12bKpblNKke">
-    <property role="3GE5qa" value="datumformatmigratie" />
-    <property role="TrG5h" value="Datumresultaat" />
-    <ref role="1Ig6_r" to="lh9b:12bKpblNKaX" resolve="Periode" />
-    <node concept="1IHXn0" id="12bKpblNKkf" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:12bKpblNKcR" resolve="einddatum" />
-    </node>
-  </node>
-  <node concept="21W8SK" id="3zn7YmwOc$q">
-    <property role="TrG5h" value="Mapping_OKNOK" />
-    <ref role="21W8SN" to="lh9b:2Iewcf5WWRy" resolve="OKNOK" />
-    <node concept="21W8SX" id="3zn7YmwOc$x" role="21W0Qb">
-      <property role="3pANFR" value="true" />
-      <ref role="21W8SW" to="lh9b:2Iewcf5WWS9" resolve="OK" />
-    </node>
-    <node concept="21W8SX" id="3zn7YmwOc$y" role="21W0Qb">
-      <property role="3pANFR" value="false" />
-      <ref role="21W8SW" to="lh9b:2Iewcf5WWSt" resolve="not_OK" />
-    </node>
-    <node concept="2R$z7" id="6MpaocakF$Y" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDSJ/boolean" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="4JrpPWstUNR">
     <property role="TrG5h" value="rekendatumservice" />
     <property role="2R2JXj" value="rds" />
     <property role="2R2JWx" value="rds" />
     <property role="3jS_BH" value="http://example.org/ReDaSe" />
     <property role="1CIKbG" value="https://service.example.org/Rekendatumservice" />
-    <node concept="3AW6rv" id="6Ylaq4fwxAk" role="21XpMX">
-      <node concept="1EDDeX" id="6Ylaq4fwxAl" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="6Ylaq4fwxAm" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA61d" resolve="rekendatumservice mappings" />
     <node concept="2xwknM" id="692EwaiMMY4" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="2xx_q2" value="geefRekendatumTerug" />
@@ -624,32 +466,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="4JrpPWsvAwE">
-    <property role="TrG5h" value="Rekendatumobjectuit" />
-    <ref role="1Ig6_r" to="lh9b:4JrpPWstUPk" resolve="RekendatumObject" />
-    <node concept="1IHXn0" id="4JrpPWsvAwF" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:4JrpPWstUPK" resolve="rekendatum" />
-    </node>
-    <node concept="1IHXn0" id="4JrpPWsvAwK" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:4JrpPWstURr" resolve="rekenjaar" />
-    </node>
-    <node concept="KBdxu" id="7_INmBZr8MV" role="2785Bw">
-      <property role="TrG5h" value="ongebruikt" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="7_INmBZr8Nz" resolve="Ongebruiktuit" />
-      <ref role="1fpn6W" to="lh9b:7_INmBZr8JU" resolve="ongebruikt" />
-    </node>
-  </node>
-  <node concept="2785BV" id="4JrpPWsyoVr">
-    <property role="TrG5h" value="Rekendatumobjectin" />
-    <ref role="1Ig6_r" to="lh9b:4JrpPWstUPk" resolve="RekendatumObject" />
-    <node concept="KB4bO" id="7_INmBZr8IK" role="2785Bw">
-      <property role="TrG5h" value="ongebruikt" />
-      <property role="h6B3z" value="1" />
-      <ref role="1fpn6W" to="lh9b:7_INmBZr8JU" resolve="ongebruikt" />
-      <ref role="KGglo" node="7_INmBZr8L2" resolve="Ongebruiktin" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="23dbsKQr3Lq">
     <property role="TrG5h" value="katenboxservice" />
     <property role="2R2JXj" value="kat" />
@@ -657,6 +473,7 @@
     <property role="1CIKbz" value="alef" />
     <property role="3jS_BH" value="http://kat.box.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Katenboxservice" />
+    <ref role="3MXCSl" node="3zubJMJA61e" resolve="katenboxservice mappings" />
     <node concept="2xwknM" id="692EwaiMMY6" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rskatenboxservice" />
@@ -677,39 +494,6 @@
         <property role="h6B3z" value="1" />
         <ref role="KGglo" node="23dbsKQr3LE" resolve="Katuit" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="23dbsKQr3LA">
-    <property role="TrG5h" value="Katin" />
-    <ref role="1Ig6_r" to="lh9b:23dbsKQr3FQ" resolve="Kat" />
-    <node concept="1IH5HN" id="23dbsKQr3LB" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" to="lh9b:23dbsKQr3G3" resolve="leeftErvoor" />
-    </node>
-    <node concept="1IH5HN" id="23dbsKQr8i2" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr899" resolve="FalseIn" />
-    </node>
-    <node concept="1IH5HN" id="23dbsKQr8if" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr897" resolve="TrueIn" />
-    </node>
-  </node>
-  <node concept="2785BU" id="23dbsKQr3LE">
-    <property role="TrG5h" value="Katuit" />
-    <ref role="1Ig6_r" to="lh9b:23dbsKQr3FQ" resolve="Kat" />
-    <node concept="1IHXn0" id="23dbsKQr3LF" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr3ME" resolve="leeftErna" />
-    </node>
-    <node concept="1IHXn0" id="23dbsKQr7S1" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr7lA" resolve="Onwaar" />
-    </node>
-    <node concept="1IHXn0" id="23dbsKQr7Se" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr7iI" resolve="Waar" />
-    </node>
-    <node concept="1IHXn0" id="23dbsKQr878" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr7zS" resolve="FalseUit" />
-    </node>
-    <node concept="1IHXn0" id="23dbsKQr87t" role="2785Bw">
-      <ref role="1IJyWM" to="lh9b:23dbsKQr7uB" resolve="TrueUit" />
     </node>
   </node>
   <node concept="3MLgNT" id="23dbsKQr43f">
@@ -733,6 +517,7 @@
     <property role="2R2JWx" value="def" />
     <property role="3jS_BH" value="http://def.example.org/abc" />
     <property role="1CIKbG" value="https://service.example.org/Modern" />
+    <ref role="3MXCSl" node="3zubJMJA61f" resolve="modern mappings" />
     <node concept="2xwknM" id="692EwaiMMY7" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsmodern" />
@@ -757,22 +542,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="yiSfuaSrVk">
-    <property role="TrG5h" value="Modern" />
-    <property role="3GE5qa" value="datumtijd" />
-    <ref role="1Ig6_r" to="wmcm:yiSfuaSrOg" resolve="Wereld" />
-    <node concept="1IHXn0" id="ZY2AZkMCM3" role="2785Bw">
-      <ref role="1IJyWM" to="wmcm:ZY2AZkMzBm" resolve="modern" />
-    </node>
-  </node>
-  <node concept="2785BV" id="yiSfuaSrV9">
-    <property role="TrG5h" value="Tijd" />
-    <property role="3GE5qa" value="datumtijd" />
-    <ref role="1Ig6_r" to="wmcm:yiSfuaSrOg" resolve="Wereld" />
-    <node concept="1IH5HN" id="yiSfuaSrVa" role="2785Bw">
-      <ref role="1IJyWM" to="wmcm:yiSfuaSrOF" resolve="tijd" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="30CduGNAp1r">
     <property role="TrG5h" value="servicemetdatatypemappings" />
     <property role="1CIKbz" value="dtms" />
@@ -781,113 +550,7 @@
     <property role="2R2JWx" value="abc" />
     <property role="3jS_BH" value="http://abc.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Servicemetdatatypemappings" />
-    <node concept="21z$$Y" id="6sHBsOBACJS" role="21XpMX">
-      <ref role="21z$$T" node="6sHBsOBACFT" resolve="Indicatie" />
-    </node>
-    <node concept="2OB35" id="30CduGNApm6" role="2P2lV">
-      <property role="TrG5h" value="bedrag" />
-      <node concept="3ytzF" id="3bLHA7jUlrN" role="2OxYR">
-        <property role="3ytzC" value="10" />
-        <property role="3ytzJ" value="3" />
-      </node>
-      <node concept="2R$z7" id="7Kt6HBmsyTb" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-    </node>
-    <node concept="2OB35" id="Fm4AN1EnWg" role="2P2lV">
-      <property role="TrG5h" value="posBedrag" />
-      <node concept="3ytzF" id="9VpsLOG69K" role="2OxYR">
-        <property role="3ytzC" value="8" />
-        <property role="3ytzJ" value="1" />
-      </node>
-      <node concept="2O_A8" id="Fm4AN1Eotv" role="2OxYR">
-        <node concept="1EQTEq" id="1$DRb44J02H" role="3z9R2">
-          <property role="3e6Tb2" value="0" />
-        </node>
-        <node concept="1EQTEq" id="79rggf$CVbE" role="3z9IK">
-          <property role="3e6Tb2" value="100" />
-        </node>
-      </node>
-      <node concept="3x25J3" id="Fm4AN1Eoh4" role="2Evv_c">
-        <ref role="3x24DM" node="30CduGNApm6" resolve="bedrag" />
-      </node>
-    </node>
-    <node concept="2OB35" id="3bLHA7jYtib" role="2P2lV">
-      <property role="TrG5h" value="code" />
-      <node concept="2RTv9" id="3bLHA7k9NL9" role="2OxYR">
-        <property role="2RZIm" value="2" />
-        <property role="2RZMS" value="0" />
-      </node>
-      <node concept="1sFm6q" id="7iloC4Ce9WA" role="2OxYR">
-        <property role="1sFm72" value="X[0-9]{2}" />
-      </node>
-      <node concept="2R$z7" id="3bLHA7kdP2W" role="2Evv_c">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7FaqhRaB1Nb" role="21XpMX">
-      <node concept="1EDDfm" id="7FaqhRaB1VC" role="3AW66m">
-        <ref role="1EDDfl" node="Ur2IQI8aP4" resolve="bedrag" />
-      </node>
-      <node concept="3x25J3" id="7FaqhRaB1Pw" role="2KWIQ6">
-        <ref role="3x24DM" node="30CduGNApm6" resolve="bedrag" />
-      </node>
-      <node concept="3AXYWi" id="7FaqhRaB25Q" role="3ASdHf">
-        <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7FaqhRaB2ou" role="21XpMX">
-      <node concept="1EDDfm" id="7FaqhRaB2B6" role="3AW66m">
-        <ref role="1EDDfl" node="Ur2IQI_abI" resolve="positiefBedrag" />
-      </node>
-      <node concept="3x25J3" id="7FaqhRaB2qU" role="2KWIQ6">
-        <ref role="3x24DM" node="Fm4AN1EnWg" resolve="posBedrag" />
-      </node>
-      <node concept="3AXYWi" id="1$DRb44NnoL" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="2W6iFUkT_t6" role="21XpMX">
-      <node concept="1EDDfm" id="2W6iFUkT_tC" role="3AW66m">
-        <ref role="1EDDfl" node="2W6iFUkSI_W" resolve="tussenresultaat" />
-      </node>
-      <node concept="3AXYWi" id="2W6iFUkVfpt" role="3ADB16">
-        <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
-      </node>
-      <node concept="3x25J3" id="7eAbk7Zm8I_" role="2KWIQ6">
-        <ref role="3x24DM" node="7eAbk7Zm8Au" resolve="beperkt" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="29EvHh2ne6W" role="21XpMX">
-      <node concept="THod0" id="29EvHh2nehP" role="3AW66m" />
-      <node concept="3x25J3" id="29EvHh2ne7z" role="2KWIQ6">
-        <ref role="3x24DM" node="3bLHA7jYtib" resolve="code" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="6Ylaq4fwx_j" role="21XpMX">
-      <node concept="1EDDeX" id="6Ylaq4fwx_k" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="6Ylaq4fwx_l" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
-    <node concept="2OB35" id="7eAbk7Zm8Au" role="2P2lV">
-      <property role="TrG5h" value="beperkt" />
-      <node concept="2R$z7" id="7eAbk7Zm8FB" role="2Evv_c">
-        <property role="2RIz2" value="9VpsLPq6jJ/integer" />
-      </node>
-      <node concept="2O_A8" id="7eAbk7Zm8Nl" role="2OxYR">
-        <property role="2ODEt" value="true" />
-        <property role="2OC11" value="true" />
-        <node concept="1EQTEq" id="7eAbk7Zm8Qs" role="3z9R2">
-          <property role="3e6Tb2" value="-999999999999999999" />
-        </node>
-        <node concept="1EQTEq" id="7eAbk7Zm8XB" role="3z9IK">
-          <property role="3e6Tb2" value="999999999999999999" />
-        </node>
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA61g" resolve="servicemetdatatypemappings mappings" />
     <node concept="2xwknM" id="692EwaiMMY8" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsservicemetdatatypemappings" />
@@ -908,44 +571,6 @@
         <property role="h6B3z" value="1" />
         <ref role="KGglo" node="Ur2IQIcBpz" resolve="Persoonuit" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="Ur2IQIbIcl">
-    <property role="TrG5h" value="Persoonin" />
-    <property role="3GE5qa" value="typemappings" />
-    <ref role="1Ig6_r" node="Ur2IQI8pQD" resolve="persoon" />
-    <node concept="1IH5HN" id="Ur2IQId2_q" role="2785Bw">
-      <ref role="1IJyWM" node="Ur2IQI8uRy" resolve="inkomen" />
-      <node concept="1EQTEq" id="1$DRb45qOna" role="1IwI06">
-        <property role="3e6Tb2" value="0" />
-      </node>
-    </node>
-    <node concept="1IH5HN" id="Ur2IQIbOC6" role="2785Bw">
-      <ref role="1IJyWM" node="Ur2IQI8xJA" resolve="geboortedatum" />
-    </node>
-    <node concept="1IH5HN" id="6sHBsOBAHB1" role="2785Bw">
-      <property role="TrG5h" value="aardig" />
-      <ref role="1IJyWM" node="6sHBsOBAHn_" resolve="indicatie aardig" />
-      <node concept="16yQLD" id="6sHBsOBAHBA" role="1IwI06">
-        <ref role="16yCuT" node="6sHBsOBACIy" resolve="ja" />
-      </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="Ur2IQIcBpz">
-    <property role="TrG5h" value="Persoonuit" />
-    <property role="3GE5qa" value="typemappings" />
-    <ref role="1Ig6_r" node="Ur2IQI8pQD" resolve="persoon" />
-    <node concept="1IHXn0" id="Ur2IQIhXaC" role="2785Bw">
-      <ref role="1IJyWM" node="Ur2IQI8BwA" resolve="geboortejaar" />
-    </node>
-    <node concept="1IHXn0" id="Ur2IQIhUjz" role="2785Bw">
-      <ref role="1IJyWM" node="Ur2IQI8uRy" resolve="inkomen" />
-    </node>
-    <node concept="1IHXn0" id="Ur2IQICBT_" role="2785Bw">
-      <ref role="1IJyWM" node="Ur2IQICj53" resolve="gift" />
-    </node>
-    <node concept="1IHXn0" id="2W6iFUkVfv$" role="2785Bw">
-      <ref role="1IJyWM" node="2W6iFUkVfqt" resolve="tussenresultaat" />
     </node>
   </node>
   <node concept="2bQVlO" id="Ur2IQI8L_S">
@@ -1126,31 +751,13 @@
       <ref role="Qu8KH" node="Ur2IQI8pQD" resolve="persoon" />
     </node>
   </node>
-  <node concept="21W8SK" id="6sHBsOBACFT">
-    <property role="3GE5qa" value="typemappings" />
-    <property role="TrG5h" value="Indicatie" />
-    <ref role="21W8SN" node="6sHBsOBACHP" resolve="ja of nee" />
-    <node concept="21W8SX" id="6sHBsOBACJd" role="21W0Qb">
-      <property role="3pANFR" value="true" />
-      <ref role="21W8SW" node="6sHBsOBACIy" resolve="ja" />
-    </node>
-    <node concept="21W8SX" id="6sHBsOBACJe" role="21W0Qb">
-      <property role="3pANFR" value="false" />
-      <ref role="21W8SW" node="6sHBsOBACIN" resolve="nee" />
-    </node>
-    <node concept="2R$z7" id="6sHBsOBACFV" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDSJ/boolean" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="13MBsRMKlh1">
     <property role="TrG5h" value="speciaaltekenindomeinalef3002" />
     <property role="2R2JXj" value="bss" />
     <property role="2R2JWx" value="basis" />
     <property role="3jS_BH" value="http://alef.example.org/3002" />
     <property role="1CIKbG" value="https://service.example.org/Speciaaltekenindomeinalef3002" />
-    <node concept="21z$$Y" id="13MBsRMPgOq" role="21XpMX">
-      <ref role="21z$$T" node="13MBsRMOyYg" resolve="JN" />
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA61h" resolve="speciaaltekenindomeinalef3002 mappings" />
     <node concept="2xwknM" id="692EwaiMMY9" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsspeciaaltekenindomeinalef3002" />
@@ -1180,48 +787,496 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="13MBsRMKlim">
-    <property role="TrG5h" value="Basisin" />
-    <ref role="1Ig6_r" to="lh9b:7s3F85KNWKy" resolve="O3" />
-    <node concept="1IH5HN" id="13MBsRMKli_" role="2785Bw">
-      <property role="TrG5h" value="â" />
-      <ref role="1IJyWM" to="lh9b:3yB9kEYrj$u" resolve="3916" />
+  <node concept="1RZ3w3" id="3zubJMJA619">
+    <property role="TrG5h" value="mappings" />
+    <node concept="2785BV" id="7CG9sYRT7a$" role="1HAOa1">
+      <property role="TrG5h" value="Sombericht" />
+      <ref role="1Ig6_r" to="lh9b:iGG3mnaPll" resolve="rekensom" />
+      <node concept="1IH5HN" id="iGG3mnaPti" role="2785Bw">
+        <property role="TrG5h" value="arg1" />
+        <ref role="1IJyWM" to="lh9b:iGG3mnaPlG" resolve="term1" />
+      </node>
+      <node concept="1IH5HN" id="iGG3mnaPto" role="2785Bw">
+        <property role="TrG5h" value="arg2" />
+        <ref role="1IJyWM" to="lh9b:iGG3mnaPnt" resolve="term2" />
+        <node concept="1EQTEq" id="26u9bJfpe2_" role="1IwI06">
+          <property role="3e6Tb2" value="42" />
+        </node>
+      </node>
     </node>
+    <node concept="2785BU" id="5zxIGKOmQ$j" role="1HAOa1">
+      <property role="TrG5h" value="Resultaat" />
+      <ref role="1Ig6_r" to="lh9b:iGG3mnaPll" resolve="rekensom" />
+      <node concept="1IHXn0" id="iGG3mnaPtx" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" to="lh9b:iGG3mnaPqF" resolve="som" />
+      </node>
+    </node>
+    <node concept="2785BV" id="2Jc1sTuHfVb" role="1HAOa1">
+      <property role="TrG5h" value="Parameters" />
+      <node concept="KHk8S" id="2Jc1sTuHfVc" role="2785Bw">
+        <property role="TrG5h" value="booleanparameteronwaar" />
+        <ref role="3OFCKU" to="lh9b:4G9oS6RQts3" resolve="BooleanParameterOnwaar" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiLY" role="1HAOa1">
+      <node concept="21W8SK" id="659DFnwN9Uf" role="_mLmy">
+        <property role="TrG5h" value="Indicatie" />
+        <ref role="21W8SN" to="lh9b:659DFnwNa3G" resolve="Indicatie" />
+        <node concept="21W8SX" id="659DFnwNa81" role="21W0Qb">
+          <property role="3pANFR" value="J" />
+          <ref role="21W8SW" to="lh9b:659DFnwNa6N" resolve="wel" />
+        </node>
+        <node concept="21W8SX" id="659DFnwNa8n" role="21W0Qb">
+          <property role="3pANFR" value="N" />
+          <ref role="21W8SW" to="lh9b:659DFnwNa7f" resolve="niet" />
+        </node>
+        <node concept="2R$z7" id="6MpaocakF$X" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+      <node concept="21W8SK" id="3zn7YmwOc$q" role="_mLmy">
+        <property role="TrG5h" value="Mapping_OKNOK" />
+        <ref role="21W8SN" to="lh9b:2Iewcf5WWRy" resolve="OKNOK" />
+        <node concept="21W8SX" id="3zn7YmwOc$x" role="21W0Qb">
+          <property role="3pANFR" value="true" />
+          <ref role="21W8SW" to="lh9b:2Iewcf5WWS9" resolve="OK" />
+        </node>
+        <node concept="21W8SX" id="3zn7YmwOc$y" role="21W0Qb">
+          <property role="3pANFR" value="false" />
+          <ref role="21W8SW" to="lh9b:2Iewcf5WWSt" resolve="not_OK" />
+        </node>
+        <node concept="2R$z7" id="6MpaocakF$Y" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiM4" role="1HAOa1" />
   </node>
-  <node concept="2785BU" id="13MBsRMKliD">
-    <property role="TrG5h" value="Basisuit" />
-    <ref role="1Ig6_r" to="lh9b:7s3F85KNWKy" resolve="O3" />
-    <node concept="1IHXn0" id="13MBsRMKliG" role="2785Bw">
-      <property role="TrG5h" value="ã" />
-      <ref role="1IJyWM" to="lh9b:3yB9kEYrj$u" resolve="3916" />
+  <node concept="1RZ3w3" id="3zubJMJA61a">
+    <property role="TrG5h" value="rekenjaarservice mappings" />
+    <node concept="2785BV" id="785x_zVIKef" role="1HAOa1">
+      <property role="TrG5h" value="Rekenjaarin" />
+      <ref role="1Ig6_r" to="lh9b:nDGAovbkzL" resolve="BelastingJaarTestData" />
+      <node concept="1IH5HN" id="785x_zVIKei" role="2785Bw">
+        <property role="TrG5h" value="bjfixedin" />
+        <ref role="1IJyWM" to="lh9b:nDGAovbkBC" resolve="bjFixedIn" />
+      </node>
     </node>
+    <node concept="2785BU" id="785x_zVIKey" role="1HAOa1">
+      <property role="TrG5h" value="Rekenjaaruit" />
+      <ref role="1Ig6_r" to="lh9b:nDGAovbkzL" resolve="BelastingJaarTestData" />
+      <node concept="1IHXn0" id="785x_zVIKn2" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:785x_zVIKgm" resolve="bjMinUit" />
+      </node>
+      <node concept="1IHXn0" id="5AoT_BqknTv" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:5AoT_Bqk4M8" resolve="bjPlusUit" />
+      </node>
+      <node concept="1IHXn0" id="785x_zVIKeJ" role="2785Bw">
+        <property role="TrG5h" value="bjwaardeuit" />
+        <ref role="1IJyWM" to="lh9b:nDGAovbk$C" resolve="bjWaarde" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMb" role="1HAOa1">
+      <node concept="3AW6rv" id="6Ylaq4fwx_$" role="_mLmy">
+        <node concept="1EDDeX" id="6Ylaq4fwx__" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="6Ylaq4fwx_A" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLX" role="1HAOa1" />
   </node>
-  <node concept="21W8SK" id="13MBsRMOyYg">
-    <property role="TrG5h" value="JN" />
-    <ref role="21W8SN" to="lh9b:7s3F85KNXBY" resolve="JaNéé_başìs" />
-    <node concept="2R$z7" id="13MBsRMPgOg" role="2Evv_c">
-      <property role="2RIz2" value="30CduGMXDbm/string" />
+  <node concept="1RZ3w3" id="3zubJMJA61b">
+    <property role="TrG5h" value="delendoornulservice mappings" />
+    <node concept="2785BV" id="3k03OkiiUsr" role="1HAOa1">
+      <property role="TrG5h" value="Delingdoornulin" />
+      <ref role="1Ig6_r" to="lh9b:4sGtn6E0HbE" resolve="DelenObject" />
+      <node concept="1IH5HN" id="3k03OkiiUss" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:4sGtn6E0HbS" resolve="somVanEenDerdesABS" />
+        <node concept="1EQTEq" id="3k03OkiiUsu" role="1IwI06">
+          <property role="3e6Tb2" value="0" />
+        </node>
+      </node>
     </node>
-    <node concept="21W8SX" id="13MBsRMOyYl" role="21W0Qb">
-      <property role="3pANFR" value="Jàë+" />
-      <ref role="21W8SW" to="lh9b:xwHwtvZahR" resolve="Ja_basis" />
+    <node concept="2785BU" id="3k03OkiiUsG" role="1HAOa1">
+      <property role="TrG5h" value="Delingdoornuluit" />
+      <ref role="1Ig6_r" to="lh9b:4sGtn6E0HbE" resolve="DelenObject" />
+      <node concept="1IHXn0" id="3k03OkiiUsH" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:4sGtn6E2F2J" resolve="somVanEenDerdes" />
+      </node>
     </node>
-    <node concept="21W8SX" id="13MBsRMOyYm" role="21W0Qb">
-      <property role="3pANFR" value="Néê-" />
-      <ref role="21W8SW" to="lh9b:7s3F85KNXDl" resolve="Néé_başìs" />
+    <node concept="_mjjl" id="6h58LD4qiMd" role="1HAOa1">
+      <node concept="3AW6rv" id="6Ylaq4fwx_P" role="_mLmy">
+        <node concept="1EDDeX" id="6Ylaq4fwx_Q" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+        </node>
+        <node concept="2R$z7" id="6Ylaq4fwx_R" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq6bs/double" />
+        </node>
+      </node>
     </node>
+    <node concept="1uxNW$" id="6h58LD4qiM9" role="1HAOa1" />
   </node>
-  <node concept="2785BV" id="7_INmBZr8L2">
-    <property role="TrG5h" value="Ongebruiktin" />
-    <ref role="1Ig6_r" to="lh9b:7_INmBZr8KB" resolve="ongebruikt" />
-    <node concept="1IH5HN" id="7_INmBZr8M4" role="2785Bw">
-      <property role="3pKC28" value="true" />
-      <ref role="1IJyWM" to="lh9b:7_INmBZr8Lj" resolve="verplicht" />
+  <node concept="1RZ3w3" id="3zubJMJA61c">
+    <property role="TrG5h" value="datumformatservice mappings" />
+    <node concept="2785BV" id="12bKpblNKh$" role="1HAOa1">
+      <property role="3GE5qa" value="datumformatmigratie" />
+      <property role="TrG5h" value="Datummetduur" />
+      <ref role="1Ig6_r" to="lh9b:12bKpblNKaX" resolve="Periode" />
+      <node concept="1IH5HN" id="12bKpblNKh_" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:12bKpblNKbn" resolve="begindatum" />
+      </node>
+      <node concept="1IH5HN" id="12bKpblNKhE" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:12bKpblNKfQ" resolve="duur" />
+        <node concept="1EQTEq" id="5D48PNlX_mA" role="1IwI06">
+          <property role="3e6Tb2" value="0" />
+          <node concept="PwxsY" id="5D48PNlX_m$" role="1jdwn1">
+            <node concept="Pwxi7" id="5D48PNlX_m_" role="Pwxi2">
+              <property role="Pwxi6" value="1" />
+              <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
+    <node concept="2785BU" id="12bKpblNKke" role="1HAOa1">
+      <property role="3GE5qa" value="datumformatmigratie" />
+      <property role="TrG5h" value="Datumresultaat" />
+      <ref role="1Ig6_r" to="lh9b:12bKpblNKaX" resolve="Periode" />
+      <node concept="1IHXn0" id="12bKpblNKkf" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:12bKpblNKcR" resolve="einddatum" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiM7" role="1HAOa1">
+      <node concept="3AW6rv" id="7eAbk7ZBnXN" role="_mLmy">
+        <node concept="2R$z7" id="7eAbk7ZBnZ$" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+        <node concept="1EDDeX" id="5D48PNlX_mz" role="3AW66m">
+          <property role="3GST$d" value="0" />
+          <node concept="PwxsY" id="5D48PNlX_mx" role="PyN7z">
+            <node concept="Pwxi7" id="5D48PNlX_my" role="Pwxi2">
+              <property role="Pwxi6" value="1" />
+              <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxp" resolve="dag" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiM2" role="1HAOa1" />
   </node>
-  <node concept="2785BU" id="7_INmBZr8Nz">
-    <property role="TrG5h" value="Ongebruiktuit" />
-    <ref role="1Ig6_r" to="lh9b:7_INmBZr8KB" resolve="ongebruikt" />
+  <node concept="1RZ3w3" id="3zubJMJA61d">
+    <property role="TrG5h" value="rekendatumservice mappings" />
+    <node concept="2785BU" id="4JrpPWsvAwE" role="1HAOa1">
+      <property role="TrG5h" value="Rekendatumobjectuit" />
+      <ref role="1Ig6_r" to="lh9b:4JrpPWstUPk" resolve="RekendatumObject" />
+      <node concept="1IHXn0" id="4JrpPWsvAwF" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:4JrpPWstUPK" resolve="rekendatum" />
+      </node>
+      <node concept="1IHXn0" id="4JrpPWsvAwK" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:4JrpPWstURr" resolve="rekenjaar" />
+      </node>
+      <node concept="KBdxu" id="7_INmBZr8MV" role="2785Bw">
+        <property role="TrG5h" value="ongebruikt" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="7_INmBZr8Nz" resolve="Ongebruiktuit" />
+        <ref role="1fpn6W" to="lh9b:7_INmBZr8JU" resolve="ongebruikt" />
+      </node>
+    </node>
+    <node concept="2785BV" id="4JrpPWsyoVr" role="1HAOa1">
+      <property role="TrG5h" value="Rekendatumobjectin" />
+      <ref role="1Ig6_r" to="lh9b:4JrpPWstUPk" resolve="RekendatumObject" />
+      <node concept="KB4bO" id="7_INmBZr8IK" role="2785Bw">
+        <property role="TrG5h" value="ongebruikt" />
+        <property role="h6B3z" value="1" />
+        <ref role="1fpn6W" to="lh9b:7_INmBZr8JU" resolve="ongebruikt" />
+        <ref role="KGglo" node="7_INmBZr8L2" resolve="Ongebruiktin" />
+      </node>
+    </node>
+    <node concept="2785BV" id="7_INmBZr8L2" role="1HAOa1">
+      <property role="TrG5h" value="Ongebruiktin" />
+      <ref role="1Ig6_r" to="lh9b:7_INmBZr8KB" resolve="ongebruikt" />
+      <node concept="1IH5HN" id="7_INmBZr8M4" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" to="lh9b:7_INmBZr8Lj" resolve="verplicht" />
+      </node>
+    </node>
+    <node concept="2785BU" id="7_INmBZr8Nz" role="1HAOa1">
+      <property role="TrG5h" value="Ongebruiktuit" />
+      <ref role="1Ig6_r" to="lh9b:7_INmBZr8KB" resolve="ongebruikt" />
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiM3" role="1HAOa1">
+      <node concept="3AW6rv" id="6Ylaq4fwxAk" role="_mLmy">
+        <node concept="1EDDeX" id="6Ylaq4fwxAl" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="6Ylaq4fwxAm" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMc" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA61e">
+    <property role="TrG5h" value="katenboxservice mappings" />
+    <node concept="2785BV" id="23dbsKQr3LA" role="1HAOa1">
+      <property role="TrG5h" value="Katin" />
+      <ref role="1Ig6_r" to="lh9b:23dbsKQr3FQ" resolve="Kat" />
+      <node concept="1IH5HN" id="23dbsKQr3LB" role="2785Bw">
+        <property role="3pKC28" value="true" />
+        <ref role="1IJyWM" to="lh9b:23dbsKQr3G3" resolve="leeftErvoor" />
+      </node>
+      <node concept="1IH5HN" id="23dbsKQr8i2" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr899" resolve="FalseIn" />
+      </node>
+      <node concept="1IH5HN" id="23dbsKQr8if" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr897" resolve="TrueIn" />
+      </node>
+    </node>
+    <node concept="2785BU" id="23dbsKQr3LE" role="1HAOa1">
+      <property role="TrG5h" value="Katuit" />
+      <ref role="1Ig6_r" to="lh9b:23dbsKQr3FQ" resolve="Kat" />
+      <node concept="1IHXn0" id="23dbsKQr3LF" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr3ME" resolve="leeftErna" />
+      </node>
+      <node concept="1IHXn0" id="23dbsKQr7S1" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr7lA" resolve="Onwaar" />
+      </node>
+      <node concept="1IHXn0" id="23dbsKQr7Se" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr7iI" resolve="Waar" />
+      </node>
+      <node concept="1IHXn0" id="23dbsKQr878" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr7zS" resolve="FalseUit" />
+      </node>
+      <node concept="1IHXn0" id="23dbsKQr87t" role="2785Bw">
+        <ref role="1IJyWM" to="lh9b:23dbsKQr7uB" resolve="TrueUit" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiM5" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA61f">
+    <property role="TrG5h" value="modern mappings" />
+    <node concept="2785BU" id="yiSfuaSrVk" role="1HAOa1">
+      <property role="TrG5h" value="Modern" />
+      <property role="3GE5qa" value="datumtijd" />
+      <ref role="1Ig6_r" to="wmcm:yiSfuaSrOg" resolve="Wereld" />
+      <node concept="1IHXn0" id="ZY2AZkMCM3" role="2785Bw">
+        <ref role="1IJyWM" to="wmcm:ZY2AZkMzBm" resolve="modern" />
+      </node>
+    </node>
+    <node concept="2785BV" id="yiSfuaSrV9" role="1HAOa1">
+      <property role="TrG5h" value="Tijd" />
+      <property role="3GE5qa" value="datumtijd" />
+      <ref role="1Ig6_r" to="wmcm:yiSfuaSrOg" resolve="Wereld" />
+      <node concept="1IH5HN" id="yiSfuaSrVa" role="2785Bw">
+        <ref role="1IJyWM" to="wmcm:yiSfuaSrOF" resolve="tijd" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiM0" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA61g">
+    <property role="TrG5h" value="servicemetdatatypemappings mappings" />
+    <node concept="2785BV" id="Ur2IQIbIcl" role="1HAOa1">
+      <property role="TrG5h" value="Persoonin" />
+      <property role="3GE5qa" value="typemappings" />
+      <ref role="1Ig6_r" node="Ur2IQI8pQD" resolve="persoon" />
+      <node concept="1IH5HN" id="Ur2IQId2_q" role="2785Bw">
+        <ref role="1IJyWM" node="Ur2IQI8uRy" resolve="inkomen" />
+        <node concept="1EQTEq" id="1$DRb45qOna" role="1IwI06">
+          <property role="3e6Tb2" value="0" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="Ur2IQIbOC6" role="2785Bw">
+        <ref role="1IJyWM" node="Ur2IQI8xJA" resolve="geboortedatum" />
+      </node>
+      <node concept="1IH5HN" id="6sHBsOBAHB1" role="2785Bw">
+        <property role="TrG5h" value="aardig" />
+        <ref role="1IJyWM" node="6sHBsOBAHn_" resolve="indicatie aardig" />
+        <node concept="16yQLD" id="6sHBsOBAHBA" role="1IwI06">
+          <ref role="16yCuT" node="6sHBsOBACIy" resolve="ja" />
+        </node>
+      </node>
+    </node>
+    <node concept="2785BU" id="Ur2IQIcBpz" role="1HAOa1">
+      <property role="TrG5h" value="Persoonuit" />
+      <property role="3GE5qa" value="typemappings" />
+      <ref role="1Ig6_r" node="Ur2IQI8pQD" resolve="persoon" />
+      <node concept="1IHXn0" id="Ur2IQIhXaC" role="2785Bw">
+        <ref role="1IJyWM" node="Ur2IQI8BwA" resolve="geboortejaar" />
+      </node>
+      <node concept="1IHXn0" id="Ur2IQIhUjz" role="2785Bw">
+        <ref role="1IJyWM" node="Ur2IQI8uRy" resolve="inkomen" />
+      </node>
+      <node concept="1IHXn0" id="Ur2IQICBT_" role="2785Bw">
+        <ref role="1IJyWM" node="Ur2IQICj53" resolve="gift" />
+      </node>
+      <node concept="1IHXn0" id="2W6iFUkVfv$" role="2785Bw">
+        <ref role="1IJyWM" node="2W6iFUkVfqt" resolve="tussenresultaat" />
+      </node>
+    </node>
+    <node concept="2OB35" id="30CduGNApm6" role="1HAOa1">
+      <property role="TrG5h" value="bedrag" />
+      <node concept="3ytzF" id="3bLHA7jUlrN" role="2OxYR">
+        <property role="3ytzC" value="10" />
+        <property role="3ytzJ" value="3" />
+      </node>
+      <node concept="2R$z7" id="7Kt6HBmsyTb" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXE5a/decimal" />
+      </node>
+    </node>
+    <node concept="2OB35" id="Fm4AN1EnWg" role="1HAOa1">
+      <property role="TrG5h" value="posBedrag" />
+      <node concept="3ytzF" id="9VpsLOG69K" role="2OxYR">
+        <property role="3ytzC" value="8" />
+        <property role="3ytzJ" value="1" />
+      </node>
+      <node concept="2O_A8" id="Fm4AN1Eotv" role="2OxYR">
+        <node concept="1EQTEq" id="1$DRb44J02H" role="3z9R2">
+          <property role="3e6Tb2" value="0" />
+        </node>
+        <node concept="1EQTEq" id="79rggf$CVbE" role="3z9IK">
+          <property role="3e6Tb2" value="100" />
+        </node>
+      </node>
+      <node concept="3x25J3" id="Fm4AN1Eoh4" role="2Evv_c">
+        <ref role="3x24DM" node="30CduGNApm6" resolve="bedrag" />
+      </node>
+    </node>
+    <node concept="2OB35" id="3bLHA7jYtib" role="1HAOa1">
+      <property role="TrG5h" value="code" />
+      <node concept="2RTv9" id="3bLHA7k9NL9" role="2OxYR">
+        <property role="2RZIm" value="2" />
+        <property role="2RZMS" value="0" />
+      </node>
+      <node concept="1sFm6q" id="7iloC4Ce9WA" role="2OxYR">
+        <property role="1sFm72" value="X[0-9]{2}" />
+      </node>
+      <node concept="2R$z7" id="3bLHA7kdP2W" role="2Evv_c">
+        <property role="2RIz2" value="30CduGMXDbm/string" />
+      </node>
+    </node>
+    <node concept="2OB35" id="7eAbk7Zm8Au" role="1HAOa1">
+      <property role="TrG5h" value="beperkt" />
+      <node concept="2R$z7" id="7eAbk7Zm8FB" role="2Evv_c">
+        <property role="2RIz2" value="9VpsLPq6jJ/integer" />
+      </node>
+      <node concept="2O_A8" id="7eAbk7Zm8Nl" role="2OxYR">
+        <property role="2ODEt" value="true" />
+        <property role="2OC11" value="true" />
+        <node concept="1EQTEq" id="7eAbk7Zm8Qs" role="3z9R2">
+          <property role="3e6Tb2" value="-999999999999999999" />
+        </node>
+        <node concept="1EQTEq" id="7eAbk7Zm8XB" role="3z9IK">
+          <property role="3e6Tb2" value="999999999999999999" />
+        </node>
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiM8" role="1HAOa1">
+      <node concept="3AW6rv" id="7FaqhRaB1Nb" role="_mLmy">
+        <node concept="1EDDfm" id="7FaqhRaB1VC" role="3AW66m">
+          <ref role="1EDDfl" node="Ur2IQI8aP4" resolve="bedrag" />
+        </node>
+        <node concept="3x25J3" id="7FaqhRaB1Pw" role="2KWIQ6">
+          <ref role="3x24DM" node="30CduGNApm6" resolve="bedrag" />
+        </node>
+        <node concept="3AXYWi" id="7FaqhRaB25Q" role="3ASdHf">
+          <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="7FaqhRaB2ou" role="_mLmy">
+        <node concept="1EDDfm" id="7FaqhRaB2B6" role="3AW66m">
+          <ref role="1EDDfl" node="Ur2IQI_abI" resolve="positiefBedrag" />
+        </node>
+        <node concept="3x25J3" id="7FaqhRaB2qU" role="2KWIQ6">
+          <ref role="3x24DM" node="Fm4AN1EnWg" resolve="posBedrag" />
+        </node>
+        <node concept="3AXYWi" id="1$DRb44NnoL" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIm/afgerond_naar_beneden" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="2W6iFUkT_t6" role="_mLmy">
+        <node concept="1EDDfm" id="2W6iFUkT_tC" role="3AW66m">
+          <ref role="1EDDfl" node="2W6iFUkSI_W" resolve="tussenresultaat" />
+        </node>
+        <node concept="3AXYWi" id="2W6iFUkVfpt" role="3ADB16">
+          <property role="3AXWEb" value="6NL0NB_CwIy/afgerond_richting_nul" />
+        </node>
+        <node concept="3x25J3" id="7eAbk7Zm8I_" role="2KWIQ6">
+          <ref role="3x24DM" node="7eAbk7Zm8Au" resolve="beperkt" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="29EvHh2ne6W" role="_mLmy">
+        <node concept="THod0" id="29EvHh2nehP" role="3AW66m" />
+        <node concept="3x25J3" id="29EvHh2ne7z" role="2KWIQ6">
+          <ref role="3x24DM" node="3bLHA7jYtib" resolve="code" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="6Ylaq4fwx_j" role="_mLmy">
+        <node concept="1EDDeX" id="6Ylaq4fwx_k" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="6Ylaq4fwx_l" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+      <node concept="21W8SK" id="6sHBsOBACFT" role="_mLmy">
+        <property role="3GE5qa" value="typemappings" />
+        <property role="TrG5h" value="Indicatie" />
+        <ref role="21W8SN" node="6sHBsOBACHP" resolve="ja of nee" />
+        <node concept="21W8SX" id="6sHBsOBACJd" role="21W0Qb">
+          <property role="3pANFR" value="true" />
+          <ref role="21W8SW" node="6sHBsOBACIy" resolve="ja" />
+        </node>
+        <node concept="21W8SX" id="6sHBsOBACJe" role="21W0Qb">
+          <property role="3pANFR" value="false" />
+          <ref role="21W8SW" node="6sHBsOBACIN" resolve="nee" />
+        </node>
+        <node concept="2R$z7" id="6sHBsOBACFV" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDSJ/boolean" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiM6" role="1HAOa1" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA61h">
+    <property role="TrG5h" value="speciaaltekenindomeinalef3002 mappings" />
+    <node concept="2785BV" id="13MBsRMKlim" role="1HAOa1">
+      <property role="TrG5h" value="Basisin" />
+      <ref role="1Ig6_r" to="lh9b:7s3F85KNWKy" resolve="O3" />
+      <node concept="1IH5HN" id="13MBsRMKli_" role="2785Bw">
+        <property role="TrG5h" value="â" />
+        <ref role="1IJyWM" to="lh9b:3yB9kEYrj$u" resolve="3916" />
+      </node>
+    </node>
+    <node concept="2785BU" id="13MBsRMKliD" role="1HAOa1">
+      <property role="TrG5h" value="Basisuit" />
+      <ref role="1Ig6_r" to="lh9b:7s3F85KNWKy" resolve="O3" />
+      <node concept="1IHXn0" id="13MBsRMKliG" role="2785Bw">
+        <property role="TrG5h" value="ã" />
+        <ref role="1IJyWM" to="lh9b:3yB9kEYrj$u" resolve="3916" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiMa" role="1HAOa1">
+      <node concept="21W8SK" id="13MBsRMOyYg" role="_mLmy">
+        <property role="TrG5h" value="JN" />
+        <ref role="21W8SN" to="lh9b:7s3F85KNXBY" resolve="JaNéé_başìs" />
+        <node concept="2R$z7" id="13MBsRMPgOg" role="2Evv_c">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+        <node concept="21W8SX" id="13MBsRMOyYl" role="21W0Qb">
+          <property role="3pANFR" value="Jàë+" />
+          <ref role="21W8SW" to="lh9b:xwHwtvZahR" resolve="Ja_basis" />
+        </node>
+        <node concept="21W8SX" id="13MBsRMOyYm" role="21W0Qb">
+          <property role="3pANFR" value="Néê-" />
+          <ref role="21W8SW" to="lh9b:7s3F85KNXDl" resolve="Néé_başìs" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiLV" role="1HAOa1" />
   </node>
 </model>
 

@@ -16,9 +16,9 @@
     <import index="rzok" ref="r:a8fb563d-47c7-4600-a897-619c6d2de4c5(contexts.structure)" />
     <import index="owys" ref="d9eb44be-7dbc-40d2-ae81-5909d4d23337/java:nl.belastingdienst.brm.alef.servicetest_runtime.compare_xml(serviceTest.runtime/)" />
     <import index="zgsb" ref="d9eb44be-7dbc-40d2-ae81-5909d4d23337/java:nl.belastingdienst.brm.alef.servicetest_runtime.compare_json(serviceTest.runtime/)" />
+    <import index="3ic2" ref="r:1be64251-a392-4bb4-8ecb-06d30a9277a4(gegevensspraak.structure)" />
     <import index="8l26" ref="r:788951b7-6ce7-4cdf-b16c-b6ef0e226719(gegevensspraak.behavior)" implicit="true" />
     <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
-    <import index="3ic2" ref="r:1be64251-a392-4bb4-8ecb-06d30a9277a4(gegevensspraak.structure)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" implicit="true" />
@@ -687,12 +687,6 @@
                   </node>
                   <node concept="2qgKlT" id="6sIogtUUYm0" role="2OqNvi">
                     <ref role="37wK5l" to="txb8:6sIogtUUvBh" resolve="isBoolean" />
-                    <node concept="2OqwBi" id="6sIogtUUYPE" role="37wK5m">
-                      <node concept="1iwH7S" id="6sIogtUUYnG" role="2Oq$k0" />
-                      <node concept="3cR$yn" id="6sIogtUUZ5v" role="2OqNvi">
-                        <ref role="3cRzXn" node="6sIogtUUJn$" resolve="service" />
-                      </node>
-                    </node>
                   </node>
                 </node>
               </node>
@@ -791,12 +785,6 @@
               </node>
               <node concept="2qgKlT" id="6sIogtUUZYI" role="2OqNvi">
                 <ref role="37wK5l" to="txb8:6sIogtUUvBh" resolve="isBoolean" />
-                <node concept="2OqwBi" id="6sIogtUV09W" role="37wK5m">
-                  <node concept="1iwH7S" id="6sIogtUV00d" role="2Oq$k0" />
-                  <node concept="3cR$yn" id="6sIogtUV0EG" role="2OqNvi">
-                    <ref role="3cRzXn" node="6sIogtUUJn$" resolve="service" />
-                  </node>
-                </node>
               </node>
             </node>
           </node>
@@ -1300,12 +1288,6 @@
                   </node>
                   <node concept="2qgKlT" id="6sIogtUU$Jj" role="2OqNvi">
                     <ref role="37wK5l" to="txb8:6sIogtUUvBh" resolve="isBoolean" />
-                    <node concept="2OqwBi" id="6sIogtUU_6t" role="37wK5m">
-                      <node concept="1iwH7S" id="6sIogtUU_MN" role="2Oq$k0" />
-                      <node concept="3cR$yn" id="6sIogtUU__K" role="2OqNvi">
-                        <ref role="3cRzXn" node="6sIogtUUowi" resolve="service" />
-                      </node>
-                    </node>
                   </node>
                 </node>
               </node>
@@ -1404,12 +1386,6 @@
               </node>
               <node concept="2qgKlT" id="6sIogtUUyyD" role="2OqNvi">
                 <ref role="37wK5l" to="txb8:6sIogtUUvBh" resolve="isBoolean" />
-                <node concept="2OqwBi" id="6sIogtUUySV" role="37wK5m">
-                  <node concept="1iwH7S" id="6sIogtUUyHU" role="2Oq$k0" />
-                  <node concept="3cR$yn" id="6sIogtUUznS" role="2OqNvi">
-                    <ref role="3cRzXn" node="6sIogtUUowi" resolve="service" />
-                  </node>
-                </node>
               </node>
             </node>
           </node>
@@ -2016,60 +1992,6 @@
           </node>
           <node concept="3clFbS" id="4c7SoQ6vpGM" role="2LFqv$">
             <node concept="3clFbJ" id="4c7SoQ6vq6_" role="3cqZAp">
-              <node concept="1Wc70l" id="4c7SoQ6wtz8" role="3clFbw">
-                <node concept="3fqX7Q" id="4c7SoQ6wvIf" role="3uHU7w">
-                  <node concept="2OqwBi" id="4c7SoQ6wvIh" role="3fr31v">
-                    <node concept="2GrUjf" id="4c7SoQ6wvIi" role="2Oq$k0">
-                      <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
-                    </node>
-                    <node concept="1mIQ4w" id="4c7SoQ6wvIj" role="2OqNvi">
-                      <node concept="chp4Y" id="4c7SoQ6wvIk" role="cj9EA">
-                        <ref role="cht4Q" to="3ic2:$infi2rzry" resolve="ObjectModel" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="1Wc70l" id="4c7SoQ6wkgV" role="3uHU7B">
-                  <node concept="1Wc70l" id="4c7SoQ6vP5W" role="3uHU7B">
-                    <node concept="3fqX7Q" id="4c7SoQ6vqEP" role="3uHU7B">
-                      <node concept="2OqwBi" id="4c7SoQ6vqER" role="3fr31v">
-                        <node concept="2GrUjf" id="4c7SoQ6vqES" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
-                        </node>
-                        <node concept="1mIQ4w" id="4c7SoQ6vqET" role="2OqNvi">
-                          <node concept="chp4Y" id="4c7SoQ6vqEU" role="cj9EA">
-                            <ref role="cht4Q" to="6ldf:7CG9sYRTuxd" resolve="ServiceTestSet" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="3fqX7Q" id="4c7SoQ6vPOS" role="3uHU7w">
-                      <node concept="2OqwBi" id="4c7SoQ6vPOU" role="3fr31v">
-                        <node concept="2GrUjf" id="4c7SoQ6vPOV" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
-                        </node>
-                        <node concept="1mIQ4w" id="4c7SoQ6vPOW" role="2OqNvi">
-                          <node concept="chp4Y" id="4c7SoQ6vPOX" role="cj9EA">
-                            <ref role="cht4Q" to="ku5w:1QW$3U9mC5j" resolve="Service" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="3fqX7Q" id="4c7SoQ6wklD" role="3uHU7w">
-                    <node concept="2OqwBi" id="4c7SoQ6wkwX" role="3fr31v">
-                      <node concept="2GrUjf" id="4c7SoQ6wknQ" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
-                      </node>
-                      <node concept="1mIQ4w" id="4c7SoQ6wkS1" role="2OqNvi">
-                        <node concept="chp4Y" id="4c7SoQ6wkUs" role="cj9EA">
-                          <ref role="cht4Q" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
               <node concept="3clFbS" id="4c7SoQ6vq6B" role="3clFbx">
                 <node concept="3clFbF" id="4c7SoQ6vqGa" role="3cqZAp">
                   <node concept="2OqwBi" id="4c7SoQ6vqJZ" role="3clFbG">
@@ -2077,6 +1999,88 @@
                       <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
                     </node>
                     <node concept="3YRAZt" id="4c7SoQ6vqY5" role="2OqNvi" />
+                  </node>
+                </node>
+              </node>
+              <node concept="1Wc70l" id="1TtEWz_Qn4y" role="3clFbw">
+                <node concept="1Wc70l" id="44T4L6X2uML" role="3uHU7B">
+                  <node concept="1Wc70l" id="4c7SoQ6wtz8" role="3uHU7B">
+                    <node concept="3fqX7Q" id="4c7SoQ6wvIf" role="3uHU7w">
+                      <node concept="2OqwBi" id="4c7SoQ6wvIh" role="3fr31v">
+                        <node concept="2GrUjf" id="4c7SoQ6wvIi" role="2Oq$k0">
+                          <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
+                        </node>
+                        <node concept="1mIQ4w" id="4c7SoQ6wvIj" role="2OqNvi">
+                          <node concept="chp4Y" id="4c7SoQ6wvIk" role="cj9EA">
+                            <ref role="cht4Q" to="3ic2:$infi2rzry" resolve="ObjectModel" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="1Wc70l" id="4c7SoQ6wkgV" role="3uHU7B">
+                      <node concept="1Wc70l" id="4c7SoQ6vP5W" role="3uHU7B">
+                        <node concept="3fqX7Q" id="4c7SoQ6vqEP" role="3uHU7B">
+                          <node concept="2OqwBi" id="4c7SoQ6vqER" role="3fr31v">
+                            <node concept="2GrUjf" id="4c7SoQ6vqES" role="2Oq$k0">
+                              <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
+                            </node>
+                            <node concept="1mIQ4w" id="4c7SoQ6vqET" role="2OqNvi">
+                              <node concept="chp4Y" id="4c7SoQ6vqEU" role="cj9EA">
+                                <ref role="cht4Q" to="6ldf:7CG9sYRTuxd" resolve="ServiceTestSet" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3fqX7Q" id="4c7SoQ6vPOS" role="3uHU7w">
+                          <node concept="2OqwBi" id="4c7SoQ6vPOU" role="3fr31v">
+                            <node concept="2GrUjf" id="4c7SoQ6vPOV" role="2Oq$k0">
+                              <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
+                            </node>
+                            <node concept="1mIQ4w" id="4c7SoQ6vPOW" role="2OqNvi">
+                              <node concept="chp4Y" id="4c7SoQ6vPOX" role="cj9EA">
+                                <ref role="cht4Q" to="ku5w:1QW$3U9mC5j" resolve="Service" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="3fqX7Q" id="4c7SoQ6wklD" role="3uHU7w">
+                        <node concept="2OqwBi" id="4c7SoQ6wkwX" role="3fr31v">
+                          <node concept="2GrUjf" id="4c7SoQ6wknQ" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
+                          </node>
+                          <node concept="1mIQ4w" id="4c7SoQ6wkS1" role="2OqNvi">
+                            <node concept="chp4Y" id="4c7SoQ6wkUs" role="cj9EA">
+                              <ref role="cht4Q" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3fqX7Q" id="44T4L6X2uMG" role="3uHU7w">
+                    <node concept="2OqwBi" id="44T4L6X2uMH" role="3fr31v">
+                      <node concept="2GrUjf" id="44T4L6X2uMI" role="2Oq$k0">
+                        <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
+                      </node>
+                      <node concept="1mIQ4w" id="44T4L6X2uMJ" role="2OqNvi">
+                        <node concept="chp4Y" id="44T4L6X2uMK" role="cj9EA">
+                          <ref role="cht4Q" to="ku5w:1$53X1IYjvj" resolve="MappingContext" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3fqX7Q" id="1TtEWz_Qn4t" role="3uHU7w">
+                  <node concept="2OqwBi" id="1TtEWz_Qn4u" role="3fr31v">
+                    <node concept="2GrUjf" id="1TtEWz_Qn4v" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="4c7SoQ6vpGK" resolve="root" />
+                    </node>
+                    <node concept="1mIQ4w" id="1TtEWz_Qn4w" role="2OqNvi">
+                      <node concept="chp4Y" id="1TtEWz_Qn4x" role="cj9EA">
+                        <ref role="cht4Q" to="ku5w:659DFnwIiy5" resolve="Enumeratiemapping" />
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>

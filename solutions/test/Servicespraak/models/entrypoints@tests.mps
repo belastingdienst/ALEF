@@ -4,7 +4,7 @@
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="19" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="20" />
     <use id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak" version="2" />
   </languages>
   <imports>
@@ -41,6 +41,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101158189440" name="regelspraak.structure.Regelgroep" flags="ng" index="2bQVlO">
@@ -109,6 +112,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -485,13 +489,17 @@
         <node concept="1uxNW$" id="1x$jW6P7Tsa" role="1HSqhF" />
       </node>
     </node>
-    <node concept="1qefOq" id="4NqdksDVWYO" role="1SKRRt">
-      <node concept="2785BV" id="4NqdksDVWYR" role="1qenE9">
-        <property role="TrG5h" value="InvoerBericht" />
-        <ref role="1Ig6_r" node="4NqdksDVWZ0" resolve="Object" />
-        <node concept="1IH5HN" id="4NqdksDVWZq" role="2785Bw">
-          <ref role="1IJyWM" node="4NqdksDVWZa" resolve="naam" />
+    <node concept="1qefOq" id="6h58LCYsMbR" role="1SKRRt">
+      <node concept="1RZ3w3" id="6h58LCYsMf7" role="1qenE9">
+        <property role="TrG5h" value="sa" />
+        <node concept="2785BV" id="4NqdksDVWYR" role="1HAOa1">
+          <property role="TrG5h" value="InvoerBericht" />
+          <ref role="1Ig6_r" node="4NqdksDVWZ0" resolve="Object" />
+          <node concept="1IH5HN" id="4NqdksDVWZq" role="2785Bw">
+            <ref role="1IJyWM" node="4NqdksDVWZa" resolve="naam" />
+          </node>
         </node>
+        <node concept="1uxNW$" id="6h58LCYsMf8" role="1HAOa1" />
       </node>
     </node>
     <node concept="1qefOq" id="6ZO_mEeSpmq" role="1SKRRt">

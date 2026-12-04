@@ -11492,6 +11492,11 @@
             <ref role="3bR37D" to="ffeo:7Kfy9QB6Lh7" resolve="jetbrains.mps.typesystemEngine" />
           </node>
         </node>
+        <node concept="1SiIV0" id="sw81snNPLu" role="3bR37C">
+          <node concept="3bR9La" id="sw81snNPLv" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:2Tl9xCDWpd" resolve="jetbrains.mps.lang.behavior.api" />
+          </node>
+        </node>
         <node concept="1SiIV0" id="35mfs5B6m01" role="3bR37C">
           <node concept="3bR9La" id="35mfs5B6m02" role="1SiIV1">
             <ref role="3bR37D" node="6ZorcvMArXY" resolve="xmlUtils" />

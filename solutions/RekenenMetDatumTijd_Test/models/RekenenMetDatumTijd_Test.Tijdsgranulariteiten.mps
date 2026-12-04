@@ -31,6 +31,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342263097021" name="regelspraak.structure.IsGevuld" flags="ng" index="28IvMi" />
@@ -258,7 +261,7 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -269,6 +272,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -285,6 +291,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="26c003b8-2642-44b1-8d28-63f478da851b" name="servicespraak.tijd">
       <concept id="4652774646439134412" name="servicespraak.tijd.structure.UseDefaultTijdlijnMappings" flags="ng" index="3OoNOJ" />
@@ -1446,39 +1453,7 @@
     <property role="2R2JWx" value="gran" />
     <property role="3jS_BH" value="http://alf.tyd.gran.example.org" />
     <property role="1CIKbG" value="https://service.example.org/Tijdsgranulariteitenservice" />
-    <node concept="3AW6rv" id="7MYXgAf1jic" role="21XpMX">
-      <node concept="1EDDdA" id="7MYXgAf1jiS" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQk/UUR" />
-      </node>
-      <node concept="2R$z7" id="7MYXgAf1jiz" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7MYXgAf1jkt" role="21XpMX">
-      <node concept="1EDDdA" id="7MYXgAf1jlv" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQq/MINUUT" />
-      </node>
-      <node concept="2R$z7" id="7MYXgAf1jlb" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7MYXgAf1jmG" role="21XpMX">
-      <node concept="1EDDdA" id="7MYXgAf1jnX" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQx/SECONDE" />
-      </node>
-      <node concept="2R$z7" id="7MYXgAf1jnE" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="7MYXgAf1joB" role="21XpMX">
-      <node concept="1EDDdA" id="7MYXgAf1jpg" role="3AW66m">
-        <property role="1EDDdh" value="2HjUWz6rdAL/TIJDSTIP" />
-      </node>
-      <node concept="2R$z7" id="7MYXgAf1joY" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXEu3/dateTime" />
-      </node>
-    </node>
-    <node concept="3OoNOJ" id="7MYXgAf6Rjx" role="21XpMX" />
+    <ref role="3MXCSl" node="3zubJMJA66$" resolve="tijdsgranulariteitenservice mappings" />
     <node concept="2xwknM" id="52_8$K6MWuy" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -1500,44 +1475,83 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="52_8$K6N5O5">
-    <property role="TrG5h" value="Tijdsgranulariteiteninvoermapping" />
-    <ref role="1Ig6_r" node="2C8qYozpzQt" resolve="object" />
-    <node concept="1IH5HN" id="52_8$K6Nbpa" role="2785Bw">
-      <ref role="1IJyWM" node="2C8qYozp$wJ" resolve="invoerUren" />
+  <node concept="1RZ3w3" id="3zubJMJA66$">
+    <property role="TrG5h" value="tijdsgranulariteitenservice mappings" />
+    <node concept="2785BV" id="52_8$K6N5O5" role="1HAOa1">
+      <property role="TrG5h" value="Tijdsgranulariteiteninvoermapping" />
+      <ref role="1Ig6_r" node="2C8qYozpzQt" resolve="object" />
+      <node concept="1IH5HN" id="52_8$K6Nbpa" role="2785Bw">
+        <ref role="1IJyWM" node="2C8qYozp$wJ" resolve="invoerUren" />
+      </node>
+      <node concept="1IH5HN" id="1UpN4xM3ba7" role="2785Bw">
+        <ref role="1IJyWM" node="1UpN4xM39h5" resolve="invoerMinuten" />
+      </node>
+      <node concept="1IH5HN" id="1UpN4xM3bsu" role="2785Bw">
+        <ref role="1IJyWM" node="2hQykuhJ3Fy" resolve="invoerSecondes" />
+      </node>
+      <node concept="1IH5HN" id="52_8$K6NeV9" role="2785Bw">
+        <ref role="1IJyWM" node="52_8$K6NcO$" resolve="invoerTijdstip" />
+      </node>
+      <node concept="1IH5HN" id="7$t5MZSYvSr" role="2785Bw">
+        <ref role="1IJyWM" node="2hQykuhJ5yn" resolve="invoerMinutenTA" />
+      </node>
     </node>
-    <node concept="1IH5HN" id="1UpN4xM3ba7" role="2785Bw">
-      <ref role="1IJyWM" node="1UpN4xM39h5" resolve="invoerMinuten" />
+    <node concept="2785BU" id="52_8$K6Nmd1" role="1HAOa1">
+      <property role="TrG5h" value="Tijdsgranulariteitenuitvoermapping" />
+      <ref role="1Ig6_r" node="2C8qYozpzQt" resolve="object" />
+      <node concept="1IHXn0" id="52_8$K6Nn3S" role="2785Bw">
+        <ref role="1IJyWM" node="2C8qYozp_58" resolve="uitvoerUren" />
+      </node>
+      <node concept="1IHXn0" id="1UpN4xM3bIT" role="2785Bw">
+        <ref role="1IJyWM" node="2hQykuhJ3TG" resolve="uitvoerMinuten" />
+      </node>
+      <node concept="1IHXn0" id="1UpN4xM3c1g" role="2785Bw">
+        <ref role="1IJyWM" node="2C8qYoJlo1Y" resolve="uitvoerSecondes" />
+      </node>
+      <node concept="1IHXn0" id="52_8$K6Ntu5" role="2785Bw">
+        <property role="TrG5h" value="uitvoertijdstip" />
+        <ref role="1IJyWM" node="1AHqDf_7Sdm" resolve="uitvoerTijdstip" />
+      </node>
+      <node concept="1IHXn0" id="756Mi9JMrxU" role="2785Bw">
+        <ref role="1IJyWM" node="2hQykuhJ4BQ" resolve="uitvoerTijdstipTA" />
+      </node>
     </node>
-    <node concept="1IH5HN" id="1UpN4xM3bsu" role="2785Bw">
-      <ref role="1IJyWM" node="2hQykuhJ3Fy" resolve="invoerSecondes" />
+    <node concept="_mjjl" id="6h58LD4qiMn" role="1HAOa1">
+      <node concept="3AW6rv" id="7MYXgAf1jic" role="_mLmy">
+        <node concept="1EDDdA" id="7MYXgAf1jiS" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQk/UUR" />
+        </node>
+        <node concept="2R$z7" id="7MYXgAf1jiz" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXEu3/dateTime" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="7MYXgAf1jkt" role="_mLmy">
+        <node concept="1EDDdA" id="7MYXgAf1jlv" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQq/MINUUT" />
+        </node>
+        <node concept="2R$z7" id="7MYXgAf1jlb" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXEu3/dateTime" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="7MYXgAf1jmG" role="_mLmy">
+        <node concept="1EDDdA" id="7MYXgAf1jnX" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQx/SECONDE" />
+        </node>
+        <node concept="2R$z7" id="7MYXgAf1jnE" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXEu3/dateTime" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="7MYXgAf1joB" role="_mLmy">
+        <node concept="1EDDdA" id="7MYXgAf1jpg" role="3AW66m">
+          <property role="1EDDdh" value="2HjUWz6rdAL/TIJDSTIP" />
+        </node>
+        <node concept="2R$z7" id="7MYXgAf1joY" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXEu3/dateTime" />
+        </node>
+      </node>
+      <node concept="3OoNOJ" id="7MYXgAf6Rjx" role="_mLmy" />
     </node>
-    <node concept="1IH5HN" id="52_8$K6NeV9" role="2785Bw">
-      <ref role="1IJyWM" node="52_8$K6NcO$" resolve="invoerTijdstip" />
-    </node>
-    <node concept="1IH5HN" id="7$t5MZSYvSr" role="2785Bw">
-      <ref role="1IJyWM" node="2hQykuhJ5yn" resolve="invoerMinutenTA" />
-    </node>
-  </node>
-  <node concept="2785BU" id="52_8$K6Nmd1">
-    <property role="TrG5h" value="Tijdsgranulariteitenuitvoermapping" />
-    <ref role="1Ig6_r" node="2C8qYozpzQt" resolve="object" />
-    <node concept="1IHXn0" id="52_8$K6Nn3S" role="2785Bw">
-      <ref role="1IJyWM" node="2C8qYozp_58" resolve="uitvoerUren" />
-    </node>
-    <node concept="1IHXn0" id="1UpN4xM3bIT" role="2785Bw">
-      <ref role="1IJyWM" node="2hQykuhJ3TG" resolve="uitvoerMinuten" />
-    </node>
-    <node concept="1IHXn0" id="1UpN4xM3c1g" role="2785Bw">
-      <ref role="1IJyWM" node="2C8qYoJlo1Y" resolve="uitvoerSecondes" />
-    </node>
-    <node concept="1IHXn0" id="52_8$K6Ntu5" role="2785Bw">
-      <property role="TrG5h" value="uitvoertijdstip" />
-      <ref role="1IJyWM" node="1AHqDf_7Sdm" resolve="uitvoerTijdstip" />
-    </node>
-    <node concept="1IHXn0" id="756Mi9JMrxU" role="2785Bw">
-      <ref role="1IJyWM" node="2hQykuhJ4BQ" resolve="uitvoerTijdstipTA" />
-    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMp" role="1HAOa1" />
   </node>
 </model>
 

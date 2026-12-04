@@ -14,6 +14,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -221,7 +224,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -232,6 +235,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -250,6 +256,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="1Z1Hb$lBZjr">
@@ -513,36 +520,6 @@
       <property role="2dTALi" value="ALEF-3045" />
     </node>
   </node>
-  <node concept="2785BV" id="1Z1Hb$lEzUT">
-    <property role="TrG5h" value="Alef3045_spIb_spPersoon" />
-    <ref role="1Ig6_r" node="1Z1Hb$lBZjv" resolve="Natuurlijke Persoon" />
-    <node concept="1IH5HN" id="1Z1Hb$lEzUU" role="2785Bw">
-      <ref role="1IJyWM" node="1Z1Hb$lBZjT" resolve="voornaam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="1Z1Hb$lEzUY">
-    <property role="TrG5h" value="Alef3045_spUb_spPersoon" />
-    <ref role="1Ig6_r" node="1Z1Hb$lBZjv" resolve="Natuurlijke Persoon" />
-    <node concept="1IHXn0" id="1Z1Hb$lEzUZ" role="2785Bw">
-      <ref role="1IJyWM" node="1Z1Hb$lBZjT" resolve="voornaam" />
-    </node>
-    <node concept="KBdxu" id="1Z1Hb$lEzV6" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="melding" />
-      <ref role="KGglo" node="1Z1Hb$lEzVm" resolve="Alef3045_spUb_spPersoonsmelding" />
-      <ref role="1fpn6W" node="1Z1Hb$lBZlJ" resolve="melding" />
-    </node>
-  </node>
-  <node concept="2785BU" id="1Z1Hb$lEzVm">
-    <property role="TrG5h" value="Alef3045_spUb_spPersoonsmelding" />
-    <ref role="1Ig6_r" node="1Z1Hb$lBZkf" resolve="Persoonsmelding" />
-    <node concept="1IHXn0" id="1Z1Hb$lEzVn" role="2785Bw">
-      <ref role="1IJyWM" node="1Z1Hb$lBZkT" resolve="melding type" />
-    </node>
-    <node concept="1IHXn0" id="1Z1Hb$lEzVu" role="2785Bw">
-      <ref role="1IJyWM" node="1Z1Hb$lBZlf" resolve="melding waarde" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="1Z1Hb$lEzXG">
     <property role="TrG5h" value="sd__alef3045" />
     <property role="2R2JXj" value="alf" />
@@ -550,6 +527,7 @@
     <property role="3jS_BH" value="http://service.example.org" />
     <property role="1CIKbk" value="rssd_alef3045" />
     <property role="1CIKbG" value="https://service.example.org/Sd__alef3045" />
+    <ref role="3MXCSl" node="3zubJMJA6hH" resolve="sd__alef3045 mappings" />
     <node concept="2xwknM" id="1Z1Hb$lEzXU" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -569,12 +547,6 @@
       </node>
       <node concept="17AEQp" id="4xKWB0uLHe" role="2dhVIB">
         <ref role="17AE6y" node="1Z1Hb$lBZmG" resolve="RG ALEF3045" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="1Z1Hb$lEzXH" role="21XpMX">
-      <node concept="THod0" id="1Z1Hb$lEzXP" role="3AW66m" />
-      <node concept="2R$z7" id="1Z1Hb$lEzXN" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
       </node>
     </node>
   </node>
@@ -730,6 +702,48 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6hH">
+    <property role="TrG5h" value="sd__alef3045 mappings" />
+    <node concept="2785BV" id="1Z1Hb$lEzUT" role="1HAOa1">
+      <property role="TrG5h" value="Alef3045_spIb_spPersoon" />
+      <ref role="1Ig6_r" node="1Z1Hb$lBZjv" resolve="Natuurlijke Persoon" />
+      <node concept="1IH5HN" id="1Z1Hb$lEzUU" role="2785Bw">
+        <ref role="1IJyWM" node="1Z1Hb$lBZjT" resolve="voornaam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="1Z1Hb$lEzUY" role="1HAOa1">
+      <property role="TrG5h" value="Alef3045_spUb_spPersoon" />
+      <ref role="1Ig6_r" node="1Z1Hb$lBZjv" resolve="Natuurlijke Persoon" />
+      <node concept="1IHXn0" id="1Z1Hb$lEzUZ" role="2785Bw">
+        <ref role="1IJyWM" node="1Z1Hb$lBZjT" resolve="voornaam" />
+      </node>
+      <node concept="KBdxu" id="1Z1Hb$lEzV6" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="melding" />
+        <ref role="KGglo" node="1Z1Hb$lEzVm" resolve="Alef3045_spUb_spPersoonsmelding" />
+        <ref role="1fpn6W" node="1Z1Hb$lBZlJ" resolve="melding" />
+      </node>
+    </node>
+    <node concept="2785BU" id="1Z1Hb$lEzVm" role="1HAOa1">
+      <property role="TrG5h" value="Alef3045_spUb_spPersoonsmelding" />
+      <ref role="1Ig6_r" node="1Z1Hb$lBZkf" resolve="Persoonsmelding" />
+      <node concept="1IHXn0" id="1Z1Hb$lEzVn" role="2785Bw">
+        <ref role="1IJyWM" node="1Z1Hb$lBZkT" resolve="melding type" />
+      </node>
+      <node concept="1IHXn0" id="1Z1Hb$lEzVu" role="2785Bw">
+        <ref role="1IJyWM" node="1Z1Hb$lBZlf" resolve="melding waarde" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiLA" role="1HAOa1">
+      <node concept="3AW6rv" id="1Z1Hb$lEzXH" role="_mLmy">
+        <node concept="THod0" id="1Z1Hb$lEzXP" role="3AW66m" />
+        <node concept="2R$z7" id="1Z1Hb$lEzXN" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiL_" role="1HAOa1" />
   </node>
 </model>
 

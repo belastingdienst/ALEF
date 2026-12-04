@@ -24,6 +24,9 @@
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -83,7 +86,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -93,6 +96,9 @@
         <property id="8267513940666745543" name="xmlBerichtType" index="1bH1VB" />
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
@@ -108,6 +114,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="26c003b8-2642-44b1-8d28-63f478da851b" name="servicespraak.tijd">
       <concept id="4652774646439134412" name="servicespraak.tijd.structure.UseDefaultTijdlijnMappings" flags="ng" index="3OoNOJ" />
@@ -120,6 +127,7 @@
     <property role="3jS_BH" value="https://555" />
     <property role="1CIKbk" value="rsalefs_555_service" />
     <property role="1CIKbG" value="https://service.example.org/Alefs__555__service" />
+    <ref role="3MXCSl" node="3zubJMJA7s1" resolve="alefs__555__service mappings" />
     <node concept="2xwknM" id="6Mb_0ydJpEb" role="2xxADg">
       <property role="1bH1VB" value="Message" />
       <property role="2xUFKJ" value="Request" />
@@ -136,23 +144,6 @@
         <ref role="17AE6y" node="4xKWB0uLEP" resolve="ALEFS555_flow" />
       </node>
     </node>
-    <node concept="3AW6rv" id="6Mb_0ydJq9E" role="21XpMX">
-      <node concept="1EDDeX" id="6Mb_0ydJqb0" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="2R$z7" id="6Mb_0ydJqam" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="6Mb_0ydJrC9" role="21XpMX">
-      <node concept="1EDDfm" id="6Mb_0ydJrEX" role="3AW66m">
-        <ref role="1EDDfl" node="6Mb_0ydJqvD" resolve="bedrag" />
-      </node>
-      <node concept="2R$z7" id="6Mb_0ydJrCb" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXE5a/decimal" />
-      </node>
-    </node>
-    <node concept="3OoNOJ" id="6Mb_0ydJqcx" role="21XpMX" />
   </node>
   <node concept="2bv6Cm" id="6Mb_0ydJpCP">
     <property role="TrG5h" value="ALEFS_555_Objectmodel" />
@@ -202,18 +193,41 @@
     </node>
     <node concept="1uxNW$" id="6Mb_0ydJqvL" role="2bv6Cn" />
   </node>
-  <node concept="2785BV" id="6Mb_0ydJpEm">
-    <property role="TrG5h" value="Alefs555__in" />
-    <ref role="1Ig6_r" node="6Mb_0ydJpCS" resolve="object" />
-    <node concept="1IH5HN" id="6Mb_0ydJpEn" role="2785Bw">
-      <ref role="1IJyWM" node="6Mb_0ydJpD6" resolve="attribuut1" />
-    </node>
-    <node concept="1IH5HN" id="6Mb_0ydJpEN" role="2785Bw">
-      <ref role="1IJyWM" node="6Mb_0ydJpDt" resolve="attribuut2" />
-    </node>
-  </node>
   <node concept="3Uzm6G" id="4xKWB0uLEP">
     <property role="TrG5h" value="ALEFS555_flow" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7s1">
+    <property role="TrG5h" value="alefs__555__service mappings" />
+    <node concept="2785BV" id="6Mb_0ydJpEm" role="1HAOa1">
+      <property role="TrG5h" value="Alefs555__in" />
+      <ref role="1Ig6_r" node="6Mb_0ydJpCS" resolve="object" />
+      <node concept="1IH5HN" id="6Mb_0ydJpEn" role="2785Bw">
+        <ref role="1IJyWM" node="6Mb_0ydJpD6" resolve="attribuut1" />
+      </node>
+      <node concept="1IH5HN" id="6Mb_0ydJpEN" role="2785Bw">
+        <ref role="1IJyWM" node="6Mb_0ydJpDt" resolve="attribuut2" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiJ$" role="1HAOa1">
+      <node concept="3AW6rv" id="6Mb_0ydJq9E" role="_mLmy">
+        <node concept="1EDDeX" id="6Mb_0ydJqb0" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+        </node>
+        <node concept="2R$z7" id="6Mb_0ydJqam" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXE5a/decimal" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="6Mb_0ydJrC9" role="_mLmy">
+        <node concept="1EDDfm" id="6Mb_0ydJrEX" role="3AW66m">
+          <ref role="1EDDfl" node="6Mb_0ydJqvD" resolve="bedrag" />
+        </node>
+        <node concept="2R$z7" id="6Mb_0ydJrCb" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXE5a/decimal" />
+        </node>
+      </node>
+      <node concept="3OoNOJ" id="6Mb_0ydJqcx" role="_mLmy" />
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJ_" role="1HAOa1" />
   </node>
 </model>
 

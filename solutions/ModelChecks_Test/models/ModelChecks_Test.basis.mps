@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model ref="r:7a12e2d2-0b66-40e0-86db-a4ba8a0b5e93(ModelChecks_Test.basis)">
   <persistence version="9" />
-  <attribute name="doNotGenerate" value="true" />
   <languages>
     <devkit ref="d07fa9c5-678d-4a9b-9eaf-b1b8c569b820(alef.devkit)" />
   </languages>

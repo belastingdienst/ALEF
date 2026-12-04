@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342265147481" name="regelspraak.structure.SamengesteldPredicaat" flags="ng" index="28AkDQ">
@@ -244,7 +247,7 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
+        <reference id="4791955479657380875" name="mappingContext" index="3MXCSl" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -258,6 +261,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -281,6 +287,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="47dHq7gMpDF">
@@ -660,16 +667,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="47dHq7gMqJ7">
-    <property role="TrG5h" value="Ib_spAlef4166" />
-    <ref role="1Ig6_r" node="47dHq7gMpDJ" resolve="ALEF4166 OT" />
-    <node concept="1IH5HN" id="47dHq7gMqKr" role="2785Bw">
-      <ref role="1IJyWM" node="47dHq7gMpE1" resolve="invoer tekst" />
-    </node>
-    <node concept="1IH5HN" id="47dHq7gMqJG" role="2785Bw">
-      <ref role="1IJyWM" node="47dHq7gMpE$" resolve="invoer percentage" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="47dHq7gMqWb">
     <property role="TrG5h" value="sd__alef4166" />
     <property role="2R2JXj" value="alf" />
@@ -678,20 +675,7 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef4166" />
     <property role="3jS_BH" value="https://toka4166.example.org" />
     <property role="1CIKbk" value="rssd_alef4166" />
-    <node concept="3AW6rv" id="47dHq7gMqY_" role="21XpMX">
-      <node concept="THod0" id="47dHq7gMqZ1" role="3AW66m" />
-      <node concept="2R$z7" id="47dHq7gMqYS" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXDbm/string" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="47dHq7gMqXP" role="21XpMX">
-      <node concept="3Jleaj" id="47dHq7gMqYf" role="3AW66m">
-        <property role="3GST$d" value="-1" />
-      </node>
-      <node concept="2R$z7" id="47dHq7gMqY4" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2c2r/float" />
-      </node>
-    </node>
+    <ref role="3MXCSl" node="3zubJMJA60Z" resolve="sd__alef4166 mappings" />
     <node concept="2xwknM" id="4pW_K7YB_Lv" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef4166" />
@@ -714,13 +698,6 @@
       <node concept="17AEQp" id="_nmayW7E31" role="2dhVIB">
         <ref role="17AE6y" node="47dHq7gMpG8" resolve="ALEF4166 RG" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="47dHq7gMqL5">
-    <property role="TrG5h" value="Ub_spAlef4166" />
-    <ref role="1Ig6_r" node="47dHq7gMpDJ" resolve="ALEF4166 OT" />
-    <node concept="1IHXn0" id="47dHq7gMqLE" role="2785Bw">
-      <ref role="1IJyWM" node="47dHq7gMpFd" resolve="uitvoer tekst" />
     </node>
   </node>
   <node concept="2P7X8V" id="54zQl_JZY_Z">
@@ -1119,6 +1096,43 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA60Z">
+    <property role="TrG5h" value="sd__alef4166 mappings" />
+    <node concept="2785BV" id="47dHq7gMqJ7" role="1HAOa1">
+      <property role="TrG5h" value="Ib_spAlef4166" />
+      <ref role="1Ig6_r" node="47dHq7gMpDJ" resolve="ALEF4166 OT" />
+      <node concept="1IH5HN" id="47dHq7gMqKr" role="2785Bw">
+        <ref role="1IJyWM" node="47dHq7gMpE1" resolve="invoer tekst" />
+      </node>
+      <node concept="1IH5HN" id="47dHq7gMqJG" role="2785Bw">
+        <ref role="1IJyWM" node="47dHq7gMpE$" resolve="invoer percentage" />
+      </node>
+    </node>
+    <node concept="2785BU" id="47dHq7gMqL5" role="1HAOa1">
+      <property role="TrG5h" value="Ub_spAlef4166" />
+      <ref role="1Ig6_r" node="47dHq7gMpDJ" resolve="ALEF4166 OT" />
+      <node concept="1IHXn0" id="47dHq7gMqLE" role="2785Bw">
+        <ref role="1IJyWM" node="47dHq7gMpFd" resolve="uitvoer tekst" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD1ivFy" role="1HAOa1">
+      <node concept="3AW6rv" id="47dHq7gMqY_" role="_mLmy">
+        <node concept="THod0" id="47dHq7gMqZ1" role="3AW66m" />
+        <node concept="2R$z7" id="47dHq7gMqYS" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXDbm/string" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="47dHq7gMqXP" role="_mLmy">
+        <node concept="3Jleaj" id="47dHq7gMqYf" role="3AW66m">
+          <property role="3GST$d" value="-1" />
+        </node>
+        <node concept="2R$z7" id="47dHq7gMqY4" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2c2r/float" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD1ivFF" role="1HAOa1" />
   </node>
 </model>
 
