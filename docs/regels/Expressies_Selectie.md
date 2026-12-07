@@ -73,7 +73,7 @@ De volgende soorten expressies kunnen meervoudig zijn:
 
 1. Een concatenatie is altijd meervoudig
 2. Eem selectie kan meervoudig zijn als: het object van de selectie meervoudig is, of het een selectie is van een meervoudige rol.
-3. Een [subselectie](#subselectie-expressies) is altijd meervoudig (ook in het theoretische geval dat de verzameling maar één geval bevat bij de uitvoering).
+3. Een [subselectie](#subselectie-expressies) is altijd meervoudig (ook in het theoretische geval dat de verzameling maar Ã©Ã©n geval bevat bij de uitvoering).
 
 In RegelSpraak bestaan een aantal vormen van aggregatie.
 Aggregraties negeren lege waarden.
