@@ -39,8 +39,10 @@ public class OutputComplexProperty<T extends MObjectType> implements OutputField
         } else if (objectTypeClass != null) {
             universe.doConstructionRules(objectTypeClass);
             evaluate(universe, universe.getObjectExtent(objectTypeClass));
-        } else {
+        } else if (alefObject != null) {
             evaluate(universe, MElementList.of(alefObject));
+        } else {
+            outputMessage.evaluate(universe, null);
         }
     }
 

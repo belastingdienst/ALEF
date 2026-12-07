@@ -38,11 +38,7 @@ public class OutputAttribute<T> implements OutputField {
 
     @Override
     public void evaluate(MUniverse universe, MObject alefObject) {
-        try {
-            getValue(alefObject);
-        } catch (RuntimeException e) {
-            universe.add(Violation.of("The following error occurred while evaluating " + fieldName + ": " + e.getMessage(), ViolationKind.INPUT_VALIDATION));
-        }
+        getValue(alefObject);
     }
 
     @Override
