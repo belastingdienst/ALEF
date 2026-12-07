@@ -12,9 +12,9 @@
   <property name="sisyphus.project" location="" />
   <property name="sisyphus.run" value=" " />
   <property name="artifacts.mps" location="${mps.home}" />
-  <property name="artifacts.build-extensions-plugin" location="${sisyphus.home}" />
+  <property name="artifacts.build-extensions-project-plugin" location="${sisyphus.home}" />
   <property file="${artifacts.mps}/build.properties" prefix="import.mps" />
-  <property file="${artifacts.build-extensions-plugin}/build.properties" prefix="import.build-extensions-plugin" />
+  <property file="${artifacts.build-extensions-project-plugin}/build.properties" prefix="import.build-extensions-project-plugin" />
   <property name="mps.build.number" value="${import.mps.mps.build.number}" />
   <property name="mps.date" value="${import.mps.mps.date}" />
   <property name="mps.build.vcs.number" value="${import.mps.mps.build.vcs.number}" />
@@ -27,7 +27,7 @@
   <property name="mpsBootstrapCore.version.bugfixNr" value="${import.mps.mpsBootstrapCore.version.bugfixNr}" />
   <property name="mpsBootstrapCore.version.eap" value="${import.mps.mpsBootstrapCore.version.eap}" />
   <property name="mpsBootstrapCore.version" value="${import.mps.mpsBootstrapCore.version}" />
-  <property name="de.itemis.mps.extensions.versionNumber" value="${import.build-extensions-plugin.de.itemis.mps.extensions.versionNumber}" />
+  <property name="de.itemis.mps.extensions.versionNumber" value="${import.build-extensions-project-plugin.de.itemis.mps.extensions.versionNumber}" />
   <property name="mps.generator.skipUnmodifiedModels" value="false" />
   <property name="mps.ant.log" value="warn" />
   
@@ -61,7 +61,7 @@
   <target name="run.Sisyphus.boot">
     <echo message="Running code from Sisyphus.boot solution in MPS" />
     <runMPS solution="4b2423b7-2cb4-4056-bc4f-a344df7f9029(Sisyphus.boot)" startClass="Sisyphus.boot.MainClass" startMethod="mpsMain">
-      <plugin path="${artifacts.build-extensions-plugin}/build-extensions" id="build_extensions" />
+      <plugin path="${artifacts.build-extensions-project-plugin}/build-extensions-project" id="build_extensions_project" />
       <plugin path="${artifacts.mps}/lib/mps-workbench.jar" id="com.intellij.modules.mps" />
       <plugin path="${artifacts.mps}/plugins/mps-build" id="jetbrains.mps.build" />
       <plugin path="${artifacts.mps}/plugins/mps-core" id="jetbrains.mps.core" />

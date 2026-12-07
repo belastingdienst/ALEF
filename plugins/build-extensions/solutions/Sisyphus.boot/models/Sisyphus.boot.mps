@@ -55,6 +55,9 @@
     <import index="vndm" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.language(MPS.Core/)" />
     <import index="1ctc" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.stream(JDK/)" />
     <import index="ze1i" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.runtime(MPS.Core/)" />
+    <import index="tken" ref="r:38bad86e-d92c-4ea7-ad52-a111dc6c2457(jetbrains.mps.build.mps.util)" />
+    <import index="wwqx" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.logging(MPS.Core/)" />
+    <import index="p05" ref="r:ded6801b-6355-449e-afaa-39708607d460(MPSProject.build)" implicit="true" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -82,6 +85,10 @@
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
       </concept>
+      <concept id="1083260308424" name="jetbrains.mps.baseLanguage.structure.EnumConstantReference" flags="nn" index="Rm8GO">
+        <reference id="1083260308426" name="enumConstantDeclaration" index="Rm8GQ" />
+        <reference id="1144432896254" name="enumClass" index="1Px2BO" />
+      </concept>
       <concept id="1145552977093" name="jetbrains.mps.baseLanguage.structure.GenericNewExpression" flags="nn" index="2ShNRf">
         <child id="1145553007750" name="creator" index="2ShVmc" />
       </concept>
@@ -95,6 +102,9 @@
       </concept>
       <concept id="1164991038168" name="jetbrains.mps.baseLanguage.structure.ThrowStatement" flags="nn" index="YS8fn">
         <child id="1164991057263" name="throwable" index="YScLw" />
+      </concept>
+      <concept id="1070533707846" name="jetbrains.mps.baseLanguage.structure.StaticFieldReference" flags="nn" index="10M0yZ">
+        <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
@@ -201,6 +211,7 @@
         <child id="8974276187400348171" name="commandClosureLiteral" index="1QHqEI" />
       </concept>
       <concept id="8974276187400348181" name="jetbrains.mps.lang.access.structure.ExecuteLightweightCommandStatement" flags="nn" index="1QHqEK" />
+      <concept id="8974276187400348183" name="jetbrains.mps.lang.access.structure.ExecuteWriteActionStatement" flags="nn" index="1QHqEM" />
     </language>
     <language id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures">
       <concept id="2524418899405758586" name="jetbrains.mps.baseLanguage.closures.structure.InferredClosureParameterDeclaration" flags="ig" index="gl6BB" />
@@ -476,6 +487,23 @@
             </node>
           </node>
         </node>
+        <node concept="1X3_iC" id="jHdFfERXMo" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="1QHqEM" id="jHdFfERPH9" role="8Wnug">
+            <node concept="1QHqEC" id="jHdFfERPHb" role="1QHqEI">
+              <node concept="3clFbS" id="jHdFfERPHd" role="1bW5cS" />
+            </node>
+            <node concept="2OqwBi" id="jHdFfERQh_" role="ukAjM">
+              <node concept="37vLTw" id="jHdFfERQhA" role="2Oq$k0">
+                <ref role="3cqZAo" node="7uCtVZmpdqb" resolve="mpsProject" />
+              </node>
+              <node concept="liA8E" id="jHdFfERQhB" role="2OqNvi">
+                <ref role="37wK5l" to="z1c4:~Project.getRepository()" resolve="getRepository" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="1QHqEK" id="yQ_UYdUNPX" role="3cqZAp">
           <node concept="1QHqEC" id="yQ_UYdUNPZ" role="1QHqEI">
             <node concept="3clFbS" id="yQ_UYdUNQ1" role="1bW5cS">
@@ -700,6 +728,19 @@
       <node concept="3Tm1VV" id="2jyPlY1WeZ8" role="1B3o_S" />
       <node concept="3cqZAl" id="2jyPlY1WeZ9" role="3clF45" />
       <node concept="3clFbS" id="2jyPlY1WeZa" role="3clF47">
+        <node concept="3SKdUt" id="jHdFfEORv_" role="3cqZAp">
+          <node concept="1PaTwC" id="jHdFfEORvA" role="1aUNEU">
+            <node concept="3oM_SD" id="jHdFfEORvB" role="1PaTwD">
+              <property role="3oM_SC" value="EDT" />
+            </node>
+            <node concept="3oM_SD" id="jHdFfEORAD" role="1PaTwD">
+              <property role="3oM_SC" value="echt" />
+            </node>
+            <node concept="3oM_SD" id="jHdFfEORAU" role="1PaTwD">
+              <property role="3oM_SC" value="nodig???" />
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="37sYbl7mHhV" role="3cqZAp">
           <node concept="2OqwBi" id="37sYbl7mJtF" role="3clFbG">
             <node concept="2OqwBi" id="37sYbl7mI1$" role="2Oq$k0">
@@ -716,7 +757,7 @@
                 <node concept="3clFbS" id="37sYbl7mJYm" role="1bW5cS">
                   <node concept="3clFbF" id="37sYbl7mKZL" role="3cqZAp">
                     <node concept="1rXfSq" id="37sYbl7mKZM" role="3clFbG">
-                      <ref role="37wK5l" node="2jyPlY1Wfcs" resolve="write" />
+                      <ref role="37wK5l" node="2jyPlY1Wfcs" resolve="modify" />
                       <node concept="37vLTw" id="37sYbl7mKZN" role="37wK5m">
                         <ref role="3cqZAo" node="2jyPlY1WeZ5" resolve="mpsProject" />
                       </node>
@@ -768,11 +809,153 @@
                       </node>
                     </node>
                   </node>
+                  <node concept="3clFbF" id="jHdFfEPsVH" role="3cqZAp">
+                    <node concept="2OqwBi" id="jHdFfEPsVE" role="3clFbG">
+                      <node concept="10M0yZ" id="jHdFfEPsVF" role="2Oq$k0">
+                        <ref role="1PxDUh" to="wyt6:~System" resolve="System" />
+                        <ref role="3cqZAo" to="wyt6:~System.out" resolve="out" />
+                      </node>
+                      <node concept="liA8E" id="jHdFfEPsVG" role="2OqNvi">
+                        <ref role="37wK5l" to="guwi:~PrintStream.println(java.lang.String)" resolve="println" />
+                        <node concept="Xl_RD" id="jHdFfEPt1Y" role="37wK5m">
+                          <property role="Xl_RC" value="Project saved" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
           </node>
         </node>
+        <node concept="1X3_iC" id="jHdFfEORaN" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="3cpWs8" id="jHdFfEOw55" role="8Wnug">
+            <node concept="3cpWsn" id="5J2K8X6N_RE" role="3cpWs9">
+              <property role="TrG5h" value="dumb" />
+              <node concept="3uibUv" id="5J2K8X6N_RF" role="1tU5fm">
+                <ref role="3uigEE" to="4nm9:~DumbService" resolve="DumbService" />
+              </node>
+              <node concept="2YIFZM" id="5J2K8X6N_RG" role="33vP2m">
+                <ref role="1Pybhc" to="4nm9:~DumbService" resolve="DumbService" />
+                <ref role="37wK5l" to="4nm9:~DumbService.getInstance(com.intellij.openapi.project.Project)" resolve="getInstance" />
+                <node concept="2YIFZM" id="5J2K8X6N_RH" role="37wK5m">
+                  <ref role="37wK5l" to="alof:~ProjectHelper.toIdeaProject(jetbrains.mps.project.Project)" resolve="toIdeaProject" />
+                  <ref role="1Pybhc" to="alof:~ProjectHelper" resolve="ProjectHelper" />
+                  <node concept="37vLTw" id="5J2K8X6N_RI" role="37wK5m">
+                    <ref role="3cqZAo" node="2jyPlY1WeZ5" resolve="mpsProject" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1X3_iC" id="jHdFfEORaO" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="3clFbF" id="jHdFfEOC0W" role="8Wnug">
+            <node concept="2OqwBi" id="jHdFfEOCi3" role="3clFbG">
+              <node concept="37vLTw" id="jHdFfEOC0U" role="2Oq$k0">
+                <ref role="3cqZAo" node="5J2K8X6N_RE" resolve="dumb" />
+              </node>
+              <node concept="liA8E" id="jHdFfEOCsP" role="2OqNvi">
+                <ref role="37wK5l" to="4nm9:~DumbService.runWhenSmart(java.lang.Runnable)" resolve="runWhenSmart" />
+                <node concept="1bVj0M" id="jHdFfEOCyT" role="37wK5m">
+                  <node concept="3clFbS" id="jHdFfEOCyW" role="1bW5cS">
+                    <node concept="3clFbF" id="5J2K8X6Nhzs" role="3cqZAp">
+                      <node concept="2OqwBi" id="5J2K8X6Nhzt" role="3clFbG">
+                        <node concept="10M0yZ" id="5J2K8X6Nhzu" role="2Oq$k0">
+                          <ref role="1PxDUh" to="wyt6:~System" resolve="System" />
+                          <ref role="3cqZAo" to="wyt6:~System.out" resolve="out" />
+                        </node>
+                        <node concept="liA8E" id="5J2K8X6Nhzv" role="2OqNvi">
+                          <ref role="37wK5l" to="guwi:~PrintStream.println(java.lang.String)" resolve="println" />
+                          <node concept="Xl_RD" id="5J2K8X6Nhzw" role="37wK5m">
+                            <property role="Xl_RC" value="  reloading modules start" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWs8" id="5J2K8X6Nhzx" role="3cqZAp">
+                      <node concept="3cpWsn" id="5J2K8X6Nhzy" role="3cpWs9">
+                        <property role="TrG5h" value="ml" />
+                        <node concept="3uibUv" id="5J2K8X6Nhzz" role="1tU5fm">
+                          <ref role="3uigEE" to="tken:3HwLahs69DJ" resolve="ModuleLoader" />
+                        </node>
+                        <node concept="2ShNRf" id="5J2K8X6Nhz$" role="33vP2m">
+                          <node concept="1pGfFk" id="5J2K8X6Nhz_" role="2ShVmc">
+                            <property role="373rjd" value="true" />
+                            <ref role="37wK5l" to="tken:66fh_bYhvl$" resolve="ModuleLoader" />
+                            <node concept="37vLTw" id="5J2K8X6NhzA" role="37wK5m">
+                              <ref role="3cqZAo" to="p05:2mf$6zH_TFu" resolve="buildScript" />
+                            </node>
+                            <node concept="2ShNRf" id="5J2K8X6NhzB" role="37wK5m">
+                              <node concept="1pGfFk" id="5J2K8X6NhzC" role="2ShVmc">
+                                <property role="373rjd" value="true" />
+                                <ref role="37wK5l" to="et5u:~LogHandler.&lt;init&gt;(jetbrains.mps.logging.Logger)" resolve="LogHandler" />
+                                <node concept="2YIFZM" id="5J2K8X6NhzD" role="37wK5m">
+                                  <ref role="37wK5l" to="wwqx:~Logger.getLogger(java.lang.Class)" resolve="getLogger" />
+                                  <ref role="1Pybhc" to="wwqx:~Logger" resolve="Logger" />
+                                  <node concept="3VsKOn" id="5J2K8X6NhzE" role="37wK5m">
+                                    <ref role="3VsUkX" to="tken:3HwLahs69DJ" resolve="ModuleLoader" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="5J2K8X6NhzF" role="3cqZAp">
+                      <node concept="2OqwBi" id="5J2K8X6NhzG" role="3clFbG">
+                        <node concept="37vLTw" id="5J2K8X6NhzH" role="2Oq$k0">
+                          <ref role="3cqZAo" node="5J2K8X6Nhzy" resolve="ml" />
+                        </node>
+                        <node concept="liA8E" id="5J2K8X6NhzI" role="2OqNvi">
+                          <ref role="37wK5l" to="tken:6cqWk79_waj" resolve="checkAllModules" />
+                          <node concept="Rm8GO" id="5J2K8X6NhzJ" role="37wK5m">
+                            <ref role="Rm8GQ" to="tken:6m8wrPAZbkd" resolve="LOAD_IMPORTANT_PART" />
+                            <ref role="1Px2BO" to="tken:6m8wrPAZ5Tf" resolve="ModuleChecker.CheckType" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbF" id="5J2K8X6NhzK" role="3cqZAp">
+                      <node concept="2OqwBi" id="5J2K8X6NhzL" role="3clFbG">
+                        <node concept="10M0yZ" id="5J2K8X6NhzM" role="2Oq$k0">
+                          <ref role="1PxDUh" to="wyt6:~System" resolve="System" />
+                          <ref role="3cqZAo" to="wyt6:~System.out" resolve="out" />
+                        </node>
+                        <node concept="liA8E" id="5J2K8X6NhzN" role="2OqNvi">
+                          <ref role="37wK5l" to="guwi:~PrintStream.println(java.lang.String)" resolve="println" />
+                          <node concept="Xl_RD" id="5J2K8X6NhzO" role="37wK5m">
+                            <property role="Xl_RC" value="  reloading modules finish" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1X3_iC" id="jHdFfEORBr" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="3clFbF" id="jHdFfEOCMp" role="8Wnug">
+            <node concept="2OqwBi" id="jHdFfEOD4N" role="3clFbG">
+              <node concept="37vLTw" id="jHdFfEOCMn" role="2Oq$k0">
+                <ref role="3cqZAo" node="5J2K8X6N_RE" resolve="dumb" />
+              </node>
+              <node concept="liA8E" id="jHdFfEODgE" role="2OqNvi">
+                <ref role="37wK5l" to="4nm9:~DumbService.waitForSmartMode()" resolve="waitForSmartMode" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="jHdFfEORHc" role="3cqZAp" />
         <node concept="1X3_iC" id="37sYbl7mLob" role="lGtFl">
           <property role="3V$3am" value="statement" />
           <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
@@ -798,7 +981,7 @@
                           <node concept="3clFbS" id="2jyPlY1WhRT" role="1bW5cS">
                             <node concept="3clFbF" id="2jyPlY1WlBq" role="3cqZAp">
                               <node concept="1rXfSq" id="2jyPlY1WlBo" role="3clFbG">
-                                <ref role="37wK5l" node="2jyPlY1Wfcs" resolve="write" />
+                                <ref role="37wK5l" node="2jyPlY1Wfcs" resolve="modify" />
                                 <node concept="37vLTw" id="2jyPlY1WlL$" role="37wK5m">
                                   <ref role="3cqZAo" node="2jyPlY1WeZ5" resolve="mpsProject" />
                                 </node>
@@ -881,7 +1064,7 @@
     </node>
     <node concept="2tJIrI" id="2jyPlY1Wf4m" role="jymVt" />
     <node concept="3clFb_" id="2jyPlY1Wfcs" role="jymVt">
-      <property role="TrG5h" value="write" />
+      <property role="TrG5h" value="modify" />
       <property role="1EzhhJ" value="true" />
       <node concept="37vLTG" id="2jyPlY1WfmL" role="3clF46">
         <property role="TrG5h" value="mpsProject" />

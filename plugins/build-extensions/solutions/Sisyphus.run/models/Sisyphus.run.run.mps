@@ -33,7 +33,7 @@
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="ao3" ref="7124e466-fc92-4803-a656-d7a6b7eb3910/java:jetbrains.mps.text(MPS.TextGen/)" />
     <import index="t6h5" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang.reflect(JDK/)" />
-    <import index="1rlr" ref="r:881e4571-bef4-4be1-af3b-1f7bcd625e14(build_extensions.build)" />
+    <import index="sl5i" ref="r:0cf047b0-ed84-4f79-9a7f-8a6f2e6bacb0(build)" />
   </imports>
   <registry>
     <language id="53b2679f-3459-4e2a-8e30-0fa070af15be" name="Sisyphus.build.mps.patch">
@@ -172,9 +172,9 @@
       </node>
     </node>
     <node concept="2yufm1" id="7uCtVZlO8w1" role="1hWBAP">
-      <ref role="30Vec$" to="1rlr:61469K8R5G2" resolve="Sisyphus.boot" />
+      <ref role="30Vec$" to="sl5i:61469K8R5G2" resolve="Sisyphus.boot" />
       <node concept="24YFd4" id="7uCtVZlUf3C" role="5id3f">
-        <ref role="24YFd5" to="1rlr:57FUaq1slGB" resolve="build_extensions" />
+        <ref role="24YFd5" to="sl5i:57FUaq1slGB" resolve="build_extensions_project" />
       </node>
     </node>
     <node concept="2sgV4H" id="2CJ6FpXUbry" role="1l3spa">
@@ -184,7 +184,7 @@
       </node>
     </node>
     <node concept="2sgV4H" id="7uCtVZlO8vN" role="1l3spa">
-      <ref role="1l3spb" to="1rlr:5ybY1TOKNH0" resolve="build-extensions-plugin" />
+      <ref role="1l3spb" to="sl5i:5ybY1TOKNH0" resolve="build-extensions-project-plugin" />
       <node concept="398BVA" id="7uCtVZlY$MI" role="2JcizS">
         <ref role="398BVh" node="2CJ6FpXUb9L" resolve="sisyphus.home" />
       </node>
