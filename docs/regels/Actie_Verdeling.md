@@ -61,13 +61,13 @@ In het geval van verdelen met een aanspraak of een afronding kan het voorkomen d
 
 Onderstaande tabel bevat het overzicht van de resultaten van de verdeling als één van de attributen een lege of uitzonderlijke waarde heeft.
 
-| Objecttype | Attribuut | Waarde | Resultaat |
-| ---------- | --------- | ------ | --------- |
-| Verdeler | Verdeelplafond | Leeg | Actie wordt niet uitgevoerd (Leeg) |
-| Ontvanger | Naar rato | Leeg | Fout |
-| Ontvanger | Maximum aanspraak | Leeg | Fout |
-| Ontvanger | Maximum aanspraak | Kleiner dan 0 | Fout |
-| Ontvanger | Criterium bij gelijke volgorde | Leeg | Fout |
+| Objecttype  | Attribuut                      | Waarde        | Resultaat                          |
+|-------------|--------------------------------|---------------|------------------------------------|
+| Verdeler    | Verdeelplafond                 | Leeg          | Actie wordt niet uitgevoerd (Leeg) |
+| Ontvanger   | Naar rato                      | Leeg          | Fout                               |
+| Ontvanger   | Maximum aanspraak              | Leeg          | Fout                               |
+| Ontvanger   | Maximum aanspraak              | Kleiner dan 0 | Fout                               |
+| Ontvanger   | Criterium bij gelijke volgorde | Leeg          | Fout                               |
 
 ## Relatiemodel voor één of meerdere verdelers
 
