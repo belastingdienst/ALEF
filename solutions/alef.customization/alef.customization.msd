@@ -23,7 +23,6 @@
     <dependency reexport="false">1ed103c3-3aa6-49b7-9c21-6765ee11f224(MPS.Editor)</dependency>
     <dependency reexport="false">ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)</dependency>
     <dependency reexport="false">4a6bb6ab-de63-4605-8a60-a06fda7893a8(alef.tools)</dependency>
-    <dependency reexport="false">3a8d80d2-32d9-f1f2-4443-6a1111e12ef3(MPS.Boot)</dependency>
     <dependency reexport="false">6ed54515-acc8-4d1e-a16c-9fd6cfe951ea(MPS.Core)</dependency>
     <dependency reexport="false">3f233e7f-b8a6-46d2-a57f-795d56775243(Annotations)</dependency>
     <dependency reexport="false">3594b560-e69d-4d62-bb63-f7c17d4c1441(AlefExtensionRegistry)</dependency>
@@ -37,10 +36,6 @@
     <dependency reexport="false">8f6725be-608d-433b-98fd-844f816eb05f(jetbrains.mps.ide.make)</dependency>
     <dependency reexport="false">215c4c45-ba99-49f5-9ab7-4b6901a63cfd(MPS.Generator)</dependency>
     <dependency reexport="false">86441d7a-e194-42da-81a5-2161ec62a379(MPS.Workbench)</dependency>
-    <dependency reexport="false">bd448ffd-c394-4ad7-835d-f4f4fd062333(build_extensions.plugin)</dependency>
-    <dependency reexport="false">1fc41867-980a-4b05-8e58-ecab42f97613(build_alef)</dependency>
-    <dependency reexport="false">388d9dd1-b013-4858-a1e4-5e17aa2e7c3e(build_extensions.runtime)</dependency>
-    <dependency reexport="false">6098d4db-d49b-4b8c-ba6c-b7c70d0525a4(MPSProject.build)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
@@ -63,7 +58,6 @@
     <module reference="3594b560-e69d-4d62-bb63-f7c17d4c1441(AlefExtensionRegistry)" version="0" />
     <module reference="3f233e7f-b8a6-46d2-a57f-795d56775243(Annotations)" version="0" />
     <module reference="6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)" version="0" />
-    <module reference="3a8d80d2-32d9-f1f2-4443-6a1111e12ef3(MPS.Boot)" version="0" />
     <module reference="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea(MPS.Core)" version="0" />
     <module reference="1ed103c3-3aa6-49b7-9c21-6765ee11f224(MPS.Editor)" version="0" />
     <module reference="215c4c45-ba99-49f5-9ab7-4b6901a63cfd(MPS.Generator)" version="0" />
@@ -71,14 +65,10 @@
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
     <module reference="86441d7a-e194-42da-81a5-2161ec62a379(MPS.Workbench)" version="0" />
-    <module reference="6098d4db-d49b-4b8c-ba6c-b7c70d0525a4(MPSProject.build)" version="0" />
     <module reference="4f3d16ac-f7e4-4b3f-a6b7-131c2b808441(alef.customization)" version="0" />
     <module reference="3ea0ff8b-be16-4cc9-8f8a-d8cec13f47fc(alef.menus)" version="0" />
     <module reference="4a6bb6ab-de63-4605-8a60-a06fda7893a8(alef.tools)" version="0" />
     <module reference="9a244687-dfa9-4fe1-be0a-b7a1c754e930(buildAlefProject)" version="0" />
-    <module reference="1fc41867-980a-4b05-8e58-ecab42f97613(build_alef)" version="0" />
-    <module reference="bd448ffd-c394-4ad7-835d-f4f4fd062333(build_extensions.plugin)" version="0" />
-    <module reference="388d9dd1-b013-4858-a1e4-5e17aa2e7c3e(build_extensions.runtime)" version="0" />
     <module reference="9998cc6e-c037-49ca-8952-a06209a23d94(editorUtils)" version="0" />
     <module reference="798100da-4f0a-421a-b991-71f8c50ce5d2(jetbrains.mps.build)" version="0" />
     <module reference="0cf935df-4699-4e9c-a132-fa109541cba3(jetbrains.mps.build.mps)" version="0" />
