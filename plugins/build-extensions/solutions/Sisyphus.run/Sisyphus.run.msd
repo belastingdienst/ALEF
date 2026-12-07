@@ -19,6 +19,7 @@
     <dependency reexport="false">86441d7a-e194-42da-81a5-2161ec62a379(MPS.Workbench)</dependency>
     <dependency reexport="false">7124e466-fc92-4803-a656-d7a6b7eb3910(MPS.TextGen)</dependency>
     <dependency reexport="false">6ffe5f7f-b17f-4002-8dc7-77d77a27c2f0(build_extensions.build)</dependency>
+    <dependency reexport="false">82215b1e-2910-4fd6-b46d-34aab5bf0ac1(build_extensions_project.build)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:53b2679f-3459-4e2a-8e30-0fa070af15be:Sisyphus.build.mps.patch" version="0" />
@@ -48,6 +49,7 @@
     <module reference="99965521-de56-4a84-b589-eddc4f5c50db(Sisyphus.build)" version="0" />
     <module reference="7e859a24-a526-4fb5-9ba9-38ff8d8fc8c0(Sisyphus.run)" version="0" />
     <module reference="6ffe5f7f-b17f-4002-8dc7-77d77a27c2f0(build_extensions.build)" version="0" />
+    <module reference="82215b1e-2910-4fd6-b46d-34aab5bf0ac1(build_extensions_project.build)" version="0" />
     <module reference="422c2909-59d6-41a9-b318-40e6256b250f(jetbrains.mps.ide.build)" version="0" />
     <module reference="f647e48e-4568-4f4c-b48a-1546492c6a2e(org.jdom)" version="0" />
   </dependencyVersions>

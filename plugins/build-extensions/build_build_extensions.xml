@@ -65,6 +65,7 @@
       <chunk>
         <module file="${basedir}/solutions/build_extensions.build/build_extensions.build.msd" />
         <module file="${basedir}/solutions/build_extensions.test.build/build_extensions.test.build.msd" />
+        <module file="${basedir}/solutions/build_extensions_project.build/build_extensions_project.build.msd" />
       </chunk>
       <jvmargs>
         <arg value="-ea" />
@@ -98,6 +99,24 @@
     </copy>
   </target>
   
+  <target name="java.compile.build_extensions_project.build" depends="java.compile.build_extensions.build">
+    <mkdir dir="${build-extensions.home}/solutions/build_extensions_project.build/source_gen" />
+    <mkdir dir="${build.tmp}/java/out/build_extensions_project.build" />
+    <javac destdir="${build.tmp}/java/out/build_extensions_project.build" fork="true" encoding="utf8" includeantruntime="false" debug="true">
+      <compilerarg value="-Xlint:none" />
+      <src>
+        <path location="${build-extensions.home}/solutions/build_extensions_project.build/source_gen" />
+      </src>
+      <classpath>
+        <pathelement path="${build.tmp}/java/out/build_extensions.build" />
+        <fileset file="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.extensions.build/languages/de.itemis.mps.extensions.build/de.itemis.mps.extensions.build.jar" />
+      </classpath>
+    </javac>
+    <copy todir="${build.tmp}/java/out/build_extensions_project.build">
+      <fileset dir="${build-extensions.home}/solutions/build_extensions_project.build/source_gen" excludes="**/*.java" />
+    </copy>
+  </target>
+  
   <target name="java.compile.build_extensions.test.build" depends="java.compile.build_extensions.build">
     <mkdir dir="${build-extensions.home}/solutions/build_extensions.test.build/source_gen" />
     <mkdir dir="${build.tmp}/java/out/build_extensions.test.build" />
@@ -119,5 +138,6 @@
   <target name="cleanSources">
     <delete dir="${build-extensions.home}/solutions/build_extensions.build/source_gen" />
     <delete dir="${build-extensions.home}/solutions/build_extensions.test.build/source_gen" />
+    <delete dir="${build-extensions.home}/solutions/build_extensions_project.build/source_gen" />
   </target>
 </project>
