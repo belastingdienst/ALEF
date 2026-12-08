@@ -2,6 +2,7 @@
 <project version="4">
   <component name="MPSProject">
     <projectModules>
+      <modulePath path="$PROJECT_DIR$/build/buildscripts-generated-module29/buildscripts-generated-module29.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/proplogic/proplogic.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/testPropLogic/testPropLogic.msd" folder="" />
     </projectModules>
