@@ -1,0 +1,86 @@
+name: Feature request
+description: Propose a new feature or enhancement for the application
+title: "[Feature]: "
+
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: "As a [role] I want [what] so that [why]"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      placeholder: Describe the new feature or functionality...
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      placeholder: Explain the business value or user benefit...
+    validations:
+      required: true
+
+  - type: textarea
+    id: how
+    attributes:
+      label: How (Technical implementation)
+      value: |
+        - **Systems:** 
+        - **CI/CD Pipeline (Buildstraat):** 
+        - **Dependencies:** 
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] Specific: 
+        - [ ] Measurable: 
+        - [ ] Testable: 
+    validations:
+      required: true
+
+  - type: textarea
+    id: test-scenarios
+    attributes:
+      label: Test scenarios
+      value: |
+        **Scenario 1:**
+        - **Given** [initial context]
+        - **When** [action occurs]
+        - **Then** [expected outcome]
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: definition-of-done
+    attributes:
+      label: Definition of Done (DoD)
+      options:
+        - label: Code is written according to project guidelines
+          required: false
+        - label: Code has been reviewed
+          required: false
+        - label: Unit tests have been added
+          required: false
+        - label: Unit tests pass
+          required: false
+        - label: QA tests have been executed and pass (manual/automated)
+          required: false
+        - label: Design is approved and verified
+          required: false
+        - label: Accessibility is verified and meets standards
+          required: false
+        - label: Documentation has been updated
+          required: false
+        - label: Release notes have been written
+          required: false
