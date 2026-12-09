@@ -1,0 +1,56 @@
+name: "Bug report"
+description: Report a problem or error in the application
+
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+
+  - type: textarea
+    id: whats-wrong
+    attributes:
+      label: What is going wrong?
+      placeholder: Provide a brief summary of the issue here...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-result
+    attributes:
+      label: Current result
+      placeholder: Describe what currently happens...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: Expected result
+      placeholder: Describe what should happen instead...
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots / videos
+      placeholder: Drag and drop your images or videos here...
+    validations:
+      required: false
+
