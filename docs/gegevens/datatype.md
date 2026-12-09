@@ -1,6 +1,6 @@
 # Datatype
 
-Bij het opstellen van een objectmodel voor RegelSpraak is het van beland om bij een aantal constructies van belang om een *datatype* te specificeren.
+Bij het opstellen van een objectmodel voor RegelSpraak is het van belang om bij een aantal constructies een *datatype* te specificeren.
 Een datatype bevat een beschrijving van de structuur waaraan een waarde moet voldoen.
 
 1. Bij [attributen van objecttypen](objecttype.md) is het belang een datatype op te geven. Hiermee wordt bepaald welke soort waarden het betreffende attribuut kan aannemen.

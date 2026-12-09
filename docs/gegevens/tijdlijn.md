@@ -12,7 +12,7 @@ Met een intentie kan een attribuut of kenmerk tijdsafhankelijk gemaakt worden. M
 
 De kleinst mogelijke tijdseenheid waarmee een waarde kan wijzigen is de dag. Een specificatie waarbij verschillende waarden binnen 1 dag kunnen voorkomen, is niet mogelijk. Bij toepassing van de tijdlijn voor elke dag kan op iedere dag een andere waarde gelden. Bijvoorbeeld:
 
-De mogelijkheden om een tijdlijn te defini?ren zijn:
+De mogelijkheden om een tijdlijn te defini&euml;ren zijn:
 
 * Enkelvoudige tijdseenheid op basis van de (gregoriaanse) kalender. Dit zijn de volgende tijdseenheden:
     1. Dag
@@ -30,5 +30,5 @@ Bijvoorbeeld een periode van 4 maanden. Drie maal 4 maanden zijn precies de 12 m
 De tijdlijn zelf wordt apart gespecificeerd in het objectmodel. Hierin wordt de periode gespecificeerd met de aanvulling *met variabel startpunt*:
 Daarna kan de tijdlijn worden gekoppeld aan een attribuut, kenmerk of parameter. Welk attribuut of welke parameter het startpunt bepaalt, wordt voor die tijdlijn gespecificeerd in een Startpuntbepalingsregel.
 
-**Let op:** als een tijdlijn wordt gespecificeerd met als startpunt een specifieke datum, dan betekent dat niet dat er geen tijdvakken kunnen zijn v??r die datum.
+**Let op:** als een tijdlijn wordt gespecificeerd met als startpunt een specifieke datum, dan betekent dat niet dat er geen tijdvakken kunnen zijn v&oacute;&oacute;r die datum.
 Het startpunt markeert uitsluitend het centrale punt waarop een knip in de tijdlijn  wordt geplaatst. Vanaf dit punt in de tijd worden de periodes afgeleid, richting verleden en toekomst.

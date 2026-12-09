@@ -59,27 +59,27 @@ Er zijn 6 manieren in RegelSpraak om dit te doen:
 * *richting nul afronden*: Het cijfer op de afrondpositie blijft in dit geval altijd hetzelfde, ongeacht of het getal positief dan wel negatief is.
 * *weg van nul afronden*: Het cijfer op de afrondpositie wordt met 1 verhoogd indien een van de cijfers erna ongelijk is aan 0; als alle cijfers erna 0 zijn, dan blijft het cijfer op de afrondpositie hetzelfde.
 
-| Afrondingsrichting                         | 1250 op een 100-tal | -1250 op een 100-tal |
-|--------------------------------------------|---------------------|----------------------|
-| naar beneden afgerond                      | 1200                | -1300                |
-| naar boven afgerond                        | 1300                | -1200                |
-| rekenkundig afgerond                       | 1300                | -1300                |
-| rekenkundig afgerond met half richting nul | 1200                | -1200                |
-| richting nul afgerond                      | 1200                | -1200                |
-| weg van nul afgerond                       | 1300                | -1300                |
+| Afrondingsrichting                           | 1250 op een 100-tal   | -1250 op een 100-tal   |
+| -------------------------------------------- | --------------------- | ---------------------- |
+| naar beneden afgerond                        | 1200                  | -1300                  |
+| naar boven afgerond                          | 1300                  | -1200                  |
+| rekenkundig afgerond                         | 1300                  | -1300                  |
+| rekenkundig afgerond met half richting nul   | 1200                  | -1200                  |
+| richting nul afgerond                        | 1200                  | -1200                  |
+| weg van nul afgerond                         | 1300                  | -1300                  |
 
 ### Afronden op decimalen, een geheel getal of een -tal
 
 Na **op** kan de afrondingspositie vastgesteld worden. Kies met het keuzemenu waarop moet worden afgerond:
 
-| Keuze        |                         | 1234,567 rekenkundig afgerond |
-|--------------|-------------------------|-------------------------------|
-| decimalen    | **op 2 decimalen**      | 1234,57                       |
-| decimaal     | **op 1 decimaal**       | 1234,6                        |
-| geheel getal | **op een geheel getal** | 1235                          |
-| -tal         | **op een 10-tal**       | 1230                          |
-| -tal         | **op een 100-tal**      | 1200                          |
-| -tal         | **op een 1000-tal**     | 1000                          |
+| Keuze          |                           | 1234,567 rekenkundig afgerond   |
+| -------------- | ------------------------- | ------------------------------- |
+| decimalen      | op 2 decimalen            | 1234,57                         |
+| decimaal       | op 1 decimaal             | 1234,6                          |
+| geheel getal   | op een geheel getal       | 1235                            |
+| -tal           | op een 10-tal             | 1230                            |
+| -tal           | op een 100-tal            | 1200                            |
+| -tal           | op een 1000-tal           | 1000                            |
 
 * Bij *decimalen* vul je het aantal decimalen in. Bij 1 decimaal wordt dit automatisch *decimaal*.
 * Bij *-tal* vul je een macht van tien in: 10, 100, 1000, enzovoort. Andere getallen zijn niet toegestaan.

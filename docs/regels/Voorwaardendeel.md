@@ -136,6 +136,6 @@ Er bestaat een speciaal predicaat om te controleren of een getal aan de elfproef
 De hier bedoelde elfproef (er zijn verschillende varianten voor verschillende doeleinden) is een test voor het beoordelen van de geldigheid van een identificatienummer zoals het burgerservicenummer.
 Hierbij wordt ieder cijfer “gewogen” en bij elkaar opgeteld.
 Gewogen betekent dat een cijfer vermenigvuldigd wordt met een afgesproken waarde, afhankelijk van zijn positie in de cijferreeks.
-Het toekennen van een weging begint bij het laatste cijfer in de reeks: het laatste cijfer in de reeks (het controlecijfer) krijgt een gewicht van –1, het een-na-laatste cijfer een gewicht van 2, het twee-na-laatste cijfer een gewicht van 3, etc.
-Als de gebruikte cijferreeks een geldig BSN is, moet de som hiervan bij delen door 11 (vandaar de naam "elfproef") een positief geheel getal opleveren en het getal mag niet uitsluitend uit nullen bestaan.
+Het toekennen van een weging begint bij het laatste cijfer in de reeks: het laatste cijfer in de reeks (het controlecijfer) krijgt een gewicht van -1, het een-na-laatste cijfer een gewicht van 2, het twee-na-laatste cijfer een gewicht van 3, etc.
+De som hiervan moet bij delen door 11 (vandaar de naam "elfproef") een positief geheel getal opleveren en het getal mag niet uitsluitend uit nullen bestaan. Alleen dan voldoet de cijferreeks aan de elfproef.
 De genoemde weging van cijfers bij het toepassen van de elfproef impliceert dat slechts enkele datatypen mogelijk zijn: het datatype *Numeriek (geheel getal)* en Tekst zijn toegestaan, met als kanttekening dat bij het datatype *Tekst* alleen cijfers in de waarde mogen voorkomen (dit kan bijvoorbeeld het geval zijn bij het gebruik van eventuele voor- of achterloopnullen).
