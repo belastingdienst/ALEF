@@ -21351,26 +21351,12 @@
         <node concept="16NL0t" id="3E5Se5yTnfG" role="upBLP">
           <node concept="uGdhv" id="3E5Se5yTnko" role="16NL0q">
             <node concept="3clFbS" id="3E5Se5yTnkq" role="2VODD2">
-              <node concept="3clFbF" id="3E5Se5yTnp5" role="3cqZAp">
-                <node concept="3cpWs3" id="3E5Se5yXGd2" role="3clFbG">
-                  <node concept="Xl_RD" id="3E5Se5yXGd6" role="3uHU7w">
-                    <property role="Xl_RC" value=")" />
-                  </node>
-                  <node concept="3cpWs3" id="3E5Se5yXCOS" role="3uHU7B">
-                    <node concept="Xl_RD" id="3E5Se5yTnp4" role="3uHU7B">
-                      <property role="Xl_RC" value="(rol van " />
-                    </node>
-                    <node concept="2OqwBi" id="3E5Se5yXEuK" role="3uHU7w">
-                      <node concept="2OqwBi" id="3E5Se5yXDks" role="2Oq$k0">
-                        <node concept="2ZBlsa" id="3E5Se5yXCTL" role="2Oq$k0" />
-                        <node concept="3TrEf2" id="3E5Se5z5OG_" role="2OqNvi">
-                          <ref role="3Tt5mk" to="3ic2:3BxIIpQiYLd" resolve="objectType" />
-                        </node>
-                      </node>
-                      <node concept="3TrcHB" id="3E5Se5yXF7t" role="2OqNvi">
-                        <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
-                      </node>
-                    </node>
+              <node concept="3clFbF" id="3BotuGUevL2" role="3cqZAp">
+                <node concept="2OqwBi" id="3BotuGUews2" role="3clFbG">
+                  <node concept="2ZBlsa" id="3BotuGUevL1" role="2Oq$k0" />
+                  <node concept="2qgKlT" id="3BotuGUeynD" role="2OqNvi">
+                    <ref role="37wK5l" to="tpcu:69Qfsw3IqwE" resolve="getDescriptionText" />
+                    <node concept="1yR$tW" id="3BotuGUezuP" role="37wK5m" />
                   </node>
                 </node>
               </node>
