@@ -30,6 +30,9 @@
         <child id="1071489727083" name="linkDeclaration" index="1TKVEi" />
         <child id="1071489727084" name="propertyDeclaration" index="1TKVEl" />
       </concept>
+      <concept id="1169125989551" name="jetbrains.mps.lang.structure.structure.InterfaceConceptDeclaration" flags="ig" index="PlHQZ">
+        <child id="1169127546356" name="extends" index="PrDN$" />
+      </concept>
       <concept id="1169127622168" name="jetbrains.mps.lang.structure.structure.InterfaceConceptReference" flags="ig" index="PrWs8">
         <reference id="1169127628841" name="intfc" index="PrY4T" />
       </concept>
@@ -235,8 +238,8 @@
     <node concept="PrWs8" id="2EnkD83mPgI" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
-    <node concept="PrWs8" id="6BgCNkSnBBp" role="PzmwI">
-      <ref role="PrY4T" to="3ic2:hSxee4BM23" resolve="AlefDebugAction" />
+    <node concept="PrWs8" id="1g8tPI0jh7S" role="PzmwI">
+      <ref role="PrY4T" to="dse8:1g8tPI0iBvn" resolve="ICoverageArc" />
     </node>
     <node concept="1TJgyj" id="2EnkD83mW6p" role="1TKVEi">
       <property role="IQ2ns" value="3069012458151330201" />
@@ -417,25 +420,20 @@
     <node concept="PrWs8" id="3NesVb4JX1j" role="PzmwI">
       <ref role="PrY4T" to="3ic2:1RSyPHwpZyI" resolve="ITest" />
     </node>
-    <node concept="PrWs8" id="54gGtlHnVnS" role="PzmwI">
-      <ref role="PrY4T" to="dse8:6DHtdHSCR8V" resolve="LRootAction" />
-    </node>
   </node>
   <node concept="1TIwiD" id="67k6LGwilFE">
     <property role="EcuMT" value="7049289120061414122" />
     <property role="TrG5h" value="RisicoProfielResultaat" />
     <ref role="1TJDcQ" to="6ldf:5EnECDuhFy_" resolve="Resultaat" />
-    <node concept="1TJgyi" id="67k6LGwi$Tw" role="1TKVEl">
-      <property role="IQ2nx" value="7049289120061476448" />
-      <property role="TrG5h" value="geraakt" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
     <node concept="1TJgyj" id="cYCxbFSxe5" role="1TKVEi">
       <property role="IQ2ns" value="233802432820417413" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="SteekproefResultaten" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="cYCxbFSUpv" resolve="SteekproefResultaat" />
+    </node>
+    <node concept="PrWs8" id="1Q2owTFLuRh" role="PzmwI">
+      <ref role="PrY4T" node="1Q2owTFLuRg" resolve="IRaking" />
     </node>
   </node>
   <node concept="1TIwiD" id="5mefrZORPrF">
@@ -459,8 +457,24 @@
       <property role="TrG5h" value="id" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
-    <node concept="1TJgyi" id="cYCxbFSVNX" role="1TKVEl">
-      <property role="IQ2nx" value="233802432820526333" />
+    <node concept="PrWs8" id="1Q2owTFLuRi" role="PzmwI">
+      <ref role="PrY4T" node="1Q2owTFLuRg" resolve="IRaking" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="1Q2owTFLuRg">
+    <property role="EcuMT" value="2126369788149493200" />
+    <property role="TrG5h" value="IRaking" />
+    <node concept="PrWs8" id="1Q2owTFL$eI" role="PrDN$">
+      <ref role="PrY4T" to="dse8:6DHtdHSCR7R" resolve="LAction" />
+    </node>
+    <node concept="PrWs8" id="Zij_LsVZks" role="PrDN$">
+      <ref role="PrY4T" to="3ic2:2W53dd2zzGp" resolve="Slot" />
+    </node>
+    <node concept="PrWs8" id="1Q2owTFLDD2" role="PrDN$">
+      <ref role="PrY4T" to="m234:7580AHh3C2Q" resolve="ReadSlotAction" />
+    </node>
+    <node concept="1TJgyi" id="1Q2owTFLH7O" role="1TKVEl">
+      <property role="IQ2nx" value="2126369788149551604" />
       <property role="TrG5h" value="geraakt" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
