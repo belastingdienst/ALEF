@@ -381,6 +381,11 @@
       <property role="TrG5h" value="magGedeeldWordenAnderLand" />
       <property role="1L1pqM" value="indicatie &quot;mag gedeeld worden ander land&quot;" />
     </node>
+    <node concept="25R33" id="UXekG4ElNP" role="25R1y">
+      <property role="3tVfz5" value="1062068081492843765" />
+      <property role="TrG5h" value="kenmerk3" />
+      <property role="1L1pqM" value="kenmerk 3" />
+    </node>
   </node>
   <node concept="1TIwiD" id="67k6LGwhdLI">
     <property role="EcuMT" value="7049289120061119598" />

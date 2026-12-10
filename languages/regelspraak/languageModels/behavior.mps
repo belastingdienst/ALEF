@@ -25408,28 +25408,6 @@
             <node concept="3x8VRR" id="5J$lPUFCMgQ" role="2OqNvi" />
           </node>
         </node>
-        <node concept="3clFbF" id="7DiMngVLjs2" role="3cqZAp">
-          <node concept="2OqwBi" id="7DiMngVLjrZ" role="3clFbG">
-            <node concept="10M0yZ" id="7DiMngVLjs0" role="2Oq$k0">
-              <ref role="1PxDUh" to="wyt6:~System" resolve="System" />
-              <ref role="3cqZAo" to="wyt6:~System.out" resolve="out" />
-            </node>
-            <node concept="liA8E" id="7DiMngVLjs1" role="2OqNvi">
-              <ref role="37wK5l" to="guwi:~PrintStream.println(java.lang.String)" resolve="println" />
-              <node concept="3cpWs3" id="7DiMngVLmUI" role="37wK5m">
-                <node concept="2OqwBi" id="7DiMnh0FC6a" role="3uHU7w">
-                  <node concept="37vLTw" id="7DiMnh0F$p1" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5J$lPUFCGQ2" resolve="zin" />
-                  </node>
-                  <node concept="2Iv5rx" id="7DiMnh0FCYc" role="2OqNvi" />
-                </node>
-                <node concept="Xl_RD" id="7DiMngVLk8z" role="3uHU7B">
-                  <property role="Xl_RC" value="Boing! " />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3cpWs6" id="5J$lPUFCxat" role="3cqZAp">
           <node concept="1rXfSq" id="5J$lPUFCxau" role="3cqZAk">
             <ref role="37wK5l" node="5J$lPUFCxaA" resolve="isLastIn" />
@@ -44288,7 +44266,7 @@
                 </node>
                 <node concept="2OqwBi" id="7PSFuwxfVCg" role="3uHU7B">
                   <node concept="2ShNRf" id="7PSFuwxfSWZ" role="2Oq$k0">
-                    <node concept="1pGfFk" id="IehQeL6Sxn" role="2ShVmc">
+                    <node concept="1pGfFk" id="7Ss8PKq_qml" role="2ShVmc">
                       <ref role="37wK5l" node="7I2GI8t2RNS" resolve="ExpressieComparer" />
                     </node>
                   </node>
@@ -44372,7 +44350,7 @@
                 </node>
                 <node concept="2OqwBi" id="7PSFuwxg48W" role="3uHU7B">
                   <node concept="2ShNRf" id="7PSFuwxg48X" role="2Oq$k0">
-                    <node concept="1pGfFk" id="IehQeL6Sxo" role="2ShVmc">
+                    <node concept="1pGfFk" id="7Ss8PKq_qmm" role="2ShVmc">
                       <ref role="37wK5l" node="7I2GI8t2RNS" resolve="ExpressieComparer" />
                     </node>
                   </node>
