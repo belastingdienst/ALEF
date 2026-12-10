@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101152476296" name="regelspraak.structure.ActieIndienVoorwaarde" flags="ng" index="2boe1W">
@@ -220,7 +223,6 @@
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692059" name="serviceAcroniem" index="1CIKbk" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -234,6 +236,9 @@
         <reference id="2486720710073441044" name="startFlow" index="2x2$1r" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -257,6 +262,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
     <language id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak">
       <concept id="9154144551726427366" name="besturingspraak.structure.FlowVersie" flags="ng" index="1Fci4u">
@@ -288,20 +294,6 @@
     </node>
     <node concept="3_kdyS" id="52oBv6DD_g1" role="2OPmT2">
       <ref role="Qu8KH" node="52oBv6DD_9_" resolve="OT_ALEF3451" />
-    </node>
-  </node>
-  <node concept="2785BV" id="52oBv6DDAbQ">
-    <property role="TrG5h" value="Invoer__alef3451" />
-    <property role="3GE5qa" value="" />
-    <ref role="1Ig6_r" node="52oBv6DD_9_" resolve="OT_ALEF3451" />
-    <node concept="1IH5HN" id="52oBv6DDAbR" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_aT" resolve="dag" />
-    </node>
-    <node concept="1IH5HN" id="52oBv6DDAc1" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_bs" resolve="maand" />
-    </node>
-    <node concept="1IH5HN" id="52oBv6DDAce" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_bJ" resolve="jaar" />
     </node>
   </node>
   <node concept="2bv6Cm" id="52oBv6DD_9x">
@@ -394,22 +386,6 @@
     <property role="1CIKbG" value="https://example.org/Sd__alef3451" />
     <property role="3jS_BH" value="https://toka3451.example.org" />
     <property role="1CIKbk" value="rssd_alef3451" />
-    <node concept="3AW6rv" id="52oBv6DEgMu" role="21XpMX">
-      <node concept="1EDDeX" id="52oBv6DEgMJ" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="52oBv6DEgPu" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-    </node>
-    <node concept="3AW6rv" id="52oBv6DEgPV" role="21XpMX">
-      <node concept="1EDDdA" id="52oBv6DEgQc" role="3AW66m">
-        <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
-      </node>
-      <node concept="2R$z7" id="52oBv6DEgQl" role="2KWIQ6">
-        <property role="2RIz2" value="30CduGMXElI/date" />
-      </node>
-    </node>
     <node concept="2xwknM" id="4pW_K7YB_Ld" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rssd_alef3451" />
@@ -545,23 +521,6 @@
           </node>
         </node>
       </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="52oBv6DDAco">
-    <property role="TrG5h" value="Uitvoer__alef3451" />
-    <property role="3GE5qa" value="" />
-    <ref role="1Ig6_r" node="52oBv6DD_9_" resolve="OT_ALEF3451" />
-    <node concept="1IHXn0" id="52oBv6DDAcp" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_ai" resolve="datum" />
-    </node>
-    <node concept="1IHXn0" id="52oBv6DDAcy" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_aT" resolve="dag" />
-    </node>
-    <node concept="1IHXn0" id="52oBv6DDAcJ" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_bs" resolve="maand" />
-    </node>
-    <node concept="1IHXn0" id="52oBv6DDAcY" role="2785Bw">
-      <ref role="1IJyWM" node="52oBv6DD_bJ" resolve="jaar" />
     </node>
   </node>
   <node concept="2P7X8V" id="54zQl_Kbh_U">
@@ -1048,6 +1007,59 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6hz">
+    <property role="TrG5h" value="sd__alef3451 mappings" />
+    <node concept="2785BV" id="52oBv6DDAbQ" role="1HAOa1">
+      <property role="TrG5h" value="Invoer__alef3451" />
+      <property role="3GE5qa" value="" />
+      <ref role="1Ig6_r" node="52oBv6DD_9_" resolve="OT_ALEF3451" />
+      <node concept="1IH5HN" id="52oBv6DDAbR" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_aT" resolve="dag" />
+      </node>
+      <node concept="1IH5HN" id="52oBv6DDAc1" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_bs" resolve="maand" />
+      </node>
+      <node concept="1IH5HN" id="52oBv6DDAce" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_bJ" resolve="jaar" />
+      </node>
+    </node>
+    <node concept="2785BU" id="52oBv6DDAco" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer__alef3451" />
+      <property role="3GE5qa" value="" />
+      <ref role="1Ig6_r" node="52oBv6DD_9_" resolve="OT_ALEF3451" />
+      <node concept="1IHXn0" id="52oBv6DDAcp" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_ai" resolve="datum" />
+      </node>
+      <node concept="1IHXn0" id="52oBv6DDAcy" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_aT" resolve="dag" />
+      </node>
+      <node concept="1IHXn0" id="52oBv6DDAcJ" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_bs" resolve="maand" />
+      </node>
+      <node concept="1IHXn0" id="52oBv6DDAcY" role="2785Bw">
+        <ref role="1IJyWM" node="52oBv6DD_bJ" resolve="jaar" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiM$" role="1HAOa1">
+      <node concept="3AW6rv" id="52oBv6DEgMu" role="_mLmy">
+        <node concept="1EDDeX" id="52oBv6DEgMJ" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="52oBv6DEgPu" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="3AW6rv" id="52oBv6DEgPV" role="_mLmy">
+        <node concept="1EDDdA" id="52oBv6DEgQc" role="3AW66m">
+          <property role="1EDDdh" value="58tBIcSIKQf/DAG" />
+        </node>
+        <node concept="2R$z7" id="52oBv6DEgQl" role="2KWIQ6">
+          <property role="2RIz2" value="30CduGMXElI/date" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiMA" role="1HAOa1" />
   </node>
 </model>
 

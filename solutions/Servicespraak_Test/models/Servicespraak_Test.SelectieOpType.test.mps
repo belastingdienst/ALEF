@@ -156,7 +156,7 @@
           <node concept="27HnP5" id="9UJ5nNAVkN" role="27HnP2">
             <node concept="3dWX$1" id="9UJ5nNAVkO" role="27HnPe">
               <property role="3dWX$t" value="Beta" />
-              <ref role="3dWXzV" to="n8qj:9UJ5nJCN32" resolve="naam" />
+              <ref role="3dWXzV" to="n8qj:3cqSp10osFj" resolve="naam" />
             </node>
           </node>
         </node>
@@ -170,48 +170,48 @@
           <node concept="27HnPa" id="9UJ5nNAVkU" role="27HnPl">
             <node concept="1GVH3N" id="9UJ5nNAVlv" role="27HnPh">
               <property role="1GVH2a" value="Het resultaat voor Beta" />
-              <ref role="1GVH3K" to="n8qj:9UJ5nJCNo3" resolve="uitvoer" />
+              <ref role="1GVH3K" to="n8qj:3cqSp10osFu" resolve="uitvoer" />
             </node>
             <node concept="1GVH25" id="9UJ5nNAVlw" role="27HnPh">
-              <ref role="1GVH3K" to="n8qj:9UJ5nJCNo8" resolve="melding" />
+              <ref role="1GVH3K" to="n8qj:3cqSp10osFv" resolve="melding" />
               <node concept="27HnPa" id="9UJ5nNAVlx" role="27HnPl">
                 <node concept="1GVH3N" id="9UJ5nNAVly" role="27HnPh">
                   <property role="1GVH2a" value="1" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnA" resolve="errorCode" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFr" resolve="errorCode" />
                 </node>
                 <node concept="1GVH3N" id="9UJ5nNAVlz" role="27HnPh">
                   <property role="1GVH2a" value="Melding 1" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnE" resolve="meldingTekst" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFs" resolve="meldingTekst" />
                 </node>
               </node>
               <node concept="27HnPa" id="9UJ5nNAVl$" role="27HnPl">
                 <node concept="1GVH3N" id="9UJ5nNAVl_" role="27HnPh">
                   <property role="1GVH2a" value="2" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnA" resolve="errorCode" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFr" resolve="errorCode" />
                 </node>
                 <node concept="1GVH3N" id="9UJ5nNAVlA" role="27HnPh">
                   <property role="1GVH2a" value="Melding 2" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnE" resolve="meldingTekst" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFs" resolve="meldingTekst" />
                 </node>
               </node>
               <node concept="27HnPa" id="9UJ5nNAVlB" role="27HnPl">
                 <node concept="1GVH3N" id="9UJ5nNAVlC" role="27HnPh">
                   <property role="1GVH2a" value="3" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnA" resolve="errorCode" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFr" resolve="errorCode" />
                 </node>
                 <node concept="1GVH3N" id="9UJ5nNAVlD" role="27HnPh">
                   <property role="1GVH2a" value="Melding 3" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnE" resolve="meldingTekst" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFs" resolve="meldingTekst" />
                 </node>
               </node>
               <node concept="27HnPa" id="9UJ5nNAVlE" role="27HnPl">
                 <node concept="1GVH3N" id="9UJ5nNAVlF" role="27HnPh">
                   <property role="1GVH2a" value="4" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnA" resolve="errorCode" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFr" resolve="errorCode" />
                 </node>
                 <node concept="1GVH3N" id="9UJ5nNAVlG" role="27HnPh">
                   <property role="1GVH2a" value="Melding 4" />
-                  <ref role="1GVH3K" to="n8qj:9UJ5nJCNnE" resolve="meldingTekst" />
+                  <ref role="1GVH3K" to="n8qj:3cqSp10osFs" resolve="meldingTekst" />
                 </node>
               </node>
             </node>

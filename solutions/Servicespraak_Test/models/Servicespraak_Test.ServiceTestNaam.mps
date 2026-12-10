@@ -12,6 +12,9 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="653687101158189440" name="regelspraak.structure.Regelgroep" flags="ng" index="2bQVlO">
@@ -134,6 +137,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="3s5saW37iAQ">
@@ -173,20 +177,6 @@
       </node>
     </node>
     <node concept="1uxNW$" id="3s5saW37iAX" role="1HSqhF" />
-  </node>
-  <node concept="2785BV" id="3s5saW37iBb">
-    <property role="TrG5h" value="Bericht__invoer" />
-    <ref role="1Ig6_r" node="3s5saW37iAR" resolve="Bericht" />
-    <node concept="1IH5HN" id="3s5saW37iBc" role="2785Bw">
-      <ref role="1IJyWM" node="3s5saW37iAT" resolve="getal" />
-    </node>
-  </node>
-  <node concept="2785BU" id="3s5saW37iBd">
-    <property role="TrG5h" value="Bericht__uitvoer" />
-    <ref role="1Ig6_r" node="3s5saW37iAR" resolve="Bericht" />
-    <node concept="1IHXn0" id="3s5saW37iBe" role="2785Bw">
-      <ref role="1IJyWM" node="3s5saW37iAT" resolve="getal" />
-    </node>
   </node>
   <node concept="2kTx5H" id="3s5saW37iBf">
     <property role="TrG5h" value="servicenaam" />
@@ -250,6 +240,24 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA6hZ">
+    <property role="TrG5h" value="servicenaam mappings" />
+    <node concept="2785BV" id="3s5saW37iBb" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__invoer" />
+      <ref role="1Ig6_r" node="3s5saW37iAR" resolve="Bericht" />
+      <node concept="1IH5HN" id="3s5saW37iBc" role="2785Bw">
+        <ref role="1IJyWM" node="3s5saW37iAT" resolve="getal" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3s5saW37iBd" role="1HAOa1">
+      <property role="TrG5h" value="Bericht__uitvoer" />
+      <ref role="1Ig6_r" node="3s5saW37iAR" resolve="Bericht" />
+      <node concept="1IHXn0" id="3s5saW37iBe" role="2785Bw">
+        <ref role="1IJyWM" node="3s5saW37iAT" resolve="getal" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiJB" role="1HAOa1" />
   </node>
 </model>
 

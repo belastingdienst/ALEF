@@ -17,6 +17,10 @@
       <concept id="159216743683133206" name="contexts.structure.Commentaar" flags="ng" index="3FGEBu">
         <child id="159216743683133207" name="text" index="3FGEBv" />
       </concept>
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -194,7 +198,6 @@
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
         <property id="235016714107005849" name="serviceNamespace" index="3jS_BH" />
         <property id="2657656834115692067" name="xsdNamespace" index="1CIKbG" />
-        <child id="7010317595068611080" name="mapping" index="21XpMX" />
         <child id="2486720710064795935" name="entrypoints" index="2xxADg" />
       </concept>
       <concept id="2486720710064725693" name="servicespraak.structure.Entrypoint" flags="ng" index="2xwknM">
@@ -208,6 +211,9 @@
         <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+      </concept>
+      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
+        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
@@ -226,6 +232,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="1rXTK1" id="5zc_M$DNPbe">
@@ -1547,30 +1554,12 @@
       </node>
     </node>
   </node>
-  <node concept="2785BV" id="2U1$TGLlkVf">
-    <property role="TrG5h" value="Invoer" />
-    <ref role="1Ig6_r" to="m48x:2U1$TGLlkJg" resolve="Hoofdobject" />
-    <node concept="KB4bO" id="2U1$TGLlkVg" role="2785Bw">
-      <property role="h6B3z" value="1" />
-      <property role="TrG5h" value="mens.hooguit-1" />
-      <ref role="KGglo" node="VAX6QltMEK" resolve="Mensin" />
-      <ref role="1fpn6W" to="m48x:2U1$TGLlkLo" resolve="mens" />
-    </node>
-  </node>
   <node concept="2kTx5H" id="VAX6QltMEJ">
     <property role="TrG5h" value="alef4161" />
     <property role="2R2JXj" value="bug" />
     <property role="2R2JWx" value="alef4161" />
     <property role="3jS_BH" value="http://example.org/bug" />
     <property role="1CIKbG" value="https://service.example.org/Alef4161" />
-    <node concept="3AW6rv" id="VAX6QltMOi" role="21XpMX">
-      <node concept="1EDDeX" id="VAX6QltMOZ" role="3AW66m">
-        <property role="3GST$d" value="0" />
-      </node>
-      <node concept="2R$z7" id="VAX6QltMOG" role="2KWIQ6">
-        <property role="2RIz2" value="9VpsLPq63b/long" />
-      </node>
-    </node>
     <node concept="2xwknM" id="692EwaiMMYg" role="2xxADg">
       <property role="TrG5h" value="DecisionService" />
       <property role="3EWdbH" value="rsalef4161" />
@@ -2366,55 +2355,6 @@
       </node>
     </node>
   </node>
-  <node concept="2785BU" id="2U1$TGLlkVA">
-    <property role="TrG5h" value="Uitvoer" />
-    <ref role="1Ig6_r" to="m48x:2U1$TGLlkJg" resolve="Hoofdobject" />
-    <node concept="KBdxu" id="2U1$TGLlkVB" role="2785Bw">
-      <property role="TrG5h" value="mens.hooguit-1" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="VAX6QltMFB" resolve="Mensuit" />
-      <ref role="1fpn6W" to="m48x:2U1$TGLlkLo" resolve="mens" />
-    </node>
-  </node>
-  <node concept="2785BU" id="2U1$TGLGL3w">
-    <property role="TrG5h" value="Kinduit" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" to="m48x:5zc_M$DNOZ9" resolve="Mens" />
-    <node concept="1IHXn0" id="2U1$TGLGL3x" role="2785Bw">
-      <property role="TrG5h" value="naam.-1" />
-      <ref role="1IJyWM" to="m48x:5zc_M$DNP5E" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BU" id="VAX6QltMFB">
-    <property role="TrG5h" value="Mensuit" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" to="m48x:5zc_M$DNOZ9" resolve="Mens" />
-    <node concept="1IHXn0" id="VAX6QltMFM" role="2785Bw">
-      <ref role="1IJyWM" to="m48x:5zc_M$DNP5E" resolve="naam" />
-    </node>
-    <node concept="1IHXn0" id="VAX6QltMFU" role="2785Bw">
-      <ref role="1IJyWM" to="m48x:VAX6QltIcY" resolve="aantal kinderen" />
-    </node>
-    <node concept="KBdxu" id="VAX6QltMG8" role="2785Bw">
-      <property role="TrG5h" value="kind.één-of-meer" />
-      <ref role="1fpn6W" to="m48x:5zc_M$DNP9m" resolve="kind" />
-      <ref role="KGglo" node="2U1$TGLGL3w" resolve="Kinduit" />
-    </node>
-  </node>
-  <node concept="2785BV" id="VAX6QltMEK">
-    <property role="TrG5h" value="Mensin" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" to="m48x:5zc_M$DNOZ9" resolve="Mens" />
-    <node concept="1IH5HN" id="VAX6QltMEN" role="2785Bw">
-      <property role="TrG5h" value="naam.-1" />
-      <ref role="1IJyWM" to="m48x:5zc_M$DNP5E" resolve="naam" />
-    </node>
-    <node concept="KB4bO" id="VAX6QltMFb" role="2785Bw">
-      <property role="TrG5h" value="babies.-één-of-meer" />
-      <ref role="KGglo" node="VAX6QltMEK" resolve="Mensin" />
-      <ref role="1fpn6W" to="m48x:2vJKGY4Qc_Z" resolve="baby" />
-    </node>
-  </node>
   <node concept="3dMsQ2" id="VAX6QltMGx">
     <property role="3dMsO8" value="ALEF4161" />
     <ref role="2_MxLh" node="692EwaiMMYg" resolve="DecisionService" />
@@ -2701,6 +2641,79 @@
       <ref role="2LGzoD" to="m48x:5zc_M$DNP7X" resolve="grootouder" />
       <ref role="2ISWWg" to="m111:5zc_M$DNP7m" resolve="stamboom" />
     </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA64n">
+    <property role="TrG5h" value="alef4161 mappings" />
+    <node concept="2785BV" id="2U1$TGLlkVf" role="1HAOa1">
+      <property role="TrG5h" value="Invoer" />
+      <ref role="1Ig6_r" to="m48x:2U1$TGLlkJg" resolve="Hoofdobject" />
+      <node concept="KB4bO" id="2U1$TGLlkVg" role="2785Bw">
+        <property role="h6B3z" value="1" />
+        <property role="TrG5h" value="mens.hooguit-1" />
+        <ref role="KGglo" node="VAX6QltMEK" resolve="Mensin" />
+        <ref role="1fpn6W" to="m48x:2U1$TGLlkLo" resolve="mens" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2U1$TGLlkVA" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoer" />
+      <ref role="1Ig6_r" to="m48x:2U1$TGLlkJg" resolve="Hoofdobject" />
+      <node concept="KBdxu" id="2U1$TGLlkVB" role="2785Bw">
+        <property role="TrG5h" value="mens.hooguit-1" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="VAX6QltMFB" resolve="Mensuit" />
+        <ref role="1fpn6W" to="m48x:2U1$TGLlkLo" resolve="mens" />
+      </node>
+    </node>
+    <node concept="2785BU" id="2U1$TGLGL3w" role="1HAOa1">
+      <property role="TrG5h" value="Kinduit" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" to="m48x:5zc_M$DNOZ9" resolve="Mens" />
+      <node concept="1IHXn0" id="2U1$TGLGL3x" role="2785Bw">
+        <property role="TrG5h" value="naam.-1" />
+        <ref role="1IJyWM" to="m48x:5zc_M$DNP5E" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BU" id="VAX6QltMFB" role="1HAOa1">
+      <property role="TrG5h" value="Mensuit" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" to="m48x:5zc_M$DNOZ9" resolve="Mens" />
+      <node concept="1IHXn0" id="VAX6QltMFM" role="2785Bw">
+        <ref role="1IJyWM" to="m48x:5zc_M$DNP5E" resolve="naam" />
+      </node>
+      <node concept="1IHXn0" id="VAX6QltMFU" role="2785Bw">
+        <ref role="1IJyWM" to="m48x:VAX6QltIcY" resolve="aantal kinderen" />
+      </node>
+      <node concept="KBdxu" id="VAX6QltMG8" role="2785Bw">
+        <property role="TrG5h" value="kind.één-of-meer" />
+        <ref role="1fpn6W" to="m48x:5zc_M$DNP9m" resolve="kind" />
+        <ref role="KGglo" node="2U1$TGLGL3w" resolve="Kinduit" />
+      </node>
+    </node>
+    <node concept="2785BV" id="VAX6QltMEK" role="1HAOa1">
+      <property role="TrG5h" value="Mensin" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" to="m48x:5zc_M$DNOZ9" resolve="Mens" />
+      <node concept="1IH5HN" id="VAX6QltMEN" role="2785Bw">
+        <property role="TrG5h" value="naam.-1" />
+        <ref role="1IJyWM" to="m48x:5zc_M$DNP5E" resolve="naam" />
+      </node>
+      <node concept="KB4bO" id="VAX6QltMFb" role="2785Bw">
+        <property role="TrG5h" value="babies.-één-of-meer" />
+        <ref role="KGglo" node="VAX6QltMEK" resolve="Mensin" />
+        <ref role="1fpn6W" to="m48x:2vJKGY4Qc_Z" resolve="baby" />
+      </node>
+    </node>
+    <node concept="_mjjl" id="6h58LD4qiO1" role="1HAOa1">
+      <node concept="3AW6rv" id="VAX6QltMOi" role="_mLmy">
+        <node concept="1EDDeX" id="VAX6QltMOZ" role="3AW66m">
+          <property role="3GST$d" value="0" />
+        </node>
+        <node concept="2R$z7" id="VAX6QltMOG" role="2KWIQ6">
+          <property role="2RIz2" value="9VpsLPq63b/long" />
+        </node>
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiO0" role="1HAOa1" />
   </node>
 </model>
 

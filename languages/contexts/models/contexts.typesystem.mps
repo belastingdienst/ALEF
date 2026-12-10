@@ -373,6 +373,46 @@
           </node>
         </node>
       </node>
+      <node concept="3clFbJ" id="4NfzXboXra3" role="3cqZAp">
+        <node concept="2OqwBi" id="4NfzXboXr9Z" role="3clFbw">
+          <node concept="2OqwBi" id="4NfzXboXr9Y" role="2Oq$k0">
+            <node concept="2OqwBi" id="4NfzXboXr9U" role="2Oq$k0">
+              <node concept="1YBJjd" id="4NfzXboXr9V" role="2Oq$k0">
+                <ref role="1YBMHb" node="5AU3BUkf2Hx" resolve="subContext" />
+              </node>
+              <node concept="3TrEf2" id="4NfzXboXr9W" role="2OqNvi">
+                <ref role="3Tt5mk" to="rzok:VpAv7hqs7k" resolve="context" />
+              </node>
+            </node>
+            <node concept="2qgKlT" id="4NfzXboXr9X" role="2OqNvi">
+              <ref role="37wK5l" to="wrck:Jpyd_STxtf" resolve="allContexts" />
+            </node>
+          </node>
+          <node concept="3JPx81" id="4NfzXboXr9N" role="2OqNvi">
+            <node concept="1PxgMI" id="6NIYmFu$gpo" role="25WWJ7">
+              <node concept="chp4Y" id="6NIYmFu$i7j" role="3oSUPX">
+                <ref role="cht4Q" to="rzok:Jpyd_STpbc" resolve="IContext" />
+              </node>
+              <node concept="2OqwBi" id="4NfzXboXr9T" role="1m5AlR">
+                <node concept="1YBJjd" id="4NfzXboXr9R" role="2Oq$k0">
+                  <ref role="1YBMHb" node="5AU3BUkf2Hx" resolve="subContext" />
+                </node>
+                <node concept="1mfA1w" id="4NfzXboXr9S" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="4NfzXboXra4" role="3clFbx">
+          <node concept="2MkqsV" id="4NfzXboXra0" role="3cqZAp">
+            <node concept="Xl_RD" id="4NfzXboXra1" role="2MkJ7o">
+              <property role="Xl_RC" value="Contexten mogen elkaar niet (indirect) wederzijds omvatten" />
+            </node>
+            <node concept="1YBJjd" id="4NfzXboXra2" role="1urrMF">
+              <ref role="1YBMHb" node="5AU3BUkf2Hx" resolve="subContext" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="1YaCAy" id="5AU3BUkf2Hx" role="1YuTPh">
       <property role="TrG5h" value="subContext" />

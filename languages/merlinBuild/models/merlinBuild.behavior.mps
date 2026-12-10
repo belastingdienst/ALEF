@@ -605,7 +605,7 @@
           <node concept="3clFbS" id="5HOwf0Zo_yZ" role="Jncv$">
             <node concept="2Gpval" id="5HOwf0ZoK09" role="3cqZAp">
               <node concept="2GrKxI" id="5HOwf0ZoK0b" role="2Gsz3X">
-                <property role="TrG5h" value="mappedEnum" />
+                <property role="TrG5h" value="enumMapping" />
               </node>
               <node concept="3clFbS" id="5HOwf0ZoK0f" role="2LFqv$">
                 <node concept="3cpWs8" id="5HOwf0Zp$Be" role="3cqZAp">
@@ -617,13 +617,8 @@
                     <node concept="1rXfSq" id="5HOwf0Zr_cb" role="33vP2m">
                       <ref role="37wK5l" node="5HOwf0Zqk7y" resolve="getDomein" />
                       <node concept="2OqwBi" id="5HOwf0ZNl3f" role="37wK5m">
-                        <node concept="2OqwBi" id="5HOwf0ZN8kC" role="2Oq$k0">
-                          <node concept="2GrUjf" id="5HOwf0ZN3uu" role="2Oq$k0">
-                            <ref role="2Gs0qQ" node="5HOwf0ZoK0b" resolve="mappedEnum" />
-                          </node>
-                          <node concept="2qgKlT" id="5HOwf0ZNgLZ" role="2OqNvi">
-                            <ref role="37wK5l" to="txb8:29EvHh2cDsv" resolve="asEnumMapping" />
-                          </node>
+                        <node concept="2GrUjf" id="5HOwf0ZN3uu" role="2Oq$k0">
+                          <ref role="2Gs0qQ" node="5HOwf0ZoK0b" resolve="enumMapping" />
                         </node>
                         <node concept="2qgKlT" id="5HOwf0ZNAh0" role="2OqNvi">
                           <ref role="37wK5l" to="txb8:3aZUpxwI7J7" resolve="internType" />
@@ -655,20 +650,45 @@
                   </node>
                 </node>
               </node>
-              <node concept="2OqwBi" id="5HOwf0Zo_z1" role="2GsD0m">
-                <node concept="2OqwBi" id="5HOwf0Zo_z2" role="2Oq$k0">
-                  <node concept="Jnkvi" id="5HOwf0Zo_z3" role="2Oq$k0">
-                    <ref role="1M0zk5" node="5HOwf0Zo_z7" resolve="service" />
+              <node concept="2OqwBi" id="1eg$vxeSYTL" role="2GsD0m">
+                <node concept="2OqwBi" id="3BotuGREFli" role="2Oq$k0">
+                  <node concept="2OqwBi" id="1eg$vxeSDay" role="2Oq$k0">
+                    <node concept="2OqwBi" id="1eg$vxeSDaw" role="2Oq$k0">
+                      <node concept="Jnkvi" id="1eg$vxeSDam" role="2Oq$k0">
+                        <ref role="1M0zk5" node="5HOwf0Zo_z7" resolve="service" />
+                      </node>
+                      <node concept="2qgKlT" id="1eg$vxeSDav" role="2OqNvi">
+                        <ref role="37wK5l" to="txb8:3SfgHBU36SZ" resolve="usedMappingContexts" />
+                      </node>
+                    </node>
+                    <node concept="3goQfb" id="1eg$vxeSDax" role="2OqNvi">
+                      <node concept="1bVj0M" id="1eg$vxeSDau" role="23t8la">
+                        <node concept="gl6BB" id="1eg$vxeSDao" role="1bW2Oz">
+                          <property role="TrG5h" value="it" />
+                          <node concept="2jxLKc" id="1eg$vxeSDan" role="1tU5fm" />
+                        </node>
+                        <node concept="3clFbS" id="1eg$vxeSDat" role="1bW5cS">
+                          <node concept="3clFbF" id="1eg$vxeSDas" role="3cqZAp">
+                            <node concept="2OqwBi" id="1eg$vxeSDar" role="3clFbG">
+                              <node concept="37vLTw" id="1eg$vxeSDap" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1eg$vxeSDao" resolve="it" />
+                              </node>
+                              <node concept="2qgKlT" id="1eg$vxeSDaq" role="2OqNvi">
+                                <ref role="37wK5l" to="txb8:1kY8nd1VpqP" resolve="datatypeMappings" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
                   </node>
-                  <node concept="3Tsc0h" id="5HOwf0Zo_z4" role="2OqNvi">
-                    <ref role="3TtcxE" to="ku5w:659DFnwJ3C8" resolve="mapping" />
+                  <node concept="v3k3i" id="3BotuGREM$4" role="2OqNvi">
+                    <node concept="chp4Y" id="3BotuGREOmq" role="v3oSu">
+                      <ref role="cht4Q" to="ku5w:659DFnwIiy5" resolve="Enumeratiemapping" />
+                    </node>
                   </node>
                 </node>
-                <node concept="v3k3i" id="5HOwf0Zo_z5" role="2OqNvi">
-                  <node concept="chp4Y" id="5HOwf0Zo_z6" role="v3oSu">
-                    <ref role="cht4Q" to="ku5w:659DFnwLYYb" resolve="MappedEnumTypeRef" />
-                  </node>
-                </node>
+                <node concept="1VAtEI" id="1eg$vxeSYTM" role="2OqNvi" />
               </node>
             </node>
           </node>
@@ -2333,56 +2353,6 @@
       <node concept="3Tm1VV" id="4F66EHxrHfL" role="1B3o_S" />
     </node>
     <node concept="2tJIrI" id="2L0M$HhPv43" role="jymVt" />
-    <node concept="2YIFZL" id="55kDvbJtI2A" role="jymVt">
-      <property role="TrG5h" value="enumMappings" />
-      <node concept="3clFbS" id="55kDvbJtI2D" role="3clF47">
-        <node concept="Jncv_" id="55kDvbJtI2E" role="3cqZAp">
-          <ref role="JncvD" to="ku5w:1QW$3U9mC5j" resolve="Service" />
-          <node concept="37vLTw" id="55kDvbJtI2F" role="JncvB">
-            <ref role="3cqZAo" node="55kDvbJtI2U" resolve="bron" />
-          </node>
-          <node concept="3clFbS" id="55kDvbJtI2G" role="Jncv$">
-            <node concept="3cpWs6" id="55kDvbJtI2H" role="3cqZAp">
-              <node concept="2OqwBi" id="55kDvbJtI2I" role="3cqZAk">
-                <node concept="2OqwBi" id="55kDvbJtI2J" role="2Oq$k0">
-                  <node concept="Jnkvi" id="55kDvbJtI2K" role="2Oq$k0">
-                    <ref role="1M0zk5" node="55kDvbJtI2O" resolve="service" />
-                  </node>
-                  <node concept="3Tsc0h" id="55kDvbJxwPP" role="2OqNvi">
-                    <ref role="3TtcxE" to="ku5w:659DFnwJ3C8" resolve="mapping" />
-                  </node>
-                </node>
-                <node concept="v3k3i" id="55kDvbJtI2M" role="2OqNvi">
-                  <node concept="chp4Y" id="55kDvbJtI2N" role="v3oSu">
-                    <ref role="cht4Q" to="ku5w:659DFnwLYYb" resolve="MappedEnumTypeRef" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="JncvC" id="55kDvbJtI2O" role="JncvA">
-            <property role="TrG5h" value="service" />
-            <node concept="2jxLKc" id="55kDvbJtI2P" role="1tU5fm" />
-          </node>
-        </node>
-        <node concept="3cpWs6" id="55kDvbJtI2Q" role="3cqZAp">
-          <node concept="2YIFZM" id="55kDvbJtI2R" role="3cqZAk">
-            <ref role="37wK5l" to="33ny:~Collections.emptyList()" resolve="emptyList" />
-            <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
-          </node>
-        </node>
-      </node>
-      <node concept="A3Dl8" id="55kDvbJtI2S" role="3clF45">
-        <node concept="3Tqbb2" id="55kDvbJtI2T" role="A3Ik2">
-          <ref role="ehGHo" to="ku5w:659DFnwLYYb" resolve="MappedEnumTypeRef" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="55kDvbJtI2U" role="3clF46">
-        <property role="TrG5h" value="bron" />
-        <node concept="3Tqbb2" id="55kDvbJtI2V" role="1tU5fm" />
-      </node>
-      <node concept="3Tm1VV" id="55kDvbJtI2C" role="1B3o_S" />
-    </node>
     <node concept="2tJIrI" id="2L0M$HhPB5P" role="jymVt" />
     <node concept="2YIFZL" id="6YQ42ghw4tm" role="jymVt">
       <property role="TrG5h" value="invoerBerichtTypes" />

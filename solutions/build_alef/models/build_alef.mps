@@ -3504,6 +3504,11 @@
               <ref role="3bR37D" node="9_x74gagee" resolve="gegevensNaarHtml#01" />
             </node>
           </node>
+          <node concept="1SiIV0" id="2ZtFq7mH1cA" role="3bR37C">
+            <node concept="3bR9La" id="2ZtFq7mH1cB" role="1SiIV1">
+              <ref role="3bR37D" node="1qfSAxbj95X" resolve="contextsToHtml#01" />
+            </node>
+          </node>
           <node concept="1BupzO" id="7iaNMCjRFaw" role="3bR31x">
             <property role="3ZfqAx" value="generator/template" />
             <property role="1Hdu6h" value="true" />
@@ -11492,6 +11497,11 @@
             <ref role="3bR37D" to="ffeo:7Kfy9QB6Lh7" resolve="jetbrains.mps.typesystemEngine" />
           </node>
         </node>
+        <node concept="1SiIV0" id="sw81snNPLu" role="3bR37C">
+          <node concept="3bR9La" id="sw81snNPLv" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:2Tl9xCDWpd" resolve="jetbrains.mps.lang.behavior.api" />
+          </node>
+        </node>
         <node concept="1SiIV0" id="35mfs5B6m01" role="3bR37C">
           <node concept="3bR9La" id="35mfs5B6m02" role="1SiIV1">
             <ref role="3bR37D" node="6ZorcvMArXY" resolve="xmlUtils" />
@@ -11500,6 +11510,16 @@
         <node concept="1SiIV0" id="3fDxHZ3Mi8F" role="3bR37C">
           <node concept="3bR9La" id="3fDxHZ3Mi8G" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:1YAozCvot2i" resolve="jetbrains.mps.baseLanguage.regexp" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7JsOL_utCe$" role="3bR37C">
+          <node concept="3bR9La" id="7JsOL_utCe_" role="1SiIV1">
+            <ref role="3bR37D" node="8h9A10k_Rf" resolve="editorcells" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7JsOL_utCeQ" role="3bR37C">
+          <node concept="1Busua" id="7JsOL_utCeR" role="1SiIV1">
+            <ref role="1Busuk" node="5QGe9fCFL1" resolve="contexts" />
           </node>
         </node>
       </node>
@@ -11775,11 +11795,6 @@
         <node concept="1SiIV0" id="15_coDx$P_i" role="3bR37C">
           <node concept="3bR9La" id="15_coDx$P_j" role="1SiIV1">
             <ref role="3bR37D" to="4a8c:7nCo6uzk30U" resolve="json" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="15_coDx$P_k" role="3bR37C">
-          <node concept="3bR9La" id="15_coDx$P_l" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7Kfy9QB6L2l" resolve="jetbrains.mps.baseLanguage.logging" />
           </node>
         </node>
         <node concept="1SiIV0" id="15_coDx$P_o" role="3bR37C">

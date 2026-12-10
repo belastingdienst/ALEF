@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342323205923" name="regelspraak.structure.Aggregatie" flags="ng" index="255MOc">
@@ -162,6 +165,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="3dMsQ2" id="36dbk9VDi4L">
@@ -247,44 +251,6 @@
         <property role="h6B3z" value="1" />
         <ref role="KGglo" node="36dbk9VDhVZ" resolve="invoerA" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="36dbk9VDhVZ">
-    <property role="TrG5h" value="invoerA" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="36dbk9VDhOY" resolve="A" />
-    <node concept="KB4bO" id="36dbk9VDhW1" role="2785Bw">
-      <property role="TrG5h" value="invoerB" />
-      <ref role="KGglo" node="36dbk9VDhW0" resolve="invoerB" />
-      <ref role="1fpn6W" node="36dbk9VDhQ7" resolve="b van a" />
-    </node>
-  </node>
-  <node concept="2785BV" id="36dbk9VDhW0">
-    <property role="TrG5h" value="invoerB" />
-    <ref role="1Ig6_r" node="36dbk9VDhPl" resolve="B" />
-    <node concept="1IH5HN" id="36dbk9VDhWR" role="2785Bw">
-      <ref role="1IJyWM" node="36dbk9VDhPm" resolve="attribuut b" />
-    </node>
-    <node concept="KB4bO" id="36dbk9VDhWZ" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="invoerCvanB" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="36dbk9VDhWn" resolve="invoerC" />
-      <ref role="1fpn6W" node="36dbk9VDhQF" resolve="c van b" />
-    </node>
-  </node>
-  <node concept="2785BV" id="36dbk9VDhWn">
-    <property role="TrG5h" value="invoerC" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="36dbk9VDhPo" resolve="C" />
-    <node concept="1IH5HN" id="36dbk9VDhWo" role="2785Bw">
-      <ref role="1IJyWM" node="36dbk9VDhPp" resolve="attribuut c" />
-    </node>
-    <node concept="KB4bO" id="36dbk9VDhWw" role="2785Bw">
-      <property role="TrG5h" value="bvanc" />
-      <property role="h6B3z" value="1" />
-      <ref role="KGglo" node="36dbk9VDhW0" resolve="invoerB" />
-      <ref role="1fpn6W" node="36dbk9VDhQE" resolve="b met c" />
     </node>
   </node>
   <node concept="2bv6Cm" id="36dbk9VDhOU">
@@ -387,12 +353,54 @@
     </node>
     <node concept="1uxNW$" id="36dbk9VDhRo" role="1HSqhF" />
   </node>
-  <node concept="2785BU" id="36dbk9VDhX$">
-    <property role="TrG5h" value="uitvoerA" />
-    <ref role="1Ig6_r" node="36dbk9VDhOY" resolve="A" />
-    <node concept="1IHXn0" id="36dbk9VDiBS" role="2785Bw">
-      <ref role="1IJyWM" node="36dbk9VDhP9" resolve="attribuut a" />
+  <node concept="1RZ3w3" id="3zubJMJA7s0">
+    <property role="TrG5h" value="abc mappings" />
+    <node concept="2785BV" id="36dbk9VDhVZ" role="1HAOa1">
+      <property role="TrG5h" value="invoerA" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="36dbk9VDhOY" resolve="A" />
+      <node concept="KB4bO" id="36dbk9VDhW1" role="2785Bw">
+        <property role="TrG5h" value="invoerB" />
+        <ref role="KGglo" node="36dbk9VDhW0" resolve="invoerB" />
+        <ref role="1fpn6W" node="36dbk9VDhQ7" resolve="b van a" />
+      </node>
     </node>
+    <node concept="2785BV" id="36dbk9VDhW0" role="1HAOa1">
+      <property role="TrG5h" value="invoerB" />
+      <ref role="1Ig6_r" node="36dbk9VDhPl" resolve="B" />
+      <node concept="1IH5HN" id="36dbk9VDhWR" role="2785Bw">
+        <ref role="1IJyWM" node="36dbk9VDhPm" resolve="attribuut b" />
+      </node>
+      <node concept="KB4bO" id="36dbk9VDhWZ" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="invoerCvanB" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="36dbk9VDhWn" resolve="invoerC" />
+        <ref role="1fpn6W" node="36dbk9VDhQF" resolve="c van b" />
+      </node>
+    </node>
+    <node concept="2785BV" id="36dbk9VDhWn" role="1HAOa1">
+      <property role="TrG5h" value="invoerC" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="36dbk9VDhPo" resolve="C" />
+      <node concept="1IH5HN" id="36dbk9VDhWo" role="2785Bw">
+        <ref role="1IJyWM" node="36dbk9VDhPp" resolve="attribuut c" />
+      </node>
+      <node concept="KB4bO" id="36dbk9VDhWw" role="2785Bw">
+        <property role="TrG5h" value="bvanc" />
+        <property role="h6B3z" value="1" />
+        <ref role="KGglo" node="36dbk9VDhW0" resolve="invoerB" />
+        <ref role="1fpn6W" node="36dbk9VDhQE" resolve="b met c" />
+      </node>
+    </node>
+    <node concept="2785BU" id="36dbk9VDhX$" role="1HAOa1">
+      <property role="TrG5h" value="uitvoerA" />
+      <ref role="1Ig6_r" node="36dbk9VDhOY" resolve="A" />
+      <node concept="1IHXn0" id="36dbk9VDiBS" role="2785Bw">
+        <ref role="1IJyWM" node="36dbk9VDhP9" resolve="attribuut a" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiKr" role="1HAOa1" />
   </node>
 </model>
 

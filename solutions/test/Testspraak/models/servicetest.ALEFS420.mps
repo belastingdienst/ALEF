@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="3534427357911017256" name="regelspraak.structure.EigenschapInitialisatie" flags="ng" index="21IqBs">
@@ -120,6 +123,7 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
   </registry>
   <node concept="2kTx5H" id="1rHMOZlN94M">
@@ -150,19 +154,6 @@
       <node concept="17AEQp" id="4xKWB0uLGm" role="2dhVIB">
         <ref role="17AE6y" node="1rHMOZlQN5l" resolve="regels420" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BU" id="1rHMOZlN9dM">
-    <property role="TrG5h" value="Xuitmetys" />
-    <ref role="1Ig6_r" node="1rHMOZlN9fM" resolve="x" />
-    <node concept="1IHXn0" id="1rHMOZlQNdz" role="2785Bw">
-      <ref role="1IJyWM" node="1rHMOZlQN48" resolve="naam" />
-    </node>
-    <node concept="KBdxu" id="1rHMOZlQNdE" role="2785Bw">
-      <property role="TrG5h" value="ys" />
-      <property role="3MPX$Y" value="true" />
-      <ref role="KGglo" node="1rHMOZlQNdL" resolve="Y" />
-      <ref role="1fpn6W" node="1rHMOZlN9gp" resolve="y" />
     </node>
   </node>
   <node concept="2bv6Cm" id="1rHMOZlN9fI">
@@ -249,19 +240,36 @@
     </node>
     <node concept="1uxNW$" id="1rHMOZlQN5o" role="1HSqhF" />
   </node>
-  <node concept="2785BU" id="1rHMOZlQNdL">
-    <property role="TrG5h" value="Y" />
-    <ref role="1Ig6_r" node="1rHMOZlN9g0" resolve="y" />
-    <node concept="1IHXn0" id="1rHMOZlQNdO" role="2785Bw">
-      <ref role="1IJyWM" node="1rHMOZlQN4x" resolve="soort" />
+  <node concept="1RZ3w3" id="3zubJMJA7tO">
+    <property role="TrG5h" value="alefs__420 mappings" />
+    <node concept="2785BU" id="1rHMOZlN9dM" role="1HAOa1">
+      <property role="TrG5h" value="Xuitmetys" />
+      <ref role="1Ig6_r" node="1rHMOZlN9fM" resolve="x" />
+      <node concept="1IHXn0" id="1rHMOZlQNdz" role="2785Bw">
+        <ref role="1IJyWM" node="1rHMOZlQN48" resolve="naam" />
+      </node>
+      <node concept="KBdxu" id="1rHMOZlQNdE" role="2785Bw">
+        <property role="TrG5h" value="ys" />
+        <property role="3MPX$Y" value="true" />
+        <ref role="KGglo" node="1rHMOZlQNdL" resolve="Y" />
+        <ref role="1fpn6W" node="1rHMOZlN9gp" resolve="y" />
+      </node>
     </node>
-  </node>
-  <node concept="2785BV" id="1rHMOZlQNec">
-    <property role="TrG5h" value="Xin" />
-    <ref role="1Ig6_r" node="1rHMOZlN9fM" resolve="x" />
-    <node concept="1IH5HN" id="1rHMOZlQNed" role="2785Bw">
-      <ref role="1IJyWM" node="1rHMOZlQN48" resolve="naam" />
+    <node concept="2785BU" id="1rHMOZlQNdL" role="1HAOa1">
+      <property role="TrG5h" value="Y" />
+      <ref role="1Ig6_r" node="1rHMOZlN9g0" resolve="y" />
+      <node concept="1IHXn0" id="1rHMOZlQNdO" role="2785Bw">
+        <ref role="1IJyWM" node="1rHMOZlQN4x" resolve="soort" />
+      </node>
     </node>
+    <node concept="2785BV" id="1rHMOZlQNec" role="1HAOa1">
+      <property role="TrG5h" value="Xin" />
+      <ref role="1Ig6_r" node="1rHMOZlN9fM" resolve="x" />
+      <node concept="1IH5HN" id="1rHMOZlQNed" role="2785Bw">
+        <ref role="1IJyWM" node="1rHMOZlQN48" resolve="naam" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6h58LD4qiK1" role="1HAOa1" />
   </node>
 </model>
 

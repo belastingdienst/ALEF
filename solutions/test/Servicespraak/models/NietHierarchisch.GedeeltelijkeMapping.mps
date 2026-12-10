@@ -8,6 +8,9 @@
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
+      <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
+        <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -133,6 +136,9 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+      <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3">
+        <property id="3682503654627335411" name="useKeyValuePairs" index="pejPz" />
+      </concept>
     </language>
   </registry>
   <node concept="2bv6Cm" id="GY9GXxZWsB">
@@ -197,67 +203,6 @@
       <node concept="17AEQp" id="4xKWB0uLFy" role="2dhVIB">
         <ref role="17AE6y" node="4xKWB0uLFe" resolve="Flow" />
       </node>
-    </node>
-  </node>
-  <node concept="2785BV" id="GY9GXy02tw">
-    <property role="TrG5h" value="Invoerbericht_spPersoon_spDeel_sp1" />
-    <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
-    <node concept="2JY8Sb" id="GY9GXy03Ws" role="2785Bw">
-      <property role="TrG5h" value="id" />
-      <node concept="2R$z7" id="GY9GXy04lX" role="2JYs8z">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-    </node>
-    <node concept="1IH5HN" id="GY9GXy04yN" role="2785Bw">
-      <ref role="1IJyWM" node="GY9GXxZXfz" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BV" id="GY9GXy04JB">
-    <property role="TrG5h" value="Invoerbericht_spPersoon_spDeel_sp2" />
-    <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
-    <node concept="2JY8Sb" id="GY9GXy05IU" role="2785Bw">
-      <property role="TrG5h" value="id" />
-      <node concept="2R$z7" id="GY9GXy068t" role="2JYs8z">
-        <property role="2RIz2" value="9VpsLQ2daI/int" />
-      </node>
-    </node>
-    <node concept="1IH5HN" id="GY9GXy06rF" role="2785Bw">
-      <ref role="1IJyWM" node="GY9GXxZXDi" resolve="leeftijd" />
-    </node>
-  </node>
-  <node concept="2785BU" id="GY9GXy0aKQ">
-    <property role="TrG5h" value="Uitvoerbericht_spPersoon" />
-    <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
-    <node concept="1IHXn0" id="GY9GXy0bmP" role="2785Bw">
-      <ref role="1IJyWM" node="GY9GXxZXDi" resolve="leeftijd" />
-    </node>
-    <node concept="1IHXn0" id="GY9GXy0btl" role="2785Bw">
-      <ref role="1IJyWM" node="GY9GXxZXfz" resolve="naam" />
-    </node>
-  </node>
-  <node concept="2785BV" id="GY9GXy0gyJ">
-    <property role="TrG5h" value="Invoerbericht_spBericht" />
-    <property role="20Qo_P" value="true" />
-    <ref role="1Ig6_r" node="GY9GXy0d3o" resolve="Bericht" />
-    <node concept="KB4bO" id="GY9GXy0hP1" role="2785Bw">
-      <property role="TrG5h" value="persoonsgegevensDeel1" />
-      <ref role="KGglo" node="GY9GXy02tw" resolve="Invoerbericht_spPersoon_spDeel_sp1" />
-      <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
-    </node>
-    <node concept="KB4bO" id="GY9GXy0lvW" role="2785Bw">
-      <property role="TrG5h" value="persoonsgegevensDeel2" />
-      <ref role="KGglo" node="GY9GXy04JB" resolve="Invoerbericht_spPersoon_spDeel_sp2" />
-      <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
-    </node>
-  </node>
-  <node concept="2785BU" id="GY9GXy0mGk">
-    <property role="TrG5h" value="Uitvoerbericht_spBericht" />
-    <ref role="1Ig6_r" node="GY9GXy0d3o" resolve="Bericht" />
-    <node concept="KBdxu" id="GY9GXy0noC" role="2785Bw">
-      <property role="3MPX$Y" value="true" />
-      <property role="TrG5h" value="persoon" />
-      <ref role="KGglo" node="GY9GXy0aKQ" resolve="Uitvoerbericht_spPersoon" />
-      <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
     </node>
   </node>
   <node concept="3dMsQ2" id="GY9GXy0rmw">
@@ -368,12 +313,12 @@
       <node concept="KBdxu" id="GY9GXAk1Wg" role="2xTiv2">
         <property role="TrG5h" value="bericht" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="GY9GXy0mGk" resolve="Uitvoerbericht_spBericht" />
+        <ref role="KGglo" node="3cqSp10osH3" resolve="Uitvoerbericht_spBericht" />
       </node>
       <node concept="KB4bO" id="GY9GXAk1Wh" role="2xTiv3">
         <property role="TrG5h" value="bericht" />
         <property role="h6B3z" value="1" />
-        <ref role="KGglo" node="GY9GXy0gyJ" resolve="Invoerbericht_spBericht" />
+        <ref role="KGglo" node="3cqSp10osH0" resolve="Invoerbericht_spBericht" />
       </node>
       <node concept="17AEQp" id="4xKWB0uLFz" role="2dhVIB">
         <ref role="17AE6y" node="4xKWB0uLFe" resolve="Flow" />
@@ -391,48 +336,48 @@
           <ref role="3dWXzV" node="GY9GXAk1Wh" resolve="bericht" />
           <node concept="27HnP5" id="GY9GXAk3DH" role="27HnP2">
             <node concept="3dWXw4" id="GY9GXAk3DI" role="27HnPe">
-              <ref role="3dWXzV" node="GY9GXy0hP1" resolve="persoonsgegevensDeel1" />
+              <ref role="3dWXzV" node="3cqSp10osH1" resolve="persoonsgegevensDeel1" />
               <node concept="27HnP5" id="GY9GXAk3DJ" role="27HnP2">
                 <node concept="3dWX$1" id="GY9GXAk3DK" role="27HnPe">
                   <property role="3dWX$t" value="1" />
-                  <ref role="3dWXzV" node="GY9GXy03Ws" resolve="id" />
+                  <ref role="3dWXzV" node="3cqSp10osGQ" resolve="id" />
                 </node>
                 <node concept="3dWX$1" id="GY9GXAk3DL" role="27HnPe">
                   <property role="3dWX$t" value="Persoon 1" />
-                  <ref role="3dWXzV" node="GY9GXy04yN" resolve="naam" />
+                  <ref role="3dWXzV" node="3cqSp10osGS" resolve="naam" />
                 </node>
               </node>
               <node concept="27HnP5" id="GY9GXAk3DM" role="27HnP2">
                 <node concept="3dWX$1" id="GY9GXAk3DN" role="27HnPe">
                   <property role="3dWX$t" value="2" />
-                  <ref role="3dWXzV" node="GY9GXy03Ws" resolve="id" />
+                  <ref role="3dWXzV" node="3cqSp10osGQ" resolve="id" />
                 </node>
                 <node concept="3dWX$1" id="GY9GXAk3DO" role="27HnPe">
                   <property role="3dWX$t" value="Persoon 2" />
-                  <ref role="3dWXzV" node="GY9GXy04yN" resolve="naam" />
+                  <ref role="3dWXzV" node="3cqSp10osGS" resolve="naam" />
                 </node>
               </node>
             </node>
             <node concept="3dWXw4" id="GY9GXAk3DP" role="27HnPe">
-              <ref role="3dWXzV" node="GY9GXy0lvW" resolve="persoonsgegevensDeel2" />
+              <ref role="3dWXzV" node="3cqSp10osH2" resolve="persoonsgegevensDeel2" />
               <node concept="27HnP5" id="GY9GXAk3DQ" role="27HnP2">
                 <node concept="3dWX$1" id="GY9GXAk3DR" role="27HnPe">
                   <property role="3dWX$t" value="1" />
-                  <ref role="3dWXzV" node="GY9GXy05IU" resolve="id" />
+                  <ref role="3dWXzV" node="3cqSp10osGU" resolve="id" />
                 </node>
                 <node concept="3dWX$1" id="GY9GXAk3DS" role="27HnPe">
                   <property role="3dWX$t" value="18" />
-                  <ref role="3dWXzV" node="GY9GXy06rF" resolve="leeftijd" />
+                  <ref role="3dWXzV" node="3cqSp10osGW" resolve="leeftijd" />
                 </node>
               </node>
               <node concept="27HnP5" id="GY9GXAk3DT" role="27HnP2">
                 <node concept="3dWX$1" id="GY9GXAk3DU" role="27HnPe">
                   <property role="3dWX$t" value="2" />
-                  <ref role="3dWXzV" node="GY9GXy05IU" resolve="id" />
+                  <ref role="3dWXzV" node="3cqSp10osGU" resolve="id" />
                 </node>
                 <node concept="3dWX$1" id="GY9GXAk3DV" role="27HnPe">
                   <property role="3dWX$t" value="20" />
-                  <ref role="3dWXzV" node="GY9GXy06rF" resolve="leeftijd" />
+                  <ref role="3dWXzV" node="3cqSp10osGW" resolve="leeftijd" />
                 </node>
               </node>
             </node>
@@ -445,25 +390,25 @@
           <ref role="1GVH3K" node="GY9GXAk1Wg" resolve="bericht" />
           <node concept="27HnPa" id="GY9GXAk3DY" role="27HnPl">
             <node concept="1GVH25" id="GY9GXAk3DZ" role="27HnPh">
-              <ref role="1GVH3K" node="GY9GXy0noC" resolve="persoon" />
+              <ref role="1GVH3K" node="3cqSp10osH4" resolve="persoon" />
               <node concept="27HnPa" id="GY9GXAk3E0" role="27HnPl">
                 <node concept="1GVH3N" id="GY9GXAk3E1" role="27HnPh">
                   <property role="1GVH2a" value="18" />
-                  <ref role="1GVH3K" node="GY9GXy0bmP" resolve="leeftijd" />
+                  <ref role="1GVH3K" node="3cqSp10osGY" resolve="leeftijd" />
                 </node>
                 <node concept="1GVH3N" id="GY9GXAk3E2" role="27HnPh">
                   <property role="1GVH2a" value="Persoon 1" />
-                  <ref role="1GVH3K" node="GY9GXy0btl" resolve="naam" />
+                  <ref role="1GVH3K" node="3cqSp10osGZ" resolve="naam" />
                 </node>
               </node>
               <node concept="27HnPa" id="GY9GXAk3E3" role="27HnPl">
                 <node concept="1GVH3N" id="GY9GXAk3E4" role="27HnPh">
                   <property role="1GVH2a" value="20" />
-                  <ref role="1GVH3K" node="GY9GXy0bmP" resolve="leeftijd" />
+                  <ref role="1GVH3K" node="3cqSp10osGY" resolve="leeftijd" />
                 </node>
                 <node concept="1GVH3N" id="GY9GXAk3E5" role="27HnPh">
                   <property role="1GVH2a" value="Persoon 2" />
-                  <ref role="1GVH3K" node="GY9GXy0btl" resolve="naam" />
+                  <ref role="1GVH3K" node="3cqSp10osGZ" resolve="naam" />
                 </node>
               </node>
             </node>
@@ -474,6 +419,137 @@
   </node>
   <node concept="3Uzm6G" id="4xKWB0uLFe">
     <property role="TrG5h" value="Flow" />
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sA">
+    <property role="TrG5h" value="gedeeltelijkemapping mappings" />
+    <node concept="1uxNW$" id="6h58LD4qiKB" role="1HAOa1" />
+    <node concept="2785BV" id="GY9GXy02tw" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spPersoon_spDeel_sp1" />
+      <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
+      <node concept="2JY8Sb" id="GY9GXy03Ws" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="GY9GXy04lX" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="GY9GXy04yN" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXfz" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BV" id="GY9GXy04JB" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spPersoon_spDeel_sp2" />
+      <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
+      <node concept="2JY8Sb" id="GY9GXy05IU" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="GY9GXy068t" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="GY9GXy06rF" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXDi" resolve="leeftijd" />
+      </node>
+    </node>
+    <node concept="2785BU" id="GY9GXy0aKQ" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spPersoon" />
+      <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
+      <node concept="1IHXn0" id="GY9GXy0bmP" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXDi" resolve="leeftijd" />
+      </node>
+      <node concept="1IHXn0" id="GY9GXy0btl" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXfz" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BV" id="GY9GXy0gyJ" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spBericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="GY9GXy0d3o" resolve="Bericht" />
+      <node concept="KB4bO" id="GY9GXy0hP1" role="2785Bw">
+        <property role="TrG5h" value="persoonsgegevensDeel1" />
+        <ref role="KGglo" node="GY9GXy02tw" resolve="Invoerbericht_spPersoon_spDeel_sp1" />
+        <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
+      </node>
+      <node concept="KB4bO" id="GY9GXy0lvW" role="2785Bw">
+        <property role="TrG5h" value="persoonsgegevensDeel2" />
+        <ref role="KGglo" node="GY9GXy04JB" resolve="Invoerbericht_spPersoon_spDeel_sp2" />
+        <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
+      </node>
+    </node>
+    <node concept="2785BU" id="GY9GXy0mGk" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spBericht" />
+      <ref role="1Ig6_r" node="GY9GXy0d3o" resolve="Bericht" />
+      <node concept="KBdxu" id="GY9GXy0noC" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="persoon" />
+        <ref role="KGglo" node="GY9GXy0aKQ" resolve="Uitvoerbericht_spPersoon" />
+        <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
+      </node>
+    </node>
+  </node>
+  <node concept="1RZ3w3" id="3zubJMJA7sB">
+    <property role="TrG5h" value="gedeeltelijkemappingkeyvaluepairs mappings" />
+    <property role="pejPz" value="true" />
+    <node concept="1uxNW$" id="6h58LD4qiK_" role="1HAOa1" />
+    <node concept="2785BV" id="3cqSp10osGP" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spPersoon_spDeel_sp1" />
+      <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
+      <node concept="2JY8Sb" id="3cqSp10osGQ" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="3cqSp10osGR" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="3cqSp10osGS" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXfz" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BV" id="3cqSp10osGT" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spPersoon_spDeel_sp2" />
+      <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
+      <node concept="2JY8Sb" id="3cqSp10osGU" role="2785Bw">
+        <property role="TrG5h" value="id" />
+        <node concept="2R$z7" id="3cqSp10osGV" role="2JYs8z">
+          <property role="2RIz2" value="9VpsLQ2daI/int" />
+        </node>
+      </node>
+      <node concept="1IH5HN" id="3cqSp10osGW" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXDi" resolve="leeftijd" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3cqSp10osGX" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spPersoon" />
+      <ref role="1Ig6_r" node="GY9GXxZWQ3" resolve="Persoon" />
+      <node concept="1IHXn0" id="3cqSp10osGY" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXDi" resolve="leeftijd" />
+      </node>
+      <node concept="1IHXn0" id="3cqSp10osGZ" role="2785Bw">
+        <ref role="1IJyWM" node="GY9GXxZXfz" resolve="naam" />
+      </node>
+    </node>
+    <node concept="2785BV" id="3cqSp10osH0" role="1HAOa1">
+      <property role="TrG5h" value="Invoerbericht_spBericht" />
+      <property role="20Qo_P" value="true" />
+      <ref role="1Ig6_r" node="GY9GXy0d3o" resolve="Bericht" />
+      <node concept="KB4bO" id="3cqSp10osH1" role="2785Bw">
+        <property role="TrG5h" value="persoonsgegevensDeel1" />
+        <ref role="KGglo" node="3cqSp10osGP" resolve="Invoerbericht_spPersoon_spDeel_sp1" />
+        <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
+      </node>
+      <node concept="KB4bO" id="3cqSp10osH2" role="2785Bw">
+        <property role="TrG5h" value="persoonsgegevensDeel2" />
+        <ref role="KGglo" node="3cqSp10osGT" resolve="Invoerbericht_spPersoon_spDeel_sp2" />
+        <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
+      </node>
+    </node>
+    <node concept="2785BU" id="3cqSp10osH3" role="1HAOa1">
+      <property role="TrG5h" value="Uitvoerbericht_spBericht" />
+      <ref role="1Ig6_r" node="GY9GXy0d3o" resolve="Bericht" />
+      <node concept="KBdxu" id="3cqSp10osH4" role="2785Bw">
+        <property role="3MPX$Y" value="true" />
+        <property role="TrG5h" value="persoon" />
+        <ref role="KGglo" node="3cqSp10osGX" resolve="Uitvoerbericht_spPersoon" />
+        <ref role="1fpn6W" node="GY9GXy0egb" resolve="persoon" />
+      </node>
+    </node>
   </node>
 </model>
 
