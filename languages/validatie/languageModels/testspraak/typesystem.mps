@@ -2530,6 +2530,79 @@
         </node>
       </node>
       <node concept="3clFbH" id="5JLUZhzTG1y" role="3cqZAp" />
+      <node concept="3cpWs8" id="143dTptjMcA" role="3cqZAp">
+        <node concept="3cpWsn" id="143dTptjMcB" role="3cpWs9">
+          <property role="TrG5h" value="ontbrekend" />
+          <node concept="2I9FWS" id="143dTptjLUR" role="1tU5fm">
+            <ref role="2I9WkF" to="3ic2:4SRT32yWMLH" resolve="Dagsoort" />
+          </node>
+          <node concept="2OqwBi" id="143dTptjMcC" role="33vP2m">
+            <node concept="1YBJjd" id="143dTptjMcD" role="2Oq$k0">
+              <ref role="1YBMHb" node="5bygWNm6HD4" resolve="testGeval" />
+            </node>
+            <node concept="2qgKlT" id="143dTptjMcE" role="2OqNvi">
+              <ref role="37wK5l" to="r02f:143dTprxCst" resolve="ontbrekendeDagsoorten" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="143dTptjPCA" role="3cqZAp">
+        <node concept="3clFbS" id="143dTptjPCC" role="3clFbx">
+          <node concept="a7r0C" id="143dTptk6lA" role="3cqZAp">
+            <node concept="1YBJjd" id="143dTptkCXk" role="1urrMF">
+              <ref role="1YBMHb" node="5bygWNm6HD4" resolve="testGeval" />
+            </node>
+            <node concept="3cpWs3" id="143dTptkuxE" role="a7wSD">
+              <node concept="3cpWs3" id="143dTptkKqr" role="3uHU7B">
+                <node concept="Xl_RD" id="143dTptkHzl" role="3uHU7B">
+                  <property role="Xl_RC" value="Dagsoortdefinitie niet gevonden in de testscope voor: " />
+                </node>
+                <node concept="2OqwBi" id="143dTptkrDZ" role="3uHU7w">
+                  <node concept="3uJxvA" id="143dTptkt7F" role="2OqNvi">
+                    <node concept="Xl_RD" id="143dTptku9b" role="3uJOhx">
+                      <property role="Xl_RC" value=", " />
+                    </node>
+                  </node>
+                  <node concept="2OqwBi" id="143dTptkdwT" role="2Oq$k0">
+                    <node concept="3$u5V9" id="143dTptknGr" role="2OqNvi">
+                      <node concept="1bVj0M" id="143dTptknGt" role="23t8la">
+                        <node concept="3clFbS" id="143dTptknGu" role="1bW5cS">
+                          <node concept="3clFbF" id="143dTptknSz" role="3cqZAp">
+                            <node concept="2OqwBi" id="143dTptkoot" role="3clFbG">
+                              <node concept="37vLTw" id="143dTptknSy" role="2Oq$k0">
+                                <ref role="3cqZAo" node="143dTptknGv" resolve="it" />
+                              </node>
+                              <node concept="3TrcHB" id="143dTptkrfJ" role="2OqNvi">
+                                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="gl6BB" id="143dTptknGv" role="1bW2Oz">
+                          <property role="TrG5h" value="it" />
+                          <node concept="2jxLKc" id="143dTptknGw" role="1tU5fm" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="143dTptkKYN" role="2Oq$k0">
+                      <ref role="3cqZAo" node="143dTptjMcB" resolve="ontbrekend" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="Xl_RD" id="143dTptkuEZ" role="3uHU7w">
+                <property role="Xl_RC" value=". Voeg de regel of regelgroep met de dagsoortdefinitie toe aan 'te testen'; tot die tijd wordt het testgeval niet uitgevoerd." />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="2OqwBi" id="143dTptjVQd" role="3clFbw">
+          <node concept="37vLTw" id="143dTptjQ6B" role="2Oq$k0">
+            <ref role="3cqZAo" node="143dTptjMcB" resolve="ontbrekend" />
+          </node>
+          <node concept="3GX2aA" id="143dTptk62g" role="2OqNvi" />
+        </node>
+      </node>
     </node>
     <node concept="1YaCAy" id="5bygWNm6HD4" role="1YuTPh">
       <property role="TrG5h" value="testGeval" />
