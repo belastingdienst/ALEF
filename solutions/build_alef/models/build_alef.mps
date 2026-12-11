@@ -8438,11 +8438,6 @@
             <ref role="3bR37D" to="ffeo:2eDSGe9d1qi" resolve="jetbrains.mps.ide" />
           </node>
         </node>
-        <node concept="1SiIV0" id="7STqnJ5NH7R" role="3bR37C">
-          <node concept="3bR9La" id="7STqnJ5NH7S" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:4m1I2e4jdlp" resolve="MPS.Boot" />
-          </node>
-        </node>
         <node concept="1SiIV0" id="10JxbuhJlBm" role="3bR37C">
           <node concept="3bR9La" id="10JxbuhJlBn" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:44LXwdzyvTi" resolve="Annotations" />
@@ -11973,7 +11968,7 @@
             <ref role="3bR37D" node="4wvGeDpkGR9" resolve="mpsUtils" />
           </node>
         </node>
-        <node concept="1SiIV0" id="7E49IyxhnOF" role="3bR37C">
+        <node concept="1SiIV0" id="1VHIOeoemDq" role="3bR37C">
           <node concept="3bR9La" id="7E49IyxhnOG" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7Kfy9QB6Lh7" resolve="jetbrains.mps.typesystemEngine" />
           </node>
