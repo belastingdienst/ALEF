@@ -7,7 +7,7 @@ public class MCreationRuleList<K> extends MBase {
     private final List<MCreationRule> rules = new ArrayList<>();
     private final K target;
     private final Class<? extends MObjectType> dependency;
-    private boolean working = false;
+    private int working = 0;
     private List<MCreationRule> newRules = new ArrayList<>();
 
     public MCreationRuleList(MUniverse universe, K target, Class<? extends MObjectType> dependency) {
@@ -28,10 +28,14 @@ public class MCreationRuleList<K> extends MBase {
             throw (new RuntimeException("Executing object creation rules: too many recursive calls -> rule  (" + rulename + ")"));
         }
         // is niet threadsafe
-        working = true;
-        getUniverse().doConstructionRules(dependency);
-        getRules().forEach(MExecutable::fireOnlyOnce);
-        working = false;
+        // Nested calls can happen while firing; rules added meanwhile are fired afterwards.
+        working++;
+        try {
+            getUniverse().doConstructionRules(dependency);
+            List.copyOf(rules).forEach(MExecutable::fireOnlyOnce);
+        } finally {
+            working--;
+        }
 
         if (!newRules.isEmpty()) {
             rules.addAll(newRules);
@@ -41,7 +45,7 @@ public class MCreationRuleList<K> extends MBase {
     }
 
     public void add(MCreationRule ruleBase) {
-        if (working) newRules.add(ruleBase);
+        if (working > 0) newRules.add(ruleBase);
         else {
             rules.add(ruleBase);
         }

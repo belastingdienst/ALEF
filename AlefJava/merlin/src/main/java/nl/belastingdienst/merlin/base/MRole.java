@@ -121,13 +121,19 @@ public class MRole extends MBase implements IHasAKey{
         if (isCreateDone()) return;
         createDone = true;
         final MObjectCreations creations = getUniverse().getObjectCreations();
+        // Object creations first, so the other rules (fact creations, distributions) see the created objects.
         creations.startCollecting(parent, roleKey);
         try {
-            rules.forEach(MExecutable::fireOnlyOnce);
+            List.copyOf(rules).stream().filter(MRole::requestsObjects).forEach(MExecutable::fireOnlyOnce);
         } finally {
             creations.stopCollecting(parent, roleKey);
         }
         creations.resolve(parent, roleKey);
+        List.copyOf(rules).stream().filter(rule -> !requestsObjects(rule)).forEach(MExecutable::fireOnlyOnce);
+    }
+
+    private static boolean requestsObjects(MConstructionRule rule) {
+        return rule instanceof MCreationRule creation && creation.requestsObjects();
     }
 
     @Override
