@@ -24,12 +24,12 @@ Er kan niet zomaar van ALEF versie A naar ALEF versie G worden gemigreerd omdat 
 
 ### Voorbeeld van het ouderversies overzicht
 
-ALEF Studio-versie | Migratiepad 
------------- | ------------- 
-C.1.0        | Migreer naar de laatste D.x.y.
-C.0.0        | Migreer naar de laatste D.x.y.
-B.0.0	     | Migreer naar C.1.0
-A.0.0        | Migreer naar B.0.0.
+| ALEF Studio-versie | Migratiepad                     |
+|--------------------|---------------------------------|
+| C.1.0              | Migreer naar de laatste D.x.y.  |
+| C.0.0              | Migreer naar de laatste D.x.y.  |
+| B.0.0              | Migreer naar C.1.0              |
+| A.0.0              | Migreer naar B.0.0.             |
 
 * Als je ALEF versie C.0.0 hebt kun je direct migreren naar versie D.0.0.
 * ALEF versie A.0.0 kan niet direct worden gemigreerd naar D.0.0.
