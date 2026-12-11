@@ -172,7 +172,7 @@
         </node>
       </node>
       <node concept="2bpyt6" id="711aA9peNjl" role="2bv01j">
-        <property role="TrG5h" value="geschikt1 " />
+        <property role="TrG5h" value="geschikt1" />
         <property role="2VcyFJ" value="true" />
       </node>
       <node concept="2bpyt6" id="IehQeLcmWq" role="2bv01j">
@@ -197,7 +197,7 @@
       <node concept="1wO7pt" id="711aA9peNhL" role="kiesI">
         <node concept="2boe1W" id="711aA9peNhM" role="1wO7pp">
           <node concept="2zaH5l" id="711aA9peNkg" role="1wO7i6">
-            <ref role="2zaJI2" node="711aA9peNjl" resolve="geschikt1 " />
+            <ref role="2zaJI2" node="711aA9peNjl" resolve="geschikt1" />
             <node concept="3_kdyS" id="711aA9peNki" role="pRcyL">
               <ref role="Qu8KH" node="711aA9peNgx" resolve="persoon" />
             </node>
@@ -573,7 +573,7 @@
         <ref role="3teO_M" node="711aA9peO0C" resolve="P" />
         <node concept="3mzBic" id="IehQeLcr6U" role="4Ohbj">
           <property role="V2jGk" value="-1" />
-          <ref role="10Xmnc" node="711aA9peNjl" resolve="geschikt1 " />
+          <ref role="10Xmnc" node="711aA9peNjl" resolve="geschikt1" />
           <node concept="2Jx4MH" id="IehQeLcr7d" role="3mzBi6">
             <property role="2Jx4MO" value="true" />
           </node>
