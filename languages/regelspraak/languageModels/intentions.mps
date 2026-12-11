@@ -6237,7 +6237,7 @@
           </node>
         </node>
         <node concept="1Xdei3" id="2H2LlorOzUN" role="3cqZAp">
-          <ref role="1Xdeis" to="bddt:2H2LloqrFYC" resolve="SplitsRolnamen" />
+          <ref role="1Xdeis" to="bddt:2H2LloqrFYC" resolve="VereenvoudigOfSplitsRolnamen" />
           <node concept="37vLTw" id="7ndBKuM21V7" role="1Xdeit">
             <ref role="3cqZAo" node="5zQW9FQxsYe" resolve="project" />
           </node>

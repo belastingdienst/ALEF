@@ -6,7 +6,7 @@
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
     <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
     <use id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak" version="2" />
-    <use id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak" version="19" />
+    <use id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak" version="20" />
   </languages>
   <imports>
     <import index="dgvp" ref="r:1d556db7-9c05-452d-bea7-f6dbd2a725f4(besturingspraak.typesystem)" />
