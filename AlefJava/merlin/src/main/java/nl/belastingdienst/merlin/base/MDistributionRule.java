@@ -34,6 +34,12 @@ public abstract class MDistributionRule extends MCreationRule {
         return verdelerCriteria;
     }
 
+    /** A distribution always creates new transaction objects, which never stand in for requested objects. */
+    @Override
+    protected boolean requestsObjects() {
+        return false;
+    }
+
     @Override
     protected void addToUniverse() {
         // leeg laten (overschrijft voor nu alleen in meerdereVerdelers)

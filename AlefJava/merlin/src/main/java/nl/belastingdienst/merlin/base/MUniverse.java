@@ -34,6 +34,7 @@ public class MUniverse implements IMDelegatedExecution, ViolationCollector {
     private boolean makeCreatedObjectTypesDone = false;
     private String messageId;
     private final List<Violation> violations = new ArrayList<>();
+    private final MObjectCreations objectCreations = new MObjectCreations();
 
     public MUniverse(boolean lazyEval) {
         this(lazyEval, 250);
@@ -193,6 +194,10 @@ public class MUniverse implements IMDelegatedExecution, ViolationCollector {
         if (tracer != null) {
             tracer.trace(event, merlinBase, ex);
         }
+    }
+
+    public MObjectCreations getObjectCreations() {
+        return objectCreations;
     }
 
     public MCreationRuleList<Class<? extends MObjectType>> getConstructionRules(Class<? extends MObjectType> key) {

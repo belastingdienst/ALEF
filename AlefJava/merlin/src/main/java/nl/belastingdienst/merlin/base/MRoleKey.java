@@ -5,14 +5,29 @@ public class MRoleKey extends MBaseKey{
 
     private  MFactType factType;
 
+    private final boolean single;
+
     public MRoleKey(String name, Class<? extends MFactType> factTypeClass) {
         super(name,false);
         this.factTypeClass = factTypeClass;
+        this.single = false;
     }
 
     public MRoleKey(String name,Class<? extends MFactType> factTypeClass, boolean timed){
+        this(name, factTypeClass, timed, false);
+    }
+
+    /**
+     * @param single whether an object can have at most one opposite in this role at a time
+     */
+    public MRoleKey(String name, Class<? extends MFactType> factTypeClass, boolean timed, boolean single) {
         super(name, timed);
         this.factTypeClass = factTypeClass;
+        this.single = single;
+    }
+
+    public boolean isSingle() {
+        return single;
     }
 
     MRole createRole(MObject object, MFactType factType) {
