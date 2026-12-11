@@ -24,6 +24,10 @@ public class MFactType extends MType<MFact> {
     }
 
     public void createFact(MObject roleInstanceA, MObject roleInstanceB, IValidity period) {
+        if (roleInstanceA.isRequested() || roleInstanceB.isRequested()) {
+            getUniverse().getObjectCreations().request(this, roleInstanceA, roleInstanceB, roleB, roleA, period);
+            return;
+        }
         MFact fact = new MFact(this, roleInstanceA, roleInstanceB, period);
         roleInstanceA.add(fact, getRoleB());
         roleInstanceB.add(fact, getRoleA());

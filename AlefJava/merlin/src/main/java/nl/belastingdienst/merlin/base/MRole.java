@@ -112,10 +112,22 @@ public class MRole extends MBase implements IHasAKey{
         return createDone;
     }
 
+    /** @return The facts, without firing the creation rules. */
+    Set<MFact> getFactsSilently() {
+        return facts;
+    }
+
     private void createFacts() {
         if (isCreateDone()) return;
         createDone = true;
-        rules.forEach(MExecutable::fireOnlyOnce);
+        final MObjectCreations creations = getUniverse().getObjectCreations();
+        creations.startCollecting(parent, roleKey);
+        try {
+            rules.forEach(MExecutable::fireOnlyOnce);
+        } finally {
+            creations.stopCollecting(parent, roleKey);
+        }
+        creations.resolve(parent, roleKey);
     }
 
     @Override

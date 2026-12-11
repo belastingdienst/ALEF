@@ -13,7 +13,11 @@ public abstract class MObjectType extends MType<MObject> {
     protected abstract void instantiate(MObject mObject);
 
     public MObject createObject() {
-        return new MObject(this);
+        final MObjectCreations creations = getUniverse().getObjectCreations();
+        if (creations.isRequesting()) return new MObject(this, true);
+        final MObject object = new MObject(this);
+        if (creations.isDistributing()) object.markDistributed();
+        return object;
 
     }
     public MObject createObject(String externalId) {
