@@ -30,8 +30,9 @@ Hiervoor is gekozen, omdat de betekenis van een objectcreatieregel anders heel o
 Alle objectcreaties voor dezelfde rol van hetzelfde voorkomen worden samen bekeken.
 Het resultaat hangt daardoor niet af van de volgorde waarin de regels worden uitgevoerd.
 
-Van iedere objectcreatie tellen alleen de eigenschappen die een waarde hebben.
-Een eigenschap die leeg is en een kenmerk dat onwaar is, leggen niets vast.
+De eigenschappen van een objectcreatie zijn de eigenschappen die ze initialiseert.
+Een initialisatie op leeg of van een kenmerk op onwaar telt ook: die verschilt van een andere waarde,
+en ook van een eigenschap die de objectcreatie niet initialiseert.
 
 - Objectcreaties met precies dezelfde eigenschappen leveren samen één voorkomen op.
 - Een objectcreatie levert geen voorkomen op als een andere objectcreatie voor dezelfde rol alle eigenschappen ervan heeft, en nog meer.
@@ -45,6 +46,14 @@ Voorbeeld: regel A maakt een deel met a = 1 en b = 2, regel B maakt een deel met
 Er ontstaat één deel, met a = 1 en b = 2, ongeacht welke regel eerst wordt uitgevoerd.
 Komt er een regel C bij die een deel maakt met a = 1 en c = 3, dan ontstaan er twee delen.
 A en C hebben allebei alle eigenschappen van B, maar niet van elkaar.
+
+Voorbeeld met leeg: regel E maakt een deel met a = 1 en b leeg, regel F maakt een deel met a = 1 en b = 2.
+Er ontstaan twee delen, want b leeg verschilt van b = 2.
+Regel E en regel B (een deel met a = 1) leveren samen wel één deel op, met b leeg: E heeft alle eigenschappen van B, en ook b.
+
+Bij een rol met maximaal één voorkomen leidt een tweede voorkomen tot een fout.
+Dat gebeurt bijvoorbeeld als twee objectcreaties elkaars eigenschappen niet hebben,
+of als de rol al een voorkomen heeft dat niet alle eigenschappen van de objectcreatie heeft.
 
 Bij een tijdsafhankelijke rol geldt dit per moment.
 Een objectcreatie levert alleen een voorkomen op voor de periode waarin de voorwaarde geldt,

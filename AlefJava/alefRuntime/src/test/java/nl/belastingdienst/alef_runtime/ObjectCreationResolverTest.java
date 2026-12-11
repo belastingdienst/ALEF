@@ -150,4 +150,17 @@ class ObjectCreationResolverTest {
         assertEquals(List.of(values("a", 1, "b", 2)), result.stream().map(Outcome::values).collect(Collectors.toList()));
         assertTrue(result.get(0).membership().isAlways());
     }
+
+    @Test
+    void leegDiffersFromAValue() {
+        Map<Map<String, Object>, List<String>> result = resolveInAllOrders(List.of(request("A", "a", 1, "b", null), request("B", "a", 1, "b", 2)));
+        assertEquals(2, result.size());
+        assertEquals(List.of("A"), result.get(values("a", 1, "b", null)));
+    }
+
+    @Test
+    void leegDiffersFromNoInitialization() {
+        Map<Map<String, Object>, List<String>> result = resolveInAllOrders(List.of(request("A", "a", 1, "b", null), request("B", "a", 1)));
+        assertEquals(Map.of(values("a", 1, "b", null), List.of("A")), result);
+    }
 }

@@ -79,15 +79,13 @@ public class MObjectCreations {
             .add(new Request<>(initialValues(object), validity, new Requested(factType, object, mainIsA)));
     }
 
-    /** @return The values the object was initialized with, without empty values and false characteristics. */
+    /**
+     * @return The values the object was initialized with. An initialization to leeg (null) or onwaar (false) is a value
+     * too; a property without initialization is absent.
+     */
     private static Map<MPropertyKey<?>, Object> initialValues(MObject object) {
         final Map<MPropertyKey<?>, Object> values = new LinkedHashMap<>();
-        object.getPropertyInstances().forEach((key, property) -> {
-            final Object value = property.getValueDirect();
-            if (value != null && !Boolean.FALSE.equals(value)) {
-                values.put(key, value);
-            }
-        });
+        object.getPropertyInstances().forEach((key, property) -> values.put(key, property.getValueDirect()));
         return values;
     }
 
@@ -147,7 +145,11 @@ public class MObjectCreations {
     @SuppressWarnings({"unchecked", "rawtypes"})
     private static boolean hasValues(MObject object, Map<MPropertyKey<?>, Object> values) {
         for (Map.Entry<MPropertyKey<?>, Object> entry : values.entrySet()) {
-            if (!Objects.equals(object.getProperty((MPropertyKey) entry.getKey()).get(), entry.getValue())) {
+            final Object actual = object.getProperty((MPropertyKey) entry.getKey()).get();
+            if (entry.getKey() instanceof MKenmerkKey) {
+                // a characteristic that is not set is onwaar
+                if (Boolean.TRUE.equals(actual) != Boolean.TRUE.equals(entry.getValue())) return false;
+            } else if (!Objects.equals(actual, entry.getValue())) {
                 return false;
             }
         }

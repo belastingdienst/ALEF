@@ -28,10 +28,24 @@ public class MFactType extends MType<MFact> {
             getUniverse().getObjectCreations().request(this, roleInstanceA, roleInstanceB, roleB, roleA, period);
             return;
         }
+        checkSingle(roleInstanceA, roleB, roleA, roleInstanceB, period);
+        checkSingle(roleInstanceB, roleA, roleB, roleInstanceA, period);
         MFact fact = new MFact(this, roleInstanceA, roleInstanceB, period);
         roleInstanceA.add(fact, getRoleB());
         roleInstanceB.add(fact, getRoleA());
         this.add(fact);
+    }
+
+    /**
+     * A single role can have at most one opposite at a time. The same opposite again is no violation.
+     */
+    private static void checkSingle(MObject owner, MRoleKey role, MRoleKey otherSide, MObject added, IValidity period) {
+        if (!role.isSingle()) return;
+        for (MFact fact : owner.getRole(role).getFactsSilently()) {
+            if (fact.getOpposite(owner) != added && fact.getPeriod().and(period).isEver()) {
+                throw new RoleCardinalityException("Één " + otherSide.getName() + " kan maximaal één " + role.getName() + " hebben.");
+            }
+        }
     }
 
     private MRoleKey getRoleA() {

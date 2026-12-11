@@ -15,9 +15,10 @@ import java.util.function.Function;
  * Decides which objects the object creations for one (main object, role) pair create, independently of the order in
  * which the creations are executed.
  * <p>
- * Every creation is a request: the property values it initializes (leaving out empty values and false characteristics,
- * which constrain nothing) together with the validity of its condition. Requests with the same values ask for the same
- * object. At each moment, the object for the values <code>s</code> exists where
+ * Every creation is a request: the property values it initializes (an initialization to leeg is the value null, one to
+ * onwaar the value false; a property without initialization is absent) together with the validity of its condition.
+ * Requests with the same values ask for the same object. At each moment, the object for the values <code>s</code>
+ * exists where
  * <ul>
  *     <li>a request for <code>s</code> is valid,</li>
  *     <li>no valid request asks for strictly more values (it creates an object that also satisfies <code>s</code>),</li>
@@ -37,7 +38,7 @@ public final class ObjectCreationResolver<K, P> {
         private final P payload;
 
         /**
-         * @param values The initialized property values that are not empty and not a false characteristic.
+         * @param values The initialized property values, including null for leeg and false for onwaar.
          * @param validity Where the creation's condition holds.
          * @param payload Caller data for this request.
          */
@@ -50,7 +51,7 @@ public final class ObjectCreationResolver<K, P> {
         /**
          * A request without time: its condition always holds.
          *
-         * @param values The initialized property values that are not empty and not a false characteristic.
+         * @param values The initialized property values, including null for leeg and false for onwaar.
          * @param payload Caller data for this request.
          */
         public Request(@NotNull Map<K, Object> values, P payload) {
