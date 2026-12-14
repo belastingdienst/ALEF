@@ -9,7 +9,8 @@ junit*.properties
 /*.log
 .claude
 .agents
-
+AGENTS.md
+CLAUDE.md
 # -----------------------------------------------------------
 # MPS:
 /**/classes_gen/
