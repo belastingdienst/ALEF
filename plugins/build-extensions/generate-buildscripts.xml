@@ -1,0 +1,136 @@
+<project name="generate-buildscripts" default="generate">
+  <!--
+    Generates the buildscripts (ant files) for an MPS project, without the sisyphus detour:
+
+      1. target "generateBuildscripts": the custom <generateBuildscripts> ant task (an antlib
+         presetdef shipped inside the build-extensions-project plugin, see antlib.xml) starts MPS
+         via the standard runMPS task, opens the project and generates the buildscript MODELS
+         into it (build/buildscripts-generated-module29), then saves and exits. No ant files are
+         generated or run inside that MPS instance. The plugin must be built first, e.g.:
+         ant -f plugins/build-extensions/build-extensions-project-mpsplugin.xml clean assemble
+      2. target "generate" (default): the usual MPS <generate> ant task generates the ant files
+         out of the generated buildscript models.
+
+    Usage:
+      ant -f plugins/build-extensions/generate-buildscripts.xml \
+          -Dmps.home=/path/to/mps -Dproject.home=/path/to/the/mps/project generate
+  -->
+  <property environment="env" />
+  <property name="mps.home" location="${env.MPS_HOME}" />
+  <property name="mps_home" location="${mps.home}" />
+  <property name="build-extensions.home" location="${basedir}" />
+  <!-- the MPS project to generate buildscripts for -->
+  <property name="project.home" location="." />
+  <property name="build.dir" location="${build-extensions.home}/build" />
+  <property name="artifacts.mps" location="${mps.home}" />
+  <property name="artifacts.build-extensions-project-plugin" location="${build-extensions.home}/build/artifacts/build-extensions-project-plugin" />
+  <property name="artifacts.build-extensions-plugin" location="${build-extensions.home}/build/artifacts/build-extensions-plugin" />
+  <property name="artifacts.de.itemis.mps.extensions" location="${build-extensions.home}/../../target/extra-mps-plugins" />
+  <!-- module created in the target project by the generateBuildscripts task -->
+  <property name="generated.buildscripts.module" location="${project.home}/build/buildscripts-generated-module29/buildscripts-generated-module29.msd" />
+  <property name="mps.generator.skipUnmodifiedModels" value="false" />
+  <property name="mps.ant.log" value="warn" />
+
+  <path id="path.mps.ant.path">
+    <pathelement location="${mps_home}/lib/ant/lib/ant-mps.jar" />
+    <fileset dir="${mps_home}/lib">
+      <include name="util-8.jar" />
+    </fileset>
+  </path>
+
+  <!-- the antlib.xml with the <generateBuildscripts> presetdef, packaged into the plugin by
+       build_extensions_project.build (BuildLayout_File) at the plugin root -->
+  <path id="path.build-extensions.ant">
+    <pathelement location="${artifacts.build-extensions-project-plugin}/build-extensions-project" />
+    <pathelement location="${mps_home}/lib/ant/lib/ant.jar" />
+    <path refid="path.mps.ant.path" />
+  </path>
+
+  <taskdef resource="jetbrains/mps/build/ant/antlib.xml" classpathref="path.mps.ant.path" />
+  <taskdef resource="antlib.xml" classpathref="path.build-extensions.ant" />
+
+  <generator-settings id="m2m-defaults" strictMode="true" parallelThreads="8" inplaceTransform="false" warnWrongChild="true" createStaticRefs="true" skipUnmodifiedModels="${mps.generator.skipUnmodifiedModels}" />
+
+  <!-- step 1: start MPS and generate the buildscript models into the target project -->
+  <target name="generateBuildscripts">
+    <echo message="Generating buildscript models for MPS project: ${project.home}" />
+    <generateBuildscripts>
+      <macro name="buildscripts.project" path="${project.home}" />
+      <plugin path="${artifacts.build-extensions-project-plugin}/build-extensions-project" id="build_extensions_project" />
+      <plugin path="${artifacts.build-extensions-plugin}/build-extensions" id="build_extensions" />
+      <plugin path="${artifacts.mps}/lib/mps-workbench.jar" id="com.intellij.modules.mps" />
+      <plugin path="${artifacts.mps}/plugins/mps-build" id="jetbrains.mps.build" />
+      <plugin path="${artifacts.mps}/plugins/mps-core" id="jetbrains.mps.core" />
+      <plugin path="${artifacts.mps}/plugins/mps-debugger-api" id="jetbrains.mps.debugger.api" />
+      <plugin path="${artifacts.mps}/plugins/mps-debugger-java" id="jetbrains.mps.debugger.java" />
+      <plugin path="${artifacts.mps}/plugins/mps-execution-api" id="jetbrains.mps.execution.api" />
+      <plugin path="${artifacts.mps}/plugins/mps-execution-configurations" id="jetbrains.mps.execution.configurations" />
+      <plugin path="${artifacts.mps}/plugins/mps-execution-languages" id="jetbrains.mps.execution.languages" />
+      <plugin path="${artifacts.mps}/plugins/mps-git4idea" id="jetbrains.mps.git4idea.stubs" />
+      <plugin path="${artifacts.mps}/plugins/mps-httpsupport" id="jetbrains.mps.ide.httpsupport" />
+      <plugin path="${artifacts.mps}/plugins/mps-junit5" id="jetbrains.mps.junit5" />
+      <plugin path="${artifacts.mps}/plugins/mps-make" id="jetbrains.mps.ide.make" />
+      <plugin path="${artifacts.mps}/plugins/mps-migration" id="jetbrains.mps.ide.migration.workbench" />
+      <plugin path="${artifacts.mps}/plugins/mps-modelchecker" id="jetbrains.mps.ide.modelchecker" />
+      <plugin path="${artifacts.mps}/plugins/mps-testing" id="jetbrains.mps.testing" />
+      <plugin path="${artifacts.mps}/plugins/mps-tooltips" id="jetbrains.mps.editor.tooltips" />
+      <plugin path="${artifacts.mps}/plugins/mps-vcs" id="jetbrains.mps.vcs" />
+      <plugin path="${artifacts.mps}/plugins/vcs-git" id="Git4Idea" />
+      <plugin path="${artifacts.mps}/plugins/vcs-svn" id="Subversion" />
+      <macro name="mps.home" path="${mps.home}" />
+      <macro name="mps_home" path="${mps_home}" />
+      <macro name="build-extensions.home" path="${build-extensions.home}" />
+      <macro name="project.home" path="${project.home}" />
+      <jvmargs>
+        <arg value="-Didea.config.path=${build.dir}/config-generate-buildscripts" />
+        <arg value="-Didea.system.path=${build.dir}/system-generate-buildscripts" />
+        <arg value="-Djava.system.class.loader=com.intellij.util.lang.PathClassLoader" />
+        <arg value="-Djna.boot.library.path=${artifacts.mps}/lib/jna" />
+        <arg value="-ea" />
+        <arg value="-Xmx2048m" />
+      </jvmargs>
+    </generateBuildscripts>
+  </target>
+
+  <!-- step 2: the usual generate ant task, generating the ant files out of the generated buildscripts -->
+  <target name="generate" depends="generateBuildscripts">
+    <echo message="Generating ant files out of the generated buildscripts: ${generated.buildscripts.module}" />
+    <generate fork="true" logLevel="${mps.ant.log}">
+      <settings refid="m2m-defaults" />
+      <plugin path="${artifacts.build-extensions-project-plugin}/build-extensions-project" id="build_extensions_project" />
+      <plugin path="${artifacts.build-extensions-plugin}/build-extensions" id="build_extensions" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/de-itemis-mps-selection" id="de.itemis.mps.selection" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.celllayout" id="de.itemis.mps.celllayout" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.extensions.build" id="de.itemis.mps.extensions.build" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.grammarcells" id="de.itemis.mps.grammarcells" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/de.slisson.mps.hacks" id="de.slisson.mps.hacks" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/mps-multiline" id="de.slisson.mps.editor.multiline" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/mps-richtext" id="de.slisson.mps.richtext" />
+      <plugin path="${artifacts.mps}/lib/mps-workbench.jar" id="com.intellij.modules.mps" />
+      <plugin path="${artifacts.mps}/plugins/mps-build" id="jetbrains.mps.build" />
+      <plugin path="${artifacts.mps}/plugins/mps-core" id="jetbrains.mps.core" />
+      <plugin path="${artifacts.mps}/plugins/mps-git4idea" id="jetbrains.mps.git4idea.stubs" />
+      <plugin path="${artifacts.mps}/plugins/mps-httpsupport" id="jetbrains.mps.ide.httpsupport" />
+      <plugin path="${artifacts.mps}/plugins/mps-junit5" id="jetbrains.mps.junit5" />
+      <plugin path="${artifacts.mps}/plugins/mps-migration" id="jetbrains.mps.ide.migration.workbench" />
+      <plugin path="${artifacts.mps}/plugins/mps-modelchecker" id="jetbrains.mps.ide.modelchecker" />
+      <plugin path="${artifacts.mps}/plugins/mps-testing" id="jetbrains.mps.testing" />
+      <plugin path="${artifacts.mps}/plugins/mps-tooltips" id="jetbrains.mps.editor.tooltips" />
+      <plugin path="${artifacts.mps}/plugins/mps-vcs" id="jetbrains.mps.vcs" />
+      <plugin path="${artifacts.mps}/plugins/vcs-git" id="Git4Idea" />
+      <plugin path="${artifacts.mps}/plugins/vcs-svn" id="Subversion" />
+      <chunk>
+        <module file="${generated.buildscripts.module}" />
+      </chunk>
+      <jvmargs>
+        <arg value="-ea" />
+        <arg value="-Xmx2048m" />
+      </jvmargs>
+      <macro name="mps.home" path="${mps.home}" />
+      <macro name="mps_home" path="${mps_home}" />
+      <macro name="build-extensions.home" path="${build-extensions.home}" />
+      <macro name="project.home" path="${project.home}" />
+    </generate>
+  </target>
+
+</project>

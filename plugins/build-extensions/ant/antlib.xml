@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<antlib>
+  <!--
+    <generateBuildscripts>
+      <macro name="buildscripts.project" path="/path/to/the/mps/project" />
+      <plugin ... /> <jvmargs> ... </jvmargs> ... (passed through to runMPS)
+    </generateBuildscripts>
+
+    Starts MPS (via the standard runMPS task) and runs MPSProject.build.GenerateBuildscripts#mpsMain
+    inside it. That code only CREATES the buildscript models in the given project and saves it;
+    afterwards the usual <generate> ant task generates the ant files out of the generated buildscripts.
+
+    The buildscripts.project macro is resolved by the start class through PathMacros and the project
+    is opened from it. Nested <plugin/>, <jvmargs/>, <macro/> and <library/> elements are passed
+    through to runMPS unchanged.
+  -->
+  <macrodef name="generateBuildscripts">
+    <element name="content" optional="true" implicit="true" />
+    <sequential>
+      <runMPS solution="6098d4db-d49b-4b8c-ba6c-b7c70d0525a4(MPSProject.build)" startClass="MPSProject.build.GenerateBuildscripts" startMethod="mpsMain" fork="true" logLevel="warn">
+        <content />
+      </runMPS>
+    </sequential>
+  </macrodef>
+</antlib>
