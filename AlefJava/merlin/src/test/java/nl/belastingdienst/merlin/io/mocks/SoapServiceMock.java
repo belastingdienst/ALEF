@@ -8,7 +8,7 @@ import nl.belastingdienst.merlin.io.service.*;
 
 public class SoapServiceMock<T extends MObjectType> extends SoapService<T> {
     public SoapServiceMock(Request requestHandler, Response responseHandler, Class<T> mainObjectType, String methodName, String acroniem) {
-        super(true, "1.0.0", ContentType.XML, mainObjectType, methodName, acroniem, false);
+        super(true, "1.0.0", "http://evr.example.org", ContentType.XML, mainObjectType, methodName, acroniem, false);
         this.requestHandler = requestHandler;
         this.response = responseHandler;
     }

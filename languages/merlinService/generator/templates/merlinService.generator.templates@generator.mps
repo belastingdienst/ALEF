@@ -2788,7 +2788,7 @@
       <node concept="3Tm1VV" id="HdyRULQL0L" role="1B3o_S" />
       <node concept="3clFbS" id="HdyRULQL0M" role="3clF47">
         <node concept="XkiVB" id="HdyRULQLQA" role="3cqZAp">
-          <ref role="37wK5l" to="n8da:~SoapService.&lt;init&gt;(boolean,java.lang.String,nl.belastingdienst.merlin.io.service.ContentType,java.lang.Class,java.lang.String,java.lang.String,boolean)" resolve="SoapService" />
+          <ref role="37wK5l" to="n8da:~SoapService.&lt;init&gt;(boolean,java.lang.String,java.lang.String,nl.belastingdienst.merlin.io.service.ContentType,java.lang.Class,java.lang.String,java.lang.String,boolean)" resolve="SoapService" />
           <node concept="3clFbT" id="HdyRULRv_k" role="37wK5m">
             <property role="3clFbU" value="true" />
             <node concept="17Uvod" id="1qJhPmixZ42" role="lGtFl">
@@ -2825,6 +2825,27 @@
                       </node>
                       <node concept="3TrcHB" id="4uZKzvjwSZt" role="2OqNvi">
                         <ref role="3TsBF5" to="ku5w:SH8grBFbVo" resolve="serviceVersie" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="Xl_RD" id="4NDaPX6jG6d" role="37wK5m">
+            <property role="Xl_RC" value="ServiceNamespace" />
+            <node concept="17Uvod" id="4NDaPX6jJWk" role="lGtFl">
+              <property role="2qtEX9" value="value" />
+              <property role="P4ACc" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1070475926800/1070475926801" />
+              <node concept="3zFVjK" id="4NDaPX6jJWl" role="3zH0cK">
+                <node concept="3clFbS" id="4NDaPX6jJWm" role="2VODD2">
+                  <node concept="3clFbF" id="4NDaPX6jMeT" role="3cqZAp">
+                    <node concept="2OqwBi" id="4NDaPX6jOei" role="3clFbG">
+                      <node concept="1mL9RQ" id="4NDaPX6jMeS" role="2Oq$k0">
+                        <ref role="1mL9RD" node="2L0M$HhNpup" resolve="service" />
+                      </node>
+                      <node concept="3TrcHB" id="4NDaPX6jSWD" role="2OqNvi">
+                        <ref role="3TsBF5" to="ku5w:d2WBjgCaIp" resolve="serviceNamespace" />
                       </node>
                     </node>
                   </node>

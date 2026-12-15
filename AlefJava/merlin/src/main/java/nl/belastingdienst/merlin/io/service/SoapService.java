@@ -22,10 +22,12 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
     private final ContentType contentType;
     private final String methodName;
     private final String messageName;
+    private final String serviceNamespace;
 
-    protected SoapService(boolean useLazyEval, String serviceVersion, ContentType contentType,
+    protected SoapService(boolean useLazyEval, String serviceVersion, String serviceNamespace, ContentType contentType,
             Class<T> mainObjectType, String methodName, String messageName, boolean enableValidation) {
         super(useLazyEval, serviceVersion, mainObjectType, enableValidation);
+        this.serviceNamespace = serviceNamespace;
         this.contentType = contentType;
         this.methodName = methodName;
         this.messageName = messageName;
@@ -102,7 +104,7 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
         generator.beginObject();
         generator.setNextIsAttribute(true);
         generator.writeStringField("xmlns:soap", "http://schemas.xmlsoap.org/soap/envelope/");
-        generator.writeStringField("xmlns:alef", "http://evr.example.org");
+        generator.writeStringField("xmlns:alef", serviceNamespace);
         generator.setNextIsAttribute(false);
     }
 
