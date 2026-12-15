@@ -25,10 +25,12 @@ public class MObjectCreations {
     private record Key(MObject main, MRoleKey roleKey) {
     }
 
-    private record Requested(MFactType factType, MObject object, boolean mainIsA) {
+    /** A request: the requested object, and the fact with the main object it asks for. */
+    private record Requested(Map<MPropertyKey<?>, Object> values, IValidity validity, MFactType factType, MObject object,
+                             boolean mainIsA) implements Request<MPropertyKey<?>> {
     }
 
-    private final Map<Key, List<Request<MPropertyKey<?>, Requested>>> pending = new LinkedHashMap<>();
+    private final Map<Key, List<Requested>> pending = new LinkedHashMap<>();
     private final Map<Key, Integer> collecting = new HashMap<>();
     /** What the innermost executing rule does with the objects it creates. */
     private enum Mode { REQUEST, DISTRIBUTE }
@@ -76,7 +78,7 @@ public class MObjectCreations {
         final MObject object = mainIsA ? b : a;
         final Key key = new Key(main, mainIsA ? roleOfB : roleOfA);
         pending.computeIfAbsent(key, k -> new ArrayList<>())
-            .add(new Request<>(initialValues(object), validity, new Requested(factType, object, mainIsA)));
+            .add(new Requested(initialValues(object), validity, factType, object, mainIsA));
     }
 
     /**
@@ -117,42 +119,24 @@ public class MObjectCreations {
     }
 
     private void resolve(Key key) {
-        final List<Request<MPropertyKey<?>, Requested>> requests = pending.remove(key);
-        if (requests == null || requests.isEmpty()) return;
-        final List<MFact> existing = new ArrayList<>(key.main().getRole(key.roleKey()).getFactsSilently());
-        final Map<Map<MPropertyKey<?>, Object>, IValidity> satisfied = new HashMap<>();
-        for (Map<MPropertyKey<?>, Object> values : ObjectCreationResolver.distinctValues(requests)) {
-            IValidity validity = IValidity.NEVER;
-            for (MFact fact : existing) {
-                final MObject member = fact.getOpposite(key.main());
-                // a transaction of a distribution is always a new object: it never stands in for a requested object
-                if (!member.isDistributed() && hasValues(member, values)) {
-                    validity = validity.or(fact.getPeriod());
-                }
+        final List<MObjectCandidate<Requested>> candidates =
+            MObjectCandidate.forRequests(Objects.requireNonNullElse(pending.remove(key), List.of()));
+        if (candidates.isEmpty()) return;
+        for (MFact fact : new ArrayList<>(key.main().getRole(key.roleKey()).getFactsSilently())) {
+            final MObject member = fact.getOpposite(key.main());
+            // a transaction of a distribution is always a new object: it never stands in for a requested object
+            if (!member.isDistributed()) {
+                candidates.forEach(candidate -> candidate.addIfMatches(member, fact.getPeriod()));
             }
-            satisfied.put(values, validity);
         }
-        for (Outcome<MPropertyKey<?>, Requested> outcome : ObjectCreationResolver.resolve(requests, satisfied)) {
-            final Requested requested = outcome.requests().get(0).payload();
+        for (Outcome<MPropertyKey<?>, Requested> outcome : ObjectCreationResolver.resolve(
+                MObjectCandidate.requests(candidates), MObjectCandidate.satisfied(candidates))) {
+            final Requested requested = outcome.requests().get(0);
             final MObject object = requested.object();
             object.activate();
             final MObject a = requested.mainIsA() ? key.main() : object;
             final MObject b = requested.mainIsA() ? object : key.main();
             requested.factType().createFact(a, b, outcome.membership());
         }
-    }
-
-    @SuppressWarnings({"unchecked", "rawtypes"})
-    private static boolean hasValues(MObject object, Map<MPropertyKey<?>, Object> values) {
-        for (Map.Entry<MPropertyKey<?>, Object> entry : values.entrySet()) {
-            final Object actual = object.getProperty((MPropertyKey) entry.getKey()).get();
-            if (entry.getKey() instanceof MKenmerkKey) {
-                // a characteristic that is not set is onwaar
-                if (Boolean.TRUE.equals(actual) != Boolean.TRUE.equals(entry.getValue())) return false;
-            } else if (!Objects.equals(actual, entry.getValue())) {
-                return false;
-            }
-        }
-        return true;
     }
 }

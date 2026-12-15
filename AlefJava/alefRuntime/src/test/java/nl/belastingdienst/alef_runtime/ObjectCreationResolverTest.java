@@ -20,6 +20,14 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class ObjectCreationResolverTest {
 
+    /** A request with a name to recognize it by. */
+    private record Req(String name, Map<String, Object> values, IValidity validity) implements Request<String> {
+    }
+
+    /** A request without time: it uses the default validity. */
+    private record Untimed(String name, Map<String, Object> values) implements Request<String> {
+    }
+
     private static Map<String, Object> values(Object... keysAndValues) {
         Map<String, Object> result = new LinkedHashMap<>();
         for (int i = 0; i < keysAndValues.length; i += 2) {
@@ -28,29 +36,29 @@ class ObjectCreationResolverTest {
         return result;
     }
 
-    private static Request<String, String> request(String name, IValidity validity, Object... keysAndValues) {
-        return new Request<>(values(keysAndValues), validity, name);
+    private static Req request(String name, IValidity validity, Object... keysAndValues) {
+        return new Req(name, values(keysAndValues), validity);
     }
 
-    private static Request<String, String> request(String name, Object... keysAndValues) {
+    private static Req request(String name, Object... keysAndValues) {
         return request(name, IValidity.ALWAYS, keysAndValues);
     }
 
-    private static List<Outcome<String, String>> resolve(List<Request<String, String>> requests) {
+    private static List<Outcome<String, Req>> resolve(List<Req> requests) {
         return ObjectCreationResolver.resolve(requests, v -> IValidity.NEVER);
     }
 
     /** Resolves the requests in every rotation and checks that the created objects do not depend on the order. */
-    private static Map<Map<String, Object>, List<String>> resolveInAllOrders(List<Request<String, String>> requests) {
+    private static Map<Map<String, Object>, List<String>> resolveInAllOrders(List<Req> requests) {
         Map<Map<String, Object>, List<String>> first = null;
-        List<Request<String, String>> order = new ArrayList<>(requests);
+        List<Req> order = new ArrayList<>(requests);
         for (int i = 0; i < requests.size(); i++) {
             Map<Map<String, Object>, List<String>> result = resolve(order).stream().collect(Collectors.toMap(
-                Outcome::values, o -> o.requests().stream().map(Request::payload).sorted().collect(Collectors.toList())));
+                Outcome::values, o -> o.requests().stream().map(Req::name).sorted().collect(Collectors.toList())));
             if (first == null) {
                 first = result;
             } else {
-                assertEquals(first, result, "order " + order.stream().map(Request::payload).collect(Collectors.toList()));
+                assertEquals(first, result, "order " + order.stream().map(Req::name).collect(Collectors.toList()));
             }
             Collections.rotate(order, 1);
         }
@@ -95,7 +103,7 @@ class ObjectCreationResolverTest {
 
     @Test
     void existingObjectSatisfiesRequest() {
-        List<Outcome<String, String>> result = ObjectCreationResolver.resolve(
+        List<Outcome<String, Req>> result = ObjectCreationResolver.resolve(
             List.of(request("A", "a", 1), request("B", "b", 2)),
             v -> IValidity.ifTrue(v.equals(values("a", 1))));
         assertEquals(1, result.size());
@@ -104,22 +112,22 @@ class ObjectCreationResolverTest {
 
     @Test
     void existingObjectSatisfiesRequestPerValueSet() {
-        List<Request<String, String>> requests = List.of(request("A", "a", 1), request("B", "b", 2), request("C", "a", 1));
+        List<Req> requests = List.of(request("A", "a", 1), request("B", "b", 2), request("C", "a", 1));
         assertEquals(List.of(values("a", 1), values("b", 2)), ObjectCreationResolver.distinctValues(requests));
-        List<Outcome<String, String>> result = ObjectCreationResolver.resolve(requests, Map.of(values("b", 2), IValidity.ALWAYS));
+        List<Outcome<String, Req>> result = ObjectCreationResolver.resolve(requests, Map.of(values("b", 2), IValidity.ALWAYS));
         assertEquals(1, result.size());
         assertEquals(values("a", 1), result.get(0).values());
-        assertEquals(List.of("A", "C"), result.get(0).requests().stream().map(Request::payload).collect(Collectors.toList()));
+        assertEquals(List.of("A", "C"), result.get(0).requests().stream().map(Req::name).collect(Collectors.toList()));
     }
 
     @Test
     void timedSubsumptionOnlyWhereTheLargerRequestIsValid() {
         // A {a=1,b=2} valid 2021-2025, B {a=1} valid 2020-2023
-        List<Outcome<String, String>> result = resolve(List.of(
+        List<Outcome<String, Req>> result = resolve(List.of(
             request("B", years(2020, 2023), "a", 1), request("A", years(2021, 2025), "a", 1, "b", 2)));
         assertEquals(2, result.size());
-        Outcome<String, String> b = result.get(0);
-        Outcome<String, String> a = result.get(1);
+        Outcome<String, Req> b = result.get(0);
+        Outcome<String, Req> a = result.get(1);
         assertEquals(values("a", 1), b.values());
         assertSameValidity(years(2020, 2021), b.membership());
         assertEquals(values("a", 1, "b", 2), a.values());
@@ -128,7 +136,7 @@ class ObjectCreationResolverTest {
 
     @Test
     void timedRequestFullySubsumedCreatesNothing() {
-        List<Outcome<String, String>> result = resolve(List.of(
+        List<Outcome<String, Req>> result = resolve(List.of(
             request("B", years(2021, 2022), "a", 1), request("A", years(2020, 2025), "a", 1, "b", 2)));
         assertEquals(1, result.size());
         assertTrue(result.get(0).values().containsKey("b"));
@@ -136,7 +144,7 @@ class ObjectCreationResolverTest {
 
     @Test
     void timedEqualRequestsJoinTheirValidity() {
-        List<Outcome<String, String>> result = resolve(List.of(
+        List<Outcome<String, Req>> result = resolve(List.of(
             request("A", years(2020, 2022), "a", 1), request("B", years(2021, 2024), "a", 1)));
         assertEquals(1, result.size());
         assertSameValidity(years(2020, 2024), result.get(0).membership());
@@ -144,9 +152,9 @@ class ObjectCreationResolverTest {
 
     @Test
     void withoutTime() {
-        List<Request<String, String>> requests = List.of(
-            new Request<>(values("a", 1, "b", 2), "A"), new Request<>(values("a", 1), "B"), new Request<>(values("c", 3), "C"));
-        List<Outcome<String, String>> result = ObjectCreationResolver.resolve(requests, java.util.Set.of(values("c", 3)));
+        List<Untimed> requests = List.of(
+            new Untimed("A", values("a", 1, "b", 2)), new Untimed("B", values("a", 1)), new Untimed("C", values("c", 3)));
+        List<Outcome<String, Untimed>> result = ObjectCreationResolver.resolve(requests, java.util.Set.of(values("c", 3)));
         assertEquals(List.of(values("a", 1, "b", 2)), result.stream().map(Outcome::values).collect(Collectors.toList()));
         assertTrue(result.get(0).membership().isAlways());
     }

@@ -27,49 +27,35 @@ import java.util.function.Function;
  * Without time, all validities are {@link IValidity#ALWAYS}.
  *
  * @param <K> The type of the property keys.
- * @param <P> The type of the payload that identifies a request for the caller.
  */
-public final class ObjectCreationResolver<K, P> {
+public final class ObjectCreationResolver {
 
-    /** One executed object creation. */
-    public static final class Request<K, P> {
-        private final Map<K, Object> values;
-        private final IValidity validity;
-        private final P payload;
+    /**
+     * One executed object creation. The caller implements it with what it needs to carry out the creation, and gets
+     * its requests back in the {@link Outcome}s.
+     *
+     * @param <K> The type of the property keys.
+     */
+    public interface Request<K> {
+        /** @return The initialized property values, including null for leeg and false for onwaar. */
+        @NotNull Map<K, Object> values();
 
-        /**
-         * @param values The initialized property values, including null for leeg and false for onwaar.
-         * @param validity Where the creation's condition holds.
-         * @param payload Caller data for this request.
-         */
-        public Request(@NotNull Map<K, Object> values, @NotNull IValidity validity, P payload) {
-            this.values = values;
-            this.validity = validity;
-            this.payload = payload;
-        }
-
-        /**
-         * A request without time: its condition always holds.
-         *
-         * @param values The initialized property values, including null for leeg and false for onwaar.
-         * @param payload Caller data for this request.
-         */
-        public Request(@NotNull Map<K, Object> values, P payload) {
-            this(values, IValidity.ALWAYS, payload);
-        }
-
-        public @NotNull Map<K, Object> values() { return values; }
-        public @NotNull IValidity validity() { return validity; }
-        public P payload() { return payload; }
+        /** @return Where the creation's condition holds; always, for a creation without time. */
+        default @NotNull IValidity validity() { return IValidity.ALWAYS; }
     }
 
-    /** An object to create: its values, where it is a member of the role, and the requests that ask for exactly it. */
-    public static final class Outcome<K, P> {
+    /**
+     * An object to create: its values, where it is a member of the role, and the requests that ask for exactly it.
+     *
+     * @param <K> The type of the property keys.
+     * @param <R> The type of the requests.
+     */
+    public static final class Outcome<K, R extends Request<K>> {
         private final Map<K, Object> values;
         private final IValidity membership;
-        private final List<Request<K, P>> requests;
+        private final List<R> requests;
 
-        private Outcome(Map<K, Object> values, IValidity membership, List<Request<K, P>> requests) {
+        private Outcome(Map<K, Object> values, IValidity membership, List<R> requests) {
             this.values = values;
             this.membership = membership;
             this.requests = requests;
@@ -77,7 +63,7 @@ public final class ObjectCreationResolver<K, P> {
 
         public @NotNull Map<K, Object> values() { return values; }
         public @NotNull IValidity membership() { return membership; }
-        public @NotNull List<Request<K, P>> requests() { return requests; }
+        public @NotNull List<R> requests() { return requests; }
     }
 
     private ObjectCreationResolver() {
@@ -89,16 +75,16 @@ public final class ObjectCreationResolver<K, P> {
      *                            values.
      * @return One outcome per distinct set of values whose object exists at some moment, in order of first request.
      */
-    public static <K, P> @NotNull List<Outcome<K, P>> resolve(@NotNull List<Request<K, P>> requests,
-                                                               @NotNull Function<Map<K, Object>, IValidity> satisfiedByExisting) {
-        Map<Map<K, Object>, List<Request<K, P>>> groups = new LinkedHashMap<>();
-        for (Request<K, P> request : requests) {
+    public static <K, R extends Request<K>> @NotNull List<Outcome<K, R>> resolve(@NotNull List<R> requests,
+                                                                               @NotNull Function<Map<K, Object>, IValidity> satisfiedByExisting) {
+        Map<Map<K, Object>, List<R>> groups = new LinkedHashMap<>();
+        for (R request : requests) {
             groups.computeIfAbsent(request.values(), v -> new ArrayList<>()).add(request);
         }
         Map<Map<K, Object>, IValidity> active = new LinkedHashMap<>();
         groups.forEach((values, group) -> active.put(values, any(group)));
 
-        List<Outcome<K, P>> outcomes = new ArrayList<>();
+        List<Outcome<K, R>> outcomes = new ArrayList<>();
         groups.forEach((values, group) -> {
             IValidity subsumed = IValidity.NEVER;
             for (Map.Entry<Map<K, Object>, IValidity> other : active.entrySet()) {
@@ -122,8 +108,8 @@ public final class ObjectCreationResolver<K, P> {
      *                            has all these values. A missing set of values is never satisfied.
      * @return One outcome per distinct set of values whose object exists at some moment, in order of first request.
      */
-    public static <K, P> @NotNull List<Outcome<K, P>> resolve(@NotNull List<Request<K, P>> requests,
-                                                               @NotNull Map<Map<K, Object>, IValidity> satisfiedByExisting) {
+    public static <K, R extends Request<K>> @NotNull List<Outcome<K, R>> resolve(@NotNull List<R> requests,
+                                                                               @NotNull Map<Map<K, Object>, IValidity> satisfiedByExisting) {
         return resolve(requests, values -> satisfiedByExisting.getOrDefault(values, IValidity.NEVER));
     }
 
@@ -135,15 +121,15 @@ public final class ObjectCreationResolver<K, P> {
      * @param satisfiedByExisting The sets of values that an object in the role independently of the requests has.
      * @return One outcome per distinct set of values whose object exists, in order of first request.
      */
-    public static <K, P> @NotNull List<Outcome<K, P>> resolve(@NotNull List<Request<K, P>> requests,
-                                                               @NotNull Set<Map<K, Object>> satisfiedByExisting) {
+    public static <K, R extends Request<K>> @NotNull List<Outcome<K, R>> resolve(@NotNull List<R> requests,
+                                                                               @NotNull Set<Map<K, Object>> satisfiedByExisting) {
         return resolve(requests, values -> satisfiedByExisting.contains(values) ? IValidity.ALWAYS : IValidity.NEVER);
     }
 
     /** @return The distinct sets of values of the requests, in order of first request. */
-    public static <K, P> @NotNull List<Map<K, Object>> distinctValues(@NotNull List<Request<K, P>> requests) {
+    public static <K> @NotNull List<Map<K, Object>> distinctValues(@NotNull List<? extends Request<K>> requests) {
         List<Map<K, Object>> result = new ArrayList<>();
-        for (Request<K, P> request : requests) {
+        for (Request<K> request : requests) {
             if (!result.contains(request.values())) {
                 result.add(request.values());
             }
@@ -151,9 +137,9 @@ public final class ObjectCreationResolver<K, P> {
         return result;
     }
 
-    private static <K, P> IValidity any(List<Request<K, P>> group) {
+    private static <K> IValidity any(List<? extends Request<K>> group) {
         IValidity result = IValidity.NEVER;
-        for (Request<K, P> request : group) {
+        for (Request<K> request : group) {
             result = result.or(request.validity());
         }
         return result;
