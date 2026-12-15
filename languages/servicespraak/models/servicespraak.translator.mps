@@ -1246,7 +1246,7 @@
                         <node concept="3cpWsn" id="5kgm8JkDo1" role="3cpWs9">
                           <property role="TrG5h" value="berichtType" />
                           <node concept="3Tqbb2" id="5kgm8JkDo2" role="1tU5fm">
-                            <ref role="ehGHo" to="ku5w:1ikyrmjHd1e" resolve="Invoerberichtmapping" />
+                            <ref role="ehGHo" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
                           </node>
                           <node concept="2OqwBi" id="5kgm8JkDo3" role="33vP2m">
                             <node concept="2OqwBi" id="5kgm8JkDo4" role="2Oq$k0">
@@ -2954,7 +2954,7 @@
           <node concept="37vLTG" id="6Ny4$$358Wz" role="3clF46">
             <property role="TrG5h" value="berichtType" />
             <node concept="3Tqbb2" id="6Ny4$$35HYh" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:1ikyrmjHd1e" resolve="Invoerberichtmapping" />
+              <ref role="ehGHo" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
             </node>
           </node>
           <node concept="37vLTG" id="6Ny4$$39iSK" role="3clF46">
@@ -2979,12 +2979,19 @@
             <node concept="3clFbF" id="7ow3x0YNXS$" role="3cqZAp">
               <node concept="21Gwf3" id="7ow3x0YQg5m" role="3clFbG">
                 <ref role="37wK5l" node="68BqVjb$iKV" resolve="abstractMapping_nodeInvoerBerichtVeld" />
-                <node concept="2OqwBi" id="7ow3x0YZtRk" role="37wK5m">
-                  <node concept="3Tsc0h" id="7ow3x0YZumF" role="2OqNvi">
-                    <ref role="3TtcxE" to="ku5w:1ikyrmjHfpR" resolve="veld" />
+                <node concept="2OqwBi" id="13wdwWRi9RU" role="37wK5m">
+                  <node concept="2OqwBi" id="7ow3x0YZtRk" role="2Oq$k0">
+                    <node concept="3Tsc0h" id="7ow3x0YZumF" role="2OqNvi">
+                      <ref role="3TtcxE" to="ku5w:1ikyrmjHd1l" resolve="veld" />
+                    </node>
+                    <node concept="37vLTw" id="1ttN8zu1XF2" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                    </node>
                   </node>
-                  <node concept="37vLTw" id="1ttN8zu1XF2" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                  <node concept="v3k3i" id="30S8ShZ2Hes" role="2OqNvi">
+                    <node concept="chp4Y" id="3s1YWel09yh" role="v3oSu">
+                      <ref role="cht4Q" to="ku5w:1ikyrmjHd1q" resolve="InvoerBerichtVeld" />
+                    </node>
                   </node>
                 </node>
                 <node concept="37vLTw" id="7ow3x0Yn9pm" role="37wK5m">
@@ -3003,12 +3010,19 @@
                 <property role="TrG5h" value="verplichtVeld" />
               </node>
               <node concept="2OqwBi" id="180rIYlnfE8" role="2GsD0m">
-                <node concept="2OqwBi" id="180rIYlmuj0" role="2Oq$k0">
-                  <node concept="37vLTw" id="180rIYlme1N" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                <node concept="2OqwBi" id="3va7wYplEqv" role="2Oq$k0">
+                  <node concept="2OqwBi" id="180rIYlmuj0" role="2Oq$k0">
+                    <node concept="37vLTw" id="180rIYlme1N" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                    </node>
+                    <node concept="3Tsc0h" id="180rIYlmQ83" role="2OqNvi">
+                      <ref role="3TtcxE" to="ku5w:1ikyrmjHd1l" resolve="veld" />
+                    </node>
                   </node>
-                  <node concept="3Tsc0h" id="180rIYlmQ83" role="2OqNvi">
-                    <ref role="3TtcxE" to="ku5w:1ikyrmjHfpR" resolve="veld" />
+                  <node concept="v3k3i" id="30OXS5aLGg8" role="2OqNvi">
+                    <node concept="chp4Y" id="3C580wTO6DZ" role="v3oSu">
+                      <ref role="cht4Q" to="ku5w:1ikyrmjHd1q" resolve="InvoerBerichtVeld" />
+                    </node>
                   </node>
                 </node>
                 <node concept="3zZkjj" id="180rIYlnEL8" role="2OqNvi">
@@ -5069,7 +5083,7 @@
           <node concept="37vLTG" id="ieJLPpLEbS" role="3clF46">
             <property role="TrG5h" value="type" />
             <node concept="3Tqbb2" id="ieJLPpMCug" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:1ikyrmjHd1f" resolve="Uitvoerberichtmapping" />
+              <ref role="ehGHo" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
             </node>
           </node>
           <node concept="37vLTG" id="ieJLPpNf4P" role="3clF46">
@@ -5122,12 +5136,19 @@
               <node concept="2GrKxI" id="41syU2Jdywq" role="2Gsz3X">
                 <property role="TrG5h" value="veld" />
               </node>
-              <node concept="2OqwBi" id="41syU2JdW3d" role="2GsD0m">
-                <node concept="37vLTw" id="41syU2JdNPJ" role="2Oq$k0">
-                  <ref role="3cqZAo" node="ieJLPpLEbS" resolve="type" />
+              <node concept="2OqwBi" id="165Lgs78lNj" role="2GsD0m">
+                <node concept="2OqwBi" id="41syU2JdW3d" role="2Oq$k0">
+                  <node concept="37vLTw" id="41syU2JdNPJ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="ieJLPpLEbS" resolve="type" />
+                  </node>
+                  <node concept="3Tsc0h" id="41syU2JedXF" role="2OqNvi">
+                    <ref role="3TtcxE" to="ku5w:1ikyrmjHd1l" resolve="veld" />
+                  </node>
                 </node>
-                <node concept="3Tsc0h" id="41syU2JedXF" role="2OqNvi">
-                  <ref role="3TtcxE" to="ku5w:1ikyrmjHfpV" resolve="veld" />
+                <node concept="v3k3i" id="1LmlVCFBFeX" role="2OqNvi">
+                  <node concept="chp4Y" id="1bhZK5GgIsJ" role="v3oSu">
+                    <ref role="cht4Q" to="ku5w:1ikyrmjHd1t" resolve="UitvoerBerichtVeld" />
+                  </node>
                 </node>
               </node>
               <node concept="3clFbS" id="41syU2Jdywu" role="2LFqv$">

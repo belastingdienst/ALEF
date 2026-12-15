@@ -331,6 +331,9 @@
     <property role="3GE5qa" value="berichttype.uitvoer" />
     <property role="34LRSv" value="Uitvoerberichtmapping" />
     <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
+    <node concept="PrWs8" id="1xnAW5EDuGc" role="PzmwI">
+      <ref role="PrY4T" node="3l1Hx9pmmOz" resolve="IUitvoerBerichttype" />
+    </node>
     <node concept="1TJgyj" id="1ikyrmjHfpV" role="1TKVEi">
       <property role="IQ2ns" value="1482961590271932027" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
@@ -348,6 +351,9 @@
     <property role="3GE5qa" value="berichttype.invoer" />
     <property role="34LRSv" value="Invoerberichtmapping" />
     <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
+    <node concept="PrWs8" id="13qaiSOHnvR" role="PzmwI">
+      <ref role="PrY4T" node="32pQcOQK5qG" resolve="IInvoerBerichttype" />
+    </node>
     <node concept="1TJgyj" id="1ikyrmjHfpR" role="1TKVEi">
       <property role="IQ2ns" value="1482961590271932023" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
@@ -506,7 +512,7 @@
     <node concept="1TJgyj" id="7GYmR1bCxA7" role="1TKVEi">
       <property role="IQ2ns" value="8880636053084576135" />
       <property role="20kJfa" value="sub" />
-      <ref role="20lvS9" node="1ikyrmjHd1e" resolve="Invoerberichtmapping" />
+      <ref role="20lvS9" node="1ikyrmjHd1d" resolve="BerichtType" />
       <ref role="20ksaX" node="7GYmR1bzPSC" resolve="sub" />
     </node>
     <node concept="PrWs8" id="hSxee4BOlf" role="PzmwI">
@@ -526,7 +532,7 @@
       <property role="IQ2ns" value="8880636053084603184" />
       <property role="20kJfa" value="sub" />
       <ref role="20ksaX" node="7GYmR1bzPSC" resolve="sub" />
-      <ref role="20lvS9" node="1ikyrmjHd1f" resolve="Uitvoerberichtmapping" />
+      <ref role="20lvS9" node="1ikyrmjHd1d" resolve="BerichtType" />
     </node>
   </node>
   <node concept="1TIwiD" id="659DFnwIiy5">
@@ -1344,6 +1350,9 @@
     <node concept="PrWs8" id="61sBFvfUvcZ" role="PzmwI">
       <ref role="PrY4T" node="1ikyrmjHd1t" resolve="UitvoerBerichtVeld" />
     </node>
+    <node concept="PrWs8" id="1RXySJybfyO" role="PzmwI">
+      <ref role="PrY4T" node="1UKNFoTJRSy" resolve="BiDirectioneelBerichtVeld" />
+    </node>
     <node concept="1TJgyj" id="61sBFvfDlMk" role="1TKVEi">
       <property role="IQ2ns" value="6943599237798386836" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
@@ -1707,6 +1716,91 @@
       <property role="20kJfa" value="datatypes" />
       <property role="20lbJX" value="fLJekj6/_1__n" />
       <ref role="20lvS9" node="30CduGMXAdx" resolve="BerichtDatatypeDefinitie" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="32pQcOQK5qG">
+    <property role="EcuMT" value="3502068561155741356" />
+    <property role="3GE5qa" value="berichttype.invoer" />
+    <property role="TrG5h" value="IInvoerBerichttype" />
+  </node>
+  <node concept="PlHQZ" id="3l1Hx9pmmOz">
+    <property role="EcuMT" value="3837548547421072675" />
+    <property role="3GE5qa" value="berichttype.uitvoer" />
+    <property role="TrG5h" value="IUitvoerBerichttype" />
+  </node>
+  <node concept="1TIwiD" id="3d2fnguMaov">
+    <property role="EcuMT" value="3693582213339194911" />
+    <property role="3GE5qa" value="berichttype.bidirectioneel" />
+    <property role="TrG5h" value="Berichtmapping" />
+    <property role="34LRSv" value="Berichtmapping" />
+    <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
+    <node concept="PrWs8" id="1Qi2t552FhB" role="PzmwI">
+      <ref role="PrY4T" node="32pQcOQK5qG" resolve="IInvoerBerichttype" />
+    </node>
+    <node concept="PrWs8" id="1TtOdj8eVGA" role="PzmwI">
+      <ref role="PrY4T" node="3l1Hx9pmmOz" resolve="IUitvoerBerichttype" />
+    </node>
+    <node concept="1TJgyj" id="3W41TqLfl8E" role="1TKVEi">
+      <property role="IQ2ns" value="4540762668096377386" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="veld" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="1UKNFoTJRSy" resolve="BiDirectioneelBerichtVeld" />
+      <ref role="20ksaX" node="1ikyrmjHd1l" resolve="veld" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="1UKNFoTJRSy">
+    <property role="EcuMT" value="2211494699087134242" />
+    <property role="3GE5qa" value="berichttype.bidirectioneel" />
+    <property role="TrG5h" value="BiDirectioneelBerichtVeld" />
+    <node concept="PrWs8" id="3AHlYAW4PD1" role="PrDN$">
+      <ref role="PrY4T" node="1ikyrmjHd1q" resolve="InvoerBerichtVeld" />
+    </node>
+    <node concept="PrWs8" id="1qhNy54XNLP" role="PrDN$">
+      <ref role="PrY4T" node="1ikyrmjHd1t" resolve="UitvoerBerichtVeld" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="3MmOA4iOEbn">
+    <property role="EcuMT" value="4365908203151729367" />
+    <property role="3GE5qa" value="berichttype.bidirectioneel" />
+    <property role="TrG5h" value="DirectBiDirectioneelAttribuut" />
+    <ref role="1TJDcQ" node="2jxTcXalrYW" resolve="DirectInvoerAttribuut" />
+    <node concept="PrWs8" id="3huA3fkaP2_" role="PzmwI">
+      <ref role="PrY4T" node="1UKNFoTJRSy" resolve="BiDirectioneelBerichtVeld" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="3k42qqkFMHk">
+    <property role="EcuMT" value="3820188994980752212" />
+    <property role="3GE5qa" value="berichttype.bidirectioneel" />
+    <property role="TrG5h" value="DirectBiDirectioneelKenmerk" />
+    <ref role="1TJDcQ" node="JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+    <node concept="PrWs8" id="3vX82Fm6kZB" role="PzmwI">
+      <ref role="PrY4T" node="1UKNFoTJRSy" resolve="BiDirectioneelBerichtVeld" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="3sdcy2PGQIH">
+    <property role="EcuMT" value="3966881962852051885" />
+    <property role="3GE5qa" value="berichttype.bidirectioneel" />
+    <property role="TrG5h" value="BiDirectioneelParameterVeld" />
+    <ref role="1TJDcQ" node="7GYmR1byL_8" resolve="InvoerParameterVeld" />
+    <node concept="PrWs8" id="3HHOaCeAC71" role="PzmwI">
+      <ref role="PrY4T" node="1UKNFoTJRSy" resolve="BiDirectioneelBerichtVeld" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="35JI29Xso3t">
+    <property role="EcuMT" value="3562268288546341085" />
+    <property role="3GE5qa" value="berichttype.bidirectioneel" />
+    <property role="TrG5h" value="ComplexBiDirectioneelBerichtVeld" />
+    <property role="34LRSv" value="complex bidirectioneel veld" />
+    <ref role="1TJDcQ" node="7GYmR1bCxA4" resolve="ComplexInvoerBerichtVeld" />
+    <node concept="PrWs8" id="1OeUWCAEW2Q" role="PzmwI">
+      <ref role="PrY4T" node="1UKNFoTJRSy" resolve="BiDirectioneelBerichtVeld" />
+    </node>
+    <node concept="1TJgyj" id="1WOqMGGKjqS" role="1TKVEi">
+      <property role="IQ2ns" value="2248539947143345848" />
+      <property role="20kJfa" value="sub" />
+      <ref role="20ksaX" node="7GYmR1bCxA7" resolve="sub" />
+      <ref role="20lvS9" node="3d2fnguMaov" resolve="Berichtmapping" />
     </node>
   </node>
 </model>
