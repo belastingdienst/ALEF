@@ -24,7 +24,7 @@ Een tijdsduur kan berekend worden uit het verschil tussen twee datums of twee ti
 De tijdsduur is een numerieke waarde met een [granulariteit](#granulariteit).
 ![Tijdsduur bepalen tussen twee datums](img/Expressies_Tijdsduur1.png)
 Deze expressie heeft drie velden: "**De tijdsduur van (datumexpressie 1) tot (datumexpressie 2) in hele (tijdseenheid)**"
-Voor een granulariteit anders dan milliseconde wordt het resultaat altijd naar beneden  afgerond tot geheel getal.
+Voor een granulariteit anders dan milliseconde wordt het resultaat altijd naar beneden afgerond tot geheel getal.
 De expressie levert een negatieve waarde als datum/tijdstip 1 later in de tijd is dan datum/tijdstip 2.
 Om altijd een positieve waarde als uitkomst te krijgen bestaat er een variant op de expressie: '**de absolute tijdsduur van ... tot ... in ...**'
 

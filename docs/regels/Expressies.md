@@ -1,6 +1,6 @@
 # Expressies
 
-Een expressie is een RegelSpraak uitdrukking die één waarde of een lijst van waardes oplevert van een bepaald type. Daarbij kan dat type een [datatype](../gegevens/datatype.md) zijn,  maar ook een [objecttype](../gegevens/objecttype.md).
+Een expressie is een RegelSpraak uitdrukking die één waarde of een lijst van waardes oplevert van een bepaald type. Daarbij kan dat type een [datatype](../gegevens/datatype.md) zijn, maar ook een [objecttype](../gegevens/objecttype.md).
 In [RegelSpraak](RegelSpraak.md#regelspraak) worden *expressies* gebruikt in het resultaatdeel, voorwaardendeel en het variabelendeel.
 Meerdere expressies worden met elkaar gecombineerd in deze delen om de logica van de regel uit te drukken in zijn volledigheid.
 Een expressie die één waarde oplevert wordt een enkelvoudige expressie genoemd en een expressie die een lijst van waardes oplevert wordt een meervoudige expressie genoemd.

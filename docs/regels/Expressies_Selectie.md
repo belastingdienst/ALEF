@@ -24,7 +24,7 @@ Rollen in een [feittype](../gegevens/feittype.md) koppelen verschillende objectt
 Als we een rol gebruiken, dan maken we eigenlijk een keten van objecttypen die met feittypen verbonden zijn.
 Een dergelijke keten noemen we de *onderwerpketen*.
 Hierin is het van belang of een rol enkelvoudig of meervoudig is.
-In het voorbeeld `een passagier van een vlucht` is de  rol passagier meervoudig. *Passagier* is een rol van het objecttype *natuurlijk persoon*.
+In het voorbeeld `een passagier van een vlucht` is de rol passagier meervoudig. *Passagier* is een rol van het objecttype *natuurlijk persoon*.
 E&#233;n *vlucht* betreft de verplaatsing van meerdere *passagiers*.
 De regel zal dan uitgevoerd worden op elke instantie van *natuurlijk persoon* die de rol van *passagier* vervult bij elke instantie van *vlucht*.
 In dit geval moet het onbepaald lidwoord '*een*' gebruikt worden.
@@ -77,7 +77,7 @@ De volgende soorten expressies kunnen meervoudig zijn:
 
 In RegelSpraak bestaan een aantal vormen van aggregatie.
 Aggregraties negeren lege waarden.
-Het resultaat is alleen leeg als er geen enkele niet-lege waarden zijn in de verzameling.
+Het resultaat is alleen leeg als er geen niet-lege waarden zijn in de verzameling.
 
 1. telling (**het aantal ... van**)
 2. sommatie (**de som van**)
@@ -85,7 +85,7 @@ Het resultaat is alleen leeg als er geen enkele niet-lege waarden zijn in de ver
 3. minimale en maximale waarden (**minimale waarde van** / **maximale waarde van**)
 4. de eerste/laatste waarde (**de eerste van** / **de laatste van**)
     * Dit zijn aggregraties over **datum-tijd**
-    * De granulariteit van de datum-tijdexpressies moeten gelijk zijn
+    * De granulariteit van de datum-tijdexpressies moet gelijk zijn
 5. aggregratie over [dimensies](../gegevens/dimensies.md)
 
 ## Aggregratie over dimensie
