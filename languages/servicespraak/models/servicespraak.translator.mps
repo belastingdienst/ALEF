@@ -425,7 +425,6 @@
         <child id="9042586985346099735" name="input" index="1_o_bz" />
       </concept>
       <concept id="9042586985346099736" name="jetbrains.mps.baseLanguage.collections.structure.MultiForEachVariable" flags="ng" index="1_o_bG" />
-      <concept id="1165530316231" name="jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation" flags="nn" index="1v1jN8" />
       <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
       <concept id="1172254888721" name="jetbrains.mps.baseLanguage.collections.structure.ContainsOperation" flags="nn" index="3JPx81" />
       <concept id="8293956702609956630" name="jetbrains.mps.baseLanguage.collections.structure.MultiForEachVariableReference" flags="nn" index="3M$PaV">
@@ -4326,8 +4325,8 @@
                                 <node concept="37vLTw" id="3RyWnaq0A9T" role="2Oq$k0">
                                   <ref role="3cqZAo" node="7ow3x19ixIR" resolve="attrVeld" />
                                 </node>
-                                <node concept="3TrcHB" id="1kp6yeTV8GE" role="2OqNvi">
-                                  <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                                <node concept="2qgKlT" id="1kp6yeTV8GE" role="2OqNvi">
+                                  <ref role="37wK5l" to="txb8:4bypX55ye26" resolve="getVeldNaam" />
                                 </node>
                               </node>
                             </node>
@@ -5838,6 +5837,7 @@
         </node>
       </node>
     </node>
+    <node concept="21FBqJ" id="5WjbYmOkyZ5" role="jymVt" />
     <node concept="3qapGz" id="3etgfctNOLe" role="jymVt">
       <property role="TrG5h" value="checkIsDefault" />
       <node concept="3uibUv" id="30opCfD1cK3" role="1tU5fm">
@@ -5956,22 +5956,7 @@
                 </node>
                 <node concept="2OqwBi" id="3EtaxlqizBb" role="3uHU7w">
                   <node concept="21Gwf3" id="1mf7PTSUpjF" role="2Oq$k0">
-                    <ref role="37wK5l" node="2NLb_huEs0X" resolve="mapping_nodeDataType_nodeContextOngevoeligeLiteral_nodeIDataTypeMapping" />
-                    <ref role="3qchXZ" node="3S7ul9WivtD" resolve="internalize" />
-                    <node concept="10Nm6u" id="1DINwgcKpxf" role="37wK5m" />
-                    <node concept="2OqwBi" id="3QBaC1Iuggs" role="37wK5m">
-                      <node concept="2OqwBi" id="1GPJTdIEI0w" role="2Oq$k0">
-                        <node concept="37vLTw" id="3OPVLthgvCs" role="2Oq$k0">
-                          <ref role="3cqZAo" node="3rxbXXrCyqb" resolve="attrVeld" />
-                        </node>
-                        <node concept="3TrEf2" id="1BvUbdEl5sJ" role="2OqNvi">
-                          <ref role="3Tt5mk" to="ku5w:2jxTcXanWJX" resolve="attr" />
-                        </node>
-                      </node>
-                      <node concept="3TrEf2" id="1yX0hl6gVv1" role="2OqNvi">
-                        <ref role="3Tt5mk" to="3ic2:58tBIcSIKRJ" resolve="type" />
-                      </node>
-                    </node>
+                    <ref role="37wK5l" to="18s:2_An_4f8e0Y" resolve="mapping_nodeContextOngevoeligeLiteral" />
                     <node concept="2OqwBi" id="3wW7xoBuK41" role="37wK5m">
                       <node concept="37vLTw" id="15uR62Ts49Q" role="2Oq$k0">
                         <ref role="3cqZAo" node="3rxbXXrCyqb" resolve="attrVeld" />
@@ -5982,14 +5967,6 @@
                     </node>
                     <node concept="37vLTw" id="1cB6PppBr7S" role="37wK5m">
                       <ref role="3cqZAo" node="3wXIwpuEyD3" resolve="ctx" />
-                    </node>
-                    <node concept="2OqwBi" id="3ijycuOJV9R" role="37wK5m">
-                      <node concept="37vLTw" id="3nxvpaMKbbo" role="2Oq$k0">
-                        <ref role="3cqZAo" node="3rxbXXrCyqb" resolve="attrVeld" />
-                      </node>
-                      <node concept="2qgKlT" id="1HOHs03Z1D9" role="2OqNvi">
-                        <ref role="37wK5l" to="txb8:1qEkCSS0WgQ" resolve="datatypeMappingOrDefault" />
-                      </node>
                     </node>
                   </node>
                   <node concept="liA8E" id="1ydYFK3SrR3" role="2OqNvi">

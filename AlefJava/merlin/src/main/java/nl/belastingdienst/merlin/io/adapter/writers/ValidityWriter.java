@@ -50,4 +50,12 @@ public class ValidityWriter extends AbstractTimedWriter<IValidity> implements Fe
     public void featureWrite(ContentGenerator contentGenerator, IValidity value) throws IOException {
         write(contentGenerator, value);
     }
+
+    /**
+     * A time-dependent kenmerk has no other default than never true.
+     */
+    @Override
+    public boolean isDefaultValue(IValidity value, IValidity defaultValue) {
+        return value == null || value.isNever();
+    }
 }

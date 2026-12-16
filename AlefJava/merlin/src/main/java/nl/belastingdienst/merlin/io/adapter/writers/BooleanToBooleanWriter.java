@@ -34,6 +34,11 @@ public class BooleanToBooleanWriter implements FeatureSupport<Boolean> {
         contentGenerator.writeBoolean(valueTypeName, Boolean.TRUE.equals(toOutputValue(value)));
     }
 
+    @Override
+    public boolean isDefaultValue(Boolean value, Boolean defaultValue) {
+        return Boolean.TRUE.equals(value) == Boolean.TRUE.equals(defaultValue);
+    }
+
     protected Boolean toOutputValue(Boolean value) {
         return converter.convert(value);
     }

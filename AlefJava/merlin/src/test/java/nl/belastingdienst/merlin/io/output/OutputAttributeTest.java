@@ -16,8 +16,36 @@ import java.time.LocalDateTime;
 
 import static nl.belastingdienst.merlin.io.OutputUtils.assertEqualOutput;
 import static nl.belastingdienst.merlin.io.TestUtils.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class OutputAttributeTest extends AbstractOutputTest {
+    @Test
+    void testOptionalValueEqualToDefaultIsOmitted() throws IOException {
+        final OutputAttribute<BigRational> attribute = new OutputAttribute<>("age", false, BigRational.valueOf(45), PersonType.age, null, newRationalToDecimalWriter());
+        assertEqualOutput("{ }", generate(attribute, PersonType.age, new BigRational("45.00")));
+        assertEqualOutput("""
+                {
+                  "age" : 46
+                }""", generate(attribute, PersonType.age, BigRational.valueOf(46)));
+    }
+
+    @Test
+    void testRequiredValueEqualToDefaultIsWritten() throws IOException {
+        final OutputAttribute<BigRational> attribute = new OutputAttribute<>("age", true, BigRational.valueOf(45), PersonType.age, null, newRationalToDecimalWriter());
+        assertEqualOutput("""
+                {
+                  "age" : 45
+                }""", generate(attribute, PersonType.age, BigRational.valueOf(45)));
+    }
+
+    @Test
+    void testEmptyValueWithDefaultIsAnError() {
+        final OutputAttribute<BigRational> attribute = new OutputAttribute<>("age", false, BigRational.valueOf(45), PersonType.age, null, newRationalToDecimalWriter());
+        final IllegalStateException exception = assertThrows(IllegalStateException.class, () -> generate(attribute, PersonType.age, null));
+        assertEquals("Veld 'age' heeft een verstekwaarde en mag niet leeg zijn.", exception.getMessage());
+    }
+
     @Test
     void testStringValue() throws IOException {
         final OutputAttribute<String> attribute = new OutputAttribute<>("forName", false, PersonType.name, newStringToStringWriter());

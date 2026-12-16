@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model ref="r:09ef7b46-b596-40c8-9d7f-7c859a777e2b(berichttype.BiDirectioneel)">
   <persistence version="9" />
-  <attribute name="doNotGenerate" value="true" />
   <languages>
     <devkit ref="d07fa9c5-678d-4a9b-9eaf-b1b8c569b820(alef.devkit)" />
   </languages>
@@ -175,6 +174,7 @@
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
       <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
+        <property id="2253978419167081703" name="optioneel" index="2BwA9" />
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
       <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
@@ -270,6 +270,7 @@
         <ref role="3fi62A" node="3l8wWGBLy7Q" resolve="aardige kant" />
       </node>
       <node concept="2xEMbM" id="1Lyj1RiTDFh" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="1Jqgw53crB5" resolve="leuk" />
       </node>
     </node>
@@ -284,6 +285,7 @@
         <ref role="3fi62A" node="3l8wWGBLy7Q" resolve="aardige kant" />
       </node>
       <node concept="2xEMbM" id="1QVzSGf3mXk" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="1Jqgw53crB5" resolve="leuk" />
       </node>
       <node concept="1c7zzZ" id="34OCX1X5kzX" role="2785Bw">
@@ -448,10 +450,6 @@
             <node concept="1GVH3N" id="3jjC2J3bnzx" role="27HnPh">
               <property role="1GVH2a" value="false" />
               <ref role="1GVH3K" node="1iZzKsJoiJv" resolve="aardigeKant" />
-            </node>
-            <node concept="1GVH3N" id="1RlsXjGnF4R" role="27HnPh">
-              <property role="1GVH2a" value="false" />
-              <ref role="1GVH3K" node="1Lyj1RiTDFh" resolve="leuk" />
             </node>
           </node>
         </node>

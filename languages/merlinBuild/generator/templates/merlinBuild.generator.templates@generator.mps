@@ -2800,7 +2800,7 @@
                                     <node concept="2OqwBi" id="6YQ42ghxqmF" role="3clFbG">
                                       <node concept="1iwH7S" id="6YQ42ghxq8O" role="2Oq$k0" />
                                       <node concept="1iwH70" id="6YQ42ghxqta" role="2OqNvi">
-                                        <ref role="1iwH77" to="9x6e:6YQ42ghxgy1" resolve="m_message" />
+                                        <ref role="1iwH77" to="9x6e:3hNvz7O1uP0" resolve="m_output_class" />
                                         <node concept="30H73N" id="6YQ42ghxqBe" role="1iwH7V" />
                                       </node>
                                     </node>
@@ -2826,7 +2826,7 @@
                                     <node concept="2OqwBi" id="6YQ42ghy92K" role="3clFbG">
                                       <node concept="1iwH7S" id="6YQ42ghy8OV" role="2Oq$k0" />
                                       <node concept="1iwH70" id="6YQ42ghy99f" role="2OqNvi">
-                                        <ref role="1iwH77" to="9x6e:6YQ42ghxgy1" resolve="m_message" />
+                                        <ref role="1iwH77" to="9x6e:3hNvz7O1uP0" resolve="m_output_class" />
                                         <node concept="30H73N" id="6YQ42ghy9kZ" role="1iwH7V" />
                                       </node>
                                     </node>
@@ -2889,7 +2889,7 @@
                                     <node concept="2OqwBi" id="6YQ42ghx$Df" role="3clFbG">
                                       <node concept="1iwH7S" id="6YQ42ghx$pk" role="2Oq$k0" />
                                       <node concept="1iwH70" id="6YQ42ghx$JI" role="2OqNvi">
-                                        <ref role="1iwH77" to="9x6e:6YQ42ghxgy1" resolve="m_message" />
+                                        <ref role="1iwH77" to="9x6e:6YQ42ghxgy1" resolve="m_input_class" />
                                         <node concept="30H73N" id="6YQ42ghx$UA" role="1iwH7V" />
                                       </node>
                                     </node>
@@ -2915,7 +2915,7 @@
                                     <node concept="2OqwBi" id="6YQ42ghy3W2" role="3clFbG">
                                       <node concept="1iwH7S" id="6YQ42ghy3G7" role="2Oq$k0" />
                                       <node concept="1iwH70" id="6YQ42ghy42x" role="2OqNvi">
-                                        <ref role="1iwH77" to="9x6e:6YQ42ghxgy1" resolve="m_message" />
+                                        <ref role="1iwH77" to="9x6e:6YQ42ghxgy1" resolve="m_input_class" />
                                         <node concept="30H73N" id="6YQ42ghy4eh" role="1iwH7V" />
                                       </node>
                                     </node>
