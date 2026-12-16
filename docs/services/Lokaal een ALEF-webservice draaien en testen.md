@@ -6,7 +6,7 @@ Deze handleiding beschrijft hoe je een ALEF-project (gebaseerd op Regelspraak-lo
 
 ## Voorwaarden (Prerequisites)
 
-Zorg dat de volgende tools zijn geïnstalleerd en beschikbaar zijn in je PATH:
+Zorg dat de volgende tools zijn geÃ¯nstalleerd en beschikbaar zijn in je PATH:
 
 * **Java Development Kit (JDK):** De versie die vereist is voor jouw ALEF-project.
 * **ALEF Studio:** Voor het builden van het project.
@@ -21,7 +21,7 @@ Zorg dat de volgende tools zijn geïnstalleerd en beschikbaar zijn in je PATH:
 
 In dit voorbeeld gebruiken we het voorbeeldproject **Volwassen**, zoals beschreven in de [Quick start](../quick-start.md).
 
-Zorg dat je het project succesvol hebt geïnitialiseerd voordat je met de build begint.
+Zorg dat je het project succesvol hebt geÃ¯nitialiseerd voordat je met de build begint.
 
 ### 2. Het WAR-bestand genereren
 
