@@ -173,12 +173,11 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
         <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
-      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN">
-        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
-      </concept>
+      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
+        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>

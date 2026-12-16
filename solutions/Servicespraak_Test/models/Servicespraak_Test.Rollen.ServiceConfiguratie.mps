@@ -9,10 +9,10 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
       </concept>
-      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">

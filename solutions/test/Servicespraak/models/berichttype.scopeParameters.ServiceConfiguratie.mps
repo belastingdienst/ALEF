@@ -10,6 +10,7 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
         <reference id="1070055650356740564" name="context" index="3vG5w_" />
       </concept>
@@ -19,7 +20,6 @@
       <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
         <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
-      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
     </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
       <concept id="6666499814681515200" name="jetbrains.mps.core.xml.structure.XmlFile" flags="ng" index="2pMbU2">
@@ -116,9 +116,7 @@
         <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="5182003326601264810" name="servicespraak.structure.Xsd" flags="ng" index="2P7X8V">
         <property id="5182003326601509062" name="published" index="2P4Thn" />
         <property id="5182003326601303501" name="versie" index="2P7b_s" />
@@ -136,6 +134,7 @@
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />

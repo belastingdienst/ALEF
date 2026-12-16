@@ -27,12 +27,6 @@
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
       </concept>
-      <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
-        <reference id="1070055650356740564" name="context" index="3vG5w_" />
-      </concept>
-      <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
-        <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
-      </concept>
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="6747529342263111880" name="regelspraak.structure.RolOfKenmerkCheck" flags="ng" index="28IzFB">
@@ -280,15 +274,14 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
         <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="3820307713892736437" name="servicespraak.structure.DataTypeSectie" flags="ng" index="3ehEwE">
         <child id="3205519913621500193" name="datatypes" index="2nDvD1" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
       <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
+        <property id="2253978419167081703" name="optioneel" index="2BwA9" />
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
       <concept id="3670915702568119714" name="servicespraak.structure.BerichtDataTypeRef" flags="ng" index="3x25J3">
@@ -304,6 +297,7 @@
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
@@ -1372,9 +1366,11 @@
         <ref role="1IJyWM" node="128EeGQS73u" resolve="enum (invoer)" />
       </node>
       <node concept="3fcF_Q" id="3kkTUFZpH00" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="5dBd1KFtEuK" resolve="kenmerk (invoer)" />
       </node>
       <node concept="3fcF_Q" id="3kkTUFZpH01" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="5V2gvYZKHDC" resolve="kenmerk 2 (invoer)" />
       </node>
       <node concept="1IH5HN" id="3f7RDaWpoP1" role="2785Bw">
@@ -1451,6 +1447,7 @@
       <property role="TrG5h" value="SubPakjeIn" />
       <ref role="1Ig6_r" node="4G1HQWbRL5m" resolve="subdoorgeefluik" />
       <node concept="3fcF_Q" id="3kkTUFZpH02" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="4G1HQWbRMlx" resolve="subkenmerk (invoer)" />
       </node>
       <node concept="1IH5HN" id="4G1HQWbRPdb" role="2785Bw">

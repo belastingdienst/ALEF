@@ -296,13 +296,12 @@
         <child id="8847999994590430363" name="extern" index="2KWIQ6" />
         <child id="3670915702568638455" name="intern" index="3AW66m" />
       </concept>
-      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN">
-        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
-      </concept>
+      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <property id="4695460247159644351" name="verplicht" index="3pKC28" />
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
+        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>

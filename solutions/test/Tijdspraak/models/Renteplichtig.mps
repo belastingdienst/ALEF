@@ -388,15 +388,14 @@
         <property id="6014640258024222167" name="meervoudsvorm" index="3cd6q_" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="3820307713892736437" name="servicespraak.structure.DataTypeSectie" flags="ng" index="3ehEwE">
         <child id="3205519913621500193" name="datatypes" index="2nDvD1" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
       <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
+        <property id="2253978419167081703" name="optioneel" index="2BwA9" />
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
       <concept id="3670915702568119714" name="servicespraak.structure.BerichtDataTypeRef" flags="ng" index="3x25J3">
@@ -412,6 +411,7 @@
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
@@ -1397,6 +1397,7 @@
         <ref role="1IJyWM" node="1GlRy7a0qkt" resolve="aantal dagen waarover rente verschuldigd is" />
       </node>
       <node concept="3fcF_Q" id="3kkTUFZpGZY" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="1GlRy7a0pMy" resolve="renteplichtig" />
       </node>
       <node concept="1IH5HN" id="42O7LsptEMg" role="2785Bw">

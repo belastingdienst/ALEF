@@ -168,11 +168,10 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
-      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q">
-        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
-      </concept>
+      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
+        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
       </concept>
       <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />

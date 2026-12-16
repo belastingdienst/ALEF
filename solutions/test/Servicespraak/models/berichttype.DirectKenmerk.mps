@@ -170,11 +170,10 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
-      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q">
-        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
-      </concept>
+      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
+        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3">
         <property id="3682503654627335411" name="useKeyValuePairs" index="pejPz" />

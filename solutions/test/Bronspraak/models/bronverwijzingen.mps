@@ -294,9 +294,7 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
         <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="1633367035337312056" name="servicespraak.structure.VeldMetGaten" flags="ng" index="ZHYmi" />
       <concept id="8634022979764772417" name="servicespraak.structure.TekstspecifiekVelddeel" flags="ng" index="34CAxA">
         <property id="1315805416242801389" name="targetString" index="3IVkjw" />
@@ -306,11 +304,10 @@
         <child id="5265429761629334296" name="velddelen" index="3aJjHw" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
-      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q">
-        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
-      </concept>
+      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
+        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
       </concept>
       <concept id="1574316443131553626" name="servicespraak.structure.GeformateerdBerichtVeld" flags="ng" index="3hcbWG">
         <child id="1633367035337171594" name="expr" index="ZG00w" />
@@ -321,10 +318,9 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
-      <concept id="2460921590243167177" name="servicespraak.structure.UitvoerParameterVeld" flags="ng" index="3OFBzG">
-        <property id="2460921590243169820" name="alleenUitvoerenAlsGebruikt" index="3OFAkT" />
-      </concept>
+      <concept id="2460921590243167177" name="servicespraak.structure.UitvoerParameterVeld" flags="ng" index="3OFBzG" />
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
@@ -1086,7 +1082,7 @@
         <property role="2dTALi" value="`Berichttype" />
       </node>
       <node concept="3OFBzG" id="62g2Sk90ErB" role="2785Bw">
-        <property role="3OFAkT" value="true" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" node="1cHBqfXU6ig" resolve="ParameterMetBron" />
         <node concept="2dTAK3" id="62g2Sk90ErF" role="2dTRZp">
           <property role="TrG5h" value="TAG1" />

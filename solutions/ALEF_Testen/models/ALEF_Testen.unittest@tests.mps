@@ -6,7 +6,7 @@
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="20" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="22" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
     <use id="8bc962c0-cb3c-49f0-aa03-23c3bc0304b0" name="testspraak" version="24" />
@@ -642,9 +642,7 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
         <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="3670915702568636606" name="servicespraak.structure.DataTypeMapping" flags="ng" index="3AW6rv">
         <child id="8847999994590430363" name="extern" index="2KWIQ6" />
         <child id="3670915702568638455" name="intern" index="3AW66m" />
@@ -655,10 +653,8 @@
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
-      </concept>
-      <concept id="7225219772854310863" name="servicespraak.structure.MappingSectie" flags="ng" index="_mjjl">
-        <child id="7225219772854449848" name="mappings" index="_mLmy" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
@@ -3305,8 +3301,8 @@
         <node concept="2785BV" id="22XbVITTFJf" role="1HAOa1">
           <property role="TrG5h" value="params" />
           <node concept="KHk8S" id="22XbVITTC7u" role="2785Bw">
-            <property role="3oJn92" value="true" />
             <property role="TrG5h" value="1234" />
+            <property role="3oJn92" value="true" />
             <ref role="3OFCKU" to="lh9b:78UZRevKcQ5" resolve="BooleanParameterWaar" />
             <node concept="7CXmI" id="22XbVITTC7v" role="lGtFl">
               <node concept="1TM$A" id="22XbVITTC7w" role="7EUXB">

@@ -251,9 +251,7 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
         <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="5182003326601264810" name="servicespraak.structure.Xsd" flags="ng" index="2P7X8V">
         <property id="5182003326601509062" name="published" index="2P4Thn" />
         <property id="5182003326601303501" name="versie" index="2P7b_s" />
@@ -267,6 +265,7 @@
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
       <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
+        <property id="2253978419167081703" name="optioneel" index="2BwA9" />
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
       <concept id="3670915702568119714" name="servicespraak.structure.BerichtDataTypeRef" flags="ng" index="3x25J3">
@@ -282,6 +281,7 @@
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
@@ -2919,10 +2919,12 @@
       </node>
       <node concept="3fcF_Q" id="11xkn7k4fmd" role="2785Bw">
         <property role="TrG5h" value="kenmerkInvoer" />
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="11xkn7k4fhW" resolve="kenmerk (invoer)" />
       </node>
       <node concept="3fcF_Q" id="11xkn7k4fme" role="2785Bw">
         <property role="TrG5h" value="kenmerk2Invoer" />
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="11xkn7k4fhX" resolve="kenmerk 2 (invoer)" />
       </node>
       <node concept="1IH5HN" id="11xkn7k4fmf" role="2785Bw">
@@ -2960,6 +2962,7 @@
       <ref role="1Ig6_r" node="11xkn7k4fhN" resolve="subdoorgeefluik" />
       <node concept="3fcF_Q" id="11xkn7k4fp5" role="2785Bw">
         <property role="TrG5h" value="subkenmerkInvoer" />
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="11xkn7k4fib" resolve="subkenmerk (invoer)" />
       </node>
       <node concept="1IH5HN" id="11xkn7k4fp6" role="2785Bw">

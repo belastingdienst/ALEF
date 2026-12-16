@@ -14,6 +14,7 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
         <reference id="1070055650356740564" name="context" index="3vG5w_" />
       </concept>
@@ -26,7 +27,6 @@
       <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
         <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
-      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
     </language>
     <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
       <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
@@ -168,9 +168,7 @@
         <reference id="8880636053083348520" name="sub" index="KGglo" />
         <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="3820307713892736437" name="servicespraak.structure.DataTypeSectie" flags="ng" index="3ehEwE">
         <child id="3205519913621500193" name="datatypes" index="2nDvD1" />
       </concept>
@@ -185,17 +183,15 @@
       <concept id="3670915702568933747" name="servicespraak.structure.AfrondingConversie" flags="ng" index="3AXYWi">
         <property id="3670915702568942826" name="afronding" index="3AXWEb" />
       </concept>
-      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN">
-        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
-      </concept>
+      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
+        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
       </concept>
-      <concept id="2460921590243167177" name="servicespraak.structure.UitvoerParameterVeld" flags="ng" index="3OFBzG">
-        <property id="2460921590243169820" name="alleenUitvoerenAlsGebruikt" index="3OFAkT" />
-      </concept>
+      <concept id="2460921590243167177" name="servicespraak.structure.UitvoerParameterVeld" flags="ng" index="3OFBzG" />
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3">
@@ -911,11 +907,11 @@
     <node concept="2785BU" id="28AWMnnqDuH" role="1HAOa1">
       <property role="TrG5h" value="Parameters_spUitvoer" />
       <node concept="3OFBzG" id="28AWMnnsJL1" role="2785Bw">
-        <property role="3OFAkT" value="true" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" to="89um:7OofnxSrxQw" resolve="KORTING" />
       </node>
       <node concept="3OFBzG" id="7kP4jsRKDXw" role="2785Bw">
-        <property role="3OFAkT" value="true" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" to="89um:7kP4jsRJSAl" resolve="DANKWOORD" />
       </node>
     </node>
@@ -984,6 +980,7 @@
         </node>
       </node>
     </node>
+    <node concept="1uxNW$" id="5WjbYmMciSg" role="1HAOa1" />
   </node>
   <node concept="1RZ3w3" id="3zubJMJA6vV">
     <property role="TrG5h" value="orderservicekv mappings" />
@@ -1110,11 +1107,11 @@
     <node concept="2785BU" id="3cqSp10osG2" role="1HAOa1">
       <property role="TrG5h" value="Parameters_spUitvoer" />
       <node concept="3OFBzG" id="3cqSp10osG3" role="2785Bw">
-        <property role="3OFAkT" value="true" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" to="89um:7OofnxSrxQw" resolve="KORTING" />
       </node>
       <node concept="3OFBzG" id="3cqSp10osG4" role="2785Bw">
-        <property role="3OFAkT" value="true" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" to="89um:7kP4jsRJSAl" resolve="DANKWOORD" />
       </node>
     </node>
@@ -1647,8 +1644,8 @@
     <node concept="2785BV" id="PcvEu3VJnY" role="1HAOa1">
       <property role="TrG5h" value="Datumtijdreken_miParam" />
       <node concept="KHk8S" id="PcvEu3VJo1" role="2785Bw">
-        <property role="3oJn92" value="true" />
         <property role="TrG5h" value="fugit_in_dagen" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" to="89um:PcvEu3V0Y1" resolve="FUGIT" />
       </node>
     </node>
@@ -1946,14 +1943,14 @@
         <node concept="1EHZmx" id="4efq4Y_k570" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXS_AC" resolve="aangegeven" />
         </node>
-        <node concept="1EQTEq" id="4efq4Y_k571" role="1IwI06">
-          <property role="3e6Tb2" value="0" />
-        </node>
         <node concept="1EHZmx" id="4efq4Y_k572" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXSW69" resolve="dit jaar" />
         </node>
         <node concept="1EHZmx" id="4efq4Y_k573" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXSG_n" resolve="Nederland" />
+        </node>
+        <node concept="1EQTEq" id="4efq4Y_k571" role="1IwI06">
+          <property role="3e6Tb2" value="0" />
         </node>
       </node>
       <node concept="1IH5HN" id="4efq4Y_k574" role="2785Bw">
@@ -1962,14 +1959,14 @@
         <node concept="1EHZmx" id="4efq4Y_k575" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXS_AC" resolve="aangegeven" />
         </node>
-        <node concept="1EQTEq" id="4efq4Y_k576" role="1IwI06">
-          <property role="3e6Tb2" value="0" />
-        </node>
         <node concept="1EHZmx" id="4efq4Y_k577" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXSW69" resolve="dit jaar" />
         </node>
         <node concept="1EHZmx" id="4efq4Y_k578" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXSHn0" resolve="België" />
+        </node>
+        <node concept="1EQTEq" id="4efq4Y_k576" role="1IwI06">
+          <property role="3e6Tb2" value="0" />
         </node>
       </node>
       <node concept="1IH5HN" id="4efq4Y_k579" role="2785Bw">
@@ -1978,14 +1975,14 @@
         <node concept="1EHZmx" id="4efq4Y_k57a" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXS_AC" resolve="aangegeven" />
         </node>
-        <node concept="1EQTEq" id="4efq4Y_k57b" role="1IwI06">
-          <property role="3e6Tb2" value="0" />
-        </node>
         <node concept="1EHZmx" id="4efq4Y_k57c" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXSW69" resolve="dit jaar" />
         </node>
         <node concept="1EHZmx" id="4efq4Y_k57d" role="1Eu5hh">
           <ref role="1EHZmw" to="89um:38NzMkXSLf6" resolve="de rest van Europa" />
+        </node>
+        <node concept="1EQTEq" id="4efq4Y_k57b" role="1IwI06">
+          <property role="3e6Tb2" value="0" />
         </node>
       </node>
       <node concept="1IH5HN" id="4efq4Y_k5JE" role="2785Bw">

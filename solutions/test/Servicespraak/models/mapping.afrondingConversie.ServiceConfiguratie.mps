@@ -10,6 +10,7 @@
   </imports>
   <registry>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
+      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="1070055650356740563" name="contexts.structure.ContextRef" flags="ng" index="3vG5wy">
         <reference id="1070055650356740564" name="context" index="3vG5w_" />
       </concept>
@@ -19,7 +20,6 @@
       <concept id="853864071981011660" name="contexts.structure.IContext" flags="ngI" index="1Nf1Cl">
         <child id="1070055650356740606" name="omvattende" index="3vG5wf" unordered="true" />
       </concept>
-      <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
     </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
       <concept id="6666499814681515200" name="jetbrains.mps.core.xml.structure.XmlFile" flags="ng" index="2pMbU2">
