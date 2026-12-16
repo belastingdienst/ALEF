@@ -264,7 +264,6 @@
         <child id="1225621943565" name="element" index="1sKFgg" />
         <child id="1225621960341" name="index" index="1sKJu8" />
       </concept>
-      <concept id="1165530316231" name="jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation" flags="nn" index="1v1jN8" />
       <concept id="1202120902084" name="jetbrains.mps.baseLanguage.collections.structure.WhereOperation" flags="nn" index="3zZkjj" />
       <concept id="1202128969694" name="jetbrains.mps.baseLanguage.collections.structure.SelectOperation" flags="nn" index="3$u5V9" />
       <concept id="1178894719932" name="jetbrains.mps.baseLanguage.collections.structure.DistinctOperation" flags="nn" index="1VAtEI" />
@@ -722,34 +721,6 @@
           <node concept="JncvC" id="7JdFgXLI75r" role="JncvA">
             <property role="TrG5h" value="b" />
             <node concept="2jxLKc" id="7JdFgXLI75s" role="1tU5fm" />
-          </node>
-        </node>
-        <node concept="Jncv_" id="7suHhZrd8OG" role="3cqZAp">
-          <ref role="JncvD" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
-          <node concept="2Sf5sV" id="7suHhZrd8OH" role="JncvB" />
-          <node concept="3clFbS" id="7suHhZrd8OI" role="Jncv$">
-            <node concept="3cpWs6" id="7suHhZrd8OJ" role="3cqZAp">
-              <node concept="2OqwBi" id="7suHhZtJHEu" role="3cqZAk">
-                <node concept="2OqwBi" id="7suHhZrdehL" role="2Oq$k0">
-                  <node concept="2OqwBi" id="7suHhZrdbkP" role="2Oq$k0">
-                    <node concept="Jnkvi" id="7suHhZrd8OL" role="2Oq$k0">
-                      <ref role="1M0zk5" node="7suHhZrd8ON" resolve="k" />
-                    </node>
-                    <node concept="3TrEf2" id="7suHhZrdcWY" role="2OqNvi">
-                      <ref role="3Tt5mk" to="ku5w:JUd7Z4G_jp" resolve="kenmerk" />
-                    </node>
-                  </node>
-                  <node concept="3Tsc0h" id="7suHhZrdg1p" role="2OqNvi">
-                    <ref role="3TtcxE" to="3ic2:1GlRy79$SV8" resolve="dimensies" />
-                  </node>
-                </node>
-                <node concept="1v1jN8" id="7suHhZtJKUu" role="2OqNvi" />
-              </node>
-            </node>
-          </node>
-          <node concept="JncvC" id="7suHhZrd8ON" role="JncvA">
-            <property role="TrG5h" value="k" />
-            <node concept="2jxLKc" id="7suHhZrd8OO" role="1tU5fm" />
           </node>
         </node>
         <node concept="3cpWs6" id="7JdFgXM7X5P" role="3cqZAp">

@@ -13261,5 +13261,121 @@
       </node>
     </node>
   </node>
+  <node concept="3SyAh_" id="1User22anVl">
+    <property role="qMTe8" value="21" />
+    <property role="TrG5h" value="MaakInvoerKenmerkenMetDimensiesOptioneel" />
+    <node concept="3Tm1VV" id="3dM7Ass7eBY" role="1B3o_S" />
+    <node concept="3tTeZs" id="1PGiM5ps8wz" role="jymVt">
+      <property role="3tTeZt" value="&lt;no execute after&gt;" />
+      <ref role="3tTeZr" to="slm6:7ay_HjIMt1a" resolve="execute after" />
+    </node>
+    <node concept="3tTeZs" id="3B8a0n8GXgJ" role="jymVt">
+      <property role="3tTeZt" value="&lt;no required data&gt;" />
+      <ref role="3tTeZr" to="slm6:5TUCQr2FPTh" resolve="requires annotation data" />
+    </node>
+    <node concept="3tTeZs" id="1GOlKGCmyHL" role="jymVt">
+      <property role="3tTeZt" value="&lt;no produced data&gt;" />
+      <ref role="3tTeZr" to="slm6:5TUCQr2C271" resolve="produces annotation data" />
+    </node>
+    <node concept="2tJIrI" id="1FRB6yVijVG" role="jymVt" />
+    <node concept="3tYpMH" id="1OtqTTfNGxg" role="jymVt">
+      <property role="TrG5h" value="isRerunnable" />
+      <property role="3tYpME" value="true" />
+      <ref role="25KYV2" to="slm6:1JWcQ2VeWIs" resolve="isRerunnable" />
+      <node concept="3Tm1VV" id="1nHHfPEaYAS" role="1B3o_S" />
+      <node concept="10P_77" id="1acV3JcrvZX" role="1tU5fm" />
+    </node>
+    <node concept="3tYpXE" id="332UmDk2PCm" role="jymVt">
+      <property role="TrG5h" value="description" />
+      <property role="3tYpXF" value="Invoerkenmerken met dimensies waren impliciet optioneel. Maak dat expliciet met de instelling optioneel, zodat gegenereerde XSD- en OpenAPI-definities onveranderd blijven." />
+      <ref role="25KYV2" to="slm6:1_lSsE3RFpE" resolve="description" />
+      <node concept="3Tm1VV" id="15pBTrbBlAp" role="1B3o_S" />
+      <node concept="17QB3L" id="3WFPZZRCxoS" role="1tU5fm" />
+    </node>
+    <node concept="q3mfD" id="3HdAXQTKA34" role="jymVt">
+      <property role="TrG5h" value="execute" />
+      <ref role="2VtyIY" to="slm6:4ubqdNOF9cA" resolve="execute" />
+      <node concept="3Tm1VV" id="3XdoufsNWXx" role="1B3o_S" />
+      <node concept="3clFbS" id="1dYmh0l8dat" role="3clF47">
+        <node concept="L3pyB" id="3jHpswbuNaV" role="3cqZAp">
+          <node concept="3clFbS" id="102FNBZaSkl" role="L3pyw">
+            <node concept="2Gpval" id="3Cm65FcWAsY" role="3cqZAp">
+              <node concept="2GrKxI" id="1q3JZdx7SrK" role="2Gsz3X">
+                <property role="TrG5h" value="kenmerkVeld" />
+              </node>
+              <node concept="3clFbS" id="1XpQNPORD9e" role="2LFqv$">
+                <node concept="3clFbJ" id="3b8ZDLKipR4" role="3cqZAp">
+                  <node concept="3clFbS" id="17ozjqQtbp0" role="3clFbx">
+                    <node concept="3clFbF" id="1Ulv3tqFPf6" role="3cqZAp">
+                      <node concept="37vLTI" id="1QbbyB8mf7B" role="3clFbG">
+                        <node concept="2OqwBi" id="10ocvXpgMDX" role="37vLTJ">
+                          <node concept="2GrUjf" id="1GaV7ysD4QR" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="1q3JZdx7SrK" resolve="kenmerkVeld" />
+                          </node>
+                          <node concept="3TrcHB" id="1STFoqyDrP7" role="2OqNvi">
+                            <ref role="3TsBF5" to="ku5w:1X7JmStQrjB" resolve="optioneel" />
+                          </node>
+                        </node>
+                        <node concept="3clFbT" id="1mqrwD2w4Yo" role="37vLTx">
+                          <property role="3clFbU" value="true" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3fqX7Q" id="1PHt8IMRTLg" role="3clFbw">
+                    <node concept="2OqwBi" id="1eR70CNHzOG" role="3fr31v">
+                      <node concept="2OqwBi" id="1SFv40hwfXI" role="2Oq$k0">
+                        <node concept="2OqwBi" id="3HIwg6eS7aA" role="2Oq$k0">
+                          <node concept="2GrUjf" id="1Vqdu7QpLvG" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="1q3JZdx7SrK" resolve="kenmerkVeld" />
+                          </node>
+                          <node concept="3TrEf2" id="33CctUU84I4" role="2OqNvi">
+                            <ref role="3Tt5mk" to="ku5w:JUd7Z4G_jp" resolve="kenmerk" />
+                          </node>
+                        </node>
+                        <node concept="3Tsc0h" id="3qXsx7bh6Ok" role="2OqNvi">
+                          <ref role="3TtcxE" to="3ic2:1GlRy79$SV8" resolve="dimensies" />
+                        </node>
+                      </node>
+                      <node concept="1v1jN8" id="10HJbx7ctYF" role="2OqNvi" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="qVDSY" id="31A3gWcq5qb" role="2GsD0m">
+                <node concept="chp4Y" id="1y9KDYxOvPz" role="qVDSX">
+                  <ref role="cht4Q" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+                </node>
+                <node concept="1dO9Bo" id="1eHkW1Ml9mz" role="1dOa5D">
+                  <node concept="3Z_Q4n" id="1ahPL8H8VXt" role="1dp2q7" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="37vLTw" id="1p6RDkCB4Mc" role="L3pyr">
+            <ref role="3cqZAo" node="3MFFOzpehhZ" resolve="m" />
+          </node>
+        </node>
+      </node>
+      <node concept="ffn8J" id="3MFFOzpehhZ" role="3clF46">
+        <property role="TrG5h" value="m" />
+        <ref role="ffrpq" to="slm6:7fCCGqboj9J" resolve="m" />
+        <node concept="3uibUv" id="1ciOe4fWQnB" role="1tU5fm">
+          <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
+        </node>
+      </node>
+      <node concept="q3mfm" id="1dLOfIcqM5I" role="3clF45">
+        <ref role="q3mfh" to="slm6:4F5w8gPXEEe" />
+        <ref role="1QQUv3" node="3HdAXQTKA34" resolve="execute" />
+      </node>
+    </node>
+    <node concept="3tTeZs" id="3eUpM3dFkBF" role="jymVt">
+      <property role="3tTeZt" value="&lt;no result checking&gt;" />
+      <ref role="3tTeZr" to="slm6:1JWcQ2VeXpD" resolve="check" />
+    </node>
+    <node concept="3uibUv" id="3hNtGmwe1AZ" role="1zkMxy">
+      <ref role="3uigEE" to="slm6:5TUCQr2ybBO" resolve="HasMigrationScriptReference" />
+    </node>
+  </node>
 </model>
 

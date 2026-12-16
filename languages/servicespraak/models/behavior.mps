@@ -29956,19 +29956,13 @@
               </node>
               <node concept="10Nm6u" id="JUd7Z4Me7B" role="3uHU7w" />
             </node>
-            <node concept="2OqwBi" id="7suHhZtJ_ds" role="3uHU7w">
-              <node concept="2OqwBi" id="7suHhZrcPt9" role="2Oq$k0">
-                <node concept="2OqwBi" id="7suHhZrcNDT" role="2Oq$k0">
-                  <node concept="13iPFW" id="7suHhZrcNeb" role="2Oq$k0" />
-                  <node concept="3TrEf2" id="7suHhZrcP6H" role="2OqNvi">
-                    <ref role="3Tt5mk" to="ku5w:JUd7Z4G_jp" resolve="kenmerk" />
-                  </node>
-                </node>
-                <node concept="3Tsc0h" id="7suHhZrcR30" role="2OqNvi">
-                  <ref role="3TtcxE" to="3ic2:1GlRy79$SV8" resolve="dimensies" />
+            <node concept="3fqX7Q" id="3yh9rQ6WaoR" role="3uHU7w">
+              <node concept="2OqwBi" id="1JuEijS0sQS" role="3fr31v">
+                <node concept="13iPFW" id="1dbpnqI14FE" role="2Oq$k0" />
+                <node concept="3TrcHB" id="3pIuiQ7tXpe" role="2OqNvi">
+                  <ref role="3TsBF5" to="ku5w:1X7JmStQrjB" resolve="optioneel" />
                 </node>
               </node>
-              <node concept="1v1jN8" id="7suHhZtJBZY" role="2OqNvi" />
             </node>
           </node>
         </node>
@@ -29980,50 +29974,19 @@
       <ref role="13i0hy" node="RXQatC1DoD" resolve="setVerplicht" />
       <node concept="3Tm1VV" id="JUd7Z4Me7H" role="1B3o_S" />
       <node concept="3clFbS" id="JUd7Z4Me7I" role="3clF47">
-        <node concept="3clFbJ" id="7suHhZrd0YR" role="3cqZAp">
-          <node concept="3clFbS" id="7suHhZrd0YT" role="3clFbx">
-            <node concept="3clFbF" id="7suHhZrd72Y" role="3cqZAp">
-              <node concept="37vLTI" id="7suHhZrd7_F" role="3clFbG">
-                <node concept="10Nm6u" id="7suHhZrd7EK" role="37vLTx" />
-                <node concept="2OqwBi" id="7suHhZrd7e4" role="37vLTJ">
-                  <node concept="13iPFW" id="7suHhZrd72W" role="2Oq$k0" />
-                  <node concept="3TrEf2" id="7suHhZrd7jo" role="2OqNvi">
-                    <ref role="3Tt5mk" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
-                  </node>
-                </node>
+        <node concept="3clFbF" id="3hbU18ZjMAn" role="3cqZAp">
+          <node concept="37vLTI" id="1S8WNNdafm4" role="3clFbG">
+            <node concept="3fqX7Q" id="3nyhMbHYGOX" role="37vLTx">
+              <node concept="37vLTw" id="3qFPQYw6Y4q" role="3fr31v">
+                <ref role="3cqZAo" node="JUd7Z4Me8c" resolve="value" />
               </node>
             </node>
-            <node concept="3cpWs6" id="7suHhZrd7J9" role="3cqZAp" />
-          </node>
-          <node concept="2OqwBi" id="7suHhZtJNpL" role="3clFbw">
-            <node concept="2OqwBi" id="7suHhZrd3m8" role="2Oq$k0">
-              <node concept="2OqwBi" id="7suHhZrd1tn" role="2Oq$k0">
-                <node concept="13iPFW" id="7suHhZrd10Z" role="2Oq$k0" />
-                <node concept="3TrEf2" id="7suHhZrd2UR" role="2OqNvi">
-                  <ref role="3Tt5mk" to="ku5w:JUd7Z4G_jp" resolve="kenmerk" />
-                </node>
-              </node>
-              <node concept="3Tsc0h" id="7suHhZrd4WF" role="2OqNvi">
-                <ref role="3TtcxE" to="3ic2:1GlRy79$SV8" resolve="dimensies" />
+            <node concept="2OqwBi" id="1qZbiwAAVh7" role="37vLTJ">
+              <node concept="13iPFW" id="38OpmVDYaxL" role="2Oq$k0" />
+              <node concept="3TrcHB" id="3Om6GOT5Mnq" role="2OqNvi">
+                <ref role="3TsBF5" to="ku5w:1X7JmStQrjB" resolve="optioneel" />
               </node>
             </node>
-            <node concept="3GX2aA" id="7suHhZtJQpi" role="2OqNvi" />
-          </node>
-        </node>
-        <node concept="3clFbJ" id="JUd7Z4Me7J" role="3cqZAp">
-          <node concept="3clFbC" id="JUd7Z4Me7K" role="3clFbw">
-            <node concept="37vLTw" id="JUd7Z4Me7L" role="3uHU7w">
-              <ref role="3cqZAo" node="JUd7Z4Me8c" resolve="value" />
-            </node>
-            <node concept="2OqwBi" id="JUd7Z4Me7M" role="3uHU7B">
-              <node concept="13iPFW" id="JUd7Z4Me7N" role="2Oq$k0" />
-              <node concept="2qgKlT" id="JUd7Z4Me7O" role="2OqNvi">
-                <ref role="37wK5l" node="7GYmR1bLMZz" resolve="isVerplicht" />
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="JUd7Z4Me7P" role="3clFbx">
-            <node concept="3cpWs6" id="JUd7Z4Me7Q" role="3cqZAp" />
           </node>
         </node>
         <node concept="3clFbJ" id="JUd7Z4Me7R" role="3cqZAp">
@@ -30042,31 +30005,6 @@
           </node>
           <node concept="37vLTw" id="JUd7Z4Me7Z" role="3clFbw">
             <ref role="3cqZAo" node="JUd7Z4Me8c" resolve="value" />
-          </node>
-          <node concept="9aQIb" id="JUd7Z4Me80" role="9aQIa">
-            <node concept="3clFbS" id="JUd7Z4Me81" role="9aQI4">
-              <node concept="3clFbF" id="JUd7Z4Me82" role="3cqZAp">
-                <node concept="37vLTI" id="JUd7Z4Me83" role="3clFbG">
-                  <node concept="2pJPEk" id="JUd7Z4Me84" role="37vLTx">
-                    <node concept="2pJPED" id="JUd7Z4Me85" role="2pJPEn">
-                      <ref role="2pJxaS" to="3ic2:44Jn6rIEL3b" resolve="BooleanLiteral" />
-                      <node concept="2pJxcG" id="JUd7Z4Me86" role="2pJxcM">
-                        <ref role="2pJxcJ" to="3ic2:44Jn6rIEL3i" resolve="waarde" />
-                        <node concept="WxPPo" id="JUd7Z4Me87" role="28ntcv">
-                          <node concept="3clFbT" id="JUd7Z4Me88" role="WxPPp" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="2OqwBi" id="JUd7Z4Me89" role="37vLTJ">
-                    <node concept="13iPFW" id="JUd7Z4Me8a" role="2Oq$k0" />
-                    <node concept="3TrEf2" id="JUd7Z4Me8b" role="2OqNvi">
-                      <ref role="3Tt5mk" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
           </node>
         </node>
       </node>
