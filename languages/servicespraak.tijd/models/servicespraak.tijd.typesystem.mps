@@ -441,7 +441,7 @@
                                 </node>
                                 <node concept="1mIQ4w" id="7$5jc90UhNB" role="2OqNvi">
                                   <node concept="chp4Y" id="7$5jc90UhNC" role="cj9EA">
-                                    <ref role="cht4Q" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+                                    <ref role="cht4Q" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
                                   </node>
                                 </node>
                               </node>
@@ -1108,7 +1108,7 @@
     </node>
     <node concept="1YaCAy" id="18hLipvUGl$" role="1YuTPh">
       <property role="TrG5h" value="directInvoerAttribuut" />
-      <ref role="1YaFvo" to="ku5w:2jxTcXalrYW" resolve="DirectInvoerAttribuut" />
+      <ref role="1YaFvo" to="ku5w:2jxTcXanWJW" resolve="DirectAttribuut" />
     </node>
   </node>
   <node concept="18kY7G" id="18hLipvURqT">
@@ -1149,7 +1149,7 @@
     </node>
     <node concept="1YaCAy" id="18hLipvURyG" role="1YuTPh">
       <property role="TrG5h" value="directInvoerKenmerk" />
-      <ref role="1YaFvo" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+      <ref role="1YaFvo" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
     </node>
   </node>
   <node concept="18kY7G" id="18hLipvUXA1">

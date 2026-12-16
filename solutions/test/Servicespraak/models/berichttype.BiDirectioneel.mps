@@ -120,6 +120,7 @@
       <concept id="653687101152157008" name="gegevensspraak.structure.ObjectType" flags="ng" index="2bvS6$">
         <child id="653687101152189607" name="elem" index="2bv01j" unordered="true" />
       </concept>
+      <concept id="5478077304742085581" name="gegevensspraak.structure.Geldigheidsperiode" flags="ng" index="2ljwA5" />
       <concept id="5491658850346352811" name="gegevensspraak.structure.FeitType" flags="ng" index="2mG0Cb">
         <child id="5491658850346352829" name="rollen" index="2mG0Ct" />
       </concept>
@@ -127,7 +128,6 @@
         <property id="6528193855467705353" name="single" index="u$DAK" />
         <reference id="4170820228911721549" name="objectType" index="1fE_qF" />
       </concept>
-      <concept id="5478077304742085581" name="gegevensspraak.structure.Geldigheidsperiode" flags="ng" index="2ljwA5" />
       <concept id="8878823228840241647" name="gegevensspraak.structure.TekstType" flags="ng" index="THod0" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -142,7 +142,6 @@
       </concept>
       <concept id="1482961590271922255" name="servicespraak.structure.Uitvoerberichtmapping" flags="ng" index="2785BU" />
       <concept id="1482961590271922254" name="servicespraak.structure.Invoerberichtmapping" flags="ng" index="2785BV" />
-      <concept id="3693582213339194911" name="servicespraak.structure.Berichtmapping" flags="ng" index="HyDHF" />
       <concept id="2142746120988295507" name="servicespraak.structure.Service" flags="ng" index="2kTx5H">
         <property id="8879350159213016781" name="componentnaam" index="2R2JWx" />
         <property id="8879350159213016767" name="projectnaam" index="2R2JXj" />
@@ -162,23 +161,24 @@
         <child id="2486720710071270541" name="uitvoer" index="2xTiv2" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
       </concept>
+      <concept id="3820188994980752212" name="servicespraak.structure.DirectBiDirectioneelKenmerk" flags="ng" index="2xEMbM" />
+      <concept id="3693582213339194911" name="servicespraak.structure.Berichtmapping" flags="ng" index="HyDHF" />
+      <concept id="4365908203151729367" name="servicespraak.structure.DirectBiDirectioneelAttribuut" flags="ng" index="Ih72Q" />
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053084603182" name="servicespraak.structure.ComplexUitvoerBerichtVeld" flags="ng" index="KBdxu" />
-      <concept id="3562268288546341085" name="servicespraak.structure.ComplexBiDirectioneelBerichtVeld" flags="ng" index="1c7zzZ" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
         <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
-        <reference id="4170820228915448666" name="rol" index="1fpn6W" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
+        <reference id="4170820228915448666" name="rol" index="1fpn6W" />
       </concept>
+      <concept id="3562268288546341085" name="servicespraak.structure.ComplexBiDirectioneelBerichtVeld" flags="ng" index="1c7zzZ" />
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
       <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
-      <concept id="3820188994980752212" name="servicespraak.structure.DirectBiDirectioneelKenmerk" flags="ng" index="2xEMbM" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
       <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
       <concept id="2657656834081829135" name="servicespraak.structure.DirectUitvoerAttribuut" flags="ng" index="1IHXn0" />
-      <concept id="4365908203151729367" name="servicespraak.structure.DirectBiDirectioneelAttribuut" flags="ng" index="Ih72Q" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
@@ -770,3 +770,4 @@
     </node>
   </node>
 </model>
+

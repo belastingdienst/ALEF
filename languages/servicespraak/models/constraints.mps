@@ -419,6 +419,12 @@
         </node>
       </node>
     </node>
+    <node concept="1N5Pfh" id="7GYmR1bzSyk" role="1Mr941">
+      <ref role="1N5Vy1" to="ku5w:2jxTcXanWJX" resolve="attr" />
+      <node concept="1dDu$B" id="7GYmR1bzSHM" role="1N6uqs">
+        <ref role="1dDu$A" to="3ic2:$infi2rzcc" resolve="Attribuut" />
+      </node>
+    </node>
   </node>
   <node concept="1M2fIO" id="2jxTcXcnkMm">
     <ref role="1M2myG" to="ku5w:1QW$3U9mC5j" resolve="Service" />
@@ -902,12 +908,6 @@
   <node concept="1M2fIO" id="2Bh9e5O_aOZ">
     <property role="3GE5qa" value="berichttype.invoer" />
     <ref role="1M2myG" to="ku5w:2jxTcXalrYW" resolve="DirectInvoerAttribuut" />
-    <node concept="1N5Pfh" id="7GYmR1bzSyk" role="1Mr941">
-      <ref role="1N5Vy1" to="ku5w:2jxTcXanWJX" resolve="attr" />
-      <node concept="1dDu$B" id="7GYmR1bzSHM" role="1N6uqs">
-        <ref role="1dDu$A" to="3ic2:$infi2rzcc" resolve="Attribuut" />
-      </node>
-    </node>
     <node concept="9S07l" id="2Bh9e5O_aP0" role="9Vyp8">
       <node concept="3clFbS" id="2Bh9e5O_aP1" role="2VODD2">
         <node concept="3clFbJ" id="79y88s84laH" role="3cqZAp">
@@ -959,12 +959,6 @@
   <node concept="1M2fIO" id="2Bh9e5O_cVt">
     <property role="3GE5qa" value="berichttype.uitvoer" />
     <ref role="1M2myG" to="ku5w:2jxTcXalz4f" resolve="DirectUitvoerAttribuut" />
-    <node concept="1N5Pfh" id="7GYmR1bzU02" role="1Mr941">
-      <ref role="1N5Vy1" to="ku5w:2jxTcXanWJX" resolve="attr" />
-      <node concept="1dDu$B" id="7GYmR1bzUbw" role="1N6uqs">
-        <ref role="1dDu$A" to="3ic2:$infi2rzcc" resolve="Attribuut" />
-      </node>
-    </node>
     <node concept="9S07l" id="2Bh9e5O_cVx" role="9Vyp8">
       <node concept="3clFbS" id="2Bh9e5O_cVy" role="2VODD2">
         <node concept="3clFbJ" id="79y88s84v2e" role="3cqZAp">

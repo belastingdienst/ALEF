@@ -4158,15 +4158,15 @@
               <node concept="3clFbF" id="28AWMnnfB_S" role="3cqZAp">
                 <node concept="3K4zz7" id="28AWMnnfB_T" role="3clFbG">
                   <node concept="Xl_RD" id="28AWMnnfB_U" role="3K4E3e">
-                    <property role="Xl_RC" value="alleen uitvoeren als gebruikt" />
+                    <property role="Xl_RC" value="optioneel" />
                   </node>
                   <node concept="Xl_RD" id="28AWMnnfB_V" role="3K4GZi">
-                    <property role="Xl_RC" value="altijd uitvoeren" />
+                    <property role="Xl_RC" value="verplicht" />
                   </node>
                   <node concept="2OqwBi" id="28AWMnnfB_W" role="3K4Cdx">
                     <node concept="pncrf" id="28AWMnnfB_X" role="2Oq$k0" />
                     <node concept="3TrcHB" id="28AWMnnfCci" role="2OqNvi">
-                      <ref role="3TsBF5" to="ku5w:28AWMnmy9os" resolve="alleenUitvoerenAlsGebruikt" />
+                      <ref role="3TsBF5" to="ku5w:65S4QITLm4D" resolve="optioneel" />
                     </node>
                   </node>
                 </node>
@@ -7743,6 +7743,17 @@
       <ref role="1PE7su" to="xeu8:39pt6yOe7UW" resolve="IEigenschapDefinitieEditorComponent" />
     </node>
   </node>
+  <node concept="PKFIW" id="3mCSw82mW3W">
+    <property role="3GE5qa" value="berichttype.bidirectioneel.definitie" />
+    <property role="TrG5h" value="BiDirAttrVeldAlsDefinitie" />
+    <ref role="1XX52x" to="ku5w:3MmOA4iOEbn" resolve="DirectBiDirectioneelAttribuut" />
+    <node concept="PMmxH" id="3h8z3FDbr7v" role="2wV5jI">
+      <ref role="PMmxG" node="39pt6yOFsTM" resolve="EigenschapBerichtVeldComponent" />
+    </node>
+    <node concept="1PE4EZ" id="1GNEJ22urqr" role="1PM95z">
+      <ref role="1PE7su" to="xeu8:39pt6yOe7UW" resolve="IEigenschapDefinitieEditorComponent" />
+    </node>
+  </node>
   <node concept="PKFIW" id="39pt6yPoHF2">
     <property role="3GE5qa" value="berichttype.invoer.definitie" />
     <property role="TrG5h" value="KenmerkVeldAlsDefinitie" />
@@ -7751,6 +7762,17 @@
       <ref role="PMmxG" node="39pt6yOFsTM" resolve="EigenschapBerichtVeldComponent" />
     </node>
     <node concept="1PE4EZ" id="39pt6yPoHF4" role="1PM95z">
+      <ref role="1PE7su" to="xeu8:39pt6yOe7UW" resolve="IEigenschapDefinitieEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="3jNvVkLlkTp">
+    <property role="3GE5qa" value="berichttype.bidirectioneel.definitie" />
+    <property role="TrG5h" value="BiDirKenmerkVeldAlsDefinitie" />
+    <ref role="1XX52x" to="ku5w:3k42qqkFMHk" resolve="DirectBiDirectioneelKenmerk" />
+    <node concept="PMmxH" id="1sEN4KR8vL6" role="2wV5jI">
+      <ref role="PMmxG" node="39pt6yOFsTM" resolve="EigenschapBerichtVeldComponent" />
+    </node>
+    <node concept="1PE4EZ" id="1MNUm8haNs8" role="1PM95z">
       <ref role="1PE7su" to="xeu8:39pt6yOe7UW" resolve="IEigenschapDefinitieEditorComponent" />
     </node>
   </node>
@@ -8057,6 +8079,17 @@
       <ref role="PMmxG" node="39pt6yOFsTM" resolve="EigenschapBerichtVeldComponent" />
     </node>
     <node concept="1PE4EZ" id="39pt6yPdPVO" role="1PM95z">
+      <ref role="1PE7su" to="xeu8:39pt6yOe7UW" resolve="IEigenschapDefinitieEditorComponent" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="3nO0W57ctj9">
+    <property role="3GE5qa" value="berichttype.bidirectioneel.definitie" />
+    <property role="TrG5h" value="BiDirComplexVeldAlsDefinitie" />
+    <ref role="1XX52x" to="ku5w:35JI29Xso3t" resolve="ComplexBiDirectioneelBerichtVeld" />
+    <node concept="PMmxH" id="1s45e1BL20b" role="2wV5jI">
+      <ref role="PMmxG" node="39pt6yOFsTM" resolve="EigenschapBerichtVeldComponent" />
+    </node>
+    <node concept="1PE4EZ" id="3U4Te2gsVje" role="1PM95z">
       <ref role="1PE7su" to="xeu8:39pt6yOe7UW" resolve="IEigenschapDefinitieEditorComponent" />
     </node>
   </node>

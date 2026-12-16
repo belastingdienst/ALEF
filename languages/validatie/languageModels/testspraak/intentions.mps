@@ -2144,7 +2144,7 @@
       </node>
       <node concept="3clFbS" id="79p2rfjRz9z" role="3clF47">
         <node concept="Jncv_" id="79p2rfjRz9$" role="3cqZAp">
-          <ref role="JncvD" to="ku5w:2jxTcXalrYW" resolve="DirectInvoerAttribuut" />
+          <ref role="JncvD" to="ku5w:2jxTcXanWJW" resolve="DirectAttribuut" />
           <node concept="37vLTw" id="79p2rfjRz9R" role="JncvB">
             <ref role="3cqZAo" node="79p2rfjRz9P" resolve="veld" />
           </node>

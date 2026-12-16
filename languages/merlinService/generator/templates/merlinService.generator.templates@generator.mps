@@ -4797,7 +4797,7 @@
                             <node concept="2OqwBi" id="5aaZzb3IpN$" role="3clFbG">
                               <node concept="30H73N" id="5aaZzb3IoKQ" role="2Oq$k0" />
                               <node concept="3TrcHB" id="5aaZzb3Irl3" role="2OqNvi">
-                                <ref role="3TsBF5" to="ku5w:28AWMnmy9os" resolve="alleenUitvoerenAlsGebruikt" />
+                                <ref role="3TsBF5" to="ku5w:65S4QITLm4D" resolve="optioneel" />
                               </node>
                             </node>
                           </node>

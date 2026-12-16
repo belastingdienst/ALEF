@@ -322,9 +322,6 @@
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
-      <concept id="1140131837776" name="jetbrains.mps.lang.smodel.structure.Node_ReplaceWithAnotherOperation" flags="nn" index="1P9Npp">
-        <child id="1140131861877" name="replacementNode" index="1P9ThW" />
-      </concept>
       <concept id="3506770386464365589" name="jetbrains.mps.lang.smodel.structure.Model_PointerOperation" flags="ng" index="aIX43" />
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
@@ -333,6 +330,16 @@
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
       <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
+      <concept id="6911370362349121511" name="jetbrains.mps.lang.smodel.structure.ConceptId" flags="nn" index="2x4n5u">
+        <property id="6911370362349122519" name="conceptName" index="2x4mPI" />
+        <property id="6911370362349121516" name="conceptId" index="2x4n5l" />
+        <child id="6911370362349121514" name="languageIdentity" index="2x4n5j" />
+      </concept>
+      <concept id="6911370362349167452" name="jetbrains.mps.lang.smodel.structure.PropertyId" flags="ng" index="2x5zR_">
+        <property id="6911370362349167457" name="propertyId" index="2x5zRo" />
+        <property id="6911370362349167455" name="propertyName" index="2x5zRA" />
+        <child id="6911370362349167460" name="conceptIdentity" index="2x5zRt" />
+      </concept>
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
@@ -341,6 +348,11 @@
         <child id="1143224127716" name="insertedNode" index="HtX7I" />
       </concept>
       <concept id="1143226024141" name="jetbrains.mps.lang.smodel.structure.SModelType" flags="in" index="H_c77" />
+      <concept id="8415841354032330471" name="jetbrains.mps.lang.smodel.structure.ContainmentLinkId" flags="ng" index="HUanS">
+        <property id="8415841354032330474" name="linkName" index="HUanP" />
+        <property id="8415841354032330473" name="linkId" index="HUanQ" />
+        <child id="8415841354032330472" name="conceptIdentity" index="HUanR" />
+      </concept>
       <concept id="1143234257716" name="jetbrains.mps.lang.smodel.structure.Node_GetModelOperation" flags="nn" index="I4A8Y" />
       <concept id="1883223317721008708" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfStatement" flags="nn" index="Jncv_">
         <reference id="1883223317721008712" name="nodeConcept" index="JncvD" />
@@ -360,6 +372,10 @@
       </concept>
       <concept id="1171323947159" name="jetbrains.mps.lang.smodel.structure.Model_NodesOperation" flags="nn" index="2SmgA7">
         <child id="1758937410080001570" name="conceptArgument" index="1dBWTz" />
+      </concept>
+      <concept id="3542851458883438784" name="jetbrains.mps.lang.smodel.structure.LanguageId" flags="nn" index="2V$Bhx">
+        <property id="3542851458883439831" name="namespace" index="2V$B1Q" />
+        <property id="3542851458883439832" name="languageId" index="2V$B1T" />
       </concept>
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
       <concept id="2644386474302386080" name="jetbrains.mps.lang.smodel.structure.PropertyIdRefExpression" flags="nn" index="355D3s">
@@ -384,6 +400,9 @@
       <concept id="1144146199828" name="jetbrains.mps.lang.smodel.structure.Node_CopyOperation" flags="nn" index="1$rogu" />
       <concept id="1206482823744" name="jetbrains.mps.lang.smodel.structure.Model_AddRootOperation" flags="nn" index="3BYIHo">
         <child id="1206482823746" name="nodeArgument" index="3BYIHq" />
+      </concept>
+      <concept id="1140131837776" name="jetbrains.mps.lang.smodel.structure.Node_ReplaceWithAnotherOperation" flags="nn" index="1P9Npp">
+        <child id="1140131861877" name="replacementNode" index="1P9ThW" />
       </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
         <property id="1238684351431" name="asCast" index="1BlNFB" />
@@ -411,6 +430,32 @@
       </concept>
     </language>
     <language id="90746344-04fd-4286-97d5-b46ae6a81709" name="jetbrains.mps.lang.migration">
+      <concept id="3116305438947623353" name="jetbrains.mps.lang.migration.structure.MoveProperty" flags="ng" index="7a1rK">
+        <child id="8415841354033040058" name="targetId" index="HTpA_" />
+        <child id="8415841354033040057" name="sourceId" index="HTpAA" />
+      </concept>
+      <concept id="3116305438947623354" name="jetbrains.mps.lang.migration.structure.MoveContainmentLink" flags="ng" index="7a1rN">
+        <child id="8415841354033040054" name="targetId" index="HTpAD" />
+        <child id="8415841354033040053" name="sourceId" index="HTpAE" />
+      </concept>
+      <concept id="2864063292004102367" name="jetbrains.mps.lang.migration.structure.ReflectionNodeReference" flags="ng" index="2pBcaW">
+        <property id="2864063292004102809" name="nodeName" index="2pBc3U" />
+        <property id="2864063292004103235" name="modelRef" index="2pBcow" />
+        <property id="2864063292004103247" name="nodeId" index="2pBcoG" />
+      </concept>
+      <concept id="7431903976166007326" name="jetbrains.mps.lang.migration.structure.MoveNodeMigrationPart" flags="ng" index="Z4OXk">
+        <child id="3116305438947564633" name="specialization" index="7agGg" />
+        <child id="7431903976166276375" name="toNode" index="Z5P1t" />
+        <child id="7431903976166276373" name="fromNode" index="Z5P1v" />
+      </concept>
+      <concept id="7431903976166012785" name="jetbrains.mps.lang.migration.structure.DirectNodeReference" flags="ng" index="Z4PCV">
+        <reference id="7431903976166013456" name="target" index="Z4Ptq" />
+      </concept>
+      <concept id="7431903976166443707" name="jetbrains.mps.lang.migration.structure.PureMigrationScript" flags="ng" index="Z5qvL">
+        <property id="7431903976166443708" name="fromVersion" index="Z5qvQ" />
+        <property id="2151301691306162408" name="description" index="1AQGQl" />
+        <child id="7431903976166447091" name="part" index="Z5rET" />
+      </concept>
       <concept id="8352104482584315555" name="jetbrains.mps.lang.migration.structure.MigrationScript" flags="ig" index="3SyAh_">
         <property id="5820409521797704727" name="fromVersion" index="qMTe8" />
       </concept>
@@ -4655,7 +4700,7 @@
                             <node concept="1rXfSq" id="3cqSp0YxSbR" role="37wK5m">
                               <ref role="37wK5l" node="7Xm4MgD01" resolve="deref" />
                               <node concept="37vLTw" id="3cqSp0YxtKM" role="37wK5m">
-                                  <ref role="3cqZAo" node="3cqSp0YxsUd" resolve="mapping" />
+                                <ref role="3cqZAo" node="3cqSp0YxsUd" resolve="mapping" />
                               </node>
                             </node>
                           </node>
@@ -13069,6 +13114,149 @@
       <node concept="_YKpA" id="3cqSp0YxSIU" role="3clF45">
         <node concept="3uibUv" id="3cqSp0YxttP" role="_ZDj9">
           <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="Z5qvL" id="3y3kKxJ6bVe">
+    <property role="TrG5h" value="MoveContractSettings" />
+    <property role="Z5qvQ" value="20" />
+    <property role="1AQGQl" value="Verstekwaarde en optioneel horen bij alle richtingen: verplaats ze naar DirectAttribuut, DirectKenmerk en ParameterVeld; alleenUitvoerenAlsGebruikt wordt optioneel." />
+    <node concept="Z4OXk" id="3y3kKxJ6bVi" role="Z5rET">
+      <node concept="Z4PCV" id="3y3kKxJ6bVg" role="Z5P1v">
+        <ref role="Z4Ptq" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
+      </node>
+      <node concept="Z4PCV" id="3y3kKxJ6bVh" role="Z5P1t">
+        <ref role="Z4Ptq" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
+      </node>
+      <node concept="7a1rN" id="3y3kKxJ6bVj" role="7agGg">
+        <node concept="HUanS" id="3y3kKxJ6bVk" role="HTpAE">
+          <property role="HUanQ" value="k6wcpypmt7ex" />
+          <property role="HUanP" value="verstekwaarde" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVl" role="HUanR">
+            <property role="2x4n5l" value="k6wcpypmake4" />
+            <property role="2x4mPI" value="servicespraak.structure.DirectInvoerAttribuut" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVm" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="3y3kKxJ6bVn" role="HTpAD">
+          <property role="HUanQ" value="k6wcpypmt7ex" />
+          <property role="HUanP" value="verstekwaarde" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVo" role="HUanR">
+            <property role="2x4n5l" value="k6wcpypmooho" />
+            <property role="2x4mPI" value="servicespraak.structure.DirectAttribuut" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVp" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="3y3kKxJ6bVs" role="Z5rET">
+      <node concept="Z4PCV" id="3y3kKxJ6bVq" role="Z5P1v">
+        <ref role="Z4Ptq" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
+      </node>
+      <node concept="Z4PCV" id="3y3kKxJ6bVr" role="Z5P1t">
+        <ref role="Z4Ptq" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
+      </node>
+      <node concept="7a1rN" id="3y3kKxJ6bVt" role="7agGg">
+        <node concept="HUanS" id="3y3kKxJ6bVu" role="HTpAE">
+          <property role="HUanQ" value="6k218jdf6gpa" />
+          <property role="HUanP" value="verstekwaarde" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVv" role="HUanR">
+            <property role="2x4n5l" value="6k218jdf6gp5" />
+            <property role="2x4mPI" value="servicespraak.structure.DirectInvoerKenmerk" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVw" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+        <node concept="HUanS" id="3y3kKxJ6bVx" role="HTpAD">
+          <property role="HUanQ" value="6k218jdf6gpa" />
+          <property role="HUanP" value="verstekwaarde" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVy" role="HUanR">
+            <property role="2x4n5l" value="6k218jde8h0b" />
+            <property role="2x4mPI" value="servicespraak.structure.DirectKenmerk" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVz" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="3y3kKxJ6bVA" role="Z5rET">
+      <node concept="Z4PCV" id="3y3kKxJ6bV$" role="Z5P1v">
+        <ref role="Z4Ptq" to="ku5w:65S4QITLm4D" resolve="optioneel" />
+      </node>
+      <node concept="Z4PCV" id="3y3kKxJ6bV_" role="Z5P1t">
+        <ref role="Z4Ptq" to="ku5w:65S4QITLm4D" resolve="optioneel" />
+      </node>
+      <node concept="7a1rK" id="3y3kKxJ6bVB" role="7agGg">
+        <node concept="2x5zR_" id="3y3kKxJ6bVC" role="HTpAA">
+          <property role="2x5zRo" value="1hcz26pxzcvft" />
+          <property role="2x5zRA" value="optioneel" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVD" role="2x5zRt">
+            <property role="2x4n5l" value="1vgyaqxrtl2ko" />
+            <property role="2x4mPI" value="servicespraak.structure.InvoerParameterVeld" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVE" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+        <node concept="2x5zR_" id="3y3kKxJ6bVF" role="HTpA_">
+          <property role="2x5zRo" value="1hcz26pxzcvft" />
+          <property role="2x5zRA" value="optioneel" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVG" role="2x5zRt">
+            <property role="2x4n5l" value="ip37wbdy8hrw" />
+            <property role="2x4mPI" value="servicespraak.structure.ParameterVeld" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVH" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="Z4OXk" id="3y3kKxJ6bVJ" role="Z5rET">
+      <node concept="2pBcaW" id="3y3kKxJ6bVf" role="Z5P1v">
+        <property role="2pBcow" value="r:564b4c06-4df3-411c-8d2f-3714256fe7ba(servicespraak.structure)" />
+        <property role="2pBcoG" value="2460921590243169820" />
+        <property role="2pBc3U" value="alleenUitvoerenAlsGebruikt" />
+      </node>
+      <node concept="Z4PCV" id="3y3kKxJ6bVI" role="Z5P1t">
+        <ref role="Z4Ptq" to="ku5w:65S4QITLm4D" resolve="optioneel" />
+      </node>
+      <node concept="7a1rK" id="3y3kKxJ6bVK" role="7agGg">
+        <node concept="2x5zR_" id="3y3kKxJ6bVL" role="HTpAA">
+          <property role="2x5zRo" value="ip37wbdy8ows" />
+          <property role="2x5zRA" value="alleenUitvoerenAlsGebruikt" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVM" role="2x5zRt">
+            <property role="2x4n5l" value="ip37wbdy8mvd" />
+            <property role="2x4mPI" value="servicespraak.structure.UitvoerParameterVeld" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVN" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
+        </node>
+        <node concept="2x5zR_" id="3y3kKxJ6bVO" role="HTpA_">
+          <property role="2x5zRo" value="1hcz26pxzcvft" />
+          <property role="2x5zRA" value="optioneel" />
+          <node concept="2x4n5u" id="3y3kKxJ6bVP" role="2x5zRt">
+            <property role="2x4n5l" value="ip37wbdy8hrw" />
+            <property role="2x4mPI" value="servicespraak.structure.ParameterVeld" />
+            <node concept="2V$Bhx" id="3y3kKxJ6bVQ" role="2x4n5j">
+              <property role="2V$B1T" value="d8af31be-1847-4d5b-8686-78e232d4e0f8" />
+              <property role="2V$B1Q" value="servicespraak" />
+            </node>
+          </node>
         </node>
       </node>
     </node>

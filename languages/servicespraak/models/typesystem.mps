@@ -5176,7 +5176,7 @@
     </node>
   </node>
   <node concept="1YbPZF" id="7A_TBHTRwGt">
-    <property role="TrG5h" value="typeof_DirectInvoerAttribuut" />
+    <property role="TrG5h" value="typeof_DirectAttribuut" />
     <node concept="3clFbS" id="7A_TBHTRwGu" role="18ibNy">
       <node concept="3clFbJ" id="7A_TBHTS9_w" role="3cqZAp">
         <node concept="3clFbS" id="7A_TBHTS9_y" role="3clFbx">
@@ -5206,7 +5206,7 @@
                       <node concept="1Z2H0r" id="1MWDqy2$hpd" role="mwGJk">
                         <node concept="2OqwBi" id="1MWDqy2$hpe" role="1Z2MuG">
                           <node concept="1YBJjd" id="1MWDqy2$hpf" role="2Oq$k0">
-                            <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directInvoerAttribuut" />
+                            <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directAttribuut" />
                           </node>
                           <node concept="3TrEf2" id="1MWDqy2$hpg" role="2OqNvi">
                             <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
@@ -5219,7 +5219,7 @@
                 <node concept="1Z2H0r" id="1MWDqy2$fnw" role="nvjzm">
                   <node concept="2OqwBi" id="1MWDqy2$fKj" role="1Z2MuG">
                     <node concept="1YBJjd" id="1MWDqy2$fnW" role="2Oq$k0">
-                      <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directInvoerAttribuut" />
+                      <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directAttribuut" />
                     </node>
                     <node concept="3TrEf2" id="1MWDqy2$g$t" role="2OqNvi">
                       <ref role="3Tt5mk" to="ku5w:2jxTcXanWJX" resolve="attr" />
@@ -5235,7 +5235,7 @@
             <node concept="2OqwBi" id="1MWDqy2$drl" role="3clFbw">
               <node concept="2OqwBi" id="1MWDqy2$aZ0" role="2Oq$k0">
                 <node concept="1YBJjd" id="1MWDqy2$azf" role="2Oq$k0">
-                  <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directInvoerAttribuut" />
+                  <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directAttribuut" />
                 </node>
                 <node concept="3Tsc0h" id="1MWDqy2$bMJ" role="2OqNvi">
                   <ref role="3TtcxE" to="3ic2:7rG9cks_72k" resolve="labels" />
@@ -5251,7 +5251,7 @@
                     <node concept="1Z2H0r" id="7A_TBHTRyEc" role="mwGJk">
                       <node concept="2OqwBi" id="7A_TBHTRyVQ" role="1Z2MuG">
                         <node concept="1YBJjd" id="7A_TBHTRyHh" role="2Oq$k0">
-                          <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directInvoerAttribuut" />
+                          <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directAttribuut" />
                         </node>
                         <node concept="3TrEf2" id="7A_TBHTRzkc" role="2OqNvi">
                           <ref role="3Tt5mk" to="ku5w:2jxTcXanWJX" resolve="attr" />
@@ -5263,7 +5263,7 @@
                     <node concept="1Z2H0r" id="7A_TBHTRxlT" role="mwGJk">
                       <node concept="2OqwBi" id="7A_TBHTRxHX" role="1Z2MuG">
                         <node concept="1YBJjd" id="7A_TBHTRxth" role="2Oq$k0">
-                          <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directInvoerAttribuut" />
+                          <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directAttribuut" />
                         </node>
                         <node concept="3TrEf2" id="7A_TBHTRyc9" role="2OqNvi">
                           <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
@@ -5280,7 +5280,7 @@
           <node concept="10Nm6u" id="7A_TBHTSaPG" role="3uHU7w" />
           <node concept="2OqwBi" id="7A_TBHTS9U4" role="3uHU7B">
             <node concept="1YBJjd" id="7A_TBHTS9Fq" role="2Oq$k0">
-              <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directInvoerAttribuut" />
+              <ref role="1YBMHb" node="7A_TBHTRx2w" resolve="directAttribuut" />
             </node>
             <node concept="3TrEf2" id="7A_TBHTSalN" role="2OqNvi">
               <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
@@ -5290,8 +5290,8 @@
       </node>
     </node>
     <node concept="1YaCAy" id="7A_TBHTRx2w" role="1YuTPh">
-      <property role="TrG5h" value="directInvoerAttribuut" />
-      <ref role="1YaFvo" to="ku5w:2jxTcXalrYW" resolve="DirectInvoerAttribuut" />
+      <property role="TrG5h" value="directAttribuut" />
+      <ref role="1YaFvo" to="ku5w:2jxTcXanWJW" resolve="DirectAttribuut" />
     </node>
   </node>
   <node concept="18kY7G" id="7iloC4ChCN1">
