@@ -8,7 +8,7 @@ Kenmerken worden gedefinieerd als *onwaar* wanneer er geen kenmerktoekenning is 
 
 Bij een kenmerktoekenning wordt normaal gesproken altijd een voorwaardendeel gespecificeerd dat beschrijft wanneer de instantie voldoet aan het kenmerk.
 Het weglaten van een voorwaarde zorgt ervoor dat het kenmerk altijd van toepassing is en dat is vaak niet nuttig.
-De toekenning van kenmerken kan ook genest worden, oftewel het toekennen van een kenmerk aan een ander kenmerk.
+De toekenning van kenmerken kan ook genest worden, oftewel het toekennen van een kenmerk op basis van een ander kenmerk.
 
 Een veel gebruikte toepassing is het in de service afbeelden van een invoerattribuut met het datatype boolean op een kenmerk. Regels waarin in de voorwaarden op de waarde "waar" of "onwaar" wordt uitgevraagd, lezen in het algemeen minder natuurlijk dan wanneer daar een kenmerk voor in de plaats wordt gebruikt.
 

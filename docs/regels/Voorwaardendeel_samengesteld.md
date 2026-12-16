@@ -1,7 +1,7 @@
 # Elementaire en samengestelde condities
 
 In een elementaire conditie kan maar een enkele conditie staan.
-Als er meerdere zaken gecontroleerd tegelijk gecontroleerd worden, dan spreken we van een *samengestelde conditie*.
+Als er meerdere zaken tegelijk gecontroleerd worden, dan spreken we van een *samengestelde conditie*.
 Om de leesbaarheid en uitdrukking in de natuurlijke taal te bevorderen worden de gebruikte predicaten van samengestelde condities niet (altijd) in een doorlopende zin genoteerd. In RegelSpraak is dat visueel een best groot verschil.
 Het woord '**indien**' wordt voor de onderwerpexpressie gezet als de conditie wordt gebruikt als *voorwaarde*.
 Dit is de meest generieke manier om een voorwaardendeel te construeren.
@@ -41,7 +41,7 @@ Aan de waarde van 1 attribuut worden 1 of meer voorwaarden gesteld.
 
 ![Voorwaardendeel met voorwaarden aan 1 attribuut ](img/Voorwaarden_Attribuut.png)
 
-Dit zijn voorbeelden met samengestelde voorwaarden die controleren of de rol van het onderwerp van regel aan voorwaarde voldoet
+Dit zijn voorbeelden met samengestelde voorwaarden die controleren of de rol van het onderwerp van een regel aan voorwaarde voldoet
 Aan een rol worden 1 of meer voorwaarden gesteld. Dit kunnen voorwaarden met betrekking op zowel attributen als kenmerken zijn.
 
 ![Voorwaardendeel met voorwaarden aan rol passagier in onderwerp regel](img/Voorwaarden_RolInOnderwerp1.png)
@@ -70,7 +70,7 @@ Omdat het woord '**en**' gebruikt wordt, is de betekenis gelijk aan '**moet aan 
 ## Geneste lijst condities
 
 Binnen &#233;&#233;n item in de lijst van samengestelde condities kan nog een lijst geplaatst worden. Dan staat daar '**moet aan ... voorwaarden voldoen**', met daaronder de lijst met bullets en condities. De bullets zien er per niveau anders uit.
-Een lijst van condities kan [verkort weergegeven](#verkorte-weergave-in-plaats-van-lijstweergave) worden in de overkoepelende lijst. Het onderwerp van de predicaten moet dan hezelfde zijn.
+Een lijst van condities kan [verkort weergegeven](#verkorte-weergave-in-plaats-van-lijstweergave) worden in de overkoepelende lijst. Het onderwerp van de predicaten moet dan hetzelfde zijn.
 Voor de condities in de lijst wordt de stellende vorm van het predicaat gebruikt.
 
 ## Aggregaties

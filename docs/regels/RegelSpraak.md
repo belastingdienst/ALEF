@@ -48,7 +48,7 @@ Dit [*voorwaardendeel*](Voorwaardendeel.md) volgt na de **indien**. Bijvoorbeeld
 
 ![Voorwaardendeel bij een regelversie](../img/ALEF200_RegelversieVoorwaardendeel.png)
 
-De voorwaarden kunnen enkelvoudig zijn of samengesteld, en tijdsafhankelijk of -onafhankelijk. Als één de voorwaarden tijdsafhankelijk is, dan zijn ze dat allemaal.
+De voorwaarden kunnen enkelvoudig zijn of samengesteld, en tijdsafhankelijk of -onafhankelijk. Als één van de voorwaarden tijdsafhankelijk is, dan zijn ze dat allemaal.
 Tijdsafhankelijke voorwaarden kunnen met of zonder periodeaanduidingen (**van ... tot**) gedefinieerd worden.
 Voor meer informatie, zie de pagina over het [*voorwaardendeel*](Voorwaardendeel.md).
 

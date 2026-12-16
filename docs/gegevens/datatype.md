@@ -3,11 +3,12 @@
 Bij het opstellen van een objectmodel voor RegelSpraak is het van belang om bij een aantal constructies een *datatype* te specificeren.
 Een datatype bevat een beschrijving van de structuur waaraan een waarde moet voldoen.
 
-1. Bij [attributen van objecttypen](objecttype.md) is het belang een datatype op te geven. Hiermee wordt bepaald welke soort waarden het betreffende attribuut kan aannemen.
+1. Bij [attributen van objecttypen](objecttype.md) is het van belang een datatype op te geven. Hiermee wordt bepaald welke soort waarden het betreffende attribuut kan aannemen.
 2. Voor sommige regels in RegelSpraak zijn daarnaast algemeen geldende gegevens nodig die niet bij een specifiek object horen. Deze algemene gegevens worden in RegelSpraak [parameters](parameter.md) genoemd en zullen dus ook een bepaald datatype hebben.
 3. [Expressies](../regels/Expressies.md) zijn RegelSpraak constructies voor onder andere berekeningen. Zo kunnen bijvoorbeeld numerieke waarden bij elkaar opgeteld worden. Derhalve hebben [expressies](../regels/Expressies.md) ook een datatype.
 
-In RegelSpraak zijn vijf standaarddatatypes voorhanden, te weten Numeriek, Tekst, Boolean, Datum-tijd en Percentage. Deze zullen hierna afzonderlijk toegelicht worden met aansluitend een opsomming van diverse voorbeelden Elk datatype definieert hierbij een verzameling met mogelijke waarden.
+In RegelSpraak zijn vijf standaarddatatypes voorhanden, te weten Numeriek, Tekst, Boolean, Datum-tijd en Percentage. Deze zullen hierna afzonderlijk toegelicht worden met aansluitend een opsomming van diverse voorbeelden.
+Elk datatype definieert hierbij een verzameling met mogelijke waarden.
 
 Het is verder mogelijk om de default-verzameling van een datatype verder te verkleinen. Dit verkleinen gebeurt door het datatype te **beperken**. Met een dergelijke beperking wordt een deelverzameling van de mogelijke verzameling waarden aangegeven. Als we bijvoorbeeld een attribuut *leeftijd* een datatype willen geven, dan zou het standaard *Numeriek* datatype een veel te grote verzameling opleveren. In die verzameling zitten immers ook alle negatieve getallen terwijl een leeftijd niet negatief kan zijn. Verder worden leeftijden over het algemeen uitgedrukt in hele jaren, breuken zijn in de regel dan niet nodig. Het attribuut *leeftijd* krijgt dan ook een *Numeriek* datatype dat beperkt is tot niet-negatieve gehele getallen.
 

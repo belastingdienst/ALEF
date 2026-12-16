@@ -3,7 +3,7 @@
 Consistentieregels zijn regels die niet bedoeld zijn om aan een attribuut of een kenmerk een waarde te geven, maar om te controleren of de waarde van een attribuut, rol of instantie aan bepaalde criteria voldoet.
 Criteria voor consistentieregels zijn [condities](Voorwaardendeel.md). Ze worden geschreven als een verplichting met het woord "**moeten**".
 Als er niet aan de criteria wordt voldaan, dan zal een consistentieregel als resultaat *niet waar*, oftewel *inconsistent*, opleveren. Dit resultaat kan dan in andere regels gebruikt worden.
-Consistentiecontroles worden uitgevoerd op invoerwaarden en worden gebruikt voor acceptatieservices.
+Consistentiecontroles worden meestal uitgevoerd op invoerwaarden of afgeleide waarden en worden gebruikt voor acceptatieservices.
 
 Er zijn twee opties voor het opgeven van criteria waarop gecontroleerd moet worden:
 

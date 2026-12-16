@@ -32,8 +32,8 @@ Voor enkelvoudige rollen worden bepaalde lidwoorden '*de*' of '*het*' gebruikt.
 Bijvoorbeeld: `de reis van een natuurlijk persoon`
 
 Soms is het niet de bedoeling om elke instantie apart te behandelen. Als we bijvoorbeeld de gemiddelde leeftijd van de passagiers op een Vlucht willen bepalen, dan moeten we een regel maken die per instantie van vlucht in &#233;&#233;n keer de leeftijden van alle passagiers van die Vlucht verwerkt.
-Dat is een voorbeeld van een aggregratie middels een [subselectie](#aggegratie-expressies).
-Dit doen we door gebruik te maken van een [kwantificatie](#aggegratie-expressies). We gebruiken een kwantificerend woord in plaats van het woord '*zijn*' of een bepaald lidwoord.
+Dat is een voorbeeld van een aggregatie middels een [subselectie](#aggregatie-expressies).
+Dit doen we door gebruik te maken van een [kwantificatie](#aggregatie-expressies). We gebruiken een kwantificerend woord in plaats van het woord '*zijn*' of een bepaald lidwoord.
 
 ## Subselectie expressies
 
@@ -66,7 +66,7 @@ Er is &#233;&#233;n uitzondering op deze manier van formuleren.
 Als een concatenatie gebruikt wordt in een conditie met het predicaat '**is gelijk aan**', dan wordt niet '**en**', maar '**of**' gebruikt tussen de laatste twee expressies van de reeks.
 (Voorbeeld: `De luchthaven van vertrek van de vlucht is gelijk aan 'Schiphol Airport' of 'Heathrow Airport'`)
 
-## Aggegratie expressies
+## Aggregatie expressies
 
 Aggregatie expressies zijn expressies die met een meervoudige invoer een enkelvoudig resultaat opleveren.
 De volgende soorten expressies kunnen meervoudig zijn:
@@ -76,7 +76,7 @@ De volgende soorten expressies kunnen meervoudig zijn:
 3. Een [subselectie](#subselectie-expressies) is altijd meervoudig (ook in het theoretische geval dat de verzameling maar één geval bevat bij de uitvoering).
 
 In RegelSpraak bestaan een aantal vormen van aggregatie.
-Aggregraties negeren lege waarden.
+Aggregaties negeren lege waarden.
 Het resultaat is alleen leeg als er geen niet-lege waarden zijn in de verzameling.
 
 1. telling (**het aantal ... van**)
@@ -84,13 +84,13 @@ Het resultaat is alleen leeg als er geen niet-lege waarden zijn in de verzamelin
     * kan eventueel uitgebreid worden met **of 0 als die er niet zijn** om lege waarden te voorkomen
 3. minimale en maximale waarden (**minimale waarde van** / **maximale waarde van**)
 4. de eerste/laatste waarde (**de eerste van** / **de laatste van**)
-    * Dit zijn aggregraties over **datum-tijd**
+    * Dit zijn aggregaties over **datum-tijd**
     * De granulariteit van de datum-tijdexpressies moet gelijk zijn
-5. aggregratie over [dimensies](../gegevens/dimensies.md)
+5. aggregatie over [dimensies](../gegevens/dimensies.md)
 
-## Aggregratie over dimensie
+## Aggregatie over dimensie
 
 De labels van een dimensie worden gespecificeerd met een volgorde.
 Er kan dus ook een interval gespecificeerd worden met "**van ... tot**".
 De verzameling in het resultaat is dan gefilterd op dimensie.
-Op deze verzamelingen kunnen aggregratie- of concatenatie expressies toegepast worden.
+Op deze verzamelingen kunnen aggregatie- of concatenatie expressies toegepast worden.

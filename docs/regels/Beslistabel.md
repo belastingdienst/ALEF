@@ -37,7 +37,7 @@ Een beslistabel ziet er altijd zo uit:
 Hou bij gebruik van beslistabellen rekening met het volgende:
 
 * In een beslistabel kunnen alleen gelijkstellingsregels of kenmerktoekenningen gebruikt worden.
-* Voorwaarden in een beslistabel zijn altijd cumulatief: alle voorwaarden moeten waar zijn. In andere woorden: Er geldt er een EN-relatie tussen deze voorwaarden.
+* Voorwaarden in een beslistabel zijn altijd cumulatief: alle voorwaarden moeten waar zijn. In andere woorden: Er geldt een EN-relatie tussen deze voorwaarden.
 * Bij testen wordt een beslistabel getest als regelgroep: het is niet mogelijk om de losse regels (rijen) uit de beslistabel elk apart te testen zoals dat met normale regels wel kan.
 * In een beslistabel bevat de *conclusiekolom* (het *resultaatdeel*) van een gelijkstelling altijd het zinsdeel "**moet gesteld worden op**". Het is niet mogelijk om hier "**wordt berekend als**" te gebruiken.
 
@@ -46,7 +46,7 @@ Hou bij gebruik van beslistabellen rekening met het volgende:
 Standaard wordt in een conditiekolom gebruikt gemaakt van een vergelijking met "**is gelijk aan**".
 Andere [vergelijkingen](Voorwaardendeel.md/#vergelijkingen) zijn ook mogelijk. De syntax is vergelijkbaar met die voor het [voorwaardendeel](Voorwaardendeel.md/#vergelijkingen).
 Welke vergelijkingen gebruikt mogen worden is dus afhankelijk van het datatype.
-Voor vergelijkingen numerieke waarden mogen onder andere "**groter dan ...**" en "**kleiner dan**" gebruikt worden.
+Voor vergelijkingen van numerieke waarden mogen onder andere "**groter dan ...**" en "**kleiner dan**" gebruikt worden.
 
 ### Alternatieve condities in beslistabel
 

@@ -9,7 +9,7 @@ Bij het gebruik van regelversies met verschillende [perioden](../gegevens/tijdli
 ## Rekenen met datum en tijd
 
 Een datum kan bepaald worden met een gegeven datum **plus** of **min** een *tijdsduur*.
-De operatoren **plus** en **min** wijzen dan naar respectvelijk de toekomst en het verleden.
+De operatoren **plus** en **min** wijzen dan naar respectievelijk de toekomst en het verleden.
 ![Een datum afleiden uit een datum min 10 dagen.](img/Expressies_Datum1.png)
 Als er een tijdseenheid met gedefinieerde dagsoorten wordt gebruikt, dan houden de operatoren daar rekening mee.
 Bij eenheden van tijd met gedefinieerde [*dagsoorten*](../gegevens/dagsoort.md) worden deze gebruikt in de berekening.

@@ -12,9 +12,9 @@ ALEF biedt de volgende soorten expressies:
 * Tekst expressies
 * [Numerieke expressies](Rekenen_in_RegelSpraak.md)
 * [Datum-tijd expressies](Expressies_Datum.md)
-* [Onderwerpexpressies](Expressies_Selectie.md)
+* [Onderwerp expressies](Expressies_Selectie.md)
 * [Subselectie expressies](Expressies_Selectie.md)
-* [Aggregratie expressies](Expressies_Selectie.md)
+* [Aggregatie expressies](Expressies_Selectie.md)
 * [Concatenatie expressies](Expressies_Selectie.md)
 
 ## Literal Expressies
@@ -42,8 +42,8 @@ Attributen in een reeks van teksten en waarden worden in dat geval omringd door 
 In een expressie kunnen attributen, parameters of kenmerken gebruikt worden die [tijdsafhankelijk](../gegevens/tijdlijn.md) zijn.
 Dit zijn attributen, parameters en kenmerken die in de tijd verschillende waarden kunnen hebben.
 De meeste expressies die hierboven zijn genoemd kunnen wel of niet tijdsafhankelijk zijn.
-Als dit wel het geval is, dan is het resultaat van de expressie afhankelijk van de gespecificeerde periode. De enige uitzondering is een specifieke tijdsafhankelijke aggegratie.
-Punten op een tijdlijn waarop de waarde kan veranderen wordt een *knip* genoemd.
+Als dit wel het geval is, dan is het resultaat van de expressie afhankelijk van de gespecificeerde tijdlijn. De enige uitzondering is een specifieke tijdsafhankelijke aggregatie.
+Punten op een tijdlijn waarop de waarde kan veranderen worden een *knip* genoemd.
 Dit zijn geen velden die ingevuld moeten worden in RegelSpraak, maar een concept waarmee gevisualiseerd wordt hoe de uitkomst van tijdsafhankelijke expressies verandert met de tijd.
 De [tijdlijn](../gegevens/tijdlijn.md) van het resultaat kan geen tijdlijn met een waarde per maand zijn als de waarden in de expressie knips op een tijdlijn van dagen bevatten.
 Merk dus op dat de granulariteit van perioden behorende bij (het resultaat van) een tijdsafhankelijke expressie afhangt van de invoerwaarden.
@@ -83,8 +83,8 @@ Het is mogelijk om aan de expressie een tijdafhankelijke conditie toe te voegen.
 Met een tijdsafhankelijke conditie worden voor het resultaat van de expressie uitsluitend waarden gebruikt die van toepassing zijn in de periode zoals gespecificeerd.
 
 N.B. De conditie heeft in dit geval alleen betrekking op de expressie en is geen onderdeel van het [voorwaardendeel](Voorwaardendeel.md) van de regel.
-De regel wordt overzichtelijker door de conditie die bij de aggegratie hoort in haakjes te plaatsen. Dan wordt deze makkelijker te onderscheiden van de conditie in het voorwaardendeel van de regel (indien van toepassing).
-Voor meer uitleg over aggegraties en condities, zie ['Selectie expressies'](Expressies_Selectie.md)
+De regel wordt overzichtelijker door de conditie die bij de aggregatie hoort in haakjes te plaatsen. Dan wordt deze makkelijker te onderscheiden van de conditie in het voorwaardendeel van de regel (indien van toepassing).
+Voor meer uitleg over aggregaties en condities, zie ['Selectie expressies'](Expressies_Selectie.md)
 
 ### Perioden in expressies
 

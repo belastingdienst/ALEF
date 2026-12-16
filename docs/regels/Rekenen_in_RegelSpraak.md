@@ -9,7 +9,7 @@ RegelSpraak hanteert deze volgorde bij het uitvoeren van een numerieke berekenin
 3. En tenslotte optellen (expressie "**plus**") en aftrekken (expressies "**min**" en "**verminderd met**"), met als kanttekening dat bij gelijke prioriteit eerst de linker operatie wordt uitgevoerd.
 
 Tevens kan gebruik worden gemaakt van haakjes `(` en `)` om operaties voor alle andere uit te laten voeren.
-Wederom worden de meest linkse haakjes opnieuw uitgevoerd.
+Wederom worden de meest linkse haakjes als eerste uitgevoerd.
 
 ## Representatie en precisie
 
