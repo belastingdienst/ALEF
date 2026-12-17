@@ -14,8 +14,8 @@
     <import index="4slc" ref="r:eb302fb9-cf89-4fbc-90a9-b2886bf05a4d(rapporten.structure)" />
     <import index="f6cw" ref="r:57bbe3fc-bd7c-495c-b829-0fc2a7cfe592(bronspraak.structure)" />
     <import index="tpfo" ref="r:00000000-0000-4000-0000-011c89590518(jetbrains.mps.baseLanguage.regexp.structure)" />
+    <import index="rzok" ref="r:a8fb563d-47c7-4600-a897-619c6d2de4c5(contexts.structure)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
-    <import index="rzok" ref="r:a8fb563d-47c7-4600-a897-619c6d2de4c5(contexts.structure)" implicit="true" />
     <import index="jwpy" ref="r:c0a1951e-ae53-4a58-911d-ce823dfaf0a2(besturingspraak.structure)" implicit="true" />
   </imports>
   <registry>
@@ -25,6 +25,10 @@
       </concept>
     </language>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
+      <concept id="1224240836180" name="jetbrains.mps.lang.structure.structure.DeprecatedNodeAnnotation" flags="ig" index="asaX9">
+        <property id="1225118929411" name="build" index="YLPcu" />
+        <property id="1225118933224" name="comment" index="YLQ7P" />
+      </concept>
       <concept id="3348158742936976480" name="jetbrains.mps.lang.structure.structure.EnumerationMemberDeclaration" flags="ng" index="25R33">
         <property id="1421157252384165432" name="memberId" index="3tVfz5" />
         <property id="672037151186491528" name="presentation" index="1L1pqM" />
@@ -175,6 +179,9 @@
       <property role="TrG5h" value="enableValidation" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="PrWs8" id="1kY8nd1VBDz" role="PzmwI">
+      <ref role="PrY4T" node="1kY8nd1Vnem" resolve="IMappingContext" />
+    </node>
     <node concept="PrWs8" id="6Ylaq4ftfUo" role="PzmwI">
       <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
     </node>
@@ -255,7 +262,6 @@
   <node concept="1TIwiD" id="1ikyrmjHd1d">
     <property role="EcuMT" value="1482961590271922253" />
     <property role="TrG5h" value="BerichtType" />
-    <property role="19KtqR" value="true" />
     <property role="R5$K7" value="true" />
     <property role="R5$K2" value="false" />
     <property role="3GE5qa" value="berichttype" />
@@ -264,6 +270,9 @@
       <property role="IQ2ns" value="2657656834086768020" />
       <property role="20kJfa" value="object" />
       <ref role="20lvS9" to="3ic2:$infi2rtPg" resolve="ObjectType" />
+    </node>
+    <node concept="PrWs8" id="1$53X1IYqV9" role="PzmwI">
+      <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
     </node>
     <node concept="PrWs8" id="76ic8nBJSj8" role="PzmwI">
       <ref role="PrY4T" node="76ic8nBJn7u" resolve="IBerichtType" />
@@ -320,7 +329,6 @@
     <property role="EcuMT" value="1482961590271922255" />
     <property role="TrG5h" value="Uitvoerberichtmapping" />
     <property role="3GE5qa" value="berichttype.uitvoer" />
-    <property role="19KtqR" value="true" />
     <property role="34LRSv" value="Uitvoerberichtmapping" />
     <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
     <node concept="1TJgyj" id="1ikyrmjHfpV" role="1TKVEi">
@@ -338,7 +346,6 @@
     <property role="EcuMT" value="1482961590271922254" />
     <property role="TrG5h" value="Invoerberichtmapping" />
     <property role="3GE5qa" value="berichttype.invoer" />
-    <property role="19KtqR" value="true" />
     <property role="34LRSv" value="Invoerberichtmapping" />
     <ref role="1TJDcQ" node="1ikyrmjHd1d" resolve="BerichtType" />
     <node concept="1TJgyj" id="1ikyrmjHfpR" role="1TKVEi">
@@ -526,7 +533,6 @@
     <property role="EcuMT" value="7010317595068409989" />
     <property role="3GE5qa" value="mapping.enum" />
     <property role="TrG5h" value="Enumeratiemapping" />
-    <property role="19KtqR" value="true" />
     <property role="34LRSv" value="Enumeratiemapping" />
     <ref role="1TJDcQ" node="30CduGMXAdx" resolve="BerichtDatatypeDefinitie" />
     <node concept="1TJgyj" id="659DFnwIqGY" role="1TKVEi">
@@ -606,6 +612,9 @@
     <property role="3GE5qa" value="mapping.enum" />
     <property role="TrG5h" value="MappedEnumTypeRef" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="asaX9" id="7Xm4DpR01" role="lGtFl">
+      <property role="YLQ7P" value="Alleen nog voor MappingContextMigration: een enumeratiemapping staat zelf in de mappingcontext, net als andere datatypemappings" />
+    </node>
     <node concept="1TJgyj" id="659DFnwLYYc" role="1TKVEi">
       <property role="IQ2ns" value="7010317595069378444" />
       <property role="20kJfa" value="datatype" />
@@ -664,6 +673,9 @@
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="datatype" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="1$53X1IYqB6" role="PzmwI">
+      <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
+    </node>
     <node concept="PrWs8" id="4_w_EeG7q5W" role="PzmwI">
       <ref role="PrY4T" node="4_w_EeG7oGW" resolve="BerichtTypeDefinitie" />
     </node>
@@ -1382,11 +1394,6 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" to="3ic2:$infi2t7IM" resolve="Kenmerk" />
     </node>
-    <node concept="1TJgyj" id="6OISXMHQR$y" role="1TKVEi">
-      <property role="IQ2ns" value="7867476136011987234" />
-      <property role="20kJfa" value="lijst" />
-      <ref role="20lvS9" node="6OISXMHQR$s" resolve="Lijst" />
-    </node>
     <node concept="1TJgyi" id="192FwRWFKmt" role="1TKVEl">
       <property role="IQ2nx" value="1315805416242742685" />
       <property role="TrG5h" value="substringType" />
@@ -1410,6 +1417,11 @@
     </node>
     <node concept="PrWs8" id="5HvJt3oLnSM" role="PzmwI">
       <ref role="PrY4T" to="m234:1qb136ire2h" resolve="ConditieActie" />
+    </node>
+    <node concept="1TJgyj" id="6OISXMHQR$y" role="1TKVEi">
+      <property role="IQ2ns" value="7867476136011987234" />
+      <property role="20kJfa" value="lijst" />
+      <ref role="20lvS9" node="6OISXMHQR$s" resolve="Lijst" />
     </node>
     <node concept="1TJgyj" id="6OISXMFYxby" role="1TKVEi">
       <property role="IQ2ns" value="7867476135980438242" />
@@ -1469,6 +1481,9 @@
     <property role="EcuMT" value="5228537127981399611" />
     <property role="3GE5qa" value="mapping" />
     <property role="TrG5h" value="IMapping" />
+    <node concept="PrWs8" id="1$53X1IYqoL" role="PrDN$">
+      <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
+    </node>
   </node>
   <node concept="1TIwiD" id="4_w_EeF44xz">
     <property role="EcuMT" value="5287391592226768995" />
@@ -1591,6 +1606,42 @@
       <ref role="PrY4T" to="3ic2:2k62pTb3lQI" resolve="Typed" />
     </node>
   </node>
+  <node concept="PlHQZ" id="1kY8nd1Vnem">
+    <property role="EcuMT" value="1530697702263583638" />
+    <property role="TrG5h" value="IMappingContext" />
+  </node>
+  <node concept="1TIwiD" id="1$53X1IYjvj">
+    <property role="EcuMT" value="1802864613721192403" />
+    <property role="TrG5h" value="MappingContext" />
+    <property role="19KtqR" value="true" />
+    <ref role="1TJDcQ" to="rzok:xwHwt_YZi2" resolve="Context" />
+    <node concept="PrWs8" id="1$53X1IYjQc" role="PzmwI">
+      <ref role="PrY4T" node="1kY8nd1Vnem" resolve="IMappingContext" />
+    </node>
+    <node concept="1QGGSu" id="1$53X1IYjQe" role="rwd14">
+      <property role="1iqoE4" value="${module}/icons/MappingContext.png" />
+    </node>
+    <node concept="1TJgyi" id="3kQU8h_zE$T" role="1TKVEl">
+      <property role="IQ2nx" value="474892077338708239" />
+      <property role="TrG5h" value="useTimezoneOffsetInOutput" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="3cqSp0E8XNN" role="1TKVEl">
+      <property role="IQ2nx" value="3682503654627335411" />
+      <property role="TrG5h" value="useKeyValuePairs" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6OISXMHQR$t">
+    <property role="EcuMT" value="7867476136011987229" />
+    <property role="TrG5h" value="LijstElement" />
+    <property role="3GE5qa" value="berichttype.invoer" />
+    <property role="34LRSv" value="element van lijst" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="6OISXMHX5CC" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+  </node>
   <node concept="1TIwiD" id="6OISXMHQR$s">
     <property role="EcuMT" value="7867476136011987228" />
     <property role="TrG5h" value="Lijst" />
@@ -1628,14 +1679,34 @@
       <property role="1iqoE4" value="${module}/icons/Lijst.svg" />
     </node>
   </node>
-  <node concept="1TIwiD" id="6OISXMHQR$t">
-    <property role="EcuMT" value="7867476136011987229" />
-    <property role="TrG5h" value="LijstElement" />
-    <property role="3GE5qa" value="berichttype.invoer" />
-    <property role="34LRSv" value="element van lijst" />
+  <node concept="1TIwiD" id="6h58LD171vf">
+    <property role="EcuMT" value="7225219772854310863" />
+    <property role="TrG5h" value="MappingSectie" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="PrWs8" id="6OISXMHX5CC" role="PzmwI">
-      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    <node concept="PrWs8" id="6h58LD17zpN" role="PzmwI">
+      <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
+    </node>
+    <node concept="1TJgyj" id="6h58LD17zqS" role="1TKVEi">
+      <property role="IQ2ns" value="7225219772854449848" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="mappings" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="4yfvH3whrSV" resolve="IMapping" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="RPQxCbyltf">
+    <property role="EcuMT" value="3820307713892736437" />
+    <property role="TrG5h" value="DataTypeSectie" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="RPQxCbyltg" role="PzmwI">
+      <ref role="PrY4T" to="rzok:xwHwt_YZi5" resolve="ContextInhoud" />
+    </node>
+    <node concept="1TJgyj" id="RPQxCbylth" role="1TKVEi">
+      <property role="IQ2ns" value="3205519913621500193" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="datatypes" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <ref role="20lvS9" node="30CduGMXAdx" resolve="BerichtDatatypeDefinitie" />
     </node>
   </node>
 </model>

@@ -4564,8 +4564,8 @@
                   <ref role="37wK5l" to="txb8:2a2AOY7ibut" resolve="service" />
                 </node>
               </node>
-              <node concept="3TrcHB" id="434jO4_8oi1" role="2OqNvi">
-                <ref role="3TsBF5" to="ku5w:3$A$WZJEGfM" resolve="gebruikKeyValuePair" />
+              <node concept="2qgKlT" id="3cqSp0E8XOq" role="2OqNvi">
+                <ref role="37wK5l" to="txb8:3cqSp0E8XO7" resolve="usesKeyValuePairs" />
               </node>
             </node>
             <node concept="2OqwBi" id="434jO4_8oSM" role="3uHU7w">
