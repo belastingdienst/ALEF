@@ -312,7 +312,7 @@
       </node>
       <node concept="2bv6ZS" id="4O2qdTt_we2" role="2bv01j">
         <property role="16Ztxt" value="true" />
-        <property role="TrG5h" value="heel grote getal afgerond op 100-tallen " />
+        <property role="TrG5h" value="heel grote getal afgerond op 100-tallen" />
         <node concept="1EDDeX" id="4O2qdTt_wpZ" role="1EDDcc">
           <property role="3GST$d" value="0" />
         </node>
@@ -643,7 +643,7 @@
           <node concept="2boe1X" id="TqWqs9bXO5" role="1wO7i6">
             <node concept="3_mHL5" id="TqWqs9bXO6" role="2bokzF">
               <node concept="c2t0s" id="TqWqs9bYCR" role="eaaoM">
-                <ref role="Qu8KH" node="4O2qdTt_we2" resolve="heel grote getal afgerond op 100-tallen " />
+                <ref role="Qu8KH" node="4O2qdTt_we2" resolve="heel grote getal afgerond op 100-tallen" />
               </node>
               <node concept="3_kdyS" id="TqWqs9bXO8" role="pQQuc">
                 <ref role="Qu8KH" node="4O2qdTt_vew" resolve="voorbeeld zonder eenheid" />
@@ -1261,7 +1261,7 @@
         <ref role="3teO_M" node="4O2qdTtBfef" resolve="ot" />
         <node concept="3mzBic" id="4O2qdTtBgeM" role="4Ohbj">
           <property role="V2jGk" value="-1" />
-          <ref role="10Xmnc" node="4O2qdTt_we2" resolve="heel grote getal afgerond op 100-tallen " />
+          <ref role="10Xmnc" node="4O2qdTt_we2" resolve="heel grote getal afgerond op 100-tallen" />
           <node concept="1EQTEq" id="4O2qdTtBgeS" role="3mzBi6">
             <property role="3e6Tb2" value="1234600" />
           </node>

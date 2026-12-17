@@ -413,13 +413,13 @@
             <property role="TrG5h" value="rootIn-1" />
             <ref role="4OhPH" to="j0gx:aKNFBIB5e7" resolve="root" />
             <node concept="3_ceKt" id="4MAJwhT1KR2" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5eh" resolve=" naam" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5eh" resolve="naam" />
               <node concept="2JwNib" id="4MAJwhT1KR3" role="3_ceKu">
                 <property role="2JwNin" value="A" />
               </node>
             </node>
             <node concept="3_ceKt" id="4MAJwhT1KR4" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5e$" resolve=" waarde" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5e$" resolve="waarde" />
               <node concept="1EQTEq" id="4MAJwhT1KR5" role="3_ceKu">
                 <property role="3e6Tb2" value="0" />
               </node>
@@ -443,13 +443,13 @@
             <property role="TrG5h" value="rolB-1-1" />
             <ref role="4OhPH" to="j0gx:aKNFBIB5gQ" resolve="A" />
             <node concept="3_ceKt" id="4MAJwhT1KRc" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5gR" resolve=" naam" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5gR" resolve="naam" />
               <node concept="2JwNib" id="4MAJwhT1KRd" role="3_ceKu">
                 <property role="2JwNin" value="rolB" />
               </node>
             </node>
             <node concept="3_ceKt" id="4MAJwhT1KRe" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5gT" resolve=" waarde" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5gT" resolve="waarde" />
               <node concept="1EQTEq" id="4MAJwhT1KRf" role="3_ceKu">
                 <property role="3e6Tb2" value="100" />
               </node>
@@ -514,13 +514,13 @@
             <property role="TrG5h" value="rootIn-1" />
             <ref role="4OhPH" to="j0gx:aKNFBIB5e7" resolve="root" />
             <node concept="3_ceKt" id="4MAJwhT1M4y" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5eh" resolve=" naam" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5eh" resolve="naam" />
               <node concept="2JwNib" id="4MAJwhT1M4z" role="3_ceKu">
                 <property role="2JwNin" value="A" />
               </node>
             </node>
             <node concept="3_ceKt" id="4MAJwhT1M4$" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5e$" resolve=" waarde" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5e$" resolve="waarde" />
               <node concept="1EQTEq" id="4MAJwhT1M4_" role="3_ceKu">
                 <property role="3e6Tb2" value="0" />
               </node>
@@ -547,13 +547,13 @@
             <property role="TrG5h" value="rolB-1-1" />
             <ref role="4OhPH" to="j0gx:aKNFBIB5gQ" resolve="A" />
             <node concept="3_ceKt" id="4MAJwhT1M4H" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5gR" resolve=" naam" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5gR" resolve="naam" />
               <node concept="2JwNib" id="4MAJwhT1WfR" role="3_ceKu">
                 <property role="2JwNin" value="rolB1" />
               </node>
             </node>
             <node concept="3_ceKt" id="4MAJwhT1M4I" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5gT" resolve=" waarde" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5gT" resolve="waarde" />
               <node concept="1EQTEq" id="4MAJwhT1M4J" role="3_ceKu">
                 <property role="3e6Tb2" value="100" />
               </node>
@@ -577,13 +577,13 @@
             <property role="TrG5h" value="child-1-1-1" />
             <ref role="4OhPH" to="j0gx:aKNFBIB5gQ" resolve="A" />
             <node concept="3_ceKt" id="4MAJwhT1M4P" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5gR" resolve=" naam" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5gR" resolve="naam" />
               <node concept="2JwNib" id="4MAJwhT1M4Q" role="3_ceKu">
                 <property role="2JwNin" value="rolB2" />
               </node>
             </node>
             <node concept="3_ceKt" id="4MAJwhT1M4R" role="4OhPJ">
-              <ref role="3_ceKs" to="j0gx:aKNFBIB5gT" resolve=" waarde" />
+              <ref role="3_ceKs" to="j0gx:aKNFBIB5gT" resolve="waarde" />
               <node concept="1EQTEq" id="4MAJwhT1M4S" role="3_ceKu">
                 <property role="3e6Tb2" value="200" />
               </node>
