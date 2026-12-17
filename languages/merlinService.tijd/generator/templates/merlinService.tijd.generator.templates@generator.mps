@@ -49,9 +49,6 @@
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
-      <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
-        <child id="1081516765348" name="expression" index="3fr31v" />
-      </concept>
       <concept id="4836112446988635817" name="jetbrains.mps.baseLanguage.structure.UndefinedType" flags="in" index="2jxLKc" />
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
         <child id="1197027771414" name="operand" index="2Oq$k0" />
@@ -87,6 +84,9 @@
       </concept>
       <concept id="1068581242878" name="jetbrains.mps.baseLanguage.structure.ReturnStatement" flags="nn" index="3cpWs6">
         <child id="1068581517676" name="expression" index="3cqZAk" />
+      </concept>
+      <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
+        <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
@@ -486,28 +486,28 @@
             <node concept="3zFVjK" id="1$53X1xnCv5" role="3zH0cK">
               <node concept="3clFbS" id="1$53X1xnCv6" role="2VODD2">
                 <node concept="3clFbF" id="1$53X1xnCv7" role="3cqZAp">
-                  <node concept="3fqX7Q" id="1$53X1xnNt7Q" role="3clFbG">
-                  <node concept="2OqwBi" id="1$53X1xnCv8" role="3fr31v">
-                    <node concept="2OqwBi" id="1$53X1xnCv9" role="2Oq$k0">
-                      <node concept="2OqwBi" id="1$53X1xnCva" role="2Oq$k0">
-                        <node concept="2OqwBi" id="1$53X1xnCvb" role="2Oq$k0">
-                          <node concept="30H73N" id="1$53X1xnCvd" role="2Oq$k0" />
-                          <node concept="3TrEf2" id="1$53X1xnCvf" role="2OqNvi">
-                            <ref role="3Tt5mk" to="mpcu:4yfvH3wuwQ2" resolve="extern" />
+                  <node concept="3fqX7Q" id="453X1xnNt7Q" role="3clFbG">
+                    <node concept="2OqwBi" id="1$53X1xnCv8" role="3fr31v">
+                      <node concept="2OqwBi" id="1$53X1xnCv9" role="2Oq$k0">
+                        <node concept="2OqwBi" id="1$53X1xnCva" role="2Oq$k0">
+                          <node concept="2OqwBi" id="1$53X1xnCvb" role="2Oq$k0">
+                            <node concept="30H73N" id="1$53X1xnCvd" role="2Oq$k0" />
+                            <node concept="3TrEf2" id="1$53X1xnCvf" role="2OqNvi">
+                              <ref role="3Tt5mk" to="mpcu:4yfvH3wuwQ2" resolve="extern" />
+                            </node>
+                          </node>
+                          <node concept="3TrEf2" id="1$53X1xnCvg" role="2OqNvi">
+                            <ref role="3Tt5mk" to="mpcu:4yfvH3wuwPZ" resolve="datumType" />
                           </node>
                         </node>
-                        <node concept="3TrEf2" id="1$53X1xnCvg" role="2OqNvi">
-                          <ref role="3Tt5mk" to="mpcu:4yfvH3wuwPZ" resolve="datumType" />
+                        <node concept="2qgKlT" id="1$53X1xnCvh" role="2OqNvi">
+                          <ref role="37wK5l" to="txb8:3bLHA7k3ZuT" resolve="base" />
                         </node>
                       </node>
-                      <node concept="2qgKlT" id="1$53X1xnCvh" role="2OqNvi">
-                        <ref role="37wK5l" to="txb8:3bLHA7k3ZuT" resolve="base" />
+                      <node concept="2qgKlT" id="1$53X1xnCvi" role="2OqNvi">
+                        <ref role="37wK5l" to="txb8:2NLb_hp$zzw" resolve="isInteger" />
                       </node>
                     </node>
-                    <node concept="2qgKlT" id="1$53X1xnCvi" role="2OqNvi">
-                      <ref role="37wK5l" to="txb8:2NLb_hp$zzw" resolve="isInteger" />
-                    </node>
-                  </node>
                   </node>
                 </node>
               </node>
