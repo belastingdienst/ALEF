@@ -10,6 +10,7 @@
     <use id="299845ab-8a41-470d-b76f-9736f9b49925" name="regelspraak.tijd" version="7" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation" version="5" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
   </languages>
   <imports>
     <import index="jnh5" ref="r:4d7d06af-05bc-48e3-8d29-0d1e5899c7cb(gegevensspraak.tijd.typesystem)" />
@@ -47,6 +48,9 @@
         <reference id="1210674534086" name="declaration" index="3xOPvv" />
       </concept>
       <concept id="1225978065297" name="jetbrains.mps.lang.test.structure.SimpleNodeTest" flags="ng" index="1LZb2c" />
+    </language>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="4836112446988635817" name="jetbrains.mps.baseLanguage.structure.UndefinedType" flags="in" index="2jxLKc" />
@@ -204,7 +208,6 @@
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="4693937538533521280" name="jetbrains.mps.lang.smodel.structure.OfConceptOperation" flags="ng" index="v3k3i">
         <child id="4693937538533538124" name="requestedConcept" index="v3oSu" />
       </concept>
@@ -274,7 +277,7 @@
               <node concept="3xONca" id="1HayUWlKL24" role="2Oq$k0">
                 <ref role="3xOPvv" node="6WJUjKuqOr" resolve="te" />
               </node>
-              <node concept="2qgKlT" id="1HayUWlKL1r" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4ijj" role="2OqNvi">
                 <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
               </node>
             </node>
@@ -362,7 +365,7 @@
                   <node concept="37vLTw" id="7HdA5O608O6" role="2Oq$k0">
                     <ref role="3cqZAo" node="1HayUWlKVY5" resolve="tijdsdimensie" />
                   </node>
-                  <node concept="2qgKlT" id="7HdA5O608O7" role="2OqNvi">
+                  <node concept="3zqWPK" id="4vv64AA4ijl" role="2OqNvi">
                     <ref role="37wK5l" to="3ph8:JN8gpVbNdl" resolve="tijdlijn" />
                   </node>
                 </node>

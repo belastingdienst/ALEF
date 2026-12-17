@@ -5,6 +5,7 @@
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f21369f7-7e7f-4a03-a372-565160d29d2b" name="merlinBaseExt" version="0" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
   </languages>
   <imports>
     <import index="r5ou" ref="r:5996bf5b-98f6-4a29-9d5a-0fa0f4da745c(merlinBaseExt.structure)" />
@@ -29,6 +30,9 @@
         <reference id="1210674534086" name="declaration" index="3xOPvv" />
       </concept>
       <concept id="1225978065297" name="jetbrains.mps.lang.test.structure.SimpleNodeTest" flags="ng" index="1LZb2c" />
+    </language>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
@@ -99,7 +103,6 @@
       <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1171305280644" name="jetbrains.mps.lang.smodel.structure.Node_GetDescendantsOperation" flags="nn" index="2Rf3mk" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
         <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
@@ -151,7 +154,7 @@
               </node>
               <node concept="2Kt2Hk" id="4x17N9gRSwk" role="2OqNvi" />
             </node>
-            <node concept="2qgKlT" id="4x17N9gRTxB" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4jfi" role="2OqNvi">
               <ref role="37wK5l" to="dr8r:5_kzpqZ3Fxb" resolve="rewriteToLegalBaseLanguage" />
             </node>
           </node>
@@ -292,7 +295,7 @@
               </node>
               <node concept="2Kt2Hk" id="4x17N9gXj3c" role="2OqNvi" />
             </node>
-            <node concept="2qgKlT" id="4x17N9gXj3d" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4jfk" role="2OqNvi">
               <ref role="37wK5l" to="dr8r:5_kzpqZ3Fxb" resolve="rewriteToLegalBaseLanguage" />
             </node>
           </node>

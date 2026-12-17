@@ -4,7 +4,8 @@
   <languages>
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <devkit ref="a2eb3a43-fcc2-4200-80dc-c60110c4862d(jetbrains.mps.devkit.templates)" />
   </languages>
   <imports>
@@ -18,6 +19,9 @@
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" implicit="true" />
   </imports>
   <registry>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
+    </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1080223426719" name="jetbrains.mps.baseLanguage.structure.OrExpression" flags="nn" index="22lmx$" />
       <concept id="1082485599095" name="jetbrains.mps.baseLanguage.structure.BlockStatement" flags="nn" index="9aQIb">
@@ -145,22 +149,15 @@
       <concept id="1146644641414" name="jetbrains.mps.baseLanguage.structure.ProtectedVisibility" flags="nn" index="3Tmbuc" />
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
       <concept id="1883223317721008708" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfStatement" flags="nn" index="Jncv_">
         <reference id="1883223317721008712" name="nodeConcept" index="JncvD" />
@@ -186,6 +183,14 @@
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
@@ -860,54 +865,321 @@
       <ref role="3uigEE" to="dt2v:6YMJgI7i_8I" resolve="AbstractNodeRenderer" />
     </node>
     <node concept="3UR2Jj" id="13E6rLG8TbY" role="lGtFl">
-      <node concept="TZ5HA" id="13E6rLG8TbZ" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG8Tc0" role="1dT_Ay">
-          <property role="1dT_AB" value="JsonRegelRenderer rendert een concrete syntax-boom voor regelspraak als een template-string" />
+      <node concept="1PaTwC" id="4vv64AA4ttO" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4ttP" role="1PaTwD">
+          <property role="3oM_SC" value="JsonRegelRenderer" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttQ" role="1PaTwD">
+          <property role="3oM_SC" value="rendert" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttR" role="1PaTwD">
+          <property role="3oM_SC" value="een" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttS" role="1PaTwD">
+          <property role="3oM_SC" value="concrete" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttT" role="1PaTwD">
+          <property role="3oM_SC" value="syntax-boom" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttU" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttV" role="1PaTwD">
+          <property role="3oM_SC" value="regelspraak" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttW" role="1PaTwD">
+          <property role="3oM_SC" value="als" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttX" role="1PaTwD">
+          <property role="3oM_SC" value="een" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ttY" role="1PaTwD">
+          <property role="3oM_SC" value="template-string" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG8V5U" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG8V5V" role="1dT_Ay">
-          <property role="1dT_AB" value="met geïndexeerde markers ({ {t0:...}}, { {o1:...}}) voor referenties en traceerbare onderdelen. " />
+      <node concept="1PaTwC" id="4vv64AA4ttZ" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tu0" role="1PaTwD">
+          <property role="3oM_SC" value="met" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu1" role="1PaTwD">
+          <property role="3oM_SC" value="geïndexeerde" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu2" role="1PaTwD">
+          <property role="3oM_SC" value="markers" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu3" role="1PaTwD">
+          <property role="3oM_SC" value="({" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu4" role="1PaTwD">
+          <property role="3oM_SC" value="{t0:...}}," />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu5" role="1PaTwD">
+          <property role="3oM_SC" value="{" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu6" role="1PaTwD">
+          <property role="3oM_SC" value="{o1:...}})" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu7" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu8" role="1PaTwD">
+          <property role="3oM_SC" value="referenties" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu9" role="1PaTwD">
+          <property role="3oM_SC" value="en" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tua" role="1PaTwD">
+          <property role="3oM_SC" value="traceerbare" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tub" role="1PaTwD">
+          <property role="3oM_SC" value="onderdelen." />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG8ZYA" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG8ZYB" role="1dT_Ay">
-          <property role="1dT_AB" value="" />
+      <node concept="1PaTwC" id="4vv64AA4tuc" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tud" role="1PaTwD">
+          <property role="3oM_SC" value="" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG90lO" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG90lP" role="1dT_Ay">
-          <property role="1dT_AB" value="De renderer produceert drie &quot;outputs&quot; (één renderer als output met twee properties):" />
+      <node concept="1PaTwC" id="4vv64AA4tue" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tuf" role="1PaTwD">
+          <property role="3oM_SC" value="De" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tug" role="1PaTwD">
+          <property role="3oM_SC" value="renderer" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuh" role="1PaTwD">
+          <property role="3oM_SC" value="produceert" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tui" role="1PaTwD">
+          <property role="3oM_SC" value="drie" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuj" role="1PaTwD">
+          <property role="3oM_SC" value="&quot;outputs&quot;" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuk" role="1PaTwD">
+          <property role="3oM_SC" value="(één" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tul" role="1PaTwD">
+          <property role="3oM_SC" value="renderer" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tum" role="1PaTwD">
+          <property role="3oM_SC" value="als" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tun" role="1PaTwD">
+          <property role="3oM_SC" value="output" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuo" role="1PaTwD">
+          <property role="3oM_SC" value="met" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tup" role="1PaTwD">
+          <property role="3oM_SC" value="twee" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuq" role="1PaTwD">
+          <property role="3oM_SC" value="properties):" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG9330" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG9331" role="1dT_Ay">
-          <property role="1dT_AB" value="- een template-string waarin referenties en origins zijn gemarkeerd" />
+      <node concept="1PaTwC" id="4vv64AA4tur" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tus" role="1PaTwD">
+          <property role="3oM_SC" value="-" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tut" role="1PaTwD">
+          <property role="3oM_SC" value="een" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuu" role="1PaTwD">
+          <property role="3oM_SC" value="template-string" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuv" role="1PaTwD">
+          <property role="3oM_SC" value="waarin" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuw" role="1PaTwD">
+          <property role="3oM_SC" value="referenties" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tux" role="1PaTwD">
+          <property role="3oM_SC" value="en" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuy" role="1PaTwD">
+          <property role="3oM_SC" value="origins" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuz" role="1PaTwD">
+          <property role="3oM_SC" value="zijn" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tu$" role="1PaTwD">
+          <property role="3oM_SC" value="gemarkeerd" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG90H2" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG90H3" role="1dT_Ay">
-          <property role="1dT_AB" value="- een targetMap die target-nodes koppelt aan t-index, voor verwijzing naar andere elementen " />
+      <node concept="1PaTwC" id="4vv64AA4tu_" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tuA" role="1PaTwD">
+          <property role="3oM_SC" value="-" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuB" role="1PaTwD">
+          <property role="3oM_SC" value="een" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuC" role="1PaTwD">
+          <property role="3oM_SC" value="targetMap" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuD" role="1PaTwD">
+          <property role="3oM_SC" value="die" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuE" role="1PaTwD">
+          <property role="3oM_SC" value="target-nodes" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuF" role="1PaTwD">
+          <property role="3oM_SC" value="koppelt" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuG" role="1PaTwD">
+          <property role="3oM_SC" value="aan" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuH" role="1PaTwD">
+          <property role="3oM_SC" value="t-index," />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuI" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuJ" role="1PaTwD">
+          <property role="3oM_SC" value="verwijzing" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuK" role="1PaTwD">
+          <property role="3oM_SC" value="naar" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuL" role="1PaTwD">
+          <property role="3oM_SC" value="andere" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuM" role="1PaTwD">
+          <property role="3oM_SC" value="elementen" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG91ru" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG91rv" role="1dT_Ay">
-          <property role="1dT_AB" value="- een origineMap die origin-nodes koppelt aan o-index, om naartoe te kunnen verwijzen (bijv. in execution tracing" />
+      <node concept="1PaTwC" id="4vv64AA4tuN" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tuO" role="1PaTwD">
+          <property role="3oM_SC" value="-" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuP" role="1PaTwD">
+          <property role="3oM_SC" value="een" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuQ" role="1PaTwD">
+          <property role="3oM_SC" value="origineMap" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuR" role="1PaTwD">
+          <property role="3oM_SC" value="die" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuS" role="1PaTwD">
+          <property role="3oM_SC" value="origin-nodes" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuT" role="1PaTwD">
+          <property role="3oM_SC" value="koppelt" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuU" role="1PaTwD">
+          <property role="3oM_SC" value="aan" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuV" role="1PaTwD">
+          <property role="3oM_SC" value="o-index," />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuW" role="1PaTwD">
+          <property role="3oM_SC" value="om" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuX" role="1PaTwD">
+          <property role="3oM_SC" value="naartoe" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuY" role="1PaTwD">
+          <property role="3oM_SC" value="te" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tuZ" role="1PaTwD">
+          <property role="3oM_SC" value="kunnen" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv0" role="1PaTwD">
+          <property role="3oM_SC" value="verwijzen" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv1" role="1PaTwD">
+          <property role="3oM_SC" value="(bijv." />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv2" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv3" role="1PaTwD">
+          <property role="3oM_SC" value="execution" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv4" role="1PaTwD">
+          <property role="3oM_SC" value="tracing" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG91MG" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG91MH" role="1dT_Ay">
-          <property role="1dT_AB" value="" />
+      <node concept="1PaTwC" id="4vv64AA4tv5" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tv6" role="1PaTwD">
+          <property role="3oM_SC" value="" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG929U" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG929V" role="1dT_Ay">
-          <property role="1dT_AB" value="Deze renderer wordt gebruikt door de JSON-generator voor Regel-representaties, waar de marker-indices" />
+      <node concept="1PaTwC" id="4vv64AA4tv7" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tv8" role="1PaTwD">
+          <property role="3oM_SC" value="Deze" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv9" role="1PaTwD">
+          <property role="3oM_SC" value="renderer" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tva" role="1PaTwD">
+          <property role="3oM_SC" value="wordt" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvb" role="1PaTwD">
+          <property role="3oM_SC" value="gebruikt" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvc" role="1PaTwD">
+          <property role="3oM_SC" value="door" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvd" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tve" role="1PaTwD">
+          <property role="3oM_SC" value="JSON-generator" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvf" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvg" role="1PaTwD">
+          <property role="3oM_SC" value="Regel-representaties," />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvh" role="1PaTwD">
+          <property role="3oM_SC" value="waar" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvi" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvj" role="1PaTwD">
+          <property role="3oM_SC" value="marker-indices" />
         </node>
       </node>
-      <node concept="TZ5HA" id="13E6rLG914g" role="TZ5H$">
-        <node concept="1dT_AC" id="13E6rLG914h" role="1dT_Ay">
-          <property role="1dT_AB" value="  dienen als keys in de bijbehorende &quot;targets&quot; en &quot;origins&quot; JSON-objecten." />
+      <node concept="1PaTwC" id="4vv64AA4tvk" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tvl" role="1PaTwD">
+          <property role="3oM_SC" value="" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvm" role="1PaTwD">
+          <property role="3oM_SC" value="" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvn" role="1PaTwD">
+          <property role="3oM_SC" value="dienen" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvo" role="1PaTwD">
+          <property role="3oM_SC" value="als" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvp" role="1PaTwD">
+          <property role="3oM_SC" value="keys" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvq" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvr" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvs" role="1PaTwD">
+          <property role="3oM_SC" value="bijbehorende" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvt" role="1PaTwD">
+          <property role="3oM_SC" value="&quot;targets&quot;" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvu" role="1PaTwD">
+          <property role="3oM_SC" value="en" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvv" role="1PaTwD">
+          <property role="3oM_SC" value="&quot;origins&quot;" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvw" role="1PaTwD">
+          <property role="3oM_SC" value="JSON-objecten." />
         </node>
       </node>
     </node>
@@ -993,7 +1265,7 @@
                               <ref role="3Tt5mk" to="vuki:7p2tph7Kg0g" resolve="kenmerk" />
                             </node>
                           </node>
-                          <node concept="2qgKlT" id="4N68xOhqpPM" role="2OqNvi">
+                          <node concept="3zqWPK" id="4vv64AA4i5d" role="2OqNvi">
                             <ref role="37wK5l" to="8l26:6VwZB7W$eDr" resolve="isBezittelijk" />
                           </node>
                         </node>
@@ -1017,7 +1289,7 @@
                             <ref role="3Tt5mk" to="vuki:7p2tph7Kg0g" resolve="kenmerk" />
                           </node>
                         </node>
-                        <node concept="2qgKlT" id="4N68xOhqpPV" role="2OqNvi">
+                        <node concept="3zqWPK" id="4vv64AA4i5f" role="2OqNvi">
                           <ref role="37wK5l" to="8l26:63RcVZt$3S9" resolve="isBijvoeglijk" />
                         </node>
                       </node>
@@ -1075,19 +1347,163 @@
     <node concept="2tJIrI" id="7mwglLSPoCF" role="jymVt" />
     <node concept="3Tm1VV" id="7mwglLSPnF_" role="1B3o_S" />
     <node concept="3UR2Jj" id="7mwglLSPoKH" role="lGtFl">
-      <node concept="TZ5HA" id="KxYekfY0wU" role="TZ5H$">
-        <node concept="1dT_AC" id="KxYekfY0wV" role="1dT_Ay">
-          <property role="1dT_AB" value="We kunnen nu geen linguistics voor beslistabelspraak definieren, dus heeft het ook geen zin om gedrag te erven van AbstractRenderer." />
+      <node concept="1PaTwC" id="4vv64AA4tvx" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tvy" role="1PaTwD">
+          <property role="3oM_SC" value="We" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvz" role="1PaTwD">
+          <property role="3oM_SC" value="kunnen" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv$" role="1PaTwD">
+          <property role="3oM_SC" value="nu" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tv_" role="1PaTwD">
+          <property role="3oM_SC" value="geen" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvA" role="1PaTwD">
+          <property role="3oM_SC" value="linguistics" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvB" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvC" role="1PaTwD">
+          <property role="3oM_SC" value="beslistabelspraak" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvD" role="1PaTwD">
+          <property role="3oM_SC" value="definieren," />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvE" role="1PaTwD">
+          <property role="3oM_SC" value="dus" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvF" role="1PaTwD">
+          <property role="3oM_SC" value="heeft" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvG" role="1PaTwD">
+          <property role="3oM_SC" value="het" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvH" role="1PaTwD">
+          <property role="3oM_SC" value="ook" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvI" role="1PaTwD">
+          <property role="3oM_SC" value="geen" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvJ" role="1PaTwD">
+          <property role="3oM_SC" value="zin" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvK" role="1PaTwD">
+          <property role="3oM_SC" value="om" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvL" role="1PaTwD">
+          <property role="3oM_SC" value="gedrag" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvM" role="1PaTwD">
+          <property role="3oM_SC" value="te" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvN" role="1PaTwD">
+          <property role="3oM_SC" value="erven" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvO" role="1PaTwD">
+          <property role="3oM_SC" value="van" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvP" role="1PaTwD">
+          <property role="3oM_SC" value="AbstractRenderer." />
         </node>
       </node>
-      <node concept="TZ5HA" id="KxYekfY0JD" role="TZ5H$">
-        <node concept="1dT_AC" id="KxYekfY0JE" role="1dT_Ay">
-          <property role="1dT_AB" value="In plaats daarvan maken we zoveel mogelijk gebruik van de Html renderer voor regelspraak en concateneren dit met de benodigde tekst " />
+      <node concept="1PaTwC" id="4vv64AA4tvQ" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4tvR" role="1PaTwD">
+          <property role="3oM_SC" value="In" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvS" role="1PaTwD">
+          <property role="3oM_SC" value="plaats" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvT" role="1PaTwD">
+          <property role="3oM_SC" value="daarvan" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvU" role="1PaTwD">
+          <property role="3oM_SC" value="maken" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvV" role="1PaTwD">
+          <property role="3oM_SC" value="we" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvW" role="1PaTwD">
+          <property role="3oM_SC" value="zoveel" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvX" role="1PaTwD">
+          <property role="3oM_SC" value="mogelijk" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvY" role="1PaTwD">
+          <property role="3oM_SC" value="gebruik" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tvZ" role="1PaTwD">
+          <property role="3oM_SC" value="van" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw0" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw1" role="1PaTwD">
+          <property role="3oM_SC" value="Html" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw2" role="1PaTwD">
+          <property role="3oM_SC" value="renderer" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw3" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw4" role="1PaTwD">
+          <property role="3oM_SC" value="regelspraak" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw5" role="1PaTwD">
+          <property role="3oM_SC" value="en" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw6" role="1PaTwD">
+          <property role="3oM_SC" value="concateneren" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw7" role="1PaTwD">
+          <property role="3oM_SC" value="dit" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw8" role="1PaTwD">
+          <property role="3oM_SC" value="met" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4tw9" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twa" role="1PaTwD">
+          <property role="3oM_SC" value="benodigde" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twb" role="1PaTwD">
+          <property role="3oM_SC" value="tekst" />
         </node>
       </node>
-      <node concept="TZ5HA" id="KxYekfY0Xu" role="TZ5H$">
-        <node concept="1dT_AC" id="KxYekfY0Xv" role="1dT_Ay">
-          <property role="1dT_AB" value="zoals die ook in de editor van de beslistabel staat." />
+      <node concept="1PaTwC" id="4vv64AA4twc" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4twd" role="1PaTwD">
+          <property role="3oM_SC" value="zoals" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twe" role="1PaTwD">
+          <property role="3oM_SC" value="die" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twf" role="1PaTwD">
+          <property role="3oM_SC" value="ook" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twg" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twh" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twi" role="1PaTwD">
+          <property role="3oM_SC" value="editor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twj" role="1PaTwD">
+          <property role="3oM_SC" value="van" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twk" role="1PaTwD">
+          <property role="3oM_SC" value="de" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twl" role="1PaTwD">
+          <property role="3oM_SC" value="beslistabel" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4twm" role="1PaTwD">
+          <property role="3oM_SC" value="staat." />
         </node>
       </node>
     </node>

@@ -9,6 +9,7 @@
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation" version="5" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
   </languages>
   <imports>
     <import index="bwda" ref="r:ce1b93a6-23fc-42b9-98ed-80f10a19dc70(Beslistabellen_Test.bt_met_eenheden)" />
@@ -66,6 +67,9 @@
       <concept id="1225989773458" name="jetbrains.mps.lang.test.structure.InvokeIntentionStatement" flags="nn" index="1MFPAf">
         <reference id="1225989811227" name="intention" index="1MFYO6" />
       </concept>
+    </language>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
@@ -244,7 +248,6 @@
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
@@ -691,13 +694,13 @@
         <node concept="3clFbH" id="6$TxEtuVZ3e" role="3cqZAp" />
         <node concept="3ykFI1" id="4yRlbu9SEYi" role="3cqZAp">
           <node concept="2OqwBi" id="4yRlbu9SE1x" role="3ykU8v">
-            <node concept="2qgKlT" id="4yRlbu9SE1z" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4igg" role="2OqNvi">
               <ref role="37wK5l" to="8l26:6$TxEtpTdh1" resolve="getFixedEenheid" />
-              <node concept="2OqwBi" id="4yRlbu9SE1$" role="37wK5m">
-                <node concept="3TrEf2" id="4yRlbu9SE1A" role="2OqNvi">
+              <node concept="2OqwBi" id="4vv64AA4igi" role="37wK5m">
+                <node concept="3TrEf2" id="4vv64AA4igj" role="2OqNvi">
                   <ref role="3Tt5mk" to="m234:1NAXoyOtXgp" resolve="links" />
                 </node>
-                <node concept="3xONca" id="4yRlbu9SEMy" role="2Oq$k0">
+                <node concept="3xONca" id="4vv64AA4igk" role="2Oq$k0">
                   <ref role="3xOPvv" node="6$TxEtuVZU1" resolve="maal" />
                 </node>
               </node>
@@ -799,13 +802,13 @@
                 <ref role="37wK5l" to="8l26:6twVtZEIwnq" resolve="eenheid" />
               </node>
             </node>
-            <node concept="2qgKlT" id="4yRlbu9Vn2P" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4igl" role="2OqNvi">
               <ref role="37wK5l" to="8l26:3S80Y_KFtsN" resolve="multiplyBy" />
-              <node concept="2OqwBi" id="4yRlbu9Vn_r" role="37wK5m">
-                <node concept="3xONca" id="4yRlbu9Vn8V" role="2Oq$k0">
+              <node concept="2OqwBi" id="4vv64AA4ign" role="37wK5m">
+                <node concept="3xONca" id="4vv64AA4igo" role="2Oq$k0">
                   <ref role="3xOPvv" node="4yRlbu9VjX6" resolve="specified" />
                 </node>
-                <node concept="3TrEf2" id="4yRlbu9VomX" role="2OqNvi">
+                <node concept="3TrEf2" id="4vv64AA4igp" role="2OqNvi">
                   <ref role="3Tt5mk" to="3ic2:1oQTu950e0z" resolve="eenheid" />
                 </node>
               </node>
@@ -865,9 +868,9 @@
             <node concept="37vLTw" id="4yRlbua2wed" role="2Oq$k0">
               <ref role="3cqZAo" node="4yRlbua2ked" resolve="kJ" />
             </node>
-            <node concept="2qgKlT" id="4yRlbua2wee" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4igq" role="2OqNvi">
               <ref role="37wK5l" to="8l26:3S80Y_KFtsN" resolve="multiplyBy" />
-              <node concept="37vLTw" id="4yRlbua2wef" role="37wK5m">
+              <node concept="37vLTw" id="4vv64AA4igs" role="37wK5m">
                 <ref role="3cqZAo" node="4yRlbua2ked" resolve="kJ" />
               </node>
             </node>
@@ -1827,7 +1830,7 @@
             <node concept="37vLTw" id="1UCOV1PDhKP" role="2Oq$k0">
               <ref role="3cqZAo" node="1UCOV1PD6GQ" resolve="original" />
             </node>
-            <node concept="2qgKlT" id="1UCOV1PDjBm" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4igt" role="2OqNvi">
               <ref role="37wK5l" to="r8y1:9lV$lbKSVS" resolve="aantalRijen" />
             </node>
           </node>

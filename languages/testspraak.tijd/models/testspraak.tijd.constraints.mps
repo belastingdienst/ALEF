@@ -3,6 +3,7 @@
   <persistence version="9" />
   <languages>
     <use id="3f4bc5f5-c6c1-4a28-8b10-c83066ffa4a1" name="jetbrains.mps.lang.constraints" version="6" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <devkit ref="00000000-0000-4000-0000-5604ebd4f22c(jetbrains.mps.devkit.aspect.constraints)" />
   </languages>
   <imports>
@@ -17,6 +18,9 @@
     <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
   </imports>
   <registry>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
+    </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1215693861676" name="jetbrains.mps.baseLanguage.structure.BaseAssignmentExpression" flags="nn" index="d038R">
         <child id="1068498886297" name="rValue" index="37vLTx" />
@@ -113,7 +117,6 @@
       <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
       <concept id="2644386474300074836" name="jetbrains.mps.lang.smodel.structure.ConceptIdRefExpression" flags="nn" index="35c_gC">
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
@@ -308,10 +311,10 @@
                   <node concept="35c_gC" id="7CG9sYRWnus" role="2Oq$k0">
                     <ref role="35c_gD" to="6ldf:7CG9sYRRBup" resolve="TestInvoerBericht" />
                   </node>
-                  <node concept="2qgKlT" id="7CG9sYRWnut" role="2OqNvi">
+                  <node concept="3zqWPK" id="4vv64AA4kmD" role="2OqNvi">
                     <ref role="37wK5l" to="r02f:7CG9sYRWfPf" resolve="veldenForScope" />
-                    <node concept="3kakTB" id="7CG9sYRXWeE" role="37wK5m" />
-                    <node concept="2rP1CM" id="7CG9sYRWnuu" role="37wK5m" />
+                    <node concept="3kakTB" id="4vv64AA4kmF" role="37wK5m" />
+                    <node concept="2rP1CM" id="4vv64AA4kmG" role="37wK5m" />
                   </node>
                 </node>
                 <node concept="3zZkjj" id="7CG9sYRWnuv" role="2OqNvi">
@@ -328,7 +331,7 @@
                                 <node concept="37vLTw" id="42O7Lspt_BJ" role="2Oq$k0">
                                   <ref role="3cqZAo" node="5vSJaT$FKmk" resolve="it" />
                                 </node>
-                                <node concept="2qgKlT" id="42O7LsptBmm" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4kmH" role="2OqNvi">
                                   <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
                                 </node>
                               </node>
@@ -339,7 +342,7 @@
                               <node concept="37vLTw" id="7CG9sYRWnLn" role="2Oq$k0">
                                 <ref role="3cqZAo" node="5vSJaT$FKmk" resolve="it" />
                               </node>
-                              <node concept="2qgKlT" id="7CG9sYRWnLo" role="2OqNvi">
+                              <node concept="3zqWPK" id="4vv64AA4kmJ" role="2OqNvi">
                                 <ref role="37wK5l" to="txb8:2jxTcXaE6hI" resolve="isComplex" />
                               </node>
                             </node>
@@ -376,10 +379,10 @@
                   <node concept="35c_gC" id="5zxIGKO8V$E" role="2Oq$k0">
                     <ref role="35c_gD" to="6ldf:5zxIGKO3L6O" resolve="TestUitvoerBericht" />
                   </node>
-                  <node concept="2qgKlT" id="5zxIGKO8V$F" role="2OqNvi">
+                  <node concept="3zqWPK" id="4vv64AA4kmL" role="2OqNvi">
                     <ref role="37wK5l" to="r02f:5zxIGKO8TIF" resolve="getVeldenForScope" />
-                    <node concept="3kakTB" id="5zxIGKO8V$G" role="37wK5m" />
-                    <node concept="2rP1CM" id="5zxIGKO8V$H" role="37wK5m" />
+                    <node concept="3kakTB" id="4vv64AA4kmN" role="37wK5m" />
+                    <node concept="2rP1CM" id="4vv64AA4kmO" role="37wK5m" />
                   </node>
                 </node>
                 <node concept="3zZkjj" id="5zxIGKO8V$I" role="2OqNvi">
@@ -396,7 +399,7 @@
                                 <node concept="37vLTw" id="42O7LsptR7B" role="2Oq$k0">
                                   <ref role="3cqZAo" node="5vSJaT$FKmm" resolve="it" />
                                 </node>
-                                <node concept="2qgKlT" id="42O7LsptSvX" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4kmP" role="2OqNvi">
                                   <ref role="37wK5l" to="8l26:2noOFp_6pJO" resolve="type" />
                                 </node>
                               </node>
@@ -407,7 +410,7 @@
                               <node concept="37vLTw" id="5zxIGKO8V$O" role="2Oq$k0">
                                 <ref role="3cqZAo" node="5vSJaT$FKmm" resolve="it" />
                               </node>
-                              <node concept="2qgKlT" id="5zxIGKO8V$P" role="2OqNvi">
+                              <node concept="3zqWPK" id="4vv64AA4kmR" role="2OqNvi">
                                 <ref role="37wK5l" to="txb8:2jxTcXaE6hI" resolve="isComplex" />
                               </node>
                             </node>

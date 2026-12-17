@@ -5,6 +5,7 @@
     <use id="d7a92d38-f7db-40d0-8431-763b0c3c9f20" name="jetbrains.mps.lang.intentions" version="1" />
     <use id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem" version="5" />
     <use id="13744753-c81f-424a-9c1b-cf8943bf4e86" name="jetbrains.mps.lang.sharedConcepts" version="0" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -18,6 +19,9 @@
   <registry>
     <language id="13744753-c81f-424a-9c1b-cf8943bf4e86" name="jetbrains.mps.lang.sharedConcepts">
       <concept id="1194033889146" name="jetbrains.mps.lang.sharedConcepts.structure.ConceptFunctionParameter_editorContext" flags="nn" index="1XNTG" />
+    </language>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1215693861676" name="jetbrains.mps.baseLanguage.structure.BaseAssignmentExpression" flags="nn" index="d038R">
@@ -154,7 +158,6 @@
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
@@ -257,9 +260,9 @@
                 <node concept="35c_gC" id="5LmhQNoufB_" role="2Oq$k0">
                   <ref role="35c_gD" to="nzwr:5LmhQNn$P4Y" resolve="StringInterpolation" />
                 </node>
-                <node concept="2qgKlT" id="5LmhQNouglh" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4gXi" role="2OqNvi">
                   <ref role="37wK5l" to="ay5x:5LmhQNou0L7" resolve="from" />
-                  <node concept="37vLTw" id="5LmhQNougrc" role="37wK5m">
+                  <node concept="37vLTw" id="4vv64AA4gXk" role="37wK5m">
                     <ref role="3cqZAo" node="5LmhQNotZWH" resolve="plus" />
                   </node>
                 </node>
@@ -558,9 +561,9 @@
             <node concept="37vLTw" id="6sMoVFJX3xa" role="2Oq$k0">
               <ref role="3cqZAo" node="6sMoVFJX2eW" resolve="lsp" />
             </node>
-            <node concept="2qgKlT" id="6sMoVFJX4X4" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4gXl" role="2OqNvi">
               <ref role="37wK5l" to="ay5x:6sMoVFJWMsb" resolve="insertExpression" />
-              <node concept="37vLTw" id="6sMoVFJX5uQ" role="37wK5m">
+              <node concept="37vLTw" id="4vv64AA4gXn" role="37wK5m">
                 <ref role="3cqZAo" node="7KOnoBGb7wr" resolve="caretPosition" />
               </node>
             </node>

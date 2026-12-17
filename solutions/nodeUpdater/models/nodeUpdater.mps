@@ -5,7 +5,7 @@
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
   </languages>
   <imports>
@@ -126,7 +126,6 @@
         <reference id="6832197706140518108" name="param" index="zr_51" />
       </concept>
       <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
         <child id="5383422241790532083" name="tags" index="3nqlJM" />
       </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
@@ -134,13 +133,10 @@
         <property id="8465538089690881934" name="text" index="TUZQ4" />
         <child id="6832197706140518123" name="parameter" index="zr_5Q" />
       </concept>
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1179168000618" name="jetbrains.mps.lang.smodel.structure.Node_GetIndexInParentOperation" flags="nn" index="2bSWHS" />
@@ -164,6 +160,14 @@
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
@@ -276,31 +280,200 @@
       </node>
       <node concept="3Tm1VV" id="4aYSpRCyfYz" role="1B3o_S" />
       <node concept="P$JXv" id="7Nltull4e7D" role="lGtFl">
-        <node concept="TZ5HA" id="7Nltull4e7E" role="TZ5H$">
-          <node concept="1dT_AC" id="7Nltull4e7F" role="1dT_Ay">
-            <property role="1dT_AB" value="Replaces the contents of a node without changing its identity." />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="7Nltull4enH" role="TZ5H$">
-          <node concept="1dT_AC" id="7Nltull4enI" role="1dT_Ay">
-            <property role="1dT_AB" value="Also, the node's children will be recursively updated, so that only minimal changes will be applied to the updated node." />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="7Nltull4enN" role="TZ5H$">
-          <node concept="1dT_AC" id="7Nltull4enO" role="1dT_Ay">
-            <property role="1dT_AB" value="After the update, the nodeToUpdate will be structurally equal to the withNode." />
-          </node>
-        </node>
         <node concept="TUZQ0" id="2qKP2VPTYaA" role="3nqlJM">
-          <property role="TUZQ4" value="The node that will be changed" />
+          <property role="TUZQ4" value="" />
           <node concept="zr_55" id="2qKP2VPTYbi" role="zr_5Q">
             <ref role="zr_51" node="4aYSpRCyfY_" resolve="nodeToUpdate" />
           </node>
+          <node concept="1PaTwC" id="4vv64AA4uqw" role="1Vez_I">
+            <node concept="3oM_SD" id="4vv64AA4uqx" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqy" role="1PaTwD">
+              <property role="3oM_SC" value="node" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqz" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uq$" role="1PaTwD">
+              <property role="3oM_SC" value="will" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uq_" role="1PaTwD">
+              <property role="3oM_SC" value="be" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqA" role="1PaTwD">
+              <property role="3oM_SC" value="changed" />
+            </node>
+          </node>
         </node>
         <node concept="TUZQ0" id="2qKP2VPTYmr" role="3nqlJM">
-          <property role="TUZQ4" value="The node whose structure will be copied onto the nodeToUpdate" />
+          <property role="TUZQ4" value="" />
           <node concept="zr_55" id="2qKP2VPTYn9" role="zr_5Q">
             <ref role="zr_51" node="4aYSpRCyfYB" resolve="withNode" />
+          </node>
+          <node concept="1PaTwC" id="4vv64AA4uqB" role="1Vez_I">
+            <node concept="3oM_SD" id="4vv64AA4uqC" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqD" role="1PaTwD">
+              <property role="3oM_SC" value="node" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqE" role="1PaTwD">
+              <property role="3oM_SC" value="whose" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqF" role="1PaTwD">
+              <property role="3oM_SC" value="structure" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqG" role="1PaTwD">
+              <property role="3oM_SC" value="will" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqH" role="1PaTwD">
+              <property role="3oM_SC" value="be" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqI" role="1PaTwD">
+              <property role="3oM_SC" value="copied" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqJ" role="1PaTwD">
+              <property role="3oM_SC" value="onto" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqK" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uqL" role="1PaTwD">
+              <property role="3oM_SC" value="nodeToUpdate" />
+            </node>
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4upN" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4upO" role="1PaTwD">
+            <property role="3oM_SC" value="Replaces" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upP" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upQ" role="1PaTwD">
+            <property role="3oM_SC" value="contents" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upR" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upS" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upT" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upU" role="1PaTwD">
+            <property role="3oM_SC" value="without" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upV" role="1PaTwD">
+            <property role="3oM_SC" value="changing" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upW" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4upX" role="1PaTwD">
+            <property role="3oM_SC" value="identity." />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4upY" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4upZ" role="1PaTwD">
+            <property role="3oM_SC" value="Also," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq0" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq1" role="1PaTwD">
+            <property role="3oM_SC" value="node's" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq2" role="1PaTwD">
+            <property role="3oM_SC" value="children" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq3" role="1PaTwD">
+            <property role="3oM_SC" value="will" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq4" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq5" role="1PaTwD">
+            <property role="3oM_SC" value="recursively" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq6" role="1PaTwD">
+            <property role="3oM_SC" value="updated," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq7" role="1PaTwD">
+            <property role="3oM_SC" value="so" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq8" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uq9" role="1PaTwD">
+            <property role="3oM_SC" value="only" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqa" role="1PaTwD">
+            <property role="3oM_SC" value="minimal" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqb" role="1PaTwD">
+            <property role="3oM_SC" value="changes" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqc" role="1PaTwD">
+            <property role="3oM_SC" value="will" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqd" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqe" role="1PaTwD">
+            <property role="3oM_SC" value="applied" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqf" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqg" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqh" role="1PaTwD">
+            <property role="3oM_SC" value="updated" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqi" role="1PaTwD">
+            <property role="3oM_SC" value="node." />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4uqj" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4uqk" role="1PaTwD">
+            <property role="3oM_SC" value="After" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uql" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqm" role="1PaTwD">
+            <property role="3oM_SC" value="update," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqn" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqo" role="1PaTwD">
+            <property role="3oM_SC" value="nodeToUpdate" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqp" role="1PaTwD">
+            <property role="3oM_SC" value="will" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqq" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqr" role="1PaTwD">
+            <property role="3oM_SC" value="structurally" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqs" role="1PaTwD">
+            <property role="3oM_SC" value="equal" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqt" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqu" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uqv" role="1PaTwD">
+            <property role="3oM_SC" value="withNode." />
           </node>
         </node>
       </node>
@@ -1215,24 +1388,159 @@
     <node concept="2tJIrI" id="4aYSpRCq_c1" role="jymVt" />
     <node concept="3Tm1VV" id="4aYSpRCq_bw" role="1B3o_S" />
     <node concept="3UR2Jj" id="7Nltull4eoc" role="lGtFl">
-      <node concept="TZ5HA" id="7Nltull4eod" role="TZ5H$">
-        <node concept="1dT_AC" id="7Nltull4eoe" role="1dT_Ay">
-          <property role="1dT_AB" value="To enable version control to show only real changes, it is important for an import function " />
+      <node concept="1PaTwC" id="4vv64AA4uoY" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4uoZ" role="1PaTwD">
+          <property role="3oM_SC" value="To" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up0" role="1PaTwD">
+          <property role="3oM_SC" value="enable" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up1" role="1PaTwD">
+          <property role="3oM_SC" value="version" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up2" role="1PaTwD">
+          <property role="3oM_SC" value="control" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up3" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up4" role="1PaTwD">
+          <property role="3oM_SC" value="show" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up5" role="1PaTwD">
+          <property role="3oM_SC" value="only" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up6" role="1PaTwD">
+          <property role="3oM_SC" value="real" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up7" role="1PaTwD">
+          <property role="3oM_SC" value="changes," />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up8" role="1PaTwD">
+          <property role="3oM_SC" value="it" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up9" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upa" role="1PaTwD">
+          <property role="3oM_SC" value="important" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upb" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upc" role="1PaTwD">
+          <property role="3oM_SC" value="an" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upd" role="1PaTwD">
+          <property role="3oM_SC" value="import" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upe" role="1PaTwD">
+          <property role="3oM_SC" value="function" />
         </node>
       </node>
-      <node concept="TZ5HA" id="7Nltull4eOT" role="TZ5H$">
-        <node concept="1dT_AC" id="7Nltull4eOU" role="1dT_Ay">
-          <property role="1dT_AB" value="not to replace whole trees with trees that are structurally equal. This class provides functionality" />
+      <node concept="1PaTwC" id="4vv64AA4upf" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4upg" role="1PaTwD">
+          <property role="3oM_SC" value="not" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uph" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upi" role="1PaTwD">
+          <property role="3oM_SC" value="replace" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upj" role="1PaTwD">
+          <property role="3oM_SC" value="whole" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upk" role="1PaTwD">
+          <property role="3oM_SC" value="trees" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upl" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upm" role="1PaTwD">
+          <property role="3oM_SC" value="trees" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upn" role="1PaTwD">
+          <property role="3oM_SC" value="that" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upo" role="1PaTwD">
+          <property role="3oM_SC" value="are" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upp" role="1PaTwD">
+          <property role="3oM_SC" value="structurally" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upq" role="1PaTwD">
+          <property role="3oM_SC" value="equal." />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upr" role="1PaTwD">
+          <property role="3oM_SC" value="This" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ups" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upt" role="1PaTwD">
+          <property role="3oM_SC" value="provides" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upu" role="1PaTwD">
+          <property role="3oM_SC" value="functionality" />
         </node>
       </node>
-      <node concept="TZ5HA" id="7Nltull4ePo" role="TZ5H$">
-        <node concept="1dT_AC" id="7Nltull4ePp" role="1dT_Ay">
-          <property role="1dT_AB" value="that allows re-imports to largely reuse the existing structure." />
+      <node concept="1PaTwC" id="4vv64AA4upv" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4upw" role="1PaTwD">
+          <property role="3oM_SC" value="that" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upx" role="1PaTwD">
+          <property role="3oM_SC" value="allows" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upy" role="1PaTwD">
+          <property role="3oM_SC" value="re-imports" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upz" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up$" role="1PaTwD">
+          <property role="3oM_SC" value="largely" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4up_" role="1PaTwD">
+          <property role="3oM_SC" value="reuse" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upA" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upB" role="1PaTwD">
+          <property role="3oM_SC" value="existing" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upC" role="1PaTwD">
+          <property role="3oM_SC" value="structure." />
         </node>
       </node>
-      <node concept="TZ5HA" id="7Nltull5hQO" role="TZ5H$">
-        <node concept="1dT_AC" id="7Nltull5hQP" role="1dT_Ay">
-          <property role="1dT_AB" value="This also helps in keeping the VCS footprint small." />
+      <node concept="1PaTwC" id="4vv64AA4upD" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4upE" role="1PaTwD">
+          <property role="3oM_SC" value="This" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upF" role="1PaTwD">
+          <property role="3oM_SC" value="also" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upG" role="1PaTwD">
+          <property role="3oM_SC" value="helps" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upH" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upI" role="1PaTwD">
+          <property role="3oM_SC" value="keeping" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upJ" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upK" role="1PaTwD">
+          <property role="3oM_SC" value="VCS" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upL" role="1PaTwD">
+          <property role="3oM_SC" value="footprint" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4upM" role="1PaTwD">
+          <property role="3oM_SC" value="small." />
         </node>
       </node>
     </node>

@@ -5,7 +5,7 @@
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="d7706f63-9be2-479c-a3da-ae92af1e64d5" name="jetbrains.mps.lang.generator.generationContext" version="2" />
     <use id="817e4e70-961e-4a95-98a1-15e9f32231f1" name="jetbrains.mps.ide.httpsupport" version="0" />
@@ -205,7 +205,6 @@
         <reference id="6832197706140518108" name="param" index="zr_51" />
       </concept>
       <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
         <child id="5383422241790532083" name="tags" index="3nqlJM" />
       </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
@@ -213,13 +212,10 @@
         <property id="8465538089690881934" name="text" index="TUZQ4" />
         <child id="6832197706140518123" name="parameter" index="zr_5Q" />
       </concept>
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="d7706f63-9be2-479c-a3da-ae92af1e64d5" name="jetbrains.mps.lang.generator.generationContext">
       <concept id="1229477454423" name="jetbrains.mps.lang.generator.generationContext.structure.GenerationContextOp_GetOriginalCopiedInputByOutput" flags="nn" index="12$id9">
@@ -389,51 +385,434 @@
         </node>
       </node>
       <node concept="P$JXv" id="4ve7P4g4udb" role="lGtFl">
-        <node concept="TZ5HA" id="4ve7P4g4udc" role="TZ5H$">
-          <node concept="1dT_AC" id="4ve7P4g4udd" role="1dT_Ay">
-            <property role="1dT_AB" value="Computes the closure of a sequence of elements over an extension function." />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="4ve7P4g4unj" role="TZ5H$">
-          <node concept="1dT_AC" id="4ve7P4g4unk" role="1dT_Ay">
-            <property role="1dT_AB" value="This can be used e.g. to &quot;flatten&quot; a chain of inheritance - look at uses of this function for examples." />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="4ve7P4g4unT" role="TZ5H$">
-          <node concept="1dT_AC" id="4ve7P4hemMI" role="1dT_Ay">
-            <property role="1dT_AB" value="The extension function is called for all elements in the original sequence as well as all non-null elements that are returned by any invocation of the extension function along the way." />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="4ve7P4hemQE" role="TZ5H$">
-          <node concept="1dT_AC" id="4ve7P4hemQF" role="1dT_Ay">
-            <property role="1dT_AB" value="This function is idempotent in the sense that: " />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="4qBqEm$tz52" role="TZ5H$">
-          <node concept="1dT_AC" id="4qBqEm$tz53" role="1dT_Ay">
-            <property role="1dT_AB" value="        Closure.of(Closure.of(seq, extend), extend) == Closure.of(seq, extend)" />
-          </node>
-        </node>
         <node concept="TUZQ0" id="4ve7P4g4ude" role="3nqlJM">
-          <property role="TUZQ4" value="The original sequence of elements." />
+          <property role="TUZQ4" value="" />
           <node concept="zr_55" id="4ve7P4g4udg" role="zr_5Q">
             <ref role="zr_51" node="4qBqEmzzlT5" resolve="seq" />
           </node>
+          <node concept="1PaTwC" id="4vv64AA4usR" role="1Vez_I">
+            <node concept="3oM_SD" id="4vv64AA4usS" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4usT" role="1PaTwD">
+              <property role="3oM_SC" value="original" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4usU" role="1PaTwD">
+              <property role="3oM_SC" value="sequence" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4usV" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4usW" role="1PaTwD">
+              <property role="3oM_SC" value="elements." />
+            </node>
+          </node>
         </node>
         <node concept="TUZQ0" id="4ve7P4g4udh" role="3nqlJM">
-          <property role="TUZQ4" value="An extension function that takes an element and returns a sequence of other elements." />
+          <property role="TUZQ4" value="" />
           <node concept="zr_55" id="4ve7P4g4udj" role="zr_5Q">
             <ref role="zr_51" node="4qBqEmzzpz8" resolve="extend" />
           </node>
+          <node concept="1PaTwC" id="4vv64AA4usX" role="1Vez_I">
+            <node concept="3oM_SD" id="4vv64AA4usY" role="1PaTwD">
+              <property role="3oM_SC" value="An" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4usZ" role="1PaTwD">
+              <property role="3oM_SC" value="extension" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut0" role="1PaTwD">
+              <property role="3oM_SC" value="function" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut1" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut2" role="1PaTwD">
+              <property role="3oM_SC" value="takes" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut3" role="1PaTwD">
+              <property role="3oM_SC" value="an" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut4" role="1PaTwD">
+              <property role="3oM_SC" value="element" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut5" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut6" role="1PaTwD">
+              <property role="3oM_SC" value="returns" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut7" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut8" role="1PaTwD">
+              <property role="3oM_SC" value="sequence" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut9" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uta" role="1PaTwD">
+              <property role="3oM_SC" value="other" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utb" role="1PaTwD">
+              <property role="3oM_SC" value="elements." />
+            </node>
+          </node>
         </node>
         <node concept="TUZQ0" id="4ve7P4g4udk" role="3nqlJM">
-          <property role="TUZQ4" value="The type of the elements in both the original sequence, as well as the returned sequence." />
+          <property role="TUZQ4" value="" />
           <node concept="zr_56" id="4ve7P4g4udm" role="zr_5Q">
             <ref role="zr_51" node="4qBqEmzzgMQ" resolve="T" />
           </node>
+          <node concept="1PaTwC" id="4vv64AA4utc" role="1Vez_I">
+            <node concept="3oM_SD" id="4vv64AA4utd" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ute" role="1PaTwD">
+              <property role="3oM_SC" value="type" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utf" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utg" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uth" role="1PaTwD">
+              <property role="3oM_SC" value="elements" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uti" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utj" role="1PaTwD">
+              <property role="3oM_SC" value="both" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utk" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utl" role="1PaTwD">
+              <property role="3oM_SC" value="original" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utm" role="1PaTwD">
+              <property role="3oM_SC" value="sequence," />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utn" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uto" role="1PaTwD">
+              <property role="3oM_SC" value="well" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utp" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utq" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utr" role="1PaTwD">
+              <property role="3oM_SC" value="returned" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uts" role="1PaTwD">
+              <property role="3oM_SC" value="sequence." />
+            </node>
+          </node>
         </node>
         <node concept="x79VA" id="4ve7P4g4udn" role="3nqlJM">
-          <property role="x79VB" value="The closure of the original sequence over the extension function." />
+          <property role="x79VB" value="" />
+          <node concept="1PaTwC" id="4vv64AA4utt" role="1Vez_I">
+            <node concept="3oM_SD" id="4vv64AA4utu" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utv" role="1PaTwD">
+              <property role="3oM_SC" value="closure" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utw" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utx" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4uty" role="1PaTwD">
+              <property role="3oM_SC" value="original" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utz" role="1PaTwD">
+              <property role="3oM_SC" value="sequence" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut$" role="1PaTwD">
+              <property role="3oM_SC" value="over" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4ut_" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utA" role="1PaTwD">
+              <property role="3oM_SC" value="extension" />
+            </node>
+            <node concept="3oM_SD" id="4vv64AA4utB" role="1PaTwD">
+              <property role="3oM_SC" value="function." />
+            </node>
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4urt" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4uru" role="1PaTwD">
+            <property role="3oM_SC" value="Computes" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urv" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urw" role="1PaTwD">
+            <property role="3oM_SC" value="closure" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urx" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4ury" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urz" role="1PaTwD">
+            <property role="3oM_SC" value="sequence" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4ur$" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4ur_" role="1PaTwD">
+            <property role="3oM_SC" value="elements" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urA" role="1PaTwD">
+            <property role="3oM_SC" value="over" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urB" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urC" role="1PaTwD">
+            <property role="3oM_SC" value="extension" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urD" role="1PaTwD">
+            <property role="3oM_SC" value="function." />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4urE" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4urF" role="1PaTwD">
+            <property role="3oM_SC" value="This" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urG" role="1PaTwD">
+            <property role="3oM_SC" value="can" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urH" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urI" role="1PaTwD">
+            <property role="3oM_SC" value="used" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urJ" role="1PaTwD">
+            <property role="3oM_SC" value="e.g." />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urK" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urL" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;flatten&quot;" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urM" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urN" role="1PaTwD">
+            <property role="3oM_SC" value="chain" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urO" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urP" role="1PaTwD">
+            <property role="3oM_SC" value="inheritance" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urQ" role="1PaTwD">
+            <property role="3oM_SC" value="-" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urR" role="1PaTwD">
+            <property role="3oM_SC" value="look" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urS" role="1PaTwD">
+            <property role="3oM_SC" value="at" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urT" role="1PaTwD">
+            <property role="3oM_SC" value="uses" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urU" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urV" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urW" role="1PaTwD">
+            <property role="3oM_SC" value="function" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urX" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urY" role="1PaTwD">
+            <property role="3oM_SC" value="examples." />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4urZ" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4us0" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us1" role="1PaTwD">
+            <property role="3oM_SC" value="extension" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us2" role="1PaTwD">
+            <property role="3oM_SC" value="function" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us3" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us4" role="1PaTwD">
+            <property role="3oM_SC" value="called" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us5" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us6" role="1PaTwD">
+            <property role="3oM_SC" value="all" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us7" role="1PaTwD">
+            <property role="3oM_SC" value="elements" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us8" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us9" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usa" role="1PaTwD">
+            <property role="3oM_SC" value="original" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usb" role="1PaTwD">
+            <property role="3oM_SC" value="sequence" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usc" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usd" role="1PaTwD">
+            <property role="3oM_SC" value="well" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4use" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usf" role="1PaTwD">
+            <property role="3oM_SC" value="all" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usg" role="1PaTwD">
+            <property role="3oM_SC" value="non-null" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4ush" role="1PaTwD">
+            <property role="3oM_SC" value="elements" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usi" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usj" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usk" role="1PaTwD">
+            <property role="3oM_SC" value="returned" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usl" role="1PaTwD">
+            <property role="3oM_SC" value="by" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usm" role="1PaTwD">
+            <property role="3oM_SC" value="any" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usn" role="1PaTwD">
+            <property role="3oM_SC" value="invocation" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uso" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usp" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usq" role="1PaTwD">
+            <property role="3oM_SC" value="extension" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usr" role="1PaTwD">
+            <property role="3oM_SC" value="function" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uss" role="1PaTwD">
+            <property role="3oM_SC" value="along" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4ust" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usu" role="1PaTwD">
+            <property role="3oM_SC" value="way." />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4usv" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4usw" role="1PaTwD">
+            <property role="3oM_SC" value="This" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usx" role="1PaTwD">
+            <property role="3oM_SC" value="function" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usy" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usz" role="1PaTwD">
+            <property role="3oM_SC" value="idempotent" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us$" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4us_" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usA" role="1PaTwD">
+            <property role="3oM_SC" value="sense" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usB" role="1PaTwD">
+            <property role="3oM_SC" value="that:" />
+          </node>
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4usC" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4usD" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usE" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usF" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usG" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usH" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usI" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usJ" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usK" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usL" role="1PaTwD">
+            <property role="3oM_SC" value="Closure.of(Closure.of(seq," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usM" role="1PaTwD">
+            <property role="3oM_SC" value="extend)," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usN" role="1PaTwD">
+            <property role="3oM_SC" value="extend)" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usO" role="1PaTwD">
+            <property role="3oM_SC" value="==" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usP" role="1PaTwD">
+            <property role="3oM_SC" value="Closure.of(seq," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4usQ" role="1PaTwD">
+            <property role="3oM_SC" value="extend)" />
+          </node>
         </node>
       </node>
     </node>
@@ -628,15 +1007,98 @@
       <property role="TrG5h" value="T" />
     </node>
     <node concept="3UR2Jj" id="4ve7P4g4tAl" role="lGtFl">
-      <node concept="TZ5HA" id="4ve7P4g4tAm" role="TZ5H$">
-        <node concept="1dT_AC" id="4ve7P4g4tAn" role="1dT_Ay">
-          <property role="1dT_AB" value="Helper class exposing a static helper method to compute the closure of a sequence of elements over an extension function." />
-        </node>
-      </node>
       <node concept="TUZQ0" id="4ve7P4g4tAo" role="3nqlJM">
-        <property role="TUZQ4" value="The type of the elements in the sequence." />
+        <property role="TUZQ4" value="" />
         <node concept="zr_56" id="4ve7P4g4tAq" role="zr_5Q">
           <ref role="zr_51" node="4qBqEmzzafv" resolve="T" />
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4ura" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4urb" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urc" role="1PaTwD">
+            <property role="3oM_SC" value="type" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urd" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4ure" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urf" role="1PaTwD">
+            <property role="3oM_SC" value="elements" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urg" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4urh" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4uri" role="1PaTwD">
+            <property role="3oM_SC" value="sequence." />
+          </node>
+        </node>
+      </node>
+      <node concept="1PaTwC" id="4vv64AA4uqP" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4uqQ" role="1PaTwD">
+          <property role="3oM_SC" value="Helper" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqR" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqS" role="1PaTwD">
+          <property role="3oM_SC" value="exposing" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqT" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqU" role="1PaTwD">
+          <property role="3oM_SC" value="static" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqV" role="1PaTwD">
+          <property role="3oM_SC" value="helper" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqW" role="1PaTwD">
+          <property role="3oM_SC" value="method" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqX" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqY" role="1PaTwD">
+          <property role="3oM_SC" value="compute" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uqZ" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur0" role="1PaTwD">
+          <property role="3oM_SC" value="closure" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur1" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur2" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur3" role="1PaTwD">
+          <property role="3oM_SC" value="sequence" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur4" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur5" role="1PaTwD">
+          <property role="3oM_SC" value="elements" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur6" role="1PaTwD">
+          <property role="3oM_SC" value="over" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur7" role="1PaTwD">
+          <property role="3oM_SC" value="an" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur8" role="1PaTwD">
+          <property role="3oM_SC" value="extension" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4ur9" role="1PaTwD">
+          <property role="3oM_SC" value="function." />
         </node>
       </node>
     </node>
@@ -880,9 +1342,33 @@
     </node>
     <node concept="3Tm1VV" id="49oUkg9LE_G" role="1B3o_S" />
     <node concept="3UR2Jj" id="4UZEXxdXZSR" role="lGtFl">
-      <node concept="TZ5HA" id="4UZEXxdXZSS" role="TZ5H$">
-        <node concept="1dT_AC" id="4UZEXxdXZST" role="1dT_Ay">
-          <property role="1dT_AB" value="Util class voor het afleiden van node- en model-IDs." />
+      <node concept="1PaTwC" id="4vv64AA4urj" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4urk" role="1PaTwD">
+          <property role="3oM_SC" value="Util" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4url" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4urm" role="1PaTwD">
+          <property role="3oM_SC" value="voor" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4urn" role="1PaTwD">
+          <property role="3oM_SC" value="het" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4uro" role="1PaTwD">
+          <property role="3oM_SC" value="afleiden" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4urp" role="1PaTwD">
+          <property role="3oM_SC" value="van" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4urq" role="1PaTwD">
+          <property role="3oM_SC" value="node-" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4urr" role="1PaTwD">
+          <property role="3oM_SC" value="en" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4urs" role="1PaTwD">
+          <property role="3oM_SC" value="model-IDs." />
         </node>
       </node>
     </node>
