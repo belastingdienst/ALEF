@@ -214,12 +214,6 @@
         <property id="5820409521797704727" name="fromVersion" index="qMTe8" />
       </concept>
     </language>
-    <language id="1a8554c4-eb84-43ba-8c34-6f0d90c6e75a" name="jetbrains.mps.lang.smodel.query">
-      <concept id="4234138103881610891" name="jetbrains.mps.lang.smodel.query.structure.WithStatement" flags="ng" index="L3pyB">
-        <child id="4234138103881610935" name="scope" index="L3pyr" />
-        <child id="4234138103881610892" name="stmts" index="L3pyw" />
-      </concept>
-    </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
         <child id="540871147943773366" name="argument" index="25WWJ7" />
@@ -831,20 +825,13 @@
       <ref role="2VtyIY" to="slm6:4ubqdNOF9cA" resolve="execute" />
       <node concept="3Tm1VV" id="7f$ZNXdxBbN" role="1B3o_S" />
       <node concept="3clFbS" id="7f$ZNXdxBbO" role="3clF47">
-        <node concept="L3pyB" id="7f$ZNXdxBbP" role="3cqZAp">
-          <node concept="3clFbS" id="7f$ZNXdxBbQ" role="L3pyw">
-            <node concept="3clFbF" id="7f$ZNXdxBbR" role="3cqZAp">
-              <node concept="2YIFZM" id="7f$ZNXdxBbS" role="3clFbG">
-                <ref role="1Pybhc" node="7f$ZNXdxASB" resolve="DefaultTimeLineMappings" />
-                <ref role="37wK5l" node="7f$ZNXdxASD" resolve="useDefaultTimeLineMappingsWhereNoneAre" />
-                <node concept="37vLTw" id="7f$ZNXdxBbT" role="37wK5m">
-                  <ref role="3cqZAo" node="7f$ZNXdxBbV" resolve="m" />
-                </node>
-              </node>
+        <node concept="3clFbF" id="7f$ZNXdxBbR" role="3cqZAp">
+          <node concept="2YIFZM" id="7f$ZNXdxBbS" role="3clFbG">
+            <ref role="1Pybhc" node="7f$ZNXdxASB" resolve="DefaultTimeLineMappings" />
+            <ref role="37wK5l" node="7f$ZNXdxASD" resolve="useDefaultTimeLineMappingsWhereNoneAre" />
+            <node concept="37vLTw" id="7f$ZNXdxBbT" role="37wK5m">
+              <ref role="3cqZAo" node="7f$ZNXdxBbV" resolve="m" />
             </node>
-          </node>
-          <node concept="37vLTw" id="7f$ZNXdxBbU" role="L3pyr">
-            <ref role="3cqZAo" node="7f$ZNXdxBbV" resolve="m" />
           </node>
         </node>
       </node>
