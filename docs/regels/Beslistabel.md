@@ -44,7 +44,7 @@ Hou bij gebruik van beslistabellen rekening met het volgende:
 ## Uitdrukkingen voor vergelijken in beslistabel
 
 Standaard wordt in een conditiekolom gebruikt gemaakt van een vergelijking met "**is gelijk aan**".
-Andere [vergelijkingen](Voorwaardendeel.md/#vergelijkingen) zijn ook mogelijk. De syntax is vergelijkbaar met die voor het [voorwaardendeel](Voorwaardendeel.md/#vergelijkingen).
+Andere vergelijkingen zijn ook mogelijk. De syntax is vergelijkbaar met die voor het [voorwaardendeel](../regels/Voorwaardendeel.md#vergelijkingen).
 Welke vergelijkingen gebruikt mogen worden is dus afhankelijk van het datatype.
 Voor vergelijkingen van numerieke waarden mogen onder andere "**groter dan ...**" en "**kleiner dan**" gebruikt worden.
 
