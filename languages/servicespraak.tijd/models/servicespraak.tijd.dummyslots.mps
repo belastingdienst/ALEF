@@ -3,7 +3,7 @@
   <persistence version="9" />
   <attribute name="doNotGenerate" value="true" />
   <languages>
-    <use id="26c003b8-2642-44b1-8d28-63f478da851b" name="servicespraak.tijd" version="1" />
+    <use id="26c003b8-2642-44b1-8d28-63f478da851b" name="servicespraak.tijd" version="2" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports />
