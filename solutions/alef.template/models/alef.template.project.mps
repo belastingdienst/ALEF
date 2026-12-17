@@ -106,10 +106,6 @@
       <concept id="1164991038168" name="jetbrains.mps.baseLanguage.structure.ThrowStatement" flags="nn" index="YS8fn">
         <child id="1164991057263" name="throwable" index="YScLw" />
       </concept>
-      <concept id="1081256982272" name="jetbrains.mps.baseLanguage.structure.InstanceOfExpression" flags="nn" index="2ZW3vV">
-        <child id="1081256993305" name="classType" index="2ZW6by" />
-        <child id="1081256993304" name="leftExpression" index="2ZW6bz" />
-      </concept>
       <concept id="1070533707846" name="jetbrains.mps.baseLanguage.structure.StaticFieldReference" flags="nn" index="10M0yZ">
         <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
@@ -1697,45 +1693,6 @@
           </node>
         </node>
         <node concept="3clFbH" id="7iEd7_cSytq" role="3cqZAp" />
-        <node concept="3clFbF" id="3zM$cZ34ml1" role="3cqZAp">
-          <node concept="1rXfSq" id="3zM$cZ34mkZ" role="3clFbG">
-            <ref role="37wK5l" node="3zM$cZ33R$0" resolve="fix" />
-            <node concept="37vLTw" id="3zM$cZ34rdA" role="37wK5m">
-              <ref role="3cqZAo" node="2VBiwiz9QAZ" resolve="specification" />
-            </node>
-            <node concept="2OqwBi" id="3zM$cZ360pB" role="37wK5m">
-              <node concept="37vLTw" id="3zM$cZ34xWe" role="2Oq$k0">
-                <ref role="3cqZAo" node="2x9sr9heyzz" resolve="alefDevKit" />
-              </node>
-              <node concept="liA8E" id="3zM$cZ364eR" role="2OqNvi">
-                <ref role="37wK5l" to="lui2:~SModuleReference.resolve(org.jetbrains.mps.openapi.module.SRepository)" resolve="resolve" />
-                <node concept="37vLTw" id="5rZWcnwcpxW" role="37wK5m">
-                  <ref role="3cqZAo" node="5rZWcnwcpxS" resolve="repository" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="3zM$cZ34_0t" role="3cqZAp">
-          <node concept="1rXfSq" id="3zM$cZ34_0u" role="3clFbG">
-            <ref role="37wK5l" node="3zM$cZ33R$0" resolve="fix" />
-            <node concept="37vLTw" id="3zM$cZ34_0v" role="37wK5m">
-              <ref role="3cqZAo" node="_uF4rtgRRh" resolve="testen" />
-            </node>
-            <node concept="2OqwBi" id="3zM$cZ36k77" role="37wK5m">
-              <node concept="37vLTw" id="3zM$cZ36k78" role="2Oq$k0">
-                <ref role="3cqZAo" node="2x9sr9heyzz" resolve="alefDevKit" />
-              </node>
-              <node concept="liA8E" id="3zM$cZ36k79" role="2OqNvi">
-                <ref role="37wK5l" to="lui2:~SModuleReference.resolve(org.jetbrains.mps.openapi.module.SRepository)" resolve="resolve" />
-                <node concept="37vLTw" id="5rZWcnwcpy1" role="37wK5m">
-                  <ref role="3cqZAo" node="5rZWcnwcpxS" resolve="repository" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="3zM$cZ2Z$pe" role="3cqZAp" />
         <node concept="3cpWs8" id="5rZWcnwbKES" role="3cqZAp">
           <node concept="3cpWsn" id="5rZWcnwbKET" role="3cpWs9">
             <property role="TrG5h" value="versions" />
@@ -1849,126 +1806,6 @@
         <property role="TrG5h" value="mpsProject" />
         <node concept="3uibUv" id="7XVDSWSdbAa" role="1tU5fm">
           <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-    </node>
-    <node concept="2tJIrI" id="3zM$cZ33EkY" role="jymVt" />
-    <node concept="3clFb_" id="3zM$cZ33R$0" role="jymVt">
-      <property role="TrG5h" value="fix" />
-      <node concept="3clFbS" id="3zM$cZ33R$3" role="3clF47">
-        <node concept="3clFbJ" id="3zM$cZ30RxO" role="3cqZAp">
-          <node concept="3clFbS" id="3zM$cZ30RxQ" role="3clFbx">
-            <node concept="3cpWs8" id="3zM$cZ31mbT" role="3cqZAp">
-              <node concept="3cpWsn" id="3zM$cZ31mbU" role="3cpWs9">
-                <property role="TrG5h" value="devKit" />
-                <node concept="3uibUv" id="3zM$cZ31mbV" role="1tU5fm">
-                  <ref role="3uigEE" to="z1c4:~DevKit" resolve="DevKit" />
-                </node>
-                <node concept="1eOMI4" id="3zM$cZ31uUy" role="33vP2m">
-                  <node concept="10QFUN" id="3zM$cZ31uUv" role="1eOMHV">
-                    <node concept="3uibUv" id="3zM$cZ31uU$" role="10QFUM">
-                      <ref role="3uigEE" to="z1c4:~DevKit" resolve="DevKit" />
-                    </node>
-                    <node concept="37vLTw" id="3zM$cZ31uU_" role="10QFUP">
-                      <ref role="3cqZAo" node="3zM$cZ340ON" resolve="alefDevKit" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="2Gpval" id="3zM$cZ31Ao9" role="3cqZAp">
-              <node concept="2GrKxI" id="3zM$cZ31Aob" role="2Gsz3X">
-                <property role="TrG5h" value="devKitLanguage" />
-              </node>
-              <node concept="2OqwBi" id="3zM$cZ31VWr" role="2GsD0m">
-                <node concept="37vLTw" id="3zM$cZ31SJ5" role="2Oq$k0">
-                  <ref role="3cqZAo" node="3zM$cZ31mbU" resolve="devKit" />
-                </node>
-                <node concept="liA8E" id="3zM$cZ320F7" role="2OqNvi">
-                  <ref role="37wK5l" to="z1c4:~DevKit.getExportedLanguages()" resolve="getExportedLanguages" />
-                </node>
-              </node>
-              <node concept="3clFbS" id="3zM$cZ31Aof" role="2LFqv$">
-                <node concept="3clFbF" id="3zM$cZ325Ce" role="3cqZAp">
-                  <node concept="2OqwBi" id="3zM$cZ327tN" role="3clFbG">
-                    <node concept="37vLTw" id="3zM$cZ325Cd" role="2Oq$k0">
-                      <ref role="3cqZAo" node="3zM$cZ33WPS" resolve="solution" />
-                    </node>
-                    <node concept="liA8E" id="3zM$cZ32mV0" role="2OqNvi">
-                      <ref role="37wK5l" to="z1c4:~AbstractModule.addDependency(org.jetbrains.mps.openapi.module.SModuleReference,boolean)" resolve="addDependency" />
-                      <node concept="2OqwBi" id="3zM$cZ32Egn" role="37wK5m">
-                        <node concept="2GrUjf" id="3zM$cZ32rxS" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="3zM$cZ31Aob" resolve="devKitLanguage" />
-                        </node>
-                        <node concept="liA8E" id="3zM$cZ32U_p" role="2OqNvi">
-                          <ref role="37wK5l" to="j8aq:~ReloadableModule.getModuleReference()" resolve="getModuleReference" />
-                        </node>
-                      </node>
-                      <node concept="3clFbT" id="3zM$cZ32yHP" role="37wK5m" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="2Gpval" id="3zM$cZ33bKs" role="3cqZAp">
-              <node concept="2GrKxI" id="3zM$cZ33bKt" role="2Gsz3X">
-                <property role="TrG5h" value="devKitSolution" />
-              </node>
-              <node concept="2OqwBi" id="3zM$cZ33bKu" role="2GsD0m">
-                <node concept="37vLTw" id="3zM$cZ33bKv" role="2Oq$k0">
-                  <ref role="3cqZAo" node="3zM$cZ31mbU" resolve="devKit" />
-                </node>
-                <node concept="liA8E" id="3zM$cZ33bKw" role="2OqNvi">
-                  <ref role="37wK5l" to="z1c4:~DevKit.getExportedSolutions()" resolve="getExportedSolutions" />
-                </node>
-              </node>
-              <node concept="3clFbS" id="3zM$cZ33bKx" role="2LFqv$">
-                <node concept="3clFbF" id="3zM$cZ33bKy" role="3cqZAp">
-                  <node concept="2OqwBi" id="3zM$cZ33bKz" role="3clFbG">
-                    <node concept="37vLTw" id="3zM$cZ33bK$" role="2Oq$k0">
-                      <ref role="3cqZAo" node="3zM$cZ33WPS" resolve="solution" />
-                    </node>
-                    <node concept="liA8E" id="3zM$cZ33bK_" role="2OqNvi">
-                      <ref role="37wK5l" to="z1c4:~AbstractModule.addDependency(org.jetbrains.mps.openapi.module.SModuleReference,boolean)" resolve="addDependency" />
-                      <node concept="2OqwBi" id="3zM$cZ33bKA" role="37wK5m">
-                        <node concept="2GrUjf" id="3zM$cZ33bKB" role="2Oq$k0">
-                          <ref role="2Gs0qQ" node="3zM$cZ33bKt" resolve="devKitSolution" />
-                        </node>
-                        <node concept="liA8E" id="3zM$cZ33bKC" role="2OqNvi">
-                          <ref role="37wK5l" to="j8aq:~ReloadableModule.getModuleReference()" resolve="getModuleReference" />
-                        </node>
-                      </node>
-                      <node concept="3clFbT" id="3zM$cZ33bKD" role="37wK5m" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="2ZW3vV" id="3zM$cZ3144c" role="3clFbw">
-            <node concept="3uibUv" id="3zM$cZ317Cx" role="2ZW6by">
-              <ref role="3uigEE" to="z1c4:~DevKit" resolve="DevKit" />
-            </node>
-            <node concept="37vLTw" id="3zM$cZ30V_p" role="2ZW6bz">
-              <ref role="3cqZAo" node="3zM$cZ340ON" resolve="alefDevKit" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm6S6" id="3zM$cZ33LJ1" role="1B3o_S" />
-      <node concept="3cqZAl" id="3zM$cZ33Rju" role="3clF45" />
-      <node concept="37vLTG" id="3zM$cZ33WPS" role="3clF46">
-        <property role="TrG5h" value="solution" />
-        <property role="3TUv4t" value="true" />
-        <node concept="3uibUv" id="3zM$cZ33WPR" role="1tU5fm">
-          <ref role="3uigEE" to="z1c4:~Solution" resolve="Solution" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="3zM$cZ340ON" role="3clF46">
-        <property role="TrG5h" value="alefDevKit" />
-        <property role="3TUv4t" value="true" />
-        <node concept="3uibUv" id="3zM$cZ343Rn" role="1tU5fm">
-          <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
         </node>
       </node>
     </node>
@@ -2909,6 +2746,7 @@
                     </node>
                   </node>
                 </node>
+                <node concept="10PD9b" id="4H5FiC9ahdx" role="10PD9s" />
                 <node concept="3b7kt6" id="7iEd7_cRJCy" role="10PD9s" />
                 <node concept="3jkSsB" id="7iEd7_cRJCz" role="10PD9s" />
                 <node concept="398rNT" id="7iEd7_cRJC$" role="1l3spd">
@@ -3040,7 +2878,6 @@
                   </node>
                 </node>
                 <node concept="1gjT0q" id="7iEd7_cRJDh" role="10PD9s" />
-                <node concept="10PD9b" id="Cn9BN_COzl" role="10PD9s" />
                 <node concept="2sgV4H" id="7iEd7_cRJDj" role="1l3spa">
                   <ref role="1l3spb" to="4a8c:7nCo6uzk0kP" resolve="json-plugin" />
                   <node concept="398BVA" id="7iEd7_cRJDk" role="2JcizS">
@@ -3261,6 +3098,7 @@
                       </node>
                     </node>
                   </node>
+                  <node concept="10PD9b" id="4H5FiC9anIK" role="10PD9s" />
                   <node concept="3b7kt6" id="7iEd7_cRJEe" role="10PD9s" />
                   <node concept="398rNT" id="7iEd7_cRJEf" role="1l3spd">
                     <property role="TrG5h" value="alef.home" />

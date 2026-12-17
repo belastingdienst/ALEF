@@ -13,7 +13,8 @@ import java.util.logging.*;
 
 public final class App {
     private static final int EXIT_SUCCESS = 0;
-    private static final int EXIT_CLEAN_FAILED = -7;
+    private static final int EXIT_FAILED = -1;
+    private static final int EXIT_CLEAN_FAILED = -3;
     private static final int EXIT_BUILD_FAILED = -2;
     private static final int EXIT_SERVICE_COLLECT_FAILED = -4;
     private static final int EXIT_SERVICE_BUILD_FAILED = -5;
@@ -43,8 +44,14 @@ public final class App {
 
     public static void main(String[] args) {
         workingDir = Path.of(System.getProperty("user.dir"));
-        logFile = workingDir.resolve("build-alef-project.log");
+        logFile = workingDir.resolve(Path.of("build", "logs", "build-alef-project.log"));
         parseCommandLineArguments(args);
+        try {
+            Platform.ensureCreated(logFile.getParent());
+        } catch (IOException e) {
+            System.err.println("Can't create folder '" + logFile.getParent() + "' for logs.");
+            System.exit(EXIT_FAILED);
+        }
         try (PrintStream logStream = new PrintStream(new FileOutputStream(logFile.toFile()), true, StandardCharsets.UTF_8)) {
             logger = createLogger(logStream);
             final String testSolutions = System.getenv("TESTSOLUTIONS");

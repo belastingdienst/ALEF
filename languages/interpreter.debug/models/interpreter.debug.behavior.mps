@@ -5,7 +5,7 @@
   <languages>
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="-1" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
@@ -55,6 +55,7 @@
         <reference id="5299096511375896640" name="superConcept" index="3eA5LN" />
       </concept>
       <concept id="1225194691553" name="jetbrains.mps.lang.behavior.structure.ThisNodeExpression" flags="nn" index="13iPFW" />
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1080223426719" name="jetbrains.mps.baseLanguage.structure.OrExpression" flags="nn" index="22lmx$" />
@@ -265,17 +266,11 @@
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation">
       <concept id="5455284157994012186" name="jetbrains.mps.lang.quotation.structure.NodeBuilderInitLink" flags="ng" index="2pIpSj">
@@ -313,7 +308,6 @@
       <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="7400021826771268254" name="jetbrains.mps.lang.smodel.structure.SNodePointerType" flags="ig" index="2sp9CU">
         <reference id="7400021826771268269" name="concept" index="2sp9C9" />
       </concept>
@@ -583,7 +577,7 @@
             <node concept="2OqwBi" id="5uTtVpBQNhN" role="33vP2m">
               <node concept="2OqwBi" id="5uTtVpBQNhO" role="2Oq$k0">
                 <node concept="13iPFW" id="5uTtVpBQNhP" role="2Oq$k0" />
-                <node concept="2qgKlT" id="5uTtVpBQNhQ" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k2V" role="2OqNvi">
                   <ref role="37wK5l" node="6DHtdHSCR9H" resolve="debugAction" />
                 </node>
               </node>
@@ -704,7 +698,7 @@
                         <ref role="3Tt5mk" to="dse8:6DHtdHSCR7V" resolve="slot" />
                       </node>
                     </node>
-                    <node concept="2qgKlT" id="7580AHdZVY7" role="2OqNvi">
+                    <node concept="3zqWPK" id="4vv64AA4k2X" role="2OqNvi">
                       <ref role="37wK5l" node="6DHtdHSCSN_" resolve="lName" />
                     </node>
                   </node>
@@ -720,7 +714,7 @@
                     <ref role="3Tt5mk" to="dse8:6DHtdHSCR8R" resolve="value" />
                   </node>
                 </node>
-                <node concept="2qgKlT" id="7580AHiETVb" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k2Z" role="2OqNvi">
                   <ref role="37wK5l" node="51QYbfAySFt" resolve="lString" />
                 </node>
               </node>
@@ -1270,7 +1264,7 @@
             </node>
             <node concept="2OqwBi" id="7cfU9ZMLMld" role="3uHU7B">
               <node concept="13iPFW" id="7cfU9ZMLLPq" role="2Oq$k0" />
-              <node concept="2qgKlT" id="7cfU9ZMLNbQ" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k31" role="2OqNvi">
                 <ref role="37wK5l" node="7cfU9ZMLKxZ" resolve="verwachtRood" />
               </node>
             </node>
@@ -1366,15 +1360,15 @@
                   <node concept="3clFbF" id="4$o279SpV_N" role="3cqZAp">
                     <node concept="2OqwBi" id="4$o279SpV_O" role="3clFbG">
                       <node concept="13iPFW" id="4$o279SpV_P" role="2Oq$k0" />
-                      <node concept="2qgKlT" id="4$o279SpV_Q" role="2OqNvi">
+                      <node concept="3zqWPK" id="4vv64AA4k33" role="2OqNvi">
                         <ref role="37wK5l" node="6HHnqmMt9p" resolve="run" />
-                        <node concept="37vLTw" id="4$o279SpV_R" role="37wK5m">
+                        <node concept="37vLTw" id="4vv64AA4k35" role="37wK5m">
                           <ref role="3cqZAo" node="4$o279SpV_K" resolve="ctx" />
                         </node>
-                        <node concept="37vLTw" id="4$o279StxfZ" role="37wK5m">
+                        <node concept="37vLTw" id="4vv64AA4k36" role="37wK5m">
                           <ref role="3cqZAo" node="4$o279StwmH" resolve="memoization" />
                         </node>
-                        <node concept="37vLTw" id="30SQGvnDo5Q" role="37wK5m">
+                        <node concept="37vLTw" id="4vv64AA4k37" role="37wK5m">
                           <ref role="3cqZAo" node="30SQGvnDmo7" resolve="parameters" />
                         </node>
                       </node>
@@ -2030,9 +2024,9 @@
             <node concept="2OqwBi" id="1rebXHviuUL" role="3uHU7w">
               <node concept="2OqwBi" id="1rebXHviuUM" role="2Oq$k0">
                 <node concept="13iPFW" id="1rebXHviuUN" role="2Oq$k0" />
-                <node concept="2qgKlT" id="1rebXHviuUO" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k38" role="2OqNvi">
                   <ref role="37wK5l" node="3fWVhlDSANJ" resolve="writtenSlotsIncludingChildren" />
-                  <node concept="37vLTw" id="1rebXHviuUP" role="37wK5m">
+                  <node concept="37vLTw" id="4vv64AA4k3a" role="37wK5m">
                     <ref role="3cqZAo" node="1KgjYn_uJGX" resolve="hints" />
                   </node>
                 </node>
@@ -2080,9 +2074,33 @@
         </node>
       </node>
       <node concept="P$JXv" id="4kUUMzkcgZG" role="lGtFl">
-        <node concept="TZ5HA" id="4kUUMzkcgZH" role="TZ5H$">
-          <node concept="1dT_AC" id="4kUUMzkcgZI" role="1dT_Ay">
-            <property role="1dT_AB" value="Moet deze in de debugger editor component getoond worden?" />
+        <node concept="1PaTwC" id="4vv64AA4v4K" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v4L" role="1PaTwD">
+            <property role="3oM_SC" value="Moet" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4M" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4N" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4O" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4P" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4Q" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4R" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4S" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4T" role="1PaTwD">
+            <property role="3oM_SC" value="worden?" />
           </node>
         </node>
       </node>
@@ -2198,9 +2216,9 @@
                         <node concept="37vLTw" id="450QdnWpewa" role="2Oq$k0">
                           <ref role="3cqZAo" node="5vSJaT$FJWe" resolve="ar" />
                         </node>
-                        <node concept="2qgKlT" id="450QdnWpewb" role="2OqNvi">
+                        <node concept="3zqWPK" id="4vv64AA4k3b" role="2OqNvi">
                           <ref role="37wK5l" node="450QdnWp4Hl" resolve="actionRuns" />
-                          <node concept="37vLTw" id="450QdnWpewc" role="37wK5m">
+                          <node concept="37vLTw" id="4vv64AA4k3d" role="37wK5m">
                             <ref role="3cqZAo" node="450QdnWp5gj" resolve="action" />
                           </node>
                         </node>
@@ -2283,9 +2301,9 @@
                         <node concept="37vLTw" id="450QdnWsVK6" role="2Oq$k0">
                           <ref role="3cqZAo" node="5vSJaT$FJWg" resolve="ar" />
                         </node>
-                        <node concept="2qgKlT" id="450QdnWsVK7" role="2OqNvi">
+                        <node concept="3zqWPK" id="4vv64AA4k3e" role="2OqNvi">
                           <ref role="37wK5l" node="450QdnWsVJO" resolve="actionRuns" />
-                          <node concept="37vLTw" id="450QdnWsXIA" role="37wK5m">
+                          <node concept="37vLTw" id="4vv64AA4k3g" role="37wK5m">
                             <ref role="3cqZAo" node="450QdnWsWD3" resolve="concept" />
                           </node>
                         </node>
@@ -2590,9 +2608,9 @@
           <node concept="3fqX7Q" id="2TOE3TVNMHM" role="3clFbw">
             <node concept="2OqwBi" id="2TOE3TVNMHO" role="3fr31v">
               <node concept="13iPFW" id="2TOE3TVNMHP" role="2Oq$k0" />
-              <node concept="2qgKlT" id="2TOE3TVNMHQ" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k3h" role="2OqNvi">
                 <ref role="37wK5l" node="1eODWE81ej$" resolve="showSubActions" />
-                <node concept="37vLTw" id="2TOE3TVNMHR" role="37wK5m">
+                <node concept="37vLTw" id="4vv64AA4k3j" role="37wK5m">
                   <ref role="3cqZAo" node="2TOE3TVNMBM" resolve="hints" />
                 </node>
               </node>
@@ -2625,9 +2643,9 @@
                           <node concept="3clFbF" id="6CxSJWi7qQP" role="3cqZAp">
                             <node concept="3fqX7Q" id="6CxSJWi7qQQ" role="3clFbG">
                               <node concept="2OqwBi" id="6CxSJWi7qQR" role="3fr31v">
-                                <node concept="2qgKlT" id="6CxSJWi7qQT" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k3k" role="2OqNvi">
                                   <ref role="37wK5l" node="3Oyo5UQ$YW$" resolve="showInDebugger" />
-                                  <node concept="37vLTw" id="6CxSJWi7qQU" role="37wK5m">
+                                  <node concept="37vLTw" id="4vv64AA4k3m" role="37wK5m">
                                     <ref role="3cqZAo" node="2TOE3TVNMBM" resolve="hints" />
                                   </node>
                                 </node>
@@ -2655,9 +2673,9 @@
                             </node>
                             <node concept="X8dFx" id="6CxSJWi7qR3" role="2OqNvi">
                               <node concept="2OqwBi" id="6CxSJWi7qR4" role="25WWJ7">
-                                <node concept="2qgKlT" id="6CxSJWi7qR6" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k3n" role="2OqNvi">
                                   <ref role="37wK5l" node="2TOE3TVNJmD" resolve="writtenSlotsIncludingHiddenChildren" />
-                                  <node concept="37vLTw" id="6CxSJWi7qR7" role="37wK5m">
+                                  <node concept="37vLTw" id="4vv64AA4k3p" role="37wK5m">
                                     <ref role="3cqZAo" node="2TOE3TVNMBM" resolve="hints" />
                                   </node>
                                 </node>
@@ -2727,7 +2745,7 @@
                                           <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                         </node>
                                       </node>
-                                      <node concept="2qgKlT" id="4wSUhdPQONA" role="2OqNvi">
+                                      <node concept="3zqWPK" id="4vv64AA4k3q" role="2OqNvi">
                                         <ref role="37wK5l" node="2TOE3TYnAkg" resolve="parentObject" />
                                       </node>
                                     </node>
@@ -2740,7 +2758,7 @@
                                           <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                         </node>
                                       </node>
-                                      <node concept="2qgKlT" id="4wSUhdPQONH" role="2OqNvi">
+                                      <node concept="3zqWPK" id="4vv64AA4k3s" role="2OqNvi">
                                         <ref role="37wK5l" node="2TOE3TYnAkg" resolve="parentObject" />
                                       </node>
                                     </node>
@@ -2834,9 +2852,51 @@
         </node>
       </node>
       <node concept="P$JXv" id="4wSUhdPRVQ8" role="lGtFl">
-        <node concept="TZ5HA" id="4wSUhdPRVQ9" role="TZ5H$">
-          <node concept="1dT_AC" id="4wSUhdPRVQa" role="1dT_Ay">
-            <property role="1dT_AB" value="Vind alle gelezen niet-hidden slots van de huidige actie en van alle hidden subacties ." />
+        <node concept="1PaTwC" id="4vv64AA4v4U" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v4V" role="1PaTwD">
+            <property role="3oM_SC" value="Vind" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4W" role="1PaTwD">
+            <property role="3oM_SC" value="alle" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4X" role="1PaTwD">
+            <property role="3oM_SC" value="gelezen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4Y" role="1PaTwD">
+            <property role="3oM_SC" value="niet-hidden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v4Z" role="1PaTwD">
+            <property role="3oM_SC" value="slots" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v50" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v51" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v52" role="1PaTwD">
+            <property role="3oM_SC" value="huidige" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v53" role="1PaTwD">
+            <property role="3oM_SC" value="actie" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v54" role="1PaTwD">
+            <property role="3oM_SC" value="en" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v55" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v56" role="1PaTwD">
+            <property role="3oM_SC" value="alle" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v57" role="1PaTwD">
+            <property role="3oM_SC" value="hidden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v58" role="1PaTwD">
+            <property role="3oM_SC" value="subacties" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v59" role="1PaTwD">
+            <property role="3oM_SC" value="." />
           </node>
         </node>
       </node>
@@ -3005,9 +3065,9 @@
                         <node concept="2GrUjf" id="4nY5xQ5I$q" role="2Oq$k0">
                           <ref role="2Gs0qQ" node="4nY5xQ4XzM" resolve="subAction" />
                         </node>
-                        <node concept="2qgKlT" id="3fWVhlDSAPN" role="2OqNvi">
+                        <node concept="3zqWPK" id="4vv64AA4k3u" role="2OqNvi">
                           <ref role="37wK5l" node="3fWVhlDSANJ" resolve="writtenSlotsIncludingChildren" />
-                          <node concept="37vLTw" id="3fWVhlDSAPO" role="37wK5m">
+                          <node concept="37vLTw" id="4vv64AA4k3w" role="37wK5m">
                             <ref role="3cqZAo" node="3fWVhlDSANK" resolve="hints" />
                           </node>
                         </node>
@@ -3104,9 +3164,9 @@
           </node>
           <node concept="2OqwBi" id="3fWVhlDSAPf" role="3clFbw">
             <node concept="13iPFW" id="3fWVhlDSAPg" role="2Oq$k0" />
-            <node concept="2qgKlT" id="3fWVhlDSAPh" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4k3x" role="2OqNvi">
               <ref role="37wK5l" node="1eODWE81ej$" resolve="showSubActions" />
-              <node concept="37vLTw" id="3fWVhlDSAPi" role="37wK5m">
+              <node concept="37vLTw" id="4vv64AA4k3z" role="37wK5m">
                 <ref role="3cqZAo" node="3fWVhlDSANK" resolve="hints" />
               </node>
             </node>
@@ -3156,7 +3216,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="3fWVhlDSAQh" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k3$" role="2OqNvi">
                                   <ref role="37wK5l" node="2TOE3TYnAkg" resolve="parentObject" />
                                 </node>
                               </node>
@@ -3169,7 +3229,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="3fWVhlDSAQm" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k3A" role="2OqNvi">
                                   <ref role="37wK5l" node="2TOE3TYnAkg" resolve="parentObject" />
                                 </node>
                               </node>
@@ -3253,9 +3313,33 @@
         </node>
       </node>
       <node concept="P$JXv" id="3fWVhlDSAQP" role="lGtFl">
-        <node concept="TZ5HA" id="3fWVhlDSAQQ" role="TZ5H$">
-          <node concept="1dT_AC" id="3fWVhlDSAQR" role="1dT_Ay">
-            <property role="1dT_AB" value="Vind alle gelezen niet-hidden slots van de huidige actie " />
+        <node concept="1PaTwC" id="4vv64AA4v5a" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v5b" role="1PaTwD">
+            <property role="3oM_SC" value="Vind" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5c" role="1PaTwD">
+            <property role="3oM_SC" value="alle" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5d" role="1PaTwD">
+            <property role="3oM_SC" value="gelezen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5e" role="1PaTwD">
+            <property role="3oM_SC" value="niet-hidden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5f" role="1PaTwD">
+            <property role="3oM_SC" value="slots" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5g" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5h" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5i" role="1PaTwD">
+            <property role="3oM_SC" value="huidige" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5j" role="1PaTwD">
+            <property role="3oM_SC" value="actie" />
           </node>
         </node>
       </node>
@@ -3426,9 +3510,9 @@
                             <node concept="37vLTw" id="4nY5xQ7ge4" role="2Oq$k0">
                               <ref role="3cqZAo" node="4nY5xQ7eyS" resolve="it" />
                             </node>
-                            <node concept="2qgKlT" id="4nY5xQ7iTh" role="2OqNvi">
+                            <node concept="3zqWPK" id="4vv64AA4k3C" role="2OqNvi">
                               <ref role="37wK5l" node="3Oyo5UQ$YW$" resolve="showInDebugger" />
-                              <node concept="37vLTw" id="4nY5xQ7jvN" role="37wK5m">
+                              <node concept="37vLTw" id="4vv64AA4k3E" role="37wK5m">
                                 <ref role="3cqZAo" node="2TOE3TVSHQh" resolve="hints" />
                               </node>
                             </node>
@@ -3454,9 +3538,9 @@
                         <node concept="2GrUjf" id="4nY5xQ7vtp" role="2Oq$k0">
                           <ref role="2Gs0qQ" node="4nY5xQ6YBo" resolve="subAction" />
                         </node>
-                        <node concept="2qgKlT" id="4nY5xQ7_Be" role="2OqNvi">
+                        <node concept="3zqWPK" id="4vv64AA4k3F" role="2OqNvi">
                           <ref role="37wK5l" node="2TOE3TVSHQg" resolve="readSlotsIncludingHiddenChildren" />
-                          <node concept="37vLTw" id="4nY5xQ7Br4" role="37wK5m">
+                          <node concept="37vLTw" id="4vv64AA4k3H" role="37wK5m">
                             <ref role="3cqZAo" node="2TOE3TVSHQh" resolve="hints" />
                           </node>
                         </node>
@@ -3557,9 +3641,9 @@
           </node>
           <node concept="2OqwBi" id="2TOE3TVSHR2" role="3clFbw">
             <node concept="13iPFW" id="2TOE3TVSHR3" role="2Oq$k0" />
-            <node concept="2qgKlT" id="2TOE3TVSHR4" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4k3I" role="2OqNvi">
               <ref role="37wK5l" node="1eODWE81ej$" resolve="showSubActions" />
-              <node concept="37vLTw" id="2TOE3TVSHR5" role="37wK5m">
+              <node concept="37vLTw" id="4vv64AA4k3K" role="37wK5m">
                 <ref role="3cqZAo" node="2TOE3TVSHQh" resolve="hints" />
               </node>
             </node>
@@ -3614,7 +3698,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="2TOE3TYnFAU" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k3L" role="2OqNvi">
                                   <ref role="37wK5l" node="2TOE3TYnAkg" resolve="parentObject" />
                                 </node>
                               </node>
@@ -3632,7 +3716,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="2TOE3TYnBaS" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k3N" role="2OqNvi">
                                   <ref role="37wK5l" node="2TOE3TYnAkg" resolve="parentObject" />
                                 </node>
                               </node>
@@ -3727,9 +3811,48 @@
       </node>
       <node concept="3Tm1VV" id="4wSUhdPRNur" role="1B3o_S" />
       <node concept="P$JXv" id="4wSUhdPRQL8" role="lGtFl">
-        <node concept="TZ5HA" id="4wSUhdPRQL9" role="TZ5H$">
-          <node concept="1dT_AC" id="4wSUhdPRQLa" role="1dT_Ay">
-            <property role="1dT_AB" value="Vind alle gelezen niet-hidden slots van de huidige actie en van alle hidden subacties." />
+        <node concept="1PaTwC" id="4vv64AA4v5k" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v5l" role="1PaTwD">
+            <property role="3oM_SC" value="Vind" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5m" role="1PaTwD">
+            <property role="3oM_SC" value="alle" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5n" role="1PaTwD">
+            <property role="3oM_SC" value="gelezen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5o" role="1PaTwD">
+            <property role="3oM_SC" value="niet-hidden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5p" role="1PaTwD">
+            <property role="3oM_SC" value="slots" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5q" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5r" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5s" role="1PaTwD">
+            <property role="3oM_SC" value="huidige" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5t" role="1PaTwD">
+            <property role="3oM_SC" value="actie" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5u" role="1PaTwD">
+            <property role="3oM_SC" value="en" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5v" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5w" role="1PaTwD">
+            <property role="3oM_SC" value="alle" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5x" role="1PaTwD">
+            <property role="3oM_SC" value="hidden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5y" role="1PaTwD">
+            <property role="3oM_SC" value="subacties." />
           </node>
         </node>
       </node>
@@ -3772,9 +3895,9 @@
                         <ref role="3Tt5mk" to="dse8:478t0Ge3ASD" resolve="context" />
                       </node>
                     </node>
-                    <node concept="2qgKlT" id="7rIROnB59pq" role="2OqNvi">
+                    <node concept="3zqWPK" id="4vv64AA4k3P" role="2OqNvi">
                       <ref role="37wK5l" node="450QdnWoYV3" resolve="get" />
-                      <node concept="37vLTw" id="7rIROnB59pr" role="37wK5m">
+                      <node concept="37vLTw" id="4vv64AA4k3R" role="37wK5m">
                         <ref role="3cqZAo" node="7rIROnB4NfU" resolve="argument" />
                       </node>
                     </node>
@@ -3878,7 +4001,7 @@
             <node concept="13iAh5" id="5uTtVpAVAZr" role="2Oq$k0">
               <ref role="3eA5LN" to="dse8:7580AHiCM_6" resolve="IDebugFocussable" />
             </node>
-            <node concept="2qgKlT" id="5uTtVpAVAZs" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4k3S" role="2OqNvi">
               <ref role="37wK5l" node="6PY3Dtbb3XU" resolve="refreshEditor" />
             </node>
           </node>
@@ -3891,7 +4014,7 @@
                 <ref role="3Tt5mk" to="dse8:6DHtdHSCR80" resolve="action" />
               </node>
             </node>
-            <node concept="2qgKlT" id="6PY3Dtbdh6c" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4k3U" role="2OqNvi">
               <ref role="37wK5l" node="5u3omT513gD" resolve="refreshEditor" />
             </node>
           </node>
@@ -3912,7 +4035,7 @@
             </node>
             <node concept="2OqwBi" id="24EUBo$Iecv" role="33vP2m">
               <node concept="13iPFW" id="24EUBo$Iecw" role="2Oq$k0" />
-              <node concept="2qgKlT" id="24EUBo$Iecx" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k3W" role="2OqNvi">
                 <ref role="37wK5l" node="6DHtdHSCTiQ" resolve="parentDebugAction" />
               </node>
             </node>
@@ -3961,7 +4084,7 @@
                     <ref role="3Tt5mk" to="dse8:478t0Ge3ASD" resolve="context" />
                   </node>
                 </node>
-                <node concept="2qgKlT" id="5mefrZOjMGk" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k3Y" role="2OqNvi">
                   <ref role="37wK5l" node="53VeSbaGrkr" resolve="argumentValues" />
                 </node>
               </node>
@@ -4612,7 +4735,7 @@
                   <ref role="3cqZAo" node="6CFpB9EysvJ" resolve="defaultValue" />
                 </node>
               </node>
-              <node concept="2qgKlT" id="51QYbfBS31r" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k40" role="2OqNvi">
                 <ref role="37wK5l" node="51QYbfBRS7W" resolve="lastValue" />
               </node>
             </node>
@@ -4941,7 +5064,7 @@
                 <ref role="3Tt5mk" to="dse8:478t0GfJzXh" resolve="construction" />
               </node>
             </node>
-            <node concept="2qgKlT" id="1m0eNP9Y5pH" role="2OqNvi">
+            <node concept="3zqWPK" id="4vv64AA4k42" role="2OqNvi">
               <ref role="37wK5l" node="51QYbfAyH$g" resolve="lClass" />
             </node>
           </node>
@@ -4984,7 +5107,7 @@
                       <node concept="2GrUjf" id="450QdnWoV5m" role="2Oq$k0">
                         <ref role="2Gs0qQ" node="450QdnWoV5c" resolve="debugSlot" />
                       </node>
-                      <node concept="2qgKlT" id="450QdnWoVBu" role="2OqNvi">
+                      <node concept="3zqWPK" id="4vv64AA4k44" role="2OqNvi">
                         <ref role="37wK5l" node="51QYbfBRS7W" resolve="lastValue" />
                       </node>
                     </node>
@@ -5075,7 +5198,7 @@
                       <node concept="37vLTw" id="450QdnWvrfV" role="2Oq$k0">
                         <ref role="3cqZAo" node="5vSJaT$FJX4" resolve="s" />
                       </node>
-                      <node concept="2qgKlT" id="450QdnWvrG1" role="2OqNvi">
+                      <node concept="3zqWPK" id="4vv64AA4k46" role="2OqNvi">
                         <ref role="37wK5l" node="51QYbfBRS7W" resolve="lastValue" />
                       </node>
                     </node>
@@ -5461,7 +5584,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="7580AHjb$Vz" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k48" role="2OqNvi">
                                   <ref role="37wK5l" node="6DHtdHSCTAw" resolve="runtimeObject" />
                                 </node>
                               </node>
@@ -5670,7 +5793,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="2wetea4ba4_" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k4a" role="2OqNvi">
                                   <ref role="37wK5l" node="6DHtdHSCTAw" resolve="runtimeObject" />
                                 </node>
                               </node>
@@ -5731,7 +5854,7 @@
                   <node concept="37vLTw" id="5K7JCaRdk$S" role="2Oq$k0">
                     <ref role="3cqZAo" node="2wetea4ba3Z" resolve="debugAction" />
                   </node>
-                  <node concept="2qgKlT" id="5K7JCaRdllN" role="2OqNvi">
+                  <node concept="3zqWPK" id="4vv64AA4k4c" role="2OqNvi">
                     <ref role="37wK5l" node="6DHtdHSCTiQ" resolve="parentDebugAction" />
                   </node>
                 </node>
@@ -5787,7 +5910,7 @@
                                     <ref role="3Tt5mk" to="dse8:6DHtdHSCRCl" resolve="slot" />
                                   </node>
                                 </node>
-                                <node concept="2qgKlT" id="5K7JCaRdjMD" role="2OqNvi">
+                                <node concept="3zqWPK" id="4vv64AA4k4e" role="2OqNvi">
                                   <ref role="37wK5l" node="6DHtdHSCTAw" resolve="runtimeObject" />
                                 </node>
                               </node>
@@ -5815,7 +5938,7 @@
                 <node concept="37vLTw" id="5K7JCaRdjcS" role="2Oq$k0">
                   <ref role="3cqZAo" node="2wetea4ba3Z" resolve="debugAction" />
                 </node>
-                <node concept="2qgKlT" id="5K7JCaRdmOV" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k4g" role="2OqNvi">
                   <ref role="37wK5l" node="6DHtdHSCTiQ" resolve="parentDebugAction" />
                 </node>
               </node>
@@ -6038,7 +6161,7 @@
                             <node concept="37vLTw" id="51QYbfBQXnh" role="2Oq$k0">
                               <ref role="3cqZAo" node="5vSJaT$FJXe" resolve="i" />
                             </node>
-                            <node concept="2qgKlT" id="51QYbfBQXHT" role="2OqNvi">
+                            <node concept="3zqWPK" id="4vv64AA4k4i" role="2OqNvi">
                               <ref role="37wK5l" node="6DHtdHSCSN_" resolve="lName" />
                             </node>
                           </node>
@@ -6265,7 +6388,7 @@
                     <ref role="3Tt5mk" to="dse8:478t0Ge2iLE" resolve="value" />
                   </node>
                 </node>
-                <node concept="2qgKlT" id="51L6J9qvDYZ" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k4k" role="2OqNvi">
                   <ref role="37wK5l" node="51QYbfAySFt" resolve="lString" />
                 </node>
               </node>
@@ -6285,7 +6408,7 @@
                     <ref role="3Tt5mk" to="dse8:478t0Ge2iLC" resolve="argument" />
                   </node>
                 </node>
-                <node concept="2qgKlT" id="51L6J9qvBTy" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k4m" role="2OqNvi">
                   <ref role="37wK5l" node="6DHtdHSCSN_" resolve="lName" />
                 </node>
               </node>
@@ -6513,13 +6636,13 @@
                 <node concept="37vLTw" id="7ow3x16T1NV" role="2Oq$k0">
                   <ref role="3cqZAo" node="GV41eeAP5l" resolve="argument" />
                 </node>
-                <node concept="2qgKlT" id="7ow3x16T2dQ" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k4o" role="2OqNvi">
                   <ref role="37wK5l" node="7ow3x16SWQ_" resolve="equal" />
-                  <node concept="2OqwBi" id="GV41eeAUFr" role="37wK5m">
-                    <node concept="2GrUjf" id="GV41eeAUBm" role="2Oq$k0">
+                  <node concept="2OqwBi" id="4vv64AA4k4q" role="37wK5m">
+                    <node concept="2GrUjf" id="4vv64AA4k4r" role="2Oq$k0">
                       <ref role="2Gs0qQ" node="GV41eeAQ86" resolve="value" />
                     </node>
-                    <node concept="3TrEf2" id="GV41eeAUOu" role="2OqNvi">
+                    <node concept="3TrEf2" id="4vv64AA4k4s" role="2OqNvi">
                       <ref role="3Tt5mk" to="dse8:478t0Ge2iLC" resolve="argument" />
                     </node>
                   </node>
@@ -6540,9 +6663,9 @@
                   <node concept="1mfA1w" id="GV41eeATUA" role="2OqNvi" />
                 </node>
               </node>
-              <node concept="2qgKlT" id="GV41eeAUps" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k4t" role="2OqNvi">
                 <ref role="37wK5l" node="GV41eeAP2u" resolve="value" />
-                <node concept="37vLTw" id="GV41eeAU_X" role="37wK5m">
+                <node concept="37vLTw" id="4vv64AA4k4v" role="37wK5m">
                   <ref role="3cqZAo" node="GV41eeAP5l" resolve="argument" />
                 </node>
               </node>
@@ -6608,13 +6731,13 @@
                 <node concept="37vLTw" id="450QdnWoYVo" role="2Oq$k0">
                   <ref role="3cqZAo" node="450QdnWoYV4" resolve="argument" />
                 </node>
-                <node concept="2qgKlT" id="450QdnWoYVp" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4k4w" role="2OqNvi">
                   <ref role="37wK5l" node="7ow3x16SWQ_" resolve="equal" />
-                  <node concept="2OqwBi" id="450QdnWoYVq" role="37wK5m">
-                    <node concept="2GrUjf" id="450QdnWoYVr" role="2Oq$k0">
+                  <node concept="2OqwBi" id="4vv64AA4k4y" role="37wK5m">
+                    <node concept="2GrUjf" id="4vv64AA4k4z" role="2Oq$k0">
                       <ref role="2Gs0qQ" node="450QdnWoYVh" resolve="value" />
                     </node>
-                    <node concept="3TrEf2" id="450QdnWoYVs" role="2OqNvi">
+                    <node concept="3TrEf2" id="4vv64AA4k4$" role="2OqNvi">
                       <ref role="3Tt5mk" to="dse8:478t0Ge2iLC" resolve="argument" />
                     </node>
                   </node>
@@ -6659,9 +6782,9 @@
                   <node concept="1mfA1w" id="450QdnWp2h8" role="2OqNvi" />
                 </node>
               </node>
-              <node concept="2qgKlT" id="450QdnWp2Lx" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k4_" role="2OqNvi">
                 <ref role="37wK5l" node="450QdnWoYV3" resolve="get" />
-                <node concept="37vLTw" id="450QdnWp2QH" role="37wK5m">
+                <node concept="37vLTw" id="4vv64AA4k4B" role="37wK5m">
                   <ref role="3cqZAo" node="450QdnWoYV4" resolve="argument" />
                 </node>
               </node>
@@ -6755,9 +6878,9 @@
                       <node concept="1mfA1w" id="450QdnWuSi0" role="2OqNvi" />
                     </node>
                   </node>
-                  <node concept="2qgKlT" id="450QdnWuSi1" role="2OqNvi">
+                  <node concept="3zqWPK" id="4vv64AA4k4C" role="2OqNvi">
                     <ref role="37wK5l" node="450QdnWuIxn" resolve="get" />
-                    <node concept="37vLTw" id="450QdnWuTWc" role="37wK5m">
+                    <node concept="37vLTw" id="4vv64AA4k4E" role="37wK5m">
                       <ref role="3cqZAo" node="450QdnWuIxo" resolve="concept" />
                     </node>
                   </node>
@@ -6799,7 +6922,7 @@
                     <node concept="Jnkvi" id="53VeSbaGNF0" role="2Oq$k0">
                       <ref role="1M0zk5" node="53VeSbaGJyW" resolve="parent" />
                     </node>
-                    <node concept="2qgKlT" id="53VeSbaGNF1" role="2OqNvi">
+                    <node concept="3zqWPK" id="4vv64AA4k4F" role="2OqNvi">
                       <ref role="37wK5l" node="53VeSbaGrkr" resolve="argumentValues" />
                     </node>
                   </node>
@@ -6857,7 +6980,7 @@
             </node>
             <node concept="2OqwBi" id="53VeSbbMP07" role="33vP2m">
               <node concept="13iPFW" id="53VeSbbMP08" role="2Oq$k0" />
-              <node concept="2qgKlT" id="53VeSbbMP09" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k4H" role="2OqNvi">
                 <ref role="37wK5l" node="53VeSbaGrkr" resolve="argumentValues" />
               </node>
             </node>
@@ -6876,7 +6999,7 @@
               <node concept="37vLTw" id="53VeSbbMPbN" role="2Oq$k0">
                 <ref role="3cqZAo" node="53VeSbbDEHG" resolve="other" />
               </node>
-              <node concept="2qgKlT" id="53VeSbbMPbO" role="2OqNvi">
+              <node concept="3zqWPK" id="4vv64AA4k4J" role="2OqNvi">
                 <ref role="37wK5l" node="53VeSbaGrkr" resolve="argumentValues" />
               </node>
             </node>
@@ -7076,7 +7199,7 @@
                     <node concept="Jnkvi" id="2S1UB$tHptK" role="2Oq$k0">
                       <ref role="1M0zk5" node="2S1UB$tHoWc" resolve="larg" />
                     </node>
-                    <node concept="2qgKlT" id="2S1UB$tHpPJ" role="2OqNvi">
+                    <node concept="3zqWPK" id="4vv64AA4k4L" role="2OqNvi">
                       <ref role="37wK5l" node="2S1UB$tB9Yl" resolve="toNode" />
                     </node>
                   </node>
@@ -7453,14 +7576,89 @@
       <node concept="3Tm1VV" id="1eODWE7xrIQ" role="1B3o_S" />
       <node concept="10P_77" id="1eODWE7xs7P" role="3clF45" />
       <node concept="P$JXv" id="1eODWE7xth2" role="lGtFl">
-        <node concept="TZ5HA" id="1eODWE7xth3" role="TZ5H$">
-          <node concept="1dT_AC" id="1eODWE7xth4" role="1dT_Ay">
-            <property role="1dT_AB" value="Check whether `hint` is an active editor hint anywhere in the editor hint stack." />
+        <node concept="1PaTwC" id="4vv64AA4v5z" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v5$" role="1PaTwD">
+            <property role="3oM_SC" value="Check" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5_" role="1PaTwD">
+            <property role="3oM_SC" value="whether" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5A" role="1PaTwD">
+            <property role="3oM_SC" value="`hint`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5B" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5C" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5D" role="1PaTwD">
+            <property role="3oM_SC" value="active" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5E" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5F" role="1PaTwD">
+            <property role="3oM_SC" value="hint" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5G" role="1PaTwD">
+            <property role="3oM_SC" value="anywhere" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5H" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5I" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5J" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5K" role="1PaTwD">
+            <property role="3oM_SC" value="hint" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5L" role="1PaTwD">
+            <property role="3oM_SC" value="stack." />
           </node>
         </node>
-        <node concept="TZ5HA" id="2q5_lHMDZj8" role="TZ5H$">
-          <node concept="1dT_AC" id="2q5_lHMDZj9" role="1dT_Ay">
-            <property role="1dT_AB" value="Can be used to set your own hint and tune the debug editor." />
+        <node concept="1PaTwC" id="4vv64AA4v5M" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v5N" role="1PaTwD">
+            <property role="3oM_SC" value="Can" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5O" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5P" role="1PaTwD">
+            <property role="3oM_SC" value="used" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5Q" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5R" role="1PaTwD">
+            <property role="3oM_SC" value="set" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5S" role="1PaTwD">
+            <property role="3oM_SC" value="your" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5T" role="1PaTwD">
+            <property role="3oM_SC" value="own" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5U" role="1PaTwD">
+            <property role="3oM_SC" value="hint" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5V" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5W" role="1PaTwD">
+            <property role="3oM_SC" value="tune" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5X" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5Y" role="1PaTwD">
+            <property role="3oM_SC" value="debug" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v5Z" role="1PaTwD">
+            <property role="3oM_SC" value="editor." />
           </node>
         </node>
       </node>
@@ -7782,14 +7980,30 @@
     <node concept="3clFb_" id="1kniyHK8jT_" role="jymVt">
       <property role="TrG5h" value="addConfiguration" />
       <node concept="3clFbS" id="1kniyHK8jTC" role="3clF47">
-        <node concept="3clFbF" id="1kniyHK8lhM" role="3cqZAp">
-          <node concept="2OqwBi" id="1kniyHK8m3z" role="3clFbG">
-            <node concept="37vLTw" id="1kniyHK8lhL" role="2Oq$k0">
-              <ref role="3cqZAo" node="1kniyHK7YkN" resolve="configurations" />
+        <node concept="3clFbJ" id="596fjnCizYN" role="3cqZAp">
+          <node concept="3clFbS" id="596fjnCizYP" role="3clFbx">
+            <node concept="3clFbF" id="1kniyHK8lhM" role="3cqZAp">
+              <node concept="2OqwBi" id="1kniyHK8m3z" role="3clFbG">
+                <node concept="37vLTw" id="1kniyHK8lhL" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1kniyHK7YkN" resolve="configurations" />
+                </node>
+                <node concept="2Ke4WJ" id="1kniyHK8mKG" role="2OqNvi">
+                  <node concept="37vLTw" id="1kniyHK8mUY" role="25WWJ7">
+                    <ref role="3cqZAo" node="1kniyHK8kur" resolve="config" />
+                  </node>
+                </node>
+              </node>
             </node>
-            <node concept="2Ke4WJ" id="1kniyHK8mKG" role="2OqNvi">
-              <node concept="37vLTw" id="1kniyHK8mUY" role="25WWJ7">
-                <ref role="3cqZAo" node="1kniyHK8kur" resolve="config" />
+          </node>
+          <node concept="3fqX7Q" id="596fjnCiGA8" role="3clFbw">
+            <node concept="2OqwBi" id="596fjnCiYSV" role="3fr31v">
+              <node concept="37vLTw" id="596fjnCiPjx" role="2Oq$k0">
+                <ref role="3cqZAo" node="1kniyHK7YkN" resolve="configurations" />
+              </node>
+              <node concept="3JPx81" id="596fjnCj8RK" role="2OqNvi">
+                <node concept="37vLTw" id="596fjnCjhIx" role="25WWJ7">
+                  <ref role="3cqZAo" node="1kniyHK8kur" resolve="config" />
+                </node>
               </node>
             </node>
           </node>
@@ -8929,29 +9143,173 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3L1M" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3L1N" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3L1O" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3L1P" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de debugAction voor deze DebugAction in de debugger editor component getoond dient te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v60" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v61" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v62" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v63" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v64" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v65" role="1PaTwD">
+            <property role="3oM_SC" value="debugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v66" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v67" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v68" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v69" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6a" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6b" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6c" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6d" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6e" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6f" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6g" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6h" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
-        <node concept="TZ5HA" id="1kniyHK3L1Q" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3L1R" role="1dT_Ay">
-            <property role="1dT_AB" value="Als deze false is,  dan worden er geen gelezen/geschreven slots/argumenten getoond," />
+        <node concept="1PaTwC" id="4vv64AA4v6i" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v6j" role="1PaTwD">
+            <property role="3oM_SC" value="Als" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6k" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6l" role="1PaTwD">
+            <property role="3oM_SC" value="false" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6m" role="1PaTwD">
+            <property role="3oM_SC" value="is," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6n" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6o" role="1PaTwD">
+            <property role="3oM_SC" value="dan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6p" role="1PaTwD">
+            <property role="3oM_SC" value="worden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6q" role="1PaTwD">
+            <property role="3oM_SC" value="er" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6r" role="1PaTwD">
+            <property role="3oM_SC" value="geen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6s" role="1PaTwD">
+            <property role="3oM_SC" value="gelezen/geschreven" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6t" role="1PaTwD">
+            <property role="3oM_SC" value="slots/argumenten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6u" role="1PaTwD">
+            <property role="3oM_SC" value="getoond," />
           </node>
         </node>
-        <node concept="TZ5HA" id="1kniyHK3L1S" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3L1T" role="1dT_Ay">
-            <property role="1dT_AB" value="wel worden dan de subacties getoons., als `debugSubActions`  true oplevert." />
+        <node concept="1PaTwC" id="4vv64AA4v6v" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v6w" role="1PaTwD">
+            <property role="3oM_SC" value="wel" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6x" role="1PaTwD">
+            <property role="3oM_SC" value="worden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6y" role="1PaTwD">
+            <property role="3oM_SC" value="dan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6z" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6$" role="1PaTwD">
+            <property role="3oM_SC" value="subacties" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6_" role="1PaTwD">
+            <property role="3oM_SC" value="getoons.," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6A" role="1PaTwD">
+            <property role="3oM_SC" value="als" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6B" role="1PaTwD">
+            <property role="3oM_SC" value="`debugSubActions`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6C" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6D" role="1PaTwD">
+            <property role="3oM_SC" value="true" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6E" role="1PaTwD">
+            <property role="3oM_SC" value="oplevert." />
           </node>
         </node>
-        <node concept="TZ5HA" id="1kniyHK3L1U" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3L1V" role="1dT_Ay">
-            <property role="1dT_AB" value="" />
+        <node concept="1PaTwC" id="4vv64AA4v6F" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v6G" role="1PaTwD">
+            <property role="3oM_SC" value="" />
           </node>
         </node>
-        <node concept="TZ5HA" id="1kniyHK3L1W" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3L1X" role="1dT_Ay">
-            <property role="1dT_AB" value="NB Default is false, dus te tonen LActions moeten deze methode overschrijven" />
+        <node concept="1PaTwC" id="4vv64AA4v6H" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v6I" role="1PaTwD">
+            <property role="3oM_SC" value="NB" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6J" role="1PaTwD">
+            <property role="3oM_SC" value="Default" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6K" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6L" role="1PaTwD">
+            <property role="3oM_SC" value="false," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6M" role="1PaTwD">
+            <property role="3oM_SC" value="dus" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6N" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6O" role="1PaTwD">
+            <property role="3oM_SC" value="tonen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6P" role="1PaTwD">
+            <property role="3oM_SC" value="LActions" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6Q" role="1PaTwD">
+            <property role="3oM_SC" value="moeten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6R" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6S" role="1PaTwD">
+            <property role="3oM_SC" value="methode" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6T" role="1PaTwD">
+            <property role="3oM_SC" value="overschrijven" />
           </node>
         </node>
       </node>
@@ -9016,13 +9374,49 @@
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
       <node concept="P$JXv" id="5rr9WNcEEF3" role="lGtFl">
-        <node concept="TZ5HA" id="5rr9WNcEEF4" role="TZ5H$">
-          <node concept="1dT_AC" id="5rr9WNcEEF5" role="1dT_Ay">
-            <property role="1dT_AB" value="Should this node be collapsible, so the user can open and close it?" />
-          </node>
-        </node>
         <node concept="1KehLL" id="5rr9WNcEFfF" role="lGtFl">
           <property role="1K8rM7" value="Constant_ls0i5e_f0a" />
+        </node>
+        <node concept="1PaTwC" id="4vv64AA4v6U" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v6V" role="1PaTwD">
+            <property role="3oM_SC" value="Should" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6W" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6X" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6Y" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v6Z" role="1PaTwD">
+            <property role="3oM_SC" value="collapsible," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v70" role="1PaTwD">
+            <property role="3oM_SC" value="so" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v71" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v72" role="1PaTwD">
+            <property role="3oM_SC" value="user" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v73" role="1PaTwD">
+            <property role="3oM_SC" value="can" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v74" role="1PaTwD">
+            <property role="3oM_SC" value="open" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v75" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v76" role="1PaTwD">
+            <property role="3oM_SC" value="close" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v77" role="1PaTwD">
+            <property role="3oM_SC" value="it?" />
+          </node>
         </node>
       </node>
     </node>
@@ -9049,9 +9443,24 @@
         <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
       </node>
       <node concept="P$JXv" id="5rr9WNcEE2_" role="lGtFl">
-        <node concept="TZ5HA" id="5rr9WNcEE2A" role="TZ5H$">
-          <node concept="1dT_AC" id="5rr9WNcEE2B" role="1dT_Ay">
-            <property role="1dT_AB" value="Should this node initially be collapsed?" />
+        <node concept="1PaTwC" id="4vv64AA4v78" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v79" role="1PaTwD">
+            <property role="3oM_SC" value="Should" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7a" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7b" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7c" role="1PaTwD">
+            <property role="3oM_SC" value="initially" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7d" role="1PaTwD">
+            <property role="3oM_SC" value="be" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7e" role="1PaTwD">
+            <property role="3oM_SC" value="collapsed?" />
           </node>
         </node>
       </node>
@@ -9078,9 +9487,9 @@
                         <node concept="37vLTw" id="1kniyHK3LxN" role="2Oq$k0">
                           <ref role="3cqZAo" node="5vSJaT$FJXo" resolve="it" />
                         </node>
-                        <node concept="2qgKlT" id="1kniyHK3LxO" role="2OqNvi">
+                        <node concept="3zqWPK" id="4vv64AA4k4N" role="2OqNvi">
                           <ref role="37wK5l" node="3Oyo5UQ$YW$" resolve="showInDebugger" />
-                          <node concept="37vLTw" id="1kniyHK3LxP" role="37wK5m">
+                          <node concept="37vLTw" id="4vv64AA4k4P" role="37wK5m">
                             <ref role="3cqZAo" node="1kniyHK3Ly0" resolve="hints" />
                           </node>
                         </node>
@@ -9129,9 +9538,57 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3Ly2" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3Ly3" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3Ly4" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3Ly5" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `subActions` voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v7f" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v7g" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7h" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7i" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7j" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7k" role="1PaTwD">
+            <property role="3oM_SC" value="`subActions`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7l" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7m" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7n" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7o" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7p" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7q" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7r" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7s" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7t" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7u" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7v" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7w" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9164,9 +9621,57 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3Lyi" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3Lyj" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3Lyk" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3Lyl" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `readArguments` voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v7x" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v7y" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7z" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7$" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7_" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7A" role="1PaTwD">
+            <property role="3oM_SC" value="`readArguments`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7B" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7C" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7D" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7E" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7F" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7G" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7H" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7I" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7J" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7K" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7L" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7M" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9199,9 +9704,57 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3Lyy" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3Lyz" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3Ly$" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3Ly_" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `writtenArguments` voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v7N" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v7O" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7P" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7Q" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7R" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7S" role="1PaTwD">
+            <property role="3oM_SC" value="`writtenArguments`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7T" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7U" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7V" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7W" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7X" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7Y" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v7Z" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v80" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v81" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v82" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v83" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v84" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9238,9 +9791,60 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3LyO" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3LyP" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3LyQ" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3LyR" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `readSlots`  voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v85" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v86" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v87" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v88" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v89" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8a" role="1PaTwD">
+            <property role="3oM_SC" value="`readSlots`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8b" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8c" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8d" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8e" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8f" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8g" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8h" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8i" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8j" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8k" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8l" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8m" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8n" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9272,9 +9876,57 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3Lz4" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3Lz5" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3Lz6" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3Lz7" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de writtenSlots voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v8o" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v8p" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8q" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8r" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8s" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8t" role="1PaTwD">
+            <property role="3oM_SC" value="writtenSlots" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8u" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8v" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8w" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8x" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8y" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8z" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8$" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8_" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8A" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8B" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8C" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8D" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9311,9 +9963,63 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3Lzm" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3Lzn" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3Lzo" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3Lzp" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `constructed`  objecten voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v8E" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v8F" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8G" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8H" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8I" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8J" role="1PaTwD">
+            <property role="3oM_SC" value="`constructed`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8K" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8L" role="1PaTwD">
+            <property role="3oM_SC" value="objecten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8M" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8N" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8O" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8P" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8Q" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8R" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8S" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8T" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8U" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8V" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8W" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v8X" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9345,9 +10051,57 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3LzA" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3LzB" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3LzC" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3LzD" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of het `result` voor deze DebugAction in de debugger editor component getoond dient te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v8Y" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v8Z" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v90" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v91" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v92" role="1PaTwD">
+            <property role="3oM_SC" value="het" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v93" role="1PaTwD">
+            <property role="3oM_SC" value="`result`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v94" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v95" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v96" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v97" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v98" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v99" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9a" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9b" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9c" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9d" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9e" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9f" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9379,9 +10133,60 @@
       </node>
       <node concept="3Tm1VV" id="1kniyHK3LzQ" role="1B3o_S" />
       <node concept="P$JXv" id="1kniyHK3LzR" role="lGtFl">
-        <node concept="TZ5HA" id="1kniyHK3LzS" role="TZ5H$">
-          <node concept="1dT_AC" id="1kniyHK3LzT" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de nam van deze DebugAction getoond dient te worden. De geschreven eigenschappen worden altijd getoond." />
+        <node concept="1PaTwC" id="4vv64AA4v9g" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v9h" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9i" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9j" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9k" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9l" role="1PaTwD">
+            <property role="3oM_SC" value="nam" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9m" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9n" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9o" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9p" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9q" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9r" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9s" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9t" role="1PaTwD">
+            <property role="3oM_SC" value="De" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9u" role="1PaTwD">
+            <property role="3oM_SC" value="geschreven" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9v" role="1PaTwD">
+            <property role="3oM_SC" value="eigenschappen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9w" role="1PaTwD">
+            <property role="3oM_SC" value="worden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9x" role="1PaTwD">
+            <property role="3oM_SC" value="altijd" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9y" role="1PaTwD">
+            <property role="3oM_SC" value="getoond." />
           </node>
         </node>
       </node>
@@ -9414,9 +10219,27 @@
       <ref role="3uigEE" node="h3$tSnsrTK" resolve="IDebugConfiguration" />
     </node>
     <node concept="3UR2Jj" id="3MWvhyvonK8" role="lGtFl">
-      <node concept="TZ5HA" id="3MWvhyvonK9" role="TZ5H$">
-        <node concept="1dT_AC" id="3MWvhyvonKa" role="1dT_Ay">
-          <property role="1dT_AB" value="This class describes the default debug configuration." />
+      <node concept="1PaTwC" id="4vv64AA4v4C" role="1Vez_I">
+        <node concept="3oM_SD" id="4vv64AA4v4D" role="1PaTwD">
+          <property role="3oM_SC" value="This" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4v4E" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4v4F" role="1PaTwD">
+          <property role="3oM_SC" value="describes" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4v4G" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4v4H" role="1PaTwD">
+          <property role="3oM_SC" value="default" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4v4I" role="1PaTwD">
+          <property role="3oM_SC" value="debug" />
+        </node>
+        <node concept="3oM_SD" id="4vv64AA4v4J" role="1PaTwD">
+          <property role="3oM_SC" value="configuration." />
         </node>
       </node>
     </node>
@@ -9493,29 +10316,164 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnsrW4" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnsrW5" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnsrW6" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnsrW7" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of deze DebugAction in de debugger editor component getoond dient te worden." />
+        <node concept="1PaTwC" id="4vv64AA4v9z" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v9$" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9_" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9A" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9B" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9C" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9D" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9E" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9F" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9G" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9H" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9I" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9J" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9K" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9L" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
-        <node concept="TZ5HA" id="h3$tSnsrW8" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnsrW9" role="1dT_Ay">
-            <property role="1dT_AB" value="Als deze false is,  dan worden er geen gelezen/geschreven slots/argumenten getoond," />
+        <node concept="1PaTwC" id="4vv64AA4v9M" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4v9N" role="1PaTwD">
+            <property role="3oM_SC" value="Als" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9O" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9P" role="1PaTwD">
+            <property role="3oM_SC" value="false" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9Q" role="1PaTwD">
+            <property role="3oM_SC" value="is," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9R" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9S" role="1PaTwD">
+            <property role="3oM_SC" value="dan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9T" role="1PaTwD">
+            <property role="3oM_SC" value="worden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9U" role="1PaTwD">
+            <property role="3oM_SC" value="er" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9V" role="1PaTwD">
+            <property role="3oM_SC" value="geen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9W" role="1PaTwD">
+            <property role="3oM_SC" value="gelezen/geschreven" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9X" role="1PaTwD">
+            <property role="3oM_SC" value="slots/argumenten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4v9Y" role="1PaTwD">
+            <property role="3oM_SC" value="getoond," />
           </node>
         </node>
-        <node concept="TZ5HA" id="h3$tSnsrWa" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnsrWb" role="1dT_Ay">
-            <property role="1dT_AB" value="wel worden dan de subacties getoons., als `debugSubActions`  true oplevert." />
+        <node concept="1PaTwC" id="4vv64AA4v9Z" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4va0" role="1PaTwD">
+            <property role="3oM_SC" value="wel" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va1" role="1PaTwD">
+            <property role="3oM_SC" value="worden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va2" role="1PaTwD">
+            <property role="3oM_SC" value="dan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va3" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va4" role="1PaTwD">
+            <property role="3oM_SC" value="subacties" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va5" role="1PaTwD">
+            <property role="3oM_SC" value="getoons.," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va6" role="1PaTwD">
+            <property role="3oM_SC" value="als" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va7" role="1PaTwD">
+            <property role="3oM_SC" value="`debugSubActions`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va8" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va9" role="1PaTwD">
+            <property role="3oM_SC" value="true" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaa" role="1PaTwD">
+            <property role="3oM_SC" value="oplevert." />
           </node>
         </node>
-        <node concept="TZ5HA" id="h3$tSnsrWc" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnsrWd" role="1dT_Ay">
-            <property role="1dT_AB" value="" />
+        <node concept="1PaTwC" id="4vv64AA4vab" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vac" role="1PaTwD">
+            <property role="3oM_SC" value="" />
           </node>
         </node>
-        <node concept="TZ5HA" id="h3$tSnsrWe" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnsrWf" role="1dT_Ay">
-            <property role="1dT_AB" value="NB Default is false, dus te tonen DebugActions moeten deze methode overschrijven" />
+        <node concept="1PaTwC" id="4vv64AA4vad" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vae" role="1PaTwD">
+            <property role="3oM_SC" value="NB" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaf" role="1PaTwD">
+            <property role="3oM_SC" value="Default" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vag" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vah" role="1PaTwD">
+            <property role="3oM_SC" value="false," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vai" role="1PaTwD">
+            <property role="3oM_SC" value="dus" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaj" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vak" role="1PaTwD">
+            <property role="3oM_SC" value="tonen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4val" role="1PaTwD">
+            <property role="3oM_SC" value="DebugActions" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vam" role="1PaTwD">
+            <property role="3oM_SC" value="moeten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4van" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vao" role="1PaTwD">
+            <property role="3oM_SC" value="methode" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vap" role="1PaTwD">
+            <property role="3oM_SC" value="overschrijven" />
           </node>
         </node>
       </node>
@@ -9562,9 +10520,57 @@
         <ref role="3uigEE" to="wyt6:~Boolean" resolve="Boolean" />
       </node>
       <node concept="P$JXv" id="7CW4B$98sjw" role="lGtFl">
-        <node concept="TZ5HA" id="7CW4B$98sjx" role="TZ5H$">
-          <node concept="1dT_AC" id="7CW4B$98sjy" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of deze actie opgeklapt moet kunnen worden, krijgt dan een +/- in de editor erbij." />
+        <node concept="1PaTwC" id="4vv64AA4vaq" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4var" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vas" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vat" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vau" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vav" role="1PaTwD">
+            <property role="3oM_SC" value="actie" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaw" role="1PaTwD">
+            <property role="3oM_SC" value="opgeklapt" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vax" role="1PaTwD">
+            <property role="3oM_SC" value="moet" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vay" role="1PaTwD">
+            <property role="3oM_SC" value="kunnen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaz" role="1PaTwD">
+            <property role="3oM_SC" value="worden," />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va$" role="1PaTwD">
+            <property role="3oM_SC" value="krijgt" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4va_" role="1PaTwD">
+            <property role="3oM_SC" value="dan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaA" role="1PaTwD">
+            <property role="3oM_SC" value="een" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaB" role="1PaTwD">
+            <property role="3oM_SC" value="+/-" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaC" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaD" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaE" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaF" role="1PaTwD">
+            <property role="3oM_SC" value="erbij." />
           </node>
         </node>
       </node>
@@ -9604,9 +10610,57 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssKo" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssKp" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssKq" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssKr" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `subActions` voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vaG" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vaH" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaI" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaJ" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaK" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaL" role="1PaTwD">
+            <property role="3oM_SC" value="`subActions`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaM" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaN" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaO" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaP" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaQ" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaR" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaS" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaT" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaU" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaV" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaW" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vaX" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9632,9 +10686,57 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssKC" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssKD" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssKE" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssKF" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `readArguments` voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vaY" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vaZ" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb0" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb1" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb2" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb3" role="1PaTwD">
+            <property role="3oM_SC" value="`readArguments`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb4" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb5" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb6" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb7" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb8" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb9" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vba" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbb" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbc" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbd" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbe" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbf" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9660,9 +10762,57 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssKS" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssKT" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssKU" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssKV" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `writtenArguments` voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vbg" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vbh" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbi" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbj" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbk" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbl" role="1PaTwD">
+            <property role="3oM_SC" value="`writtenArguments`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbm" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbn" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbo" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbp" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbq" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbr" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbs" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbt" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbu" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbv" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbw" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbx" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9688,9 +10838,60 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssLa" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssLb" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssLc" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssLd" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `readSlots`  voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vby" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vbz" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb$" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vb_" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbA" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbB" role="1PaTwD">
+            <property role="3oM_SC" value="`readSlots`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbC" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbD" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbE" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbF" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbG" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbH" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbI" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbJ" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbK" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbL" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbM" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbN" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbO" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9716,9 +10917,57 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssLq" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssLr" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssLs" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssLt" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de writtenSlots voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vbP" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vbQ" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbR" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbS" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbT" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbU" role="1PaTwD">
+            <property role="3oM_SC" value="writtenSlots" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbV" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbW" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbX" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbY" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vbZ" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc0" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc1" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc2" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc3" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc4" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc5" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc6" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9744,9 +10993,63 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssLG" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssLH" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssLI" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssLJ" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de `constructed`  objecten voor deze DebugAction in de debugger editor component getoond dienen te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vc7" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vc8" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc9" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vca" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcb" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcc" role="1PaTwD">
+            <property role="3oM_SC" value="`constructed`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcd" role="1PaTwD">
+            <property role="3oM_SC" value="" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vce" role="1PaTwD">
+            <property role="3oM_SC" value="objecten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcf" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcg" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vch" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vci" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcj" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vck" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcl" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcm" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcn" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vco" role="1PaTwD">
+            <property role="3oM_SC" value="dienen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcp" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcq" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9772,9 +11075,57 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssLW" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssLX" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssLY" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssLZ" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of het `result` voor deze DebugAction in de debugger editor component getoond dient te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vcr" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vcs" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vct" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcu" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcv" role="1PaTwD">
+            <property role="3oM_SC" value="het" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcw" role="1PaTwD">
+            <property role="3oM_SC" value="`result`" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcx" role="1PaTwD">
+            <property role="3oM_SC" value="voor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcy" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcz" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc$" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vc_" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcA" role="1PaTwD">
+            <property role="3oM_SC" value="debugger" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcB" role="1PaTwD">
+            <property role="3oM_SC" value="editor" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcC" role="1PaTwD">
+            <property role="3oM_SC" value="component" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcD" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcE" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcF" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcG" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9794,14 +11145,71 @@
         </node>
       </node>
       <node concept="P$JXv" id="Q6sMOKSBoR" role="lGtFl">
-        <node concept="TZ5HA" id="Q6sMOKSBoS" role="TZ5H$">
-          <node concept="1dT_AC" id="Q6sMOKSBoT" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de debugAction een punt is waarop de gebruiker kan klikken" />
+        <node concept="1PaTwC" id="4vv64AA4vcH" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vcI" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcJ" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcK" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcL" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcM" role="1PaTwD">
+            <property role="3oM_SC" value="debugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcN" role="1PaTwD">
+            <property role="3oM_SC" value="een" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcO" role="1PaTwD">
+            <property role="3oM_SC" value="punt" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcP" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcQ" role="1PaTwD">
+            <property role="3oM_SC" value="waarop" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcR" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcS" role="1PaTwD">
+            <property role="3oM_SC" value="gebruiker" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcT" role="1PaTwD">
+            <property role="3oM_SC" value="kan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcU" role="1PaTwD">
+            <property role="3oM_SC" value="klikken" />
           </node>
         </node>
-        <node concept="TZ5HA" id="Q6sMOKSBru" role="TZ5H$">
-          <node concept="1dT_AC" id="Q6sMOKSBrv" role="1dT_Ay">
-            <property role="1dT_AB" value="om de focus te zetten in de debugger." />
+        <node concept="1PaTwC" id="4vv64AA4vcV" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vcW" role="1PaTwD">
+            <property role="3oM_SC" value="om" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcX" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcY" role="1PaTwD">
+            <property role="3oM_SC" value="focus" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vcZ" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd0" role="1PaTwD">
+            <property role="3oM_SC" value="zetten" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd1" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd2" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd3" role="1PaTwD">
+            <property role="3oM_SC" value="debugger." />
           </node>
         </node>
       </node>
@@ -9827,9 +11235,60 @@
       </node>
       <node concept="3Tm1VV" id="h3$tSnssMc" role="1B3o_S" />
       <node concept="P$JXv" id="h3$tSnssMd" role="lGtFl">
-        <node concept="TZ5HA" id="h3$tSnssMe" role="TZ5H$">
-          <node concept="1dT_AC" id="h3$tSnssMf" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de naam van deze DebugAction getoond dient te worden. De geschreven eigenschappen worden altijd getoond." />
+        <node concept="1PaTwC" id="4vv64AA4vd4" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vd5" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd6" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd7" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd8" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd9" role="1PaTwD">
+            <property role="3oM_SC" value="naam" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vda" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdb" role="1PaTwD">
+            <property role="3oM_SC" value="deze" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdc" role="1PaTwD">
+            <property role="3oM_SC" value="DebugAction" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdd" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vde" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdf" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdg" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdh" role="1PaTwD">
+            <property role="3oM_SC" value="De" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdi" role="1PaTwD">
+            <property role="3oM_SC" value="geschreven" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdj" role="1PaTwD">
+            <property role="3oM_SC" value="eigenschappen" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdk" role="1PaTwD">
+            <property role="3oM_SC" value="worden" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdl" role="1PaTwD">
+            <property role="3oM_SC" value="altijd" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdm" role="1PaTwD">
+            <property role="3oM_SC" value="getoond." />
           </node>
         </node>
       </node>
@@ -9850,9 +11309,33 @@
       </node>
       <node concept="3Tm1VV" id="5LlNhF9khfe" role="1B3o_S" />
       <node concept="P$JXv" id="5LlNhF9ki3O" role="lGtFl">
-        <node concept="TZ5HA" id="5LlNhF9ki3P" role="TZ5H$">
-          <node concept="1dT_AC" id="5LlNhF9ki3Q" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of het slot getoond dient te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vdn" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vdo" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdp" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdq" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdr" role="1PaTwD">
+            <property role="3oM_SC" value="het" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vds" role="1PaTwD">
+            <property role="3oM_SC" value="slot" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdt" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdu" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdv" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdw" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>
@@ -9872,9 +11355,45 @@
       </node>
       <node concept="3Tm1VV" id="5LlNhF9khfo" role="1B3o_S" />
       <node concept="P$JXv" id="5LlNhF9ki6k" role="lGtFl">
-        <node concept="TZ5HA" id="5LlNhF9ki6l" role="TZ5H$">
-          <node concept="1dT_AC" id="5LlNhF9ki6m" role="1dT_Ay">
-            <property role="1dT_AB" value="Geeft aan of de klasse (LConstruction) van het slot getoond dient te worden." />
+        <node concept="1PaTwC" id="4vv64AA4vdx" role="1Vez_I">
+          <node concept="3oM_SD" id="4vv64AA4vdy" role="1PaTwD">
+            <property role="3oM_SC" value="Geeft" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdz" role="1PaTwD">
+            <property role="3oM_SC" value="aan" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd$" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vd_" role="1PaTwD">
+            <property role="3oM_SC" value="de" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdA" role="1PaTwD">
+            <property role="3oM_SC" value="klasse" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdB" role="1PaTwD">
+            <property role="3oM_SC" value="(LConstruction)" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdC" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdD" role="1PaTwD">
+            <property role="3oM_SC" value="het" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdE" role="1PaTwD">
+            <property role="3oM_SC" value="slot" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdF" role="1PaTwD">
+            <property role="3oM_SC" value="getoond" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdG" role="1PaTwD">
+            <property role="3oM_SC" value="dient" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdH" role="1PaTwD">
+            <property role="3oM_SC" value="te" />
+          </node>
+          <node concept="3oM_SD" id="4vv64AA4vdI" role="1PaTwD">
+            <property role="3oM_SC" value="worden." />
           </node>
         </node>
       </node>

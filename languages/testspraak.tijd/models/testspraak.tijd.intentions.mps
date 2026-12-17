@@ -4,6 +4,7 @@
   <languages>
     <use id="d7a92d38-f7db-40d0-8431-763b0c3c9f20" name="jetbrains.mps.lang.intentions" version="1" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -14,6 +15,9 @@
     <import index="3ic2" ref="r:1be64251-a392-4bb4-8ecb-06d30a9277a4(gegevensspraak.structure)" implicit="true" />
   </imports>
   <registry>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
+    </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1080223426719" name="jetbrains.mps.baseLanguage.structure.OrExpression" flags="nn" index="22lmx$" />
       <concept id="4836112446988635817" name="jetbrains.mps.baseLanguage.structure.UndefinedType" flags="in" index="2jxLKc" />
@@ -96,7 +100,6 @@
       <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1883223317721008708" name="jetbrains.mps.lang.smodel.structure.IfInstanceOfStatement" flags="nn" index="Jncv_">
         <reference id="1883223317721008712" name="nodeConcept" index="JncvD" />
         <child id="1883223317721008709" name="body" index="Jncv$" />
@@ -180,20 +183,20 @@
                     <node concept="35c_gC" id="7u$xb_r$Iax" role="2Oq$k0">
                       <ref role="35c_gD" to="lxx5:1Hy2TK9RvB9" resolve="TijdsafhankelijkeLiteral" />
                     </node>
-                    <node concept="2qgKlT" id="7u$xb_r$NnZ" role="2OqNvi">
+                    <node concept="3zqWPK" id="4vv64AA4knm" role="2OqNvi">
                       <ref role="37wK5l" to="3ph8:7u$xb_rzFsM" resolve="adjacentPeriod" />
-                      <node concept="2OqwBi" id="7u$xb_r$W3t" role="37wK5m">
-                        <node concept="2OqwBi" id="7u$xb_r$QfU" role="2Oq$k0">
-                          <node concept="Jnkvi" id="7u$xb_r$OJk" role="2Oq$k0">
+                      <node concept="2OqwBi" id="4vv64AA4kno" role="37wK5m">
+                        <node concept="2OqwBi" id="4vv64AA4knp" role="2Oq$k0">
+                          <node concept="Jnkvi" id="4vv64AA4knq" role="2Oq$k0">
                             <ref role="1M0zk5" node="7u$xb_r$zjQ" resolve="l" />
                           </node>
-                          <node concept="3Tsc0h" id="7u$xb_r$Ssa" role="2OqNvi">
+                          <node concept="3Tsc0h" id="4vv64AA4knr" role="2OqNvi">
                             <ref role="3TtcxE" to="lxx5:7MPxyYMWoC0" resolve="cases" />
                           </node>
                         </node>
-                        <node concept="1yVyf7" id="7u$xb_r_5k5" role="2OqNvi" />
+                        <node concept="1yVyf7" id="4vv64AA4kns" role="2OqNvi" />
                       </node>
-                      <node concept="10Nm6u" id="7u$xb_r_6Cq" role="37wK5m" />
+                      <node concept="10Nm6u" id="4vv64AA4knt" role="37wK5m" />
                     </node>
                   </node>
                 </node>
@@ -293,20 +296,20 @@
                     <node concept="35c_gC" id="7u$xb_r_tPZ" role="2Oq$k0">
                       <ref role="35c_gD" to="lxx5:1Hy2TK9RvB9" resolve="TijdsafhankelijkeLiteral" />
                     </node>
-                    <node concept="2qgKlT" id="7u$xb_r_tQ0" role="2OqNvi">
+                    <node concept="3zqWPK" id="4vv64AA4knu" role="2OqNvi">
                       <ref role="37wK5l" to="3ph8:7u$xb_rzFsM" resolve="adjacentPeriod" />
-                      <node concept="2OqwBi" id="7u$xb_r_tQ1" role="37wK5m">
-                        <node concept="2OqwBi" id="7u$xb_r_tQ2" role="2Oq$k0">
-                          <node concept="Jnkvi" id="7u$xb_r_tQ3" role="2Oq$k0">
+                      <node concept="2OqwBi" id="4vv64AA4knw" role="37wK5m">
+                        <node concept="2OqwBi" id="4vv64AA4knx" role="2Oq$k0">
+                          <node concept="Jnkvi" id="4vv64AA4kny" role="2Oq$k0">
                             <ref role="1M0zk5" node="7u$xb_r_tQ7" resolve="l" />
                           </node>
-                          <node concept="3Tsc0h" id="7u$xb_r_tQ4" role="2OqNvi">
+                          <node concept="3Tsc0h" id="4vv64AA4knz" role="2OqNvi">
                             <ref role="3TtcxE" to="lxx5:7MPxyYMWoC0" resolve="cases" />
                           </node>
                         </node>
-                        <node concept="1yVyf7" id="7u$xb_r_tQ5" role="2OqNvi" />
+                        <node concept="1yVyf7" id="4vv64AA4kn$" role="2OqNvi" />
                       </node>
-                      <node concept="10Nm6u" id="7u$xb_r_tQ6" role="37wK5m" />
+                      <node concept="10Nm6u" id="4vv64AA4kn_" role="37wK5m" />
                     </node>
                   </node>
                 </node>
@@ -389,9 +392,9 @@
                 <node concept="35c_gC" id="1f$rexwZJbR" role="2Oq$k0">
                   <ref role="35c_gD" to="lxx5:1Hy2TK9RvB9" resolve="TijdsafhankelijkeLiteral" />
                 </node>
-                <node concept="2qgKlT" id="1f$rexwZKvg" role="2OqNvi">
+                <node concept="3zqWPK" id="4vv64AA4knA" role="2OqNvi">
                   <ref role="37wK5l" to="3ph8:1f$rexwZhGd" resolve="maakTijdsafhankelijk" />
-                  <node concept="2Sf5sV" id="1f$rexwZKA9" role="37wK5m" />
+                  <node concept="2Sf5sV" id="4vv64AA4knC" role="37wK5m" />
                 </node>
               </node>
             </node>
