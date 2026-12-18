@@ -29,6 +29,11 @@ public final class InputFeature<T> implements InputField {
         return fieldName;
     }
 
+    /** De sleutel van het kenmerk dat dit veld vult. */
+    public MKenmerkKey<T> getFeatureKey() {
+        return featureKey;
+    }
+
     @Override
     public boolean isRequired() {
         return required;

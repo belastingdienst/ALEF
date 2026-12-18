@@ -27,6 +27,11 @@ public abstract class InputProperty<T> implements InputField {
         return fieldName;
     }
 
+    /** De sleutel van de eigenschap die dit veld vult. */
+    public MBaseKey getPropertyKey() {
+        return propertyKey != null ? propertyKey : dimensionalPropertyKey;
+    }
+
     public boolean isRequired() {
         return required;
     }

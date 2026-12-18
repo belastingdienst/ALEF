@@ -33,8 +33,8 @@
     <import index="rzok" ref="r:a8fb563d-47c7-4600-a897-619c6d2de4c5(contexts.structure)" />
     <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" />
     <import index="tpe3" ref="r:00000000-0000-4000-0000-011c895902d7(jetbrains.mps.baseLanguage.unitTest.structure)" />
+    <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" />
     <import index="ylpm" ref="r:b10ec5ac-42a3-43eb-a660-faa0b88b1a8d(merlinBuild.structure)" implicit="true" />
-    <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
     <import index="enwl" ref="r:96407662-671b-47a4-9db2-35f2d740e1b1(jarreference.behavior)" implicit="true" />
     <import index="r02f" ref="r:66cd26ef-420f-4d69-a8c8-a2b83dc3a229(testspraak.behavior)" implicit="true" />
   </imports>
@@ -368,6 +368,7 @@
         <child id="1151689745422" name="elementType" index="A3Ik2" />
       </concept>
       <concept id="1151702311717" name="jetbrains.mps.baseLanguage.collections.structure.ToListOperation" flags="nn" index="ANE8D" />
+      <concept id="1201792049884" name="jetbrains.mps.baseLanguage.collections.structure.TranslateOperation" flags="nn" index="3goQfb" />
       <concept id="1202120902084" name="jetbrains.mps.baseLanguage.collections.structure.WhereOperation" flags="nn" index="3zZkjj" />
       <concept id="1202128969694" name="jetbrains.mps.baseLanguage.collections.structure.SelectOperation" flags="nn" index="3$u5V9" />
       <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
@@ -3043,6 +3044,118 @@
                                   <node concept="30H73N" id="6YQ42ghuxor" role="2Oq$k0" />
                                   <node concept="3Tsc0h" id="6YQ42ghuxos" role="2OqNvi">
                                     <ref role="3TtcxE" to="ku5w:2a2AOY31f4v" resolve="entrypoints" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="2pNNFK" id="7l6NTtmyB0k" role="3o6s8t">
+                        <property role="2pNNFO" value="fileSet" />
+                        <node concept="2pNNFK" id="7l6NTtmyB0l" role="3o6s8t">
+                          <property role="2pNNFO" value="sourceFile" />
+                          <node concept="3o6iSG" id="7l6NTtmyB0m" role="3o6s8t">
+                            <property role="3o6i5n" value="../" />
+                            <node concept="17Uvod" id="7l6NTtmyB0n" role="lGtFl">
+                              <property role="2qtEX9" value="value" />
+                              <property role="P4ACc" value="479c7a8c-02f9-43b5-9139-d910cb22f298/1622293396948952339/1622293396948953704" />
+                              <node concept="3zFVjK" id="7l6NTtmyB0o" role="3zH0cK">
+                                <node concept="3clFbS" id="7l6NTtmyB0p" role="2VODD2">
+                                  <node concept="3clFbF" id="7l6NTtmyB0q" role="3cqZAp">
+                                    <node concept="3cpWs3" id="7l6NTtmyB0r" role="3clFbG">
+                                      <node concept="2YIFZM" id="7l6NTtmyB0s" role="3uHU7B">
+                                        <ref role="37wK5l" to="ld76:2pCL43KmaOO" resolve="absolutePathToGeneratedSourceOf" />
+                                        <ref role="1Pybhc" to="ld76:5EcZ20NSpuK" resolve="PathUtil" />
+                                        <node concept="30H73N" id="7l6NTtmyB0t" role="37wK5m" />
+                                        <node concept="1iwH7S" id="7l6NTtmyB0u" role="37wK5m" />
+                                      </node>
+                                      <node concept="Xl_RD" id="7l6NTtmyB0v" role="3uHU7w">
+                                        <property role="Xl_RC" value="/" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="asocV" id="7l6NTtmyB0w" role="3o6s8t">
+                            <ref role="3VimV_" to="9x6e:2L0M$HhJPnE" resolve="Request" />
+                            <node concept="1ZhdrF" id="7l6NTtmyB0x" role="lGtFl">
+                              <property role="2qtEX8" value="ref" />
+                              <property role="P3scX" value="369f850c-a9b7-44ff-ac81-34617d6df1ea/6192780004149997473/5604384913581123718" />
+                              <node concept="3$xsQk" id="7l6NTtmyB0y" role="3$ytzL">
+                                <node concept="3clFbS" id="7l6NTtmyB0z" role="2VODD2">
+                                  <node concept="3clFbF" id="7l6NTtmyB0$" role="3cqZAp">
+                                    <node concept="2OqwBi" id="7l6NTtmyB0_" role="3clFbG">
+                                      <node concept="1iwH7S" id="7l6NTtmyB0A" role="2Oq$k0" />
+                                      <node concept="1iwH70" id="7l6NTtmyB0B" role="2OqNvi">
+                                        <ref role="1iwH77" to="9x6e:7l6NTtmyB0j" resolve="m_externeAanroep" />
+                                        <node concept="30H73N" id="7l6NTtmyB0C" role="1iwH7V" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="2pNNFK" id="7l6NTtmyB0D" role="3o6s8t">
+                          <property role="2pNNFO" value="destinationFile" />
+                          <node concept="3o6iSG" id="7l6NTtmyB0E" role="3o6s8t">
+                            <property role="3o6i5n" value="target/generated-sources/alef/" />
+                          </node>
+                          <node concept="amXpd" id="7l6NTtmyB0F" role="3o6s8t">
+                            <ref role="3VimV$" to="9x6e:2L0M$HhJPnE" resolve="Request" />
+                            <node concept="1ZhdrF" id="7l6NTtmyB0G" role="lGtFl">
+                              <property role="2qtEX8" value="ref" />
+                              <property role="P3scX" value="369f850c-a9b7-44ff-ac81-34617d6df1ea/6192780004152769239/5604384913581123718" />
+                              <node concept="3$xsQk" id="7l6NTtmyB0H" role="3$ytzL">
+                                <node concept="3clFbS" id="7l6NTtmyB0I" role="2VODD2">
+                                  <node concept="3clFbF" id="7l6NTtmyB0J" role="3cqZAp">
+                                    <node concept="2OqwBi" id="7l6NTtmyB0K" role="3clFbG">
+                                      <node concept="1iwH7S" id="7l6NTtmyB0L" role="2Oq$k0" />
+                                      <node concept="1iwH70" id="7l6NTtmyB0M" role="2OqNvi">
+                                        <ref role="1iwH77" to="9x6e:7l6NTtmyB0j" resolve="m_externeAanroep" />
+                                        <node concept="30H73N" id="7l6NTtmyB0N" role="1iwH7V" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="1WS0z7" id="7l6NTtmyB0O" role="lGtFl">
+                          <node concept="3JmXsc" id="7l6NTtmyB0P" role="3Jn$fo">
+                            <node concept="3clFbS" id="7l6NTtmyB0Q" role="2VODD2">
+                              <node concept="3clFbF" id="7l6NTtmyB0R" role="3cqZAp">
+                                <node concept="2OqwBi" id="7l6NTtmyB14" role="3clFbG">
+                                  <node concept="2OqwBi" id="7l6NTtmyB0S" role="2Oq$k0">
+                                    <node concept="30H73N" id="7l6NTtmyB0T" role="2Oq$k0" />
+                                    <node concept="3Tsc0h" id="7l6NTtmyB0U" role="2OqNvi">
+                                      <ref role="3TtcxE" to="ku5w:2a2AOY31f4v" resolve="entrypoints" />
+                                    </node>
+                                  </node>
+                                  <node concept="3goQfb" id="7l6NTtmyB13" role="2OqNvi">
+                                    <node concept="1bVj0M" id="7l6NTtmyB12" role="23t8la">
+                                      <node concept="gl6BB" id="7l6NTtmyB0W" role="1bW2Oz">
+                                        <property role="TrG5h" value="ep" />
+                                        <node concept="2jxLKc" id="7l6NTtmyB0V" role="1tU5fm" />
+                                      </node>
+                                      <node concept="3clFbS" id="7l6NTtmyB11" role="1bW5cS">
+                                        <node concept="3clFbF" id="7l6NTtmyB10" role="3cqZAp">
+                                          <node concept="2OqwBi" id="7l6NTtmyB0Z" role="3clFbG">
+                                            <node concept="37vLTw" id="7l6NTtmyB0X" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="7l6NTtmyB0W" resolve="ep" />
+                                            </node>
+                                            <node concept="2qgKlT" id="7l6NTtmyB0Y" role="2OqNvi">
+                                              <ref role="37wK5l" to="txb8:7l6NTtmr1iY" resolve="externeAanroepbaar" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
                                   </node>
                                 </node>
                               </node>
