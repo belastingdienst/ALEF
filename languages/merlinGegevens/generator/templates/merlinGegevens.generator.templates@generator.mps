@@ -3919,7 +3919,7 @@
           </node>
           <node concept="2ShNRf" id="10UkTy6d$9_" role="33vP2m">
             <node concept="1pGfFk" id="10UkTy6d$9A" role="2ShVmc">
-              <ref role="37wK5l" to="jyki:~MRoleKey.&lt;init&gt;(java.lang.String,java.lang.Class)" resolve="MRoleKey" />
+              <ref role="37wK5l" to="jyki:~MRoleKey.&lt;init&gt;(java.lang.String,java.lang.Class,boolean,boolean)" resolve="MRoleKey" />
               <node concept="Xl_RD" id="10UkTy6d$9C" role="37wK5m">
                 <property role="Xl_RC" value="RolA" />
                 <node concept="17Uvod" id="10UkTy6d$9D" role="lGtFl">
@@ -3946,6 +3946,32 @@
               </node>
               <node concept="3VsKOn" id="2auzsYkloB_" role="37wK5m">
                 <ref role="3VsUkX" node="10UkTy6d$99" resolve="FeitTypeContext.FeitType" />
+              </node>
+              <node concept="3clFbT" id="470e$SpLs9I" role="37wK5m">
+                <property role="3clFbU" value="false" />
+              </node>
+              <node concept="3clFbT" id="470e$SpLs9J" role="37wK5m">
+                <node concept="17Uvod" id="470e$SpLs9K" role="lGtFl">
+                  <property role="2qtEX9" value="value" />
+                  <property role="P4ACc" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123137/1068580123138" />
+                  <node concept="3zFVjK" id="470e$SpLs9R" role="3zH0cK">
+                    <node concept="3clFbS" id="470e$SpLs9S" role="2VODD2">
+                      <node concept="3clFbF" id="470e$SpLs9T" role="3cqZAp">
+                        <node concept="2OqwBi" id="470e$SpLs9U" role="3clFbG">
+                          <node concept="3TrcHB" id="470e$SpLs9V" role="2OqNvi">
+                            <ref role="3TsBF5" to="3ic2:5EoNr_42_g9" resolve="single" />
+                          </node>
+                          <node concept="2OqwBi" id="470e$SpLs9W" role="2Oq$k0">
+                            <node concept="1iwH7S" id="470e$SpLs9X" role="2Oq$k0" />
+                            <node concept="1psM6Z" id="470e$SpLs9Y" role="2OqNvi">
+                              <ref role="1psM6Y" node="2auzsYk0lGH" resolve="RolA_node" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>
@@ -3998,7 +4024,7 @@
           </node>
           <node concept="2ShNRf" id="2auzsYjZzbC" role="33vP2m">
             <node concept="1pGfFk" id="2auzsYjZzbD" role="2ShVmc">
-              <ref role="37wK5l" to="jyki:~MRoleKey.&lt;init&gt;(java.lang.String,java.lang.Class)" resolve="MRoleKey" />
+              <ref role="37wK5l" to="jyki:~MRoleKey.&lt;init&gt;(java.lang.String,java.lang.Class,boolean,boolean)" resolve="MRoleKey" />
               <node concept="Xl_RD" id="2auzsYjZzbE" role="37wK5m">
                 <property role="Xl_RC" value="RolB" />
                 <node concept="17Uvod" id="2auzsYjZzbF" role="lGtFl">
@@ -4025,6 +4051,32 @@
               </node>
               <node concept="3VsKOn" id="2auzsYklp5W" role="37wK5m">
                 <ref role="3VsUkX" node="10UkTy6d$99" resolve="FeitTypeContext.FeitType" />
+              </node>
+              <node concept="3clFbT" id="470e$SpLs9Z" role="37wK5m">
+                <property role="3clFbU" value="false" />
+              </node>
+              <node concept="3clFbT" id="470e$SpLsa0" role="37wK5m">
+                <node concept="17Uvod" id="470e$SpLsa1" role="lGtFl">
+                  <property role="2qtEX9" value="value" />
+                  <property role="P4ACc" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123137/1068580123138" />
+                  <node concept="3zFVjK" id="470e$SpLsa8" role="3zH0cK">
+                    <node concept="3clFbS" id="470e$SpLsa9" role="2VODD2">
+                      <node concept="3clFbF" id="470e$SpLsaa" role="3cqZAp">
+                        <node concept="2OqwBi" id="470e$SpLsab" role="3clFbG">
+                          <node concept="3TrcHB" id="470e$SpLsac" role="2OqNvi">
+                            <ref role="3TsBF5" to="3ic2:5EoNr_42_g9" resolve="single" />
+                          </node>
+                          <node concept="2OqwBi" id="470e$SpLsad" role="2Oq$k0">
+                            <node concept="1iwH7S" id="470e$SpLsae" role="2Oq$k0" />
+                            <node concept="1psM6Z" id="470e$SpLsaf" role="2OqNvi">
+                              <ref role="1psM6Y" node="2auzsYk0mvf" resolve="RolB_node" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>

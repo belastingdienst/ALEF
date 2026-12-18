@@ -3,10 +3,12 @@ package nl.belastingdienst.merlin.io.input;
 import nl.belastingdienst.merlin.base.MFactType;
 import nl.belastingdienst.merlin.base.MObject;
 import nl.belastingdienst.merlin.base.MUniverse;
+import nl.belastingdienst.merlin.base.RoleCardinalityException;
 import nl.belastingdienst.merlin.io.Cardinality;
 import nl.belastingdienst.merlin.io.FactSide;
 import nl.belastingdienst.merlin.io.parser.ContentParser;
 import nl.belastingdienst.merlin.io.parser.ContentToken;
+import nl.belastingdienst.merlin.io.parser.ParseException;
 
 import java.io.IOException;
 import java.util.ArrayList;
@@ -63,14 +65,14 @@ public final class InputComplexProperty implements InputElement {
 
     public void process(MUniverse universe, MObject parentObject, List<MObject> childObjects) {
         for (final MObject childObject : childObjects) {
-            process(universe, parentObject, childObject);
+            process(universe, null, parentObject, childObject);
         }
     }
 
     public void parseAndProcess(MUniverse universe, ContentParser parser, MObject alefObject) throws IOException {
         internalParse(universe, parser, alefObject, newObject -> {
             if (!isPartOfParentObject() && newObject != alefObject) {
-                process(universe, alefObject, newObject);
+                process(universe, parser, alefObject, newObject);
             }
         });
     }
@@ -95,12 +97,21 @@ public final class InputComplexProperty implements InputElement {
         }
     }
 
-    private void process(MUniverse universe, MObject parentObject, MObject childObject) {
+    /**
+     * @param parser for the location in an error message, or null
+     */
+    private void process(MUniverse universe, ContentParser parser, MObject parentObject, MObject childObject) {
         final MFactType factType = universe.getFactType(getFactTypeClass());
-        if (factSide == FactSide.RIGHT) {
-            factType.createFact(parentObject, childObject);
-        } else {
-            factType.createFact(childObject, parentObject);
+        try {
+            if (factSide == FactSide.RIGHT) {
+                factType.createFact(parentObject, childObject);
+            } else {
+                factType.createFact(childObject, parentObject);
+            }
+        } catch (RoleCardinalityException e) {
+            // the input links an object to a second opposite in a single role
+            final String location = parser == null ? "" : " op " + parser.getLocationInfo();
+            throw new ParseException(String.format("%s Gevonden bij %s%s.", e.getMessage(), fieldName, location));
         }
     }
 

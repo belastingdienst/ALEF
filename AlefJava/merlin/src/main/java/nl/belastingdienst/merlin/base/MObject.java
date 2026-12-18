@@ -28,6 +28,8 @@ public class MObject extends MBase implements IMDelegatedExecution, IMPropertyHo
 
     private Boolean consistent;
     private final String externalId;
+    private boolean requested = false;
+    private boolean distributed = false;
 
     private MObject(MUniverse universe) {
         super(universe);
@@ -43,6 +45,44 @@ public class MObject extends MBase implements IMDelegatedExecution, IMPropertyHo
         objectType.add(this);
         if(!getUniverse().getLazyEval()) objectType.instantiate(this);
     }
+    /**
+     * An object requested by an object creation. It is registered in the universe only when the creation is resolved
+     * to create it, see {@link MObjectCreations}.
+     */
+    MObject(MObjectType objectType, boolean requested) {
+        super(objectType.getUniverse());
+        this.objectType = objectType;
+        this.externalId = null;
+        this.requested = requested;
+    }
+
+    boolean isRequested() {
+        return requested;
+    }
+
+    /** Marks this object as a transaction created by a distribution. */
+    void markDistributed() {
+        distributed = true;
+    }
+
+    /** @return Whether this object is a transaction created by a distribution. */
+    boolean isDistributed() {
+        return distributed;
+    }
+
+    /** Registers a requested object in the universe. */
+    void activate() {
+        if (!requested) return;
+        requested = false;
+        getUniverse().initObject(this);
+        objectType.add(this);
+        if (!getUniverse().getLazyEval()) objectType.instantiate(this);
+    }
+
+    Map<MPropertyKey, MProperty> getPropertyInstances() {
+        return propertyInstances;
+    }
+
     public MObject(MObjectType objectType, String externalId) {
             super(objectType.getUniverse());
             this.objectType = objectType;
