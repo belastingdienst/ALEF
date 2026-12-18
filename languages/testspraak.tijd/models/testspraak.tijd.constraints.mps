@@ -283,7 +283,7 @@
               </node>
               <node concept="1mIQ4w" id="6dd9aWdf4e8" role="2OqNvi">
                 <node concept="chp4Y" id="6dd9aWdf4f7" role="cj9EA">
-                  <ref role="cht4Q" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+                  <ref role="cht4Q" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
                 </node>
               </node>
             </node>

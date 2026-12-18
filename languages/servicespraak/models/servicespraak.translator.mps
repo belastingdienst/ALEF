@@ -1246,7 +1246,7 @@
                         <node concept="3cpWsn" id="5kgm8JkDo1" role="3cpWs9">
                           <property role="TrG5h" value="berichtType" />
                           <node concept="3Tqbb2" id="5kgm8JkDo2" role="1tU5fm">
-                            <ref role="ehGHo" to="ku5w:1ikyrmjHd1e" resolve="Invoerberichtmapping" />
+                            <ref role="ehGHo" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
                           </node>
                           <node concept="2OqwBi" id="5kgm8JkDo3" role="33vP2m">
                             <node concept="2OqwBi" id="5kgm8JkDo4" role="2Oq$k0">
@@ -1261,12 +1261,12 @@
                                 </node>
                                 <node concept="v3k3i" id="5kgm8JkDo9" role="2OqNvi">
                                   <node concept="chp4Y" id="5kgm8JkDoa" role="v3oSu">
-                                    <ref role="cht4Q" to="ku5w:7GYmR1bCxA4" resolve="ComplexInvoerBerichtVeld" />
+                                    <ref role="cht4Q" to="ku5w:7GYmR1bzPSv" resolve="ComplexBerichtVeld" />
                                   </node>
                                 </node>
                               </node>
                               <node concept="13MTOL" id="5kgm8JkDob" role="2OqNvi">
-                                <ref role="13MTZf" to="ku5w:7GYmR1bCxA7" resolve="sub" />
+                                <ref role="13MTZf" to="ku5w:7GYmR1bzPSC" resolve="sub" />
                               </node>
                             </node>
                             <node concept="1z4cxt" id="5kgm8JkDoc" role="2OqNvi">
@@ -2164,7 +2164,7 @@
           <node concept="37vLTG" id="6Ny4$$2bj9T" role="3clF46">
             <property role="TrG5h" value="attrVeld" />
             <node concept="3Tqbb2" id="6Ny4$$2bw8Z" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:2jxTcXalrYW" resolve="DirectInvoerAttribuut" />
+              <ref role="ehGHo" to="ku5w:2jxTcXanWJW" resolve="DirectAttribuut" />
             </node>
           </node>
           <node concept="37vLTG" id="6Ny4$$2b_6g" role="3clF46">
@@ -2289,7 +2289,7 @@
           <node concept="37vLTG" id="1TpBiYhqET$" role="3clF46">
             <property role="TrG5h" value="kenmerkVeld" />
             <node concept="3Tqbb2" id="1TpBiYhqET_" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+              <ref role="ehGHo" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
             </node>
           </node>
           <node concept="37vLTG" id="1TpBiYhqETA" role="3clF46">
@@ -2425,7 +2425,7 @@
           <node concept="37vLTG" id="1pWDjbBjxUd" role="3clF46">
             <property role="TrG5h" value="paramVeld" />
             <node concept="3Tqbb2" id="1pWDjbBkJjT" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:7GYmR1byL_8" resolve="InvoerParameterVeld" />
+              <ref role="ehGHo" to="ku5w:28AWMnmy77W" resolve="ParameterVeld" />
             </node>
           </node>
           <node concept="37vLTG" id="1pWDjbBmgb4" role="3clF46">
@@ -2679,7 +2679,7 @@
           <node concept="37vLTG" id="6Ny4$$2HjfH" role="3clF46">
             <property role="TrG5h" value="cmplxVeld" />
             <node concept="3Tqbb2" id="6Ny4$$2HwH9" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:7GYmR1bCxA4" resolve="ComplexInvoerBerichtVeld" />
+              <ref role="ehGHo" to="ku5w:7GYmR1bzPSv" resolve="ComplexBerichtVeld" />
             </node>
           </node>
           <node concept="37vLTG" id="6Ny4$$2HKul" role="3clF46">
@@ -2812,7 +2812,7 @@
                                                   <ref role="3cqZAo" node="6Ny4$$2HjfH" resolve="cmplxVeld" />
                                                 </node>
                                                 <node concept="3TrEf2" id="ieJLPkWhbo" role="2OqNvi">
-                                                  <ref role="3Tt5mk" to="ku5w:7GYmR1bCxA7" resolve="sub" />
+                                                  <ref role="3Tt5mk" to="ku5w:7GYmR1bzPSC" resolve="sub" />
                                                 </node>
                                               </node>
                                               <node concept="2GrUjf" id="7p2tpgPBvGN" role="37wK5m">
@@ -2896,13 +2896,13 @@
                                     </node>
                                     <node concept="3clFbF" id="64xQKXp_22o" role="3cqZAp">
                                       <node concept="21Gwf3" id="64xQKXp_22m" role="3clFbG">
-                                        <ref role="37wK5l" node="6Ny4$$358Wy" resolve="mapping_nodeInvoerberichtmapping" />
+                                        <ref role="37wK5l" node="6Ny4$$358Wy" resolve="mapping_nodeBerichtType" />
                                         <node concept="2OqwBi" id="6M1KoJZoxp_" role="37wK5m">
                                           <node concept="37vLTw" id="6M1KoJZoxpA" role="2Oq$k0">
                                             <ref role="3cqZAo" node="6Ny4$$2HjfH" resolve="cmplxVeld" />
                                           </node>
                                           <node concept="3TrEf2" id="6M1KoJZoxpB" role="2OqNvi">
-                                            <ref role="3Tt5mk" to="ku5w:7GYmR1bCxA7" resolve="sub" />
+                                            <ref role="3Tt5mk" to="ku5w:7GYmR1bzPSC" resolve="sub" />
                                           </node>
                                         </node>
                                         <node concept="37vLTw" id="ieJLPjCasw" role="37wK5m">
@@ -2954,7 +2954,7 @@
           <node concept="37vLTG" id="6Ny4$$358Wz" role="3clF46">
             <property role="TrG5h" value="berichtType" />
             <node concept="3Tqbb2" id="6Ny4$$35HYh" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:1ikyrmjHd1e" resolve="Invoerberichtmapping" />
+              <ref role="ehGHo" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
             </node>
           </node>
           <node concept="37vLTG" id="6Ny4$$39iSK" role="3clF46">
@@ -2979,12 +2979,19 @@
             <node concept="3clFbF" id="7ow3x0YNXS$" role="3cqZAp">
               <node concept="21Gwf3" id="7ow3x0YQg5m" role="3clFbG">
                 <ref role="37wK5l" node="68BqVjb$iKV" resolve="abstractMapping_nodeInvoerBerichtVeld" />
-                <node concept="2OqwBi" id="7ow3x0YZtRk" role="37wK5m">
-                  <node concept="3Tsc0h" id="7ow3x0YZumF" role="2OqNvi">
-                    <ref role="3TtcxE" to="ku5w:1ikyrmjHfpR" resolve="veld" />
+                <node concept="2OqwBi" id="13wdwWRi9RU" role="37wK5m">
+                  <node concept="2OqwBi" id="7ow3x0YZtRk" role="2Oq$k0">
+                    <node concept="3Tsc0h" id="7ow3x0YZumF" role="2OqNvi">
+                      <ref role="3TtcxE" to="ku5w:1ikyrmjHd1l" resolve="veld" />
+                    </node>
+                    <node concept="37vLTw" id="1ttN8zu1XF2" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                    </node>
                   </node>
-                  <node concept="37vLTw" id="1ttN8zu1XF2" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                  <node concept="v3k3i" id="30S8ShZ2Hes" role="2OqNvi">
+                    <node concept="chp4Y" id="3s1YWel09yh" role="v3oSu">
+                      <ref role="cht4Q" to="ku5w:1ikyrmjHd1q" resolve="InvoerBerichtVeld" />
+                    </node>
                   </node>
                 </node>
                 <node concept="37vLTw" id="7ow3x0Yn9pm" role="37wK5m">
@@ -3003,12 +3010,19 @@
                 <property role="TrG5h" value="verplichtVeld" />
               </node>
               <node concept="2OqwBi" id="180rIYlnfE8" role="2GsD0m">
-                <node concept="2OqwBi" id="180rIYlmuj0" role="2Oq$k0">
-                  <node concept="37vLTw" id="180rIYlme1N" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                <node concept="2OqwBi" id="3va7wYplEqv" role="2Oq$k0">
+                  <node concept="2OqwBi" id="180rIYlmuj0" role="2Oq$k0">
+                    <node concept="37vLTw" id="180rIYlme1N" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6Ny4$$358Wz" resolve="berichtType" />
+                    </node>
+                    <node concept="3Tsc0h" id="180rIYlmQ83" role="2OqNvi">
+                      <ref role="3TtcxE" to="ku5w:1ikyrmjHd1l" resolve="veld" />
+                    </node>
                   </node>
-                  <node concept="3Tsc0h" id="180rIYlmQ83" role="2OqNvi">
-                    <ref role="3TtcxE" to="ku5w:1ikyrmjHfpR" resolve="veld" />
+                  <node concept="v3k3i" id="30OXS5aLGg8" role="2OqNvi">
+                    <node concept="chp4Y" id="3C580wTO6DZ" role="v3oSu">
+                      <ref role="cht4Q" to="ku5w:1ikyrmjHd1q" resolve="InvoerBerichtVeld" />
+                    </node>
                   </node>
                 </node>
                 <node concept="3zZkjj" id="180rIYlnEL8" role="2OqNvi">
@@ -3121,7 +3135,7 @@
                             </node>
                             <node concept="1mIQ4w" id="22ImGspvbi3" role="2OqNvi">
                               <node concept="chp4Y" id="22ImGspvbi4" role="cj9EA">
-                                <ref role="cht4Q" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+                                <ref role="cht4Q" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
                               </node>
                             </node>
                           </node>
@@ -4198,7 +4212,7 @@
           <node concept="37vLTG" id="7ow3x19ixIR" role="3clF46">
             <property role="TrG5h" value="attrVeld" />
             <node concept="3Tqbb2" id="7ow3x19m0bq" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:2jxTcXalz4f" resolve="DirectUitvoerAttribuut" />
+              <ref role="ehGHo" to="ku5w:2jxTcXanWJW" resolve="DirectAttribuut" />
             </node>
           </node>
           <node concept="37vLTG" id="7ow3x19mCKd" role="3clF46">
@@ -4293,6 +4307,89 @@
                 </node>
               </node>
             </node>
+            <node concept="3clFbJ" id="1xkD0elfgNY" role="3cqZAp">
+              <node concept="3clFbS" id="1QLYozLT5Xa" role="3clFbx">
+                <node concept="3clFbJ" id="1jlyDXij5WJ" role="3cqZAp">
+                  <node concept="3clFbS" id="1IdM8e8U3RU" role="3clFbx">
+                    <node concept="YS8fn" id="1zMjfECV2yy" role="3cqZAp">
+                      <node concept="2ShNRf" id="1bAymQKrZi0" role="YScLw">
+                        <node concept="1pGfFk" id="1Hk4PIDa7Q2" role="2ShVmc">
+                          <property role="373rjd" value="true" />
+                          <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                          <node concept="3cpWs3" id="3HCCvJWRo4s" role="37wK5m">
+                            <node concept="3cpWs3" id="19PMF5lgpZR" role="3uHU7B">
+                              <node concept="Xl_RD" id="3axWSJSn6Ga" role="3uHU7B">
+                                <property role="Xl_RC" value="Veld '" />
+                              </node>
+                              <node concept="2OqwBi" id="3qFykjbLiaC" role="3uHU7w">
+                                <node concept="37vLTw" id="3RyWnaq0A9T" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="7ow3x19ixIR" resolve="attrVeld" />
+                                </node>
+                                <node concept="2qgKlT" id="1kp6yeTV8GE" role="2OqNvi">
+                                  <ref role="37wK5l" to="txb8:4bypX55ye26" resolve="getVeldNaam" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="Xl_RD" id="1OeTORJY3G4" role="3uHU7w">
+                              <property role="Xl_RC" value="' heeft een verstekwaarde en mag niet leeg zijn." />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbC" id="3Imd7mpfBiC" role="3clFbw">
+                    <node concept="37vLTw" id="3JMRCjXajOy" role="3uHU7B">
+                      <ref role="3cqZAo" node="7ow3x19T9p3" resolve="intern" />
+                    </node>
+                    <node concept="10Nm6u" id="1jhHiedqolm" role="3uHU7w" />
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="3KMNViuEeHy" role="3cqZAp">
+                  <node concept="3clFbS" id="3YoWajE7GuA" role="3clFbx">
+                    <node concept="3cpWs6" id="1ck1Mh7AxjC" role="3cqZAp">
+                      <node concept="10Nm6u" id="3RiV6vRFrX4" role="3cqZAk" />
+                    </node>
+                  </node>
+                  <node concept="1Wc70l" id="37mkv2ljKvD" role="3clFbw">
+                    <node concept="3fqX7Q" id="3t1o7WMGKWn" role="3uHU7B">
+                      <node concept="2OqwBi" id="3i0noLSEdwq" role="3fr31v">
+                        <node concept="37vLTw" id="1UeiclkhR9s" role="2Oq$k0">
+                          <ref role="3cqZAo" node="7ow3x19ixIR" resolve="attrVeld" />
+                        </node>
+                        <node concept="2qgKlT" id="18Hsu3g1dH7" role="2OqNvi">
+                          <ref role="37wK5l" to="txb8:7GYmR1bLMZz" resolve="isVerplicht" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="21Gwf3" id="1DcCNRjNErd" role="3uHU7w">
+                      <ref role="3qchXZ" node="3etgfctNOLe" resolve="checkIsDefault" />
+                      <ref role="37wK5l" node="3h8MNBRB06c" resolve="mapping_nodeDirectAttribuut" />
+                      <node concept="37vLTw" id="3AS3U7EobTh" role="37wK5m">
+                        <ref role="3cqZAo" node="7ow3x19ixIR" resolve="attrVeld" />
+                      </node>
+                      <node concept="37vLTw" id="1WqBlVJSJeL" role="37wK5m">
+                        <ref role="3cqZAo" node="7ow3x19T9p3" resolve="intern" />
+                      </node>
+                      <node concept="37vLTw" id="3G0AQeko3vi" role="37wK5m">
+                        <ref role="3cqZAo" node="7ow3x19mCKd" resolve="ctx" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3y3z36" id="3BPLiZtaJE0" role="3clFbw">
+                <node concept="2OqwBi" id="3sH5Q0gA5Vl" role="3uHU7B">
+                  <node concept="37vLTw" id="3yHyHHtFBaY" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7ow3x19ixIR" resolve="attrVeld" />
+                  </node>
+                  <node concept="3TrEf2" id="331EHExDWRT" role="2OqNvi">
+                    <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
+                  </node>
+                </node>
+                <node concept="10Nm6u" id="1v9pkqkMI6F" role="3uHU7w" />
+              </node>
+            </node>
             <node concept="3cpWs8" id="7ow3x1bn1v1" role="3cqZAp">
               <node concept="3cpWsn" id="7ow3x1bn1v2" role="3cpWs9">
                 <property role="TrG5h" value="extern" />
@@ -4379,7 +4476,7 @@
           <node concept="37vLTG" id="1TpBiYhBsrw" role="3clF46">
             <property role="TrG5h" value="kenmerkVeld" />
             <node concept="3Tqbb2" id="1TpBiYhBsrx" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:JUd7Z4M8Of" resolve="DirectUitvoerKenmerk" />
+              <ref role="ehGHo" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
             </node>
           </node>
           <node concept="37vLTG" id="1TpBiYhBsry" role="3clF46">
@@ -4423,6 +4520,38 @@
                         <ref role="3Tt5mk" to="ku5w:JUd7Z4G_jp" resolve="kenmerk" />
                       </node>
                     </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbJ" id="14XKzH0IfKo" role="3cqZAp">
+              <node concept="3clFbS" id="1WxXLZJC7LS" role="3clFbx">
+                <node concept="3cpWs6" id="11GdBKTlDF3" role="3cqZAp">
+                  <node concept="10Nm6u" id="3hZdXRZzSV3" role="3cqZAk" />
+                </node>
+              </node>
+              <node concept="1Wc70l" id="3kp75xVGzPX" role="3clFbw">
+                <node concept="3fqX7Q" id="1Fnx4Unpvaj" role="3uHU7B">
+                  <node concept="2OqwBi" id="1NF0PKRiB4c" role="3fr31v">
+                    <node concept="37vLTw" id="1b5ndRVjmj9" role="2Oq$k0">
+                      <ref role="3cqZAo" node="1TpBiYhBsrw" resolve="kenmerkVeld" />
+                    </node>
+                    <node concept="2qgKlT" id="1sMEfP9twlf" role="2OqNvi">
+                      <ref role="37wK5l" to="txb8:7GYmR1bLMZz" resolve="isVerplicht" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="21Gwf3" id="1L4mr1vXJSD" role="3uHU7w">
+                  <ref role="3qchXZ" node="3etgfctNOLe" resolve="checkIsDefault" />
+                  <ref role="37wK5l" node="3G8ZQVkKXOk" resolve="mapping_nodeDirectKenmerk" />
+                  <node concept="37vLTw" id="3imksQ4CRLM" role="37wK5m">
+                    <ref role="3cqZAo" node="1TpBiYhBsrw" resolve="kenmerkVeld" />
+                  </node>
+                  <node concept="37vLTw" id="38jNzbVz8wG" role="37wK5m">
+                    <ref role="3cqZAo" node="1TpBiYhBsrE" resolve="intern" />
+                  </node>
+                  <node concept="37vLTw" id="3DuMJUtjQxl" role="37wK5m">
+                    <ref role="3cqZAo" node="1TpBiYhBsry" resolve="ctx" />
                   </node>
                 </node>
               </node>
@@ -4563,7 +4692,7 @@
           <node concept="37vLTG" id="I0uujiQVio" role="3clF46">
             <property role="TrG5h" value="paramVeld" />
             <node concept="3Tqbb2" id="I0uujiS4AB" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:28AWMnmy8J9" resolve="UitvoerParameterVeld" />
+              <ref role="ehGHo" to="ku5w:28AWMnmy77W" resolve="ParameterVeld" />
             </node>
           </node>
           <node concept="37vLTG" id="I0uujiT0fk" role="3clF46">
@@ -4759,7 +4888,7 @@
                               <ref role="3cqZAo" node="I0uujiQVio" resolve="paramVeld" />
                             </node>
                             <node concept="3TrcHB" id="7xKr58OO8pt" role="2OqNvi">
-                              <ref role="3TsBF5" to="ku5w:28AWMnmy9os" resolve="alleenUitvoerenAlsGebruikt" />
+                              <ref role="3TsBF5" to="ku5w:65S4QITLm4D" resolve="optioneel" />
                             </node>
                           </node>
                         </node>
@@ -4787,7 +4916,7 @@
           <node concept="37vLTG" id="ieJLPpo1$K" role="3clF46">
             <property role="TrG5h" value="cmplxVeld" />
             <node concept="3Tqbb2" id="ieJLPpoMYl" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:7GYmR1bCCcI" resolve="ComplexUitvoerBerichtVeld" />
+              <ref role="ehGHo" to="ku5w:7GYmR1bzPSv" resolve="ComplexBerichtVeld" />
             </node>
           </node>
           <node concept="37vLTG" id="ieJLPppCqq" role="3clF46">
@@ -4856,7 +4985,7 @@
                                   <ref role="3cqZAo" node="ieJLPpo1$K" resolve="cmplxVeld" />
                                 </node>
                                 <node concept="3TrEf2" id="6SNnA798cpl" role="2OqNvi">
-                                  <ref role="3Tt5mk" to="ku5w:7GYmR1bCCcK" resolve="sub" />
+                                  <ref role="3Tt5mk" to="ku5w:7GYmR1bzPSC" resolve="sub" />
                                 </node>
                               </node>
                               <node concept="2qgKlT" id="6SNnA798cpm" role="2OqNvi">
@@ -4986,22 +5115,44 @@
                                 <node concept="1bVj0M" id="ieJLPqbp6d" role="37wK5m">
                                   <property role="3yWfEV" value="true" />
                                   <node concept="3clFbS" id="ieJLPqbp6f" role="1bW5cS">
-                                    <node concept="3clFbF" id="7gN6ZKnyIT7" role="3cqZAp">
-                                      <node concept="21Gwf3" id="7gN6ZKnwGRB" role="3clFbG">
-                                        <ref role="37wK5l" node="ieJLPpLEbR" resolve="mapping_nodeUitvoerberichtmapping" />
-                                        <node concept="2OqwBi" id="7gN6ZKnx8E2" role="37wK5m">
-                                          <node concept="37vLTw" id="7gN6ZKnwY61" role="2Oq$k0">
-                                            <ref role="3cqZAo" node="ieJLPpo1$K" resolve="cmplxVeld" />
-                                          </node>
-                                          <node concept="3TrEf2" id="7gN6ZKnxgTN" role="2OqNvi">
-                                            <ref role="3Tt5mk" to="ku5w:7GYmR1bCCcK" resolve="sub" />
-                                          </node>
-                                        </node>
-                                        <node concept="37vLTw" id="7gN6ZKnxDhS" role="37wK5m">
+                                    <node concept="3clFbF" id="3GtZw9VjVHf" role="3cqZAp">
+                                      <node concept="2OqwBi" id="3JZQXFpNCuK" role="3clFbG">
+                                        <node concept="37vLTw" id="1WUgm6Ir6VY" role="2Oq$k0">
                                           <ref role="3cqZAo" node="ieJLPqbts7" resolve="ctx2" />
                                         </node>
-                                        <node concept="37vLTw" id="7gN6ZKnxRuy" role="37wK5m">
-                                          <ref role="3cqZAo" node="5vSJaT$FKiW" resolve="obj" />
+                                        <node concept="liA8E" id="3PvIQzu2d4H" role="2OqNvi">
+                                          <ref role="37wK5l" to="x0ng:GV41edPWku" resolve="evalAction" />
+                                          <node concept="21Gwf3" id="30QUNMqOkr1" role="37wK5m">
+                                            <ref role="3qchXZ" to="18s:6M1KoK2cnnd" resolve="action" />
+                                            <ref role="37wK5l" to="18s:DnUBT$yej5" resolve="mapping_nodeLAction" />
+                                            <node concept="37vLTw" id="1NMcZhG12zq" role="37wK5m">
+                                              <ref role="3cqZAo" node="ieJLPpo1$K" resolve="cmplxVeld" />
+                                            </node>
+                                          </node>
+                                          <node concept="3rbJFy" id="30wJixdag0q" role="37wK5m" />
+                                          <node concept="1bVj0M" id="1hvkK1vxCtb" role="37wK5m">
+                                            <node concept="3clFbS" id="1XKU3XDfiMH" role="1bW5cS">
+                                              <node concept="3clFbF" id="7gN6ZKnyIT7" role="3cqZAp">
+                                                <node concept="21Gwf3" id="7gN6ZKnwGRB" role="3clFbG">
+                                                  <ref role="37wK5l" node="ieJLPpLEbR" resolve="mapping_nodeBerichtType" />
+                                                  <node concept="2OqwBi" id="7gN6ZKnx8E2" role="37wK5m">
+                                                    <node concept="37vLTw" id="7gN6ZKnwY61" role="2Oq$k0">
+                                                      <ref role="3cqZAo" node="ieJLPpo1$K" resolve="cmplxVeld" />
+                                                    </node>
+                                                    <node concept="3TrEf2" id="7gN6ZKnxgTN" role="2OqNvi">
+                                                      <ref role="3Tt5mk" to="ku5w:7GYmR1bzPSC" resolve="sub" />
+                                                    </node>
+                                                  </node>
+                                                  <node concept="37vLTw" id="7gN6ZKnxDhS" role="37wK5m">
+                                                    <ref role="3cqZAo" node="ieJLPqbts7" resolve="ctx2" />
+                                                  </node>
+                                                  <node concept="37vLTw" id="7gN6ZKnxRuy" role="37wK5m">
+                                                    <ref role="3cqZAo" node="5vSJaT$FKiW" resolve="obj" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
                                         </node>
                                       </node>
                                     </node>
@@ -5069,7 +5220,7 @@
           <node concept="37vLTG" id="ieJLPpLEbS" role="3clF46">
             <property role="TrG5h" value="type" />
             <node concept="3Tqbb2" id="ieJLPpMCug" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:1ikyrmjHd1f" resolve="Uitvoerberichtmapping" />
+              <ref role="ehGHo" to="ku5w:1ikyrmjHd1d" resolve="BerichtType" />
             </node>
           </node>
           <node concept="37vLTG" id="ieJLPpNf4P" role="3clF46">
@@ -5122,12 +5273,19 @@
               <node concept="2GrKxI" id="41syU2Jdywq" role="2Gsz3X">
                 <property role="TrG5h" value="veld" />
               </node>
-              <node concept="2OqwBi" id="41syU2JdW3d" role="2GsD0m">
-                <node concept="37vLTw" id="41syU2JdNPJ" role="2Oq$k0">
-                  <ref role="3cqZAo" node="ieJLPpLEbS" resolve="type" />
+              <node concept="2OqwBi" id="165Lgs78lNj" role="2GsD0m">
+                <node concept="2OqwBi" id="41syU2JdW3d" role="2Oq$k0">
+                  <node concept="37vLTw" id="41syU2JdNPJ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="ieJLPpLEbS" resolve="type" />
+                  </node>
+                  <node concept="3Tsc0h" id="41syU2JedXF" role="2OqNvi">
+                    <ref role="3TtcxE" to="ku5w:1ikyrmjHd1l" resolve="veld" />
+                  </node>
                 </node>
-                <node concept="3Tsc0h" id="41syU2JedXF" role="2OqNvi">
-                  <ref role="3TtcxE" to="ku5w:1ikyrmjHfpV" resolve="veld" />
+                <node concept="v3k3i" id="1LmlVCFBFeX" role="2OqNvi">
+                  <node concept="chp4Y" id="1bhZK5GgIsJ" role="v3oSu">
+                    <ref role="cht4Q" to="ku5w:1ikyrmjHd1t" resolve="UitvoerBerichtVeld" />
+                  </node>
                 </node>
               </node>
               <node concept="3clFbS" id="41syU2Jdywu" role="2LFqv$">
@@ -5676,6 +5834,153 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+    </node>
+    <node concept="21FBqJ" id="5WjbYmOkyZ5" role="jymVt" />
+    <node concept="3qapGz" id="3etgfctNOLe" role="jymVt">
+      <property role="TrG5h" value="checkIsDefault" />
+      <node concept="3uibUv" id="30opCfD1cK3" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+      </node>
+      <node concept="3qLKid" id="1DtUENZCqqI" role="3qLKi6">
+        <property role="1sVAO0" value="true" />
+        <node concept="21HLnp" id="3G8ZQVkKXOk" role="jymVt">
+          <node concept="37vLTG" id="3hujWIkgIdw" role="3clF46">
+            <property role="TrG5h" value="kenmerkVeld" />
+            <node concept="3Tqbb2" id="1bL7FEFUpBc" role="1tU5fm">
+              <ref role="ehGHo" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
+            </node>
+          </node>
+          <node concept="37vLTG" id="1EfSEIkzD7m" role="3clF46">
+            <property role="TrG5h" value="intern" />
+            <node concept="3uibUv" id="1bfWzvNvxxm" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+            </node>
+          </node>
+          <node concept="37vLTG" id="1PK5qzweGt1" role="3clF46">
+            <property role="TrG5h" value="ctx" />
+            <node concept="3uibUv" id="15HeVOnHFP3" role="1tU5fm">
+              <ref role="3uigEE" to="x0ng:GV41edLGGY" resolve="RtContext" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="39vZSX01yVE" role="3clF47">
+            <node concept="3cpWs8" id="1gH0uWnu1WZ" role="3cqZAp">
+              <node concept="3cpWsn" id="1b4uw5ra7Rq" role="3cpWs9">
+                <property role="TrG5h" value="verstek" />
+                <node concept="3uibUv" id="3uK8firRnmw" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+                </node>
+                <node concept="3K4zz7" id="15aVIGnmm5B" role="33vP2m">
+                  <node concept="3y3z36" id="37lr84mGxut" role="3K4Cdx">
+                    <node concept="2OqwBi" id="3AegBybbHdn" role="3uHU7B">
+                      <node concept="37vLTw" id="1hmmNhFoaj3" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3hujWIkgIdw" resolve="kenmerkVeld" />
+                      </node>
+                      <node concept="3TrEf2" id="3Gokfa1b0Ud" role="2OqNvi">
+                        <ref role="3Tt5mk" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
+                      </node>
+                    </node>
+                    <node concept="10Nm6u" id="1U12ijuniwC" role="3uHU7w" />
+                  </node>
+                  <node concept="21Gwf3" id="1mkrMhQcThl" role="3K4E3e">
+                    <ref role="37wK5l" to="18s:2_An_4f8e0Y" resolve="mapping_nodeContextOngevoeligeLiteral" />
+                    <node concept="2OqwBi" id="3i7rAJNT7zY" role="37wK5m">
+                      <node concept="37vLTw" id="3h9nvgcLTwQ" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3hujWIkgIdw" resolve="kenmerkVeld" />
+                      </node>
+                      <node concept="3TrEf2" id="3KExZ573ehc" role="2OqNvi">
+                        <ref role="3Tt5mk" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="1JOgKIUw5qQ" role="37wK5m">
+                      <ref role="3cqZAo" node="1PK5qzweGt1" resolve="ctx" />
+                    </node>
+                  </node>
+                  <node concept="10M0yZ" id="1fD7PUWc8ra" role="3K4GZi">
+                    <ref role="3cqZAo" to="wyt6:~Boolean.FALSE" resolve="FALSE" />
+                    <ref role="1PxDUh" to="wyt6:~Boolean" resolve="Boolean" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs6" id="1Feg8dEfzjs" role="3cqZAp">
+              <node concept="2OqwBi" id="3RQybDhzcbq" role="3cqZAk">
+                <node concept="37vLTw" id="1R1xXi1sv06" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1b4uw5ra7Rq" resolve="verstek" />
+                </node>
+                <node concept="liA8E" id="34Zm7zVoiEM" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                  <node concept="37vLTw" id="3jgNuQRJoBL" role="37wK5m">
+                    <ref role="3cqZAo" node="1EfSEIkzD7m" resolve="intern" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3Tm1VV" id="1k8myYr3hAt" role="1B3o_S" />
+          <node concept="10P_77" id="10bol482p51" role="3clF45" />
+        </node>
+        <node concept="21HLnp" id="3h8MNBRB06c" role="jymVt">
+          <node concept="37vLTG" id="3rxbXXrCyqb" role="3clF46">
+            <property role="TrG5h" value="attrVeld" />
+            <node concept="3Tqbb2" id="1nvAxdaIoC3" role="1tU5fm">
+              <ref role="ehGHo" to="ku5w:2jxTcXanWJW" resolve="DirectAttribuut" />
+            </node>
+          </node>
+          <node concept="37vLTG" id="3sikudXvXuB" role="3clF46">
+            <property role="TrG5h" value="intern" />
+            <node concept="3uibUv" id="1qh8snt0zww" role="1tU5fm">
+              <ref role="3uigEE" to="wyt6:~Object" resolve="Object" />
+            </node>
+          </node>
+          <node concept="37vLTG" id="3wXIwpuEyD3" role="3clF46">
+            <property role="TrG5h" value="ctx" />
+            <node concept="3uibUv" id="3akhGApLmfd" role="1tU5fm">
+              <ref role="3uigEE" to="x0ng:GV41edLGGY" resolve="RtContext" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="14ESeic4nrP" role="3clF47">
+            <node concept="3cpWs6" id="3UNs6dobZIa" role="3cqZAp">
+              <node concept="1Wc70l" id="3SMtHQuBPe9" role="3cqZAk">
+                <node concept="3y3z36" id="1TGFpOOcGDH" role="3uHU7B">
+                  <node concept="2OqwBi" id="31mA6tNyxUU" role="3uHU7B">
+                    <node concept="37vLTw" id="3lP3p5FdnoL" role="2Oq$k0">
+                      <ref role="3cqZAo" node="3rxbXXrCyqb" resolve="attrVeld" />
+                    </node>
+                    <node concept="3TrEf2" id="3THFE90kEEQ" role="2OqNvi">
+                      <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="14WNe2bdsEi" role="3uHU7w" />
+                </node>
+                <node concept="2OqwBi" id="3EtaxlqizBb" role="3uHU7w">
+                  <node concept="21Gwf3" id="1mf7PTSUpjF" role="2Oq$k0">
+                    <ref role="37wK5l" to="18s:2_An_4f8e0Y" resolve="mapping_nodeContextOngevoeligeLiteral" />
+                    <node concept="2OqwBi" id="3wW7xoBuK41" role="37wK5m">
+                      <node concept="37vLTw" id="15uR62Ts49Q" role="2Oq$k0">
+                        <ref role="3cqZAo" node="3rxbXXrCyqb" resolve="attrVeld" />
+                      </node>
+                      <node concept="3TrEf2" id="1w0D2JuwcqY" role="2OqNvi">
+                        <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
+                      </node>
+                    </node>
+                    <node concept="37vLTw" id="1cB6PppBr7S" role="37wK5m">
+                      <ref role="3cqZAo" node="3wXIwpuEyD3" resolve="ctx" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="1ydYFK3SrR3" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~Object.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="37vLTw" id="3jMgSRl9vXQ" role="37wK5m">
+                      <ref role="3cqZAo" node="3sikudXvXuB" resolve="intern" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3Tm1VV" id="11WcR2sVEFZ" role="1B3o_S" />
+          <node concept="10P_77" id="3gaZN2UsQUE" role="3clF45" />
         </node>
       </node>
     </node>
@@ -6228,7 +6533,7 @@
           <node concept="37vLTG" id="6sEY2iwV$0g" role="3clF46">
             <property role="TrG5h" value="kenmerkVeld" />
             <node concept="3Tqbb2" id="6sEY2iwV$0h" role="1tU5fm">
-              <ref role="ehGHo" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+              <ref role="ehGHo" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
             </node>
           </node>
           <node concept="3clFbS" id="6sEY2iwV$0i" role="3clF47">

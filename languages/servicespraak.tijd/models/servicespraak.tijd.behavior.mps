@@ -1806,7 +1806,7 @@
                             </node>
                             <node concept="1mIQ4w" id="7$5jc90UhNB" role="2OqNvi">
                               <node concept="chp4Y" id="7$5jc90UhNC" role="cj9EA">
-                                <ref role="cht4Q" to="ku5w:JUd7Z4M8O9" resolve="DirectInvoerKenmerk" />
+                                <ref role="cht4Q" to="ku5w:JUd7Z4G5Cr" resolve="DirectKenmerk" />
                               </node>
                             </node>
                           </node>

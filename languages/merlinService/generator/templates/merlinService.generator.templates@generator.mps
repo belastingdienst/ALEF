@@ -3969,7 +3969,7 @@
               <node concept="2ShNRf" id="7i1geHFctrV" role="3cqZAk">
                 <node concept="1pGfFk" id="7i1geHFctrW" role="2ShVmc">
                   <property role="373rjd" value="true" />
-                  <ref role="37wK5l" to="ziig:~OutputAttribute.&lt;init&gt;(java.lang.String,boolean,nl.belastingdienst.merlin.base.MPropertyKey,java.lang.Integer,nl.belastingdienst.merlin.io.adapter.ContentWriter)" resolve="OutputAttribute" />
+                  <ref role="37wK5l" to="ziig:~OutputAttribute.&lt;init&gt;(java.lang.String,boolean,java.lang.Object,nl.belastingdienst.merlin.base.MPropertyKey,java.lang.Integer,nl.belastingdienst.merlin.io.adapter.ContentWriter)" resolve="OutputAttribute" />
                   <node concept="Xl_RD" id="7i1geHFctrX" role="37wK5m">
                     <property role="Xl_RC" value="fieldName" />
                     <node concept="17Uvod" id="7i1geHFctrY" role="lGtFl">
@@ -4000,6 +4000,43 @@
                               <node concept="30H73N" id="4q5R_QhsBIp" role="2Oq$k0" />
                               <node concept="2qgKlT" id="4q5R_QhsICB" role="2OqNvi">
                                 <ref role="37wK5l" to="txb8:7GYmR1bLMZz" resolve="isVerplicht" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="3E32qLVTpsD" role="37wK5m">
+                    <node concept="1W57fq" id="1In2dguJssv" role="lGtFl">
+                      <node concept="3IZrLx" id="1lnuOxlazQX" role="3IZSJc">
+                        <node concept="3clFbS" id="3hej8uHx7hk" role="2VODD2">
+                          <node concept="3clFbF" id="30QxCwd6XIV" role="3cqZAp">
+                            <node concept="2OqwBi" id="320jsM0DbjL" role="3clFbG">
+                              <node concept="2OqwBi" id="1r495Tk0fia" role="2Oq$k0">
+                                <node concept="30H73N" id="3jNO2B9dhky" role="2Oq$k0" />
+                                <node concept="3TrEf2" id="1Kr5omOFMHx" role="2OqNvi">
+                                  <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
+                                </node>
+                              </node>
+                              <node concept="3x8VRR" id="17PVeaoE9tV" role="2OqNvi" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="gft3U" id="1mAGk57B9Z8" role="UU_$l">
+                        <node concept="10Nm6u" id="3sPvTlMEcD2" role="gfFT$" />
+                      </node>
+                    </node>
+                    <node concept="1sPUBX" id="1wzxGfKVklU" role="lGtFl">
+                      <ref role="v9R2y" to="suo0:dortWW4rgx" resolve="literal" />
+                      <node concept="3NFfHV" id="1epy4j76fHd" role="1sPUBK">
+                        <node concept="3clFbS" id="1bC4OaEyoVe" role="2VODD2">
+                          <node concept="3clFbF" id="16yqhZsSkF2" role="3cqZAp">
+                            <node concept="2OqwBi" id="1qp5gIeCvM7" role="3clFbG">
+                              <node concept="30H73N" id="3EBsdjjKC75" role="2Oq$k0" />
+                              <node concept="3TrEf2" id="1EGjeQUtzka" role="2OqNvi">
+                                <ref role="3Tt5mk" to="ku5w:2jxTcXaoKj9" resolve="verstekwaarde" />
                               </node>
                             </node>
                           </node>
@@ -4170,7 +4207,7 @@
               <node concept="2ShNRf" id="7i1geHFcwkR" role="3cqZAk">
                 <node concept="1pGfFk" id="7i1geHFcwkS" role="2ShVmc">
                   <property role="373rjd" value="true" />
-                  <ref role="37wK5l" to="ziig:~OutputFeature.&lt;init&gt;(java.lang.String,boolean,nl.belastingdienst.merlin.base.MKenmerkKey,nl.belastingdienst.merlin.io.adapter.ContentWriter)" resolve="OutputFeature" />
+                  <ref role="37wK5l" to="ziig:~OutputFeature.&lt;init&gt;(java.lang.String,boolean,java.lang.Object,nl.belastingdienst.merlin.base.MKenmerkKey,nl.belastingdienst.merlin.io.adapter.ContentWriter)" resolve="OutputFeature" />
                   <node concept="Xl_RD" id="7i1geHFcwli" role="37wK5m">
                     <property role="Xl_RC" value="fieldName" />
                     <node concept="17Uvod" id="7i1geHFcwlj" role="lGtFl">
@@ -4201,6 +4238,43 @@
                               <node concept="30H73N" id="4q5R_QhsNf1" role="2Oq$k0" />
                               <node concept="2qgKlT" id="4q5R_QhsQ8m" role="2OqNvi">
                                 <ref role="37wK5l" to="txb8:7GYmR1bLMZz" resolve="isVerplicht" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="3bpkToRf0V6" role="37wK5m">
+                    <node concept="1W57fq" id="3FDd2bRu01o" role="lGtFl">
+                      <node concept="3IZrLx" id="3rFJbxRVb9R" role="3IZSJc">
+                        <node concept="3clFbS" id="1IAsjdtdNhe" role="2VODD2">
+                          <node concept="3clFbF" id="3acLNYuH6du" role="3cqZAp">
+                            <node concept="2OqwBi" id="3qweMQwEth4" role="3clFbG">
+                              <node concept="2OqwBi" id="1OqioTIW4KB" role="2Oq$k0">
+                                <node concept="30H73N" id="1eUKokXqE56" role="2Oq$k0" />
+                                <node concept="3TrEf2" id="37fXmnJwJYF" role="2OqNvi">
+                                  <ref role="3Tt5mk" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
+                                </node>
+                              </node>
+                              <node concept="3x8VRR" id="1aC8Egd0mLu" role="2OqNvi" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="gft3U" id="3bzxbykqoTG" role="UU_$l">
+                        <node concept="10Nm6u" id="1ryw7t4IS2u" role="gfFT$" />
+                      </node>
+                    </node>
+                    <node concept="1sPUBX" id="3nEvS97a161" role="lGtFl">
+                      <ref role="v9R2y" to="suo0:dortWW4rgx" resolve="literal" />
+                      <node concept="3NFfHV" id="1Lf7YvLLWAV" role="1sPUBK">
+                        <node concept="3clFbS" id="34hvCu2APhf" role="2VODD2">
+                          <node concept="3clFbF" id="3nYMZKkHQLU" role="3cqZAp">
+                            <node concept="2OqwBi" id="3EjieMCecaE" role="3clFbG">
+                              <node concept="30H73N" id="3ktswHYYBBp" role="2Oq$k0" />
+                              <node concept="3TrEf2" id="1QycLAGtdtC" role="2OqNvi">
+                                <ref role="3Tt5mk" to="ku5w:JUd7Z4M8Oe" resolve="verstekwaarde" />
                               </node>
                             </node>
                           </node>
@@ -4797,7 +4871,7 @@
                             <node concept="2OqwBi" id="5aaZzb3IpN$" role="3clFbG">
                               <node concept="30H73N" id="5aaZzb3IoKQ" role="2Oq$k0" />
                               <node concept="3TrcHB" id="5aaZzb3Irl3" role="2OqNvi">
-                                <ref role="3TsBF5" to="ku5w:28AWMnmy9os" resolve="alleenUitvoerenAlsGebruikt" />
+                                <ref role="3TsBF5" to="ku5w:65S4QITLm4D" resolve="optioneel" />
                               </node>
                             </node>
                           </node>
