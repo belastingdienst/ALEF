@@ -205,9 +205,7 @@
         <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
-      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S">
-        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
-      </concept>
+      <concept id="8880636053083068744" name="servicespraak.structure.InvoerParameterVeld" flags="ng" index="KHk8S" />
       <concept id="3820307713892736437" name="servicespraak.structure.DataTypeSectie" flags="ng" index="3ehEwE">
         <child id="3205519913621500193" name="datatypes" index="2nDvD1" />
       </concept>
@@ -223,10 +221,9 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
-      <concept id="2460921590243167177" name="servicespraak.structure.UitvoerParameterVeld" flags="ng" index="3OFBzG">
-        <property id="2460921590243169820" name="alleenUitvoerenAlsGebruikt" index="3OFAkT" />
-      </concept>
+      <concept id="2460921590243167177" name="servicespraak.structure.UitvoerParameterVeld" flags="ng" index="3OFBzG" />
       <concept id="2460921590243160572" name="servicespraak.structure.ParameterVeld" flags="ng" index="3OFCbp">
+        <property id="7023384972283437353" name="optioneel" index="3oJn92" />
         <reference id="2460921590243163935" name="param" index="3OFCKU" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3">
@@ -433,7 +430,7 @@
     <node concept="2785BU" id="h0QVkHkACv" role="1HAOa1">
       <property role="TrG5h" value="Parameters__uitvoer" />
       <node concept="3OFBzG" id="h0QVkHkACw" role="2785Bw">
-        <property role="3OFAkT" value="true" />
+        <property role="3oJn92" value="true" />
         <ref role="3OFCKU" node="h0QVkHkAyu" resolve="MAXIMAAL DECIMAAL GETAL" />
       </node>
     </node>

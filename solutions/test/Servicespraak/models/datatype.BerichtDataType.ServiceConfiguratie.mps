@@ -227,11 +227,10 @@
         <child id="3205519913621500193" name="datatypes" index="2nDvD1" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
-      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q">
-        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
-      </concept>
+      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
+        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
       </concept>
       <concept id="1574316443131553626" name="servicespraak.structure.GeformateerdBerichtVeld" flags="ng" index="3hcbWG">
         <child id="1633367035337171594" name="expr" index="ZG00w" />

@@ -96,6 +96,7 @@
       </concept>
       <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
+        <property id="2253978419167081703" name="optioneel" index="2BwA9" />
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
       </concept>
       <concept id="3670915702568636606" name="servicespraak.structure.DataTypeMapping" flags="ng" index="3AW6rv">
@@ -182,6 +183,7 @@
       <property role="TrG5h" value="Tijdin" />
       <ref role="1Ig6_r" node="6jduagfsF4W" resolve="object" />
       <node concept="3fcF_Q" id="3kkTUFZpH06" role="2785Bw">
+        <property role="2BwA9" value="true" />
         <ref role="3fi62A" node="6jduagfsF5q" resolve="tijdkenmerk" />
       </node>
       <node concept="1IH5HN" id="6jduagfsF9$" role="2785Bw">

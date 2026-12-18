@@ -3,7 +3,7 @@
   <persistence version="9" />
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
-    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="21" />
+    <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="23" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="daafa647-f1f7-4b0b-b096-69cd7c8408c0" name="jetbrains.mps.baseLanguage.regexp" version="0" />
@@ -258,11 +258,10 @@
         <child id="5265429761629334296" name="velddelen" index="3aJjHw" />
       </concept>
       <concept id="863060001961839887" name="servicespraak.structure.DirectUitvoerKenmerk" flags="ng" index="3fcF_K" />
-      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q">
-        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
-      </concept>
+      <concept id="863060001961839881" name="servicespraak.structure.DirectInvoerKenmerk" flags="ng" index="3fcF_Q" />
       <concept id="863060001960253979" name="servicespraak.structure.DirectKenmerk" flags="ng" index="3fiAT$">
         <reference id="863060001960383705" name="kenmerk" index="3fi62A" />
+        <child id="863060001961839886" name="verstekwaarde" index="3fcF_L" />
       </concept>
       <concept id="1574316443131553626" name="servicespraak.structure.GeformateerdBerichtVeld" flags="ng" index="3hcbWG">
         <child id="1633367035337171594" name="expr" index="ZG00w" />
@@ -271,11 +270,10 @@
       <concept id="1574316443131907630" name="servicespraak.structure.Attribuutdeel" flags="ng" index="3hdxpo">
         <reference id="1574316443131907631" name="attr" index="3hdxpp" />
       </concept>
-      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN">
-        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
-      </concept>
+      <concept id="2657656834081800124" name="servicespraak.structure.DirectInvoerAttribuut" flags="ng" index="1IH5HN" />
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
+        <child id="2657656834082669769" name="verstekwaarde" index="1IwI06" />
       </concept>
       <concept id="1802864613721192403" name="servicespraak.structure.MappingContext" flags="ng" index="1RZ3w3" />
     </language>
@@ -413,15 +411,15 @@
           <ref role="1Ig6_r" to="44ps:5sRtUuyrbz$" resolve="ander" />
           <node concept="1IH5HN" id="4RGX1VHo_E3" role="2785Bw">
             <ref role="1IJyWM" to="44ps:4RGX1VHoyJ$" resolve="datum" />
-            <node concept="2ljiaL" id="4RGX1VHo_Ev" role="1IwI06">
-              <property role="2ljiaM" value="1" />
-              <property role="2ljiaN" value="1" />
-              <property role="2ljiaO" value="2000" />
-            </node>
             <node concept="7CXmI" id="5s2z1yZbAEG" role="lGtFl">
               <node concept="7OXhh" id="5s2z1yZbAP2" role="7EUXB">
                 <property role="GvXf4" value="true" />
               </node>
+            </node>
+            <node concept="2ljiaL" id="4RGX1VHo_Ev" role="1IwI06">
+              <property role="2ljiaM" value="1" />
+              <property role="2ljiaN" value="1" />
+              <property role="2ljiaO" value="2000" />
             </node>
           </node>
         </node>
@@ -447,12 +445,12 @@
           <ref role="1Ig6_r" to="44ps:5sRtUuyrbz$" resolve="ander" />
           <node concept="3fcF_Q" id="76pVGU_2zhh" role="2785Bw">
             <ref role="3fi62A" to="44ps:5sRtUuyrbBB" resolve="anders" />
-            <node concept="2Jx4MH" id="76pVGU_2zrx" role="3fcF_L" />
             <node concept="7CXmI" id="76pVGU_2zEm" role="lGtFl">
               <node concept="7OXhh" id="76pVGU_2zJo" role="7EUXB">
                 <property role="GvXf4" value="true" />
               </node>
             </node>
+            <node concept="2Jx4MH" id="76pVGU_2zrx" role="3fcF_L" />
           </node>
         </node>
         <node concept="2785BV" id="76pVGU_5Rzp" role="1HAOa1">
@@ -460,13 +458,13 @@
           <ref role="1Ig6_r" to="44ps:5sRtUuyrbz$" resolve="ander" />
           <node concept="3fcF_Q" id="76pVGU_5Rzq" role="2785Bw">
             <ref role="3fi62A" to="44ps:5sRtUuyrbBB" resolve="anders" />
-            <node concept="2Jx4MH" id="76pVGU_5RKJ" role="3fcF_L">
-              <property role="2Jx4MO" value="true" />
-            </node>
             <node concept="7CXmI" id="76pVGU_5Rzs" role="lGtFl">
               <node concept="7OXhh" id="76pVGU_5Rzt" role="7EUXB">
                 <property role="GvXf4" value="true" />
               </node>
+            </node>
+            <node concept="2Jx4MH" id="76pVGU_5RKJ" role="3fcF_L">
+              <property role="2Jx4MO" value="true" />
             </node>
           </node>
         </node>
