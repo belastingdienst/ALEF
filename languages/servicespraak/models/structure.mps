@@ -1311,6 +1311,13 @@
     <node concept="PrWs8" id="408oDR0PItI" role="PzmwI">
       <ref role="PrY4T" to="f6cw:1MP9utIs32t" resolve="IHaveMetatags" />
     </node>
+    <node concept="1TJgyj" id="27TW0FSQlsZ" role="1TKVEi">
+      <property role="IQ2ns" value="2448251802367907647" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="aanroepbaar" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="27TW0FSQlsX" resolve="AanroepbaarEntrypoint" />
+    </node>
     <node concept="1TJgyj" id="rblCqbzeOx" role="1TKVEi">
       <property role="IQ2ns" value="489580120366705953" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
@@ -1706,6 +1713,45 @@
       <property role="20kJfa" value="datatypes" />
       <property role="20lbJX" value="fLJekj6/_1__n" />
       <ref role="20lvS9" node="30CduGMXAdx" resolve="BerichtDatatypeDefinitie" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="27TW0FSQlsX">
+    <property role="TrG5h" value="AanroepbaarEntrypoint" />
+    <property role="EcuMT" value="2448251802367907645" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="27TW0FSQlsY" role="1TKVEi">
+      <property role="IQ2ns" value="2448251802367907646" />
+      <property role="20kJfa" value="entrypoint" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="2a2AOY30XUX" resolve="Entrypoint" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="1tHpZm663hL">
+    <property role="TrG5h" value="ExterneService" />
+    <property role="19KtqR" value="true" />
+    <property role="34LRSv" value="externe service" />
+    <property role="R4oN_" value="een service die niet in ALEF is gemaakt en die ALEF-services kunnen aanroepen" />
+    <property role="EcuMT" value="1688119739548185713" />
+    <ref role="1TJDcQ" node="1QW$3U9mC5j" resolve="Service" />
+    <node concept="1TJgyi" id="1tHpZm663hM" role="1TKVEl">
+      <property role="IQ2nx" value="1688119739548185714" />
+      <property role="TrG5h" value="url" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="1tHpZm663hN">
+    <property role="TrG5h" value="ExternEntrypoint" />
+    <property role="34LRSv" value="extern entrypoint" />
+    <property role="R4oN_" value="een entrypoint van een externe service" />
+    <property role="EcuMT" value="1688119739548185715" />
+    <ref role="1TJDcQ" node="2a2AOY30XUX" resolve="Entrypoint" />
+    <node concept="1TJgyj" id="5wZU2f3Th4d" role="1TKVEi">
+      <property role="IQ2ns" value="6359056439178498317" />
+      <property role="20kJfa" value="object" />
+      <ref role="20lvS9" to="3ic2:$infi2rtPg" resolve="ObjectType" />
+    </node>
+    <node concept="PrWs8" id="10NXvRIlCug" role="PzmwI">
+      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
     </node>
   </node>
 </model>

@@ -1783,5 +1783,136 @@
       <ref role="PrY4T" node="5yztnPwm8y3" resolve="INavigeer" />
     </node>
   </node>
+  <node concept="1TIwiD" id="PBwATtX00T">
+    <property role="TrG5h" value="ServiceMock" />
+    <property role="34LRSv" value="mock" />
+    <property role="19KtqR" value="true" />
+    <property role="R4oN_" value="nabootsing van een extern entrypoint voor het testen van services die het aanroepen" />
+    <property role="EcuMT" value="965884055628546105" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="PBwATtX00U" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+    <node concept="1TJgyj" id="PBwATtX016" role="1TKVEi">
+      <property role="20kJfa" value="entrypoint" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <property role="IQ2ns" value="965884055628546118" />
+      <ref role="20lvS9" to="ku5w:1tHpZm663hN" resolve="ExternEntrypoint" />
+    </node>
+    <node concept="1TJgyj" id="PBwATtX017" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="gevallen" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <property role="IQ2ns" value="965884055628546119" />
+      <ref role="20lvS9" node="PBwATtX00V" resolve="MockGeval" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="PBwATtX00V">
+    <property role="TrG5h" value="MockGeval" />
+    <property role="34LRSv" value="geval" />
+    <property role="EcuMT" value="965884055628546107" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="PBwATtX00W" role="PzmwI">
+      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
+    <node concept="1TJgyj" id="PBwATtX018" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="voorwaarden" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <property role="IQ2ns" value="965884055628546120" />
+      <ref role="20lvS9" node="PBwATtX012" resolve="MockVoorwaarde" />
+    </node>
+    <node concept="1TJgyj" id="PBwATtX019" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="antwoord" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <property role="IQ2ns" value="965884055628546121" />
+      <ref role="20lvS9" node="PBwATtX011" resolve="MockToekenning" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="PBwATtX00X">
+    <property role="TrG5h" value="MockEigenschapWaarde" />
+    <property role="R5$K7" value="true" />
+    <property role="EcuMT" value="965884055628546109" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="PBwATtX00Y" role="PzmwI">
+      <ref role="PrY4T" to="3ic2:1XN84VF0KFF" resolve="ITypeExpector" />
+    </node>
+    <node concept="PrWs8" id="PBwATtX00Z" role="PzmwI">
+      <ref role="PrY4T" to="tpck:3fifI_xCcJN" resolve="ScopeProvider" />
+    </node>
+    <node concept="PrWs8" id="PBwATtX010" role="PzmwI">
+      <ref role="PrY4T" to="3ic2:2SU8xJKm4MP" resolve="EenheidProvider" />
+    </node>
+    <node concept="1TJgyj" id="PBwATtX01a" role="1TKVEi">
+      <property role="20kJfa" value="eigenschap" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <property role="IQ2ns" value="965884055628546122" />
+      <ref role="20lvS9" to="3ic2:4KQiE3qhHIs" resolve="Eigenschap" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="PBwATtX011">
+    <property role="TrG5h" value="MockToekenning" />
+    <property role="34LRSv" value="=" />
+    <property role="EcuMT" value="965884055628546113" />
+    <ref role="1TJDcQ" node="PBwATtX00X" resolve="MockEigenschapWaarde" />
+    <node concept="1TJgyj" id="PBwATtX01b" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="waarde" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <property role="IQ2ns" value="965884055628546123" />
+      <ref role="20lvS9" to="3ic2:2xpqNdemRyM" resolve="Literal" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="PBwATtX012">
+    <property role="TrG5h" value="MockVoorwaarde" />
+    <property role="R5$K7" value="true" />
+    <property role="EcuMT" value="965884055628546114" />
+    <ref role="1TJDcQ" node="PBwATtX00X" resolve="MockEigenschapWaarde" />
+  </node>
+  <node concept="1TIwiD" id="PBwATtX013">
+    <property role="TrG5h" value="MockIsGelijkAan" />
+    <property role="34LRSv" value="is" />
+    <property role="EcuMT" value="965884055628546115" />
+    <ref role="1TJDcQ" node="PBwATtX012" resolve="MockVoorwaarde" />
+    <node concept="1TJgyj" id="PBwATtX01c" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="waarde" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <property role="IQ2ns" value="965884055628546124" />
+      <ref role="20lvS9" to="3ic2:2xpqNdemRyM" resolve="Literal" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="PBwATtX014">
+    <property role="TrG5h" value="MockIsEenVan" />
+    <property role="34LRSv" value="is een van" />
+    <property role="EcuMT" value="965884055628546116" />
+    <ref role="1TJDcQ" node="PBwATtX012" resolve="MockVoorwaarde" />
+    <node concept="1TJgyj" id="PBwATtX01d" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="waarden" />
+      <property role="20lbJX" value="fLJekj6/_1__n" />
+      <property role="IQ2ns" value="965884055628546125" />
+      <ref role="20lvS9" to="3ic2:2xpqNdemRyM" resolve="Literal" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="PBwATtX015">
+    <property role="TrG5h" value="MockInBereik" />
+    <property role="34LRSv" value="van ... tot" />
+    <property role="EcuMT" value="965884055628546117" />
+    <ref role="1TJDcQ" node="PBwATtX012" resolve="MockVoorwaarde" />
+    <node concept="1TJgyj" id="PBwATtX01e" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="van" />
+      <property role="IQ2ns" value="965884055628546126" />
+      <ref role="20lvS9" to="3ic2:2xpqNdemRyM" resolve="Literal" />
+    </node>
+    <node concept="1TJgyj" id="PBwATtX01f" role="1TKVEi">
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="tot" />
+      <property role="IQ2ns" value="965884055628546127" />
+      <ref role="20lvS9" to="3ic2:2xpqNdemRyM" resolve="Literal" />
+    </node>
+  </node>
 </model>
 

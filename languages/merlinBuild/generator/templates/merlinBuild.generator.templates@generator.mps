@@ -32,8 +32,8 @@
     <import index="guwi" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.io(JDK/)" />
     <import index="rzok" ref="r:a8fb563d-47c7-4600-a897-619c6d2de4c5(contexts.structure)" />
     <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" />
+    <import index="tpe3" ref="r:00000000-0000-4000-0000-011c895902d7(jetbrains.mps.baseLanguage.unitTest.structure)" />
     <import index="ylpm" ref="r:b10ec5ac-42a3-43eb-a660-faa0b88b1a8d(merlinBuild.structure)" implicit="true" />
-    <import index="tpe3" ref="r:00000000-0000-4000-0000-011c895902d7(jetbrains.mps.baseLanguage.unitTest.structure)" implicit="true" />
     <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
     <import index="enwl" ref="r:96407662-671b-47a4-9db2-35f2d740e1b1(jarreference.behavior)" implicit="true" />
     <import index="r02f" ref="r:66cd26ef-420f-4d69-a8c8-a2b83dc3a229(testspraak.behavior)" implicit="true" />
@@ -92,6 +92,9 @@
         <child id="1068581242865" name="localVariableDeclaration" index="3cpWs9" />
       </concept>
       <concept id="1068581242863" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclaration" flags="nr" index="3cpWsn" />
+      <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
+        <child id="1081516765348" name="expression" index="3fr31v" />
+      </concept>
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
@@ -100,6 +103,7 @@
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
+      <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
     </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
       <concept id="6666499814681515200" name="jetbrains.mps.core.xml.structure.XmlFile" flags="ng" index="2pMbU2">
@@ -312,6 +316,9 @@
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
       <concept id="2644386474300074836" name="jetbrains.mps.lang.smodel.structure.ConceptIdRefExpression" flags="nn" index="35c_gC">
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
+      </concept>
+      <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
+        <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
@@ -631,20 +638,34 @@
                     <node concept="1bVj0M" id="1$53X1CffVO" role="23t8la">
                       <node concept="3clFbS" id="1$53X1CffVP" role="1bW5cS">
                         <node concept="3clFbF" id="1$53X1CffZg" role="3cqZAp">
-                          <node concept="2OqwBi" id="1$53X1CfmBa" role="3clFbG">
-                            <node concept="2OqwBi" id="1$53X1CfgFu" role="2Oq$k0">
-                              <node concept="37vLTw" id="1$53X1CffZf" role="2Oq$k0">
-                                <ref role="3cqZAo" node="1$53X1CffVQ" resolve="it" />
+                          <node concept="1Wc70l" id="4fS_PS8tvkA" role="3clFbG">
+                            <node concept="2OqwBi" id="1$53X1CfmBa" role="3uHU7B">
+                              <node concept="2OqwBi" id="1$53X1CfgFu" role="2Oq$k0">
+                                <node concept="37vLTw" id="1$53X1CffZf" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1$53X1CffVQ" resolve="it" />
+                                </node>
+                                <node concept="2Xjw5R" id="1$53X1Cflfr" role="2OqNvi">
+                                  <node concept="1xMEDy" id="1$53X1Cflft" role="1xVPHs">
+                                    <node concept="chp4Y" id="1$53X1CflqV" role="ri$Ld">
+                                      <ref role="cht4Q" to="tpe3:hGB2rPm" resolve="ITestCase" />
+                                    </node>
+                                  </node>
+                                </node>
                               </node>
-                              <node concept="2Xjw5R" id="1$53X1Cflfr" role="2OqNvi">
-                                <node concept="1xMEDy" id="1$53X1Cflft" role="1xVPHs">
-                                  <node concept="chp4Y" id="1$53X1CflqV" role="ri$Ld">
-                                    <ref role="cht4Q" to="tpe3:hGB2rPm" resolve="ITestCase" />
+                              <node concept="3w_OXm" id="1$53X1Cfnke" role="2OqNvi" />
+                            </node>
+                            <node concept="3fqX7Q" id="4fS_PS8tvk_" role="3uHU7w">
+                              <node concept="2OqwBi" id="4fS_PS8tvk$" role="3fr31v">
+                                <node concept="37vLTw" id="4fS_PS8tvkx" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1$53X1CffVQ" resolve="it" />
+                                </node>
+                                <node concept="1mIQ4w" id="4fS_PS8tvky" role="2OqNvi">
+                                  <node concept="chp4Y" id="4fS_PS8tvkz" role="cj9EA">
+                                    <ref role="cht4Q" to="ku5w:1tHpZm663hL" resolve="ExterneService" />
                                   </node>
                                 </node>
                               </node>
                             </node>
-                            <node concept="3w_OXm" id="1$53X1Cfnke" role="2OqNvi" />
                           </node>
                         </node>
                       </node>

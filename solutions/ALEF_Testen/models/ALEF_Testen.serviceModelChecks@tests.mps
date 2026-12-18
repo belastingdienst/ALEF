@@ -8,6 +8,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
+    <use id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak" version="30" />
   </languages>
   <imports>
     <import index="93yo" ref="r:68b13fff-e947-4e21-bdf2-464c338ec0c2(servicespraak.typesystem)" />
@@ -15,6 +16,7 @@
     <import index="ab9o" ref="r:bb80d516-d527-4202-be30-72c3e2822e5b(services)" />
     <import index="lh9b" ref="r:0ee82fa4-d058-4165-ad5a-d5321eff906c(ALEF_Testen.gegevens)" />
     <import index="ku5w" ref="r:564b4c06-4df3-411c-8d2f-3714256fe7ba(servicespraak.structure)" />
+    <import index="qhtl" ref="r:538a8f42-dc00-4692-b87b-af5873312c31(ALEF_Testen.ALEF4166)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -81,6 +83,11 @@
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
       <concept id="603682492959683714" name="contexts.structure.Context" flags="ng" index="1HAOa5">
         <child id="603682492959683718" name="inhoud" index="1HAOa1" unordered="true" />
+      </concept>
+    </language>
+    <language id="7bbaf860-5f96-44b4-9731-6e00ae137ece" name="regelspraak">
+      <concept id="5308348422954264413" name="regelspraak.structure.RegelsetRef" flags="ng" index="17AEQp">
+        <reference id="5308348422954265446" name="set" index="17AE6y" />
       </concept>
     </language>
     <language id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest">
@@ -156,13 +163,18 @@
         <property id="8267513940666745543" name="xmlBerichtType" index="1bH1VB" />
         <property id="3136425091197698285" name="acroniem" index="3EWdbH" />
         <reference id="2486720710073441044" name="startFlow" index="2x2$1r" />
+        <child id="489580120366705953" name="regelgroep" index="2dhVIB" />
         <child id="2486720710071270540" name="invoer" index="2xTiv3" />
+        <child id="2448251802367907647" name="aanroepbaar" index="3p8asP" />
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
         <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
         <property id="8614874206088486540" name="minOccurs" index="h6B3Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
+      </concept>
+      <concept id="2448251802367907645" name="servicespraak.structure.AanroepbaarEntrypoint" flags="ng" index="3p8asR">
+        <reference id="2448251802367907646" name="entrypoint" index="3p8asO" />
       </concept>
       <concept id="3670915702568119714" name="servicespraak.structure.BerichtDataTypeRef" flags="ng" index="3x25J3">
         <reference id="3670915702568123411" name="ref" index="3x24DM" />
@@ -676,6 +688,213 @@
             <node concept="3xLA65" id="6BHwXIxRlGz" role="lGtFl">
               <property role="TrG5h" value="in" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="33$r1Cn$DRG">
+    <property role="TrG5h" value="AanroepbareServices" />
+    <property role="3DII0k" value="2hh8MJdVwqX/command" />
+    <node concept="1qefOq" id="33$r1Cn$DRJ" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRH" role="1qenE9">
+        <property role="TrG5h" value="Zelf" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Zelf" />
+        <property role="1CIKbz" value="Zelf" />
+        <property role="1CIKbG" value="https://service.example.org/Zelf" />
+        <node concept="2xwknM" id="33$r1Cn$DRI" role="2xxADg">
+          <property role="TrG5h" value="zelf" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="3p8asR" id="33$r1Cn$DS2" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DRI" resolve="zelf" />
+          </node>
+          <node concept="17AEQp" id="33$r1Cn$DSl" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSs" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="33$r1Cn$DRM" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRK" role="1qenE9">
+        <property role="TrG5h" value="Kring1" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Kring1" />
+        <property role="1CIKbz" value="Kring1" />
+        <property role="1CIKbG" value="https://service.example.org/Kring1" />
+        <node concept="2xwknM" id="33$r1Cn$DRL" role="2xxADg">
+          <property role="TrG5h" value="kring1" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="3p8asR" id="33$r1Cn$DS6" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DRO" resolve="kring2" />
+          </node>
+          <node concept="17AEQp" id="33$r1Cn$DSm" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSt" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="33$r1Cn$DRP" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRN" role="1qenE9">
+        <property role="TrG5h" value="Kring2" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Kring2" />
+        <property role="1CIKbz" value="Kring2" />
+        <property role="1CIKbG" value="https://service.example.org/Kring2" />
+        <node concept="2xwknM" id="33$r1Cn$DRO" role="2xxADg">
+          <property role="TrG5h" value="kring2" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="3p8asR" id="33$r1Cn$DSa" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DRL" resolve="kring1" />
+          </node>
+          <node concept="17AEQp" id="33$r1Cn$DSn" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSu" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="33$r1Cn$DRS" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRQ" role="1qenE9">
+        <property role="TrG5h" value="Dubbel" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Dubbel" />
+        <property role="1CIKbz" value="Dubbel" />
+        <property role="1CIKbG" value="https://service.example.org/Dubbel" />
+        <node concept="2xwknM" id="33$r1Cn$DRR" role="2xxADg">
+          <property role="TrG5h" value="dubbel" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="3p8asR" id="33$r1Cn$DSe" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DRU" resolve="doel" />
+          </node>
+          <node concept="3p8asR" id="33$r1Cn$DSf" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DRU" resolve="doel" />
+            <node concept="7CXmI" id="33$r1Cn$DSg" role="lGtFl">
+              <node concept="1TM$A" id="33$r1Cn$DSh" role="7EUXB">
+                <node concept="2PYRI3" id="33$r1Cn$DSi" role="3lydEf">
+                  <ref role="39XzEq" to="93yo:27TW0FSQlvq" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="17AEQp" id="33$r1Cn$DSo" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSv" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="33$r1Cn$DRV" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRT" role="1qenE9">
+        <property role="TrG5h" value="Doel" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Doel" />
+        <property role="1CIKbz" value="Doel" />
+        <property role="1CIKbG" value="https://service.example.org/Doel" />
+        <node concept="2xwknM" id="33$r1Cn$DRU" role="2xxADg">
+          <property role="TrG5h" value="doel" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="17AEQp" id="33$r1Cn$DSp" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSw" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="33$r1Cn$DRY" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRW" role="1qenE9">
+        <property role="TrG5h" value="Keten1" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Keten1" />
+        <property role="1CIKbz" value="Keten1" />
+        <property role="1CIKbG" value="https://service.example.org/Keten1" />
+        <node concept="2xwknM" id="33$r1Cn$DRX" role="2xxADg">
+          <property role="TrG5h" value="keten1" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="3p8asR" id="33$r1Cn$DSj" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DS0" resolve="keten2" />
+          </node>
+          <node concept="17AEQp" id="33$r1Cn$DSq" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSx" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1qefOq" id="33$r1Cn$DS1" role="1SKRRt">
+      <node concept="2kTx5H" id="33$r1Cn$DRZ" role="1qenE9">
+        <property role="TrG5h" value="Keten2" />
+        <property role="2R2JXj" value="aaa" />
+        <property role="2R2JWx" value="bb" />
+        <property role="3jS_BH" value="http://example.org/Keten2" />
+        <property role="1CIKbz" value="Keten2" />
+        <property role="1CIKbG" value="https://service.example.org/Keten2" />
+        <node concept="2xwknM" id="33$r1Cn$DS0" role="2xxADg">
+          <property role="TrG5h" value="keten2" />
+          <property role="1bH1VB" value="Message" />
+          <property role="2xUFKJ" value="Request" />
+          <property role="2xUFKI" value="Response" />
+          <property role="2xUFmC" value="jaar" />
+          <node concept="3p8asR" id="33$r1Cn$DSk" role="3p8asP">
+            <ref role="3p8asO" node="33$r1Cn$DRU" resolve="doel" />
+          </node>
+          <node concept="17AEQp" id="33$r1Cn$DSr" role="2dhVIB">
+            <ref role="17AE6y" to="qhtl:47dHq7gMpG8" resolve="ALEF4166 RG" />
+          </node>
+          <node concept="KB4bO" id="33$r1Cn$DSy" role="2xTiv3">
+            <property role="TrG5h" value="invoer" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" to="qhtl:47dHq7gMqJ7" resolve="Ib_spAlef4166" />
           </node>
         </node>
       </node>

@@ -4473,5 +4473,14 @@
       </node>
     </node>
   </node>
+  <node concept="1M2fIO" id="QjzlXtkekC">
+    <ref role="1M2myG" to="6ldf:PBwATtX00X" resolve="MockEigenschapWaarde" />
+    <node concept="1N5Pfh" id="QjzlXtkekD" role="1Mr941">
+      <ref role="1N5Vy1" to="6ldf:PBwATtX01a" resolve="eigenschap" />
+      <node concept="1dDu$B" id="QjzlXtkekE" role="1N6uqs">
+        <ref role="1dDu$A" to="3ic2:4KQiE3qhHIs" resolve="Eigenschap" />
+      </node>
+    </node>
+  </node>
 </model>
 
