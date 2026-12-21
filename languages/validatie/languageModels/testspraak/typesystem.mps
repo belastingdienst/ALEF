@@ -2529,80 +2529,7 @@
           </node>
         </node>
       </node>
-      <node concept="3clFbH" id="5JLUZhzTG1y" role="3cqZAp" />
-      <node concept="3cpWs8" id="143dTptjMcA" role="3cqZAp">
-        <node concept="3cpWsn" id="143dTptjMcB" role="3cpWs9">
-          <property role="TrG5h" value="ontbrekend" />
-          <node concept="2I9FWS" id="143dTptjLUR" role="1tU5fm">
-            <ref role="2I9WkF" to="3ic2:4SRT32yWMLH" resolve="Dagsoort" />
-          </node>
-          <node concept="2OqwBi" id="143dTptjMcC" role="33vP2m">
-            <node concept="1YBJjd" id="143dTptjMcD" role="2Oq$k0">
-              <ref role="1YBMHb" node="5bygWNm6HD4" resolve="testGeval" />
-            </node>
-            <node concept="2qgKlT" id="143dTptjMcE" role="2OqNvi">
-              <ref role="37wK5l" to="r02f:143dTprxCst" resolve="ontbrekendeDagsoorten" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3clFbJ" id="143dTptjPCA" role="3cqZAp">
-        <node concept="3clFbS" id="143dTptjPCC" role="3clFbx">
-          <node concept="a7r0C" id="143dTptk6lA" role="3cqZAp">
-            <node concept="1YBJjd" id="143dTptkCXk" role="1urrMF">
-              <ref role="1YBMHb" node="5bygWNm6HD4" resolve="testGeval" />
-            </node>
-            <node concept="3cpWs3" id="143dTptkuxE" role="a7wSD">
-              <node concept="3cpWs3" id="143dTptkKqr" role="3uHU7B">
-                <node concept="Xl_RD" id="143dTptkHzl" role="3uHU7B">
-                  <property role="Xl_RC" value="Dagsoortdefinitie niet gevonden in de testscope voor: " />
-                </node>
-                <node concept="2OqwBi" id="143dTptkrDZ" role="3uHU7w">
-                  <node concept="3uJxvA" id="143dTptkt7F" role="2OqNvi">
-                    <node concept="Xl_RD" id="143dTptku9b" role="3uJOhx">
-                      <property role="Xl_RC" value=", " />
-                    </node>
-                  </node>
-                  <node concept="2OqwBi" id="143dTptkdwT" role="2Oq$k0">
-                    <node concept="3$u5V9" id="143dTptknGr" role="2OqNvi">
-                      <node concept="1bVj0M" id="143dTptknGt" role="23t8la">
-                        <node concept="3clFbS" id="143dTptknGu" role="1bW5cS">
-                          <node concept="3clFbF" id="143dTptknSz" role="3cqZAp">
-                            <node concept="2OqwBi" id="143dTptkoot" role="3clFbG">
-                              <node concept="37vLTw" id="143dTptknSy" role="2Oq$k0">
-                                <ref role="3cqZAo" node="143dTptknGv" resolve="it" />
-                              </node>
-                              <node concept="3TrcHB" id="143dTptkrfJ" role="2OqNvi">
-                                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="gl6BB" id="143dTptknGv" role="1bW2Oz">
-                          <property role="TrG5h" value="it" />
-                          <node concept="2jxLKc" id="143dTptknGw" role="1tU5fm" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="37vLTw" id="143dTptkKYN" role="2Oq$k0">
-                      <ref role="3cqZAo" node="143dTptjMcB" resolve="ontbrekend" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="Xl_RD" id="143dTptkuEZ" role="3uHU7w">
-                <property role="Xl_RC" value=". Voeg de regel of regelgroep met de dagsoortdefinitie toe aan 'te testen'; tot die tijd wordt het testgeval niet uitgevoerd." />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="2OqwBi" id="143dTptjVQd" role="3clFbw">
-          <node concept="37vLTw" id="143dTptjQ6B" role="2Oq$k0">
-            <ref role="3cqZAo" node="143dTptjMcB" resolve="ontbrekend" />
-          </node>
-          <node concept="3GX2aA" id="143dTptk62g" role="2OqNvi" />
-        </node>
-      </node>
+      <node concept="3clFbH" id="56YZieMQTl7" role="3cqZAp" />
     </node>
     <node concept="1YaCAy" id="5bygWNm6HD4" role="1YuTPh">
       <property role="TrG5h" value="testGeval" />
@@ -7978,6 +7905,133 @@
     <node concept="1YaCAy" id="2_HNuzXRFNp" role="1YuTPh">
       <property role="TrG5h" value="complexTestBerichtVeld" />
       <ref role="1YaFvo" to="6ldf:7CG9sYRRZRb" resolve="ComplexTestBerichtVeld" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="6TIv6nueu3b">
+    <property role="TrG5h" value="check_TestSet_dagsoortdefinities" />
+    <node concept="3clFbS" id="6TIv6nueu3c" role="18ibNy">
+      <node concept="3clFbJ" id="6TIv6nueudB" role="3cqZAp">
+        <node concept="3clFbC" id="6TIv6nuewPh" role="3clFbw">
+          <node concept="10Nm6u" id="6TIv6nuex1a" role="3uHU7w" />
+          <node concept="2OqwBi" id="6TIv6nueuAT" role="3uHU7B">
+            <node concept="1YBJjd" id="6TIv6nueueE" role="2Oq$k0">
+              <ref role="1YBMHb" node="6TIv6nueu3e" resolve="testSet" />
+            </node>
+            <node concept="3TrEf2" id="6TIv6nuewoz" role="2OqNvi">
+              <ref role="3Tt5mk" to="6ldf:66DCH_Y_VAz" resolve="teTesten" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="6TIv6nueudD" role="3clFbx">
+          <node concept="3cpWs6" id="6TIv6nuex3G" role="3cqZAp" />
+        </node>
+      </node>
+      <node concept="3clFbH" id="6TIv6nueT$x" role="3cqZAp" />
+      <node concept="3cpWs8" id="6TIv6nueD18" role="3cqZAp">
+        <node concept="3cpWsn" id="6TIv6nueD19" role="3cpWs9">
+          <property role="TrG5h" value="ontbrekendeDefinities" />
+          <node concept="_YKpA" id="6TIv6nueCO8" role="1tU5fm">
+            <node concept="3Tqbb2" id="6TIv6nueCOb" role="_ZDj9">
+              <ref role="ehGHo" to="3ic2:4SRT32yWMLH" resolve="Dagsoort" />
+            </node>
+          </node>
+          <node concept="2YIFZM" id="6TIv6nueD1a" role="33vP2m">
+            <ref role="37wK5l" to="u5to:6LvdrEimE2m" resolve="ontbrekendeDefinities" />
+            <ref role="1Pybhc" to="u5to:6LvdrEii_Fu" resolve="DagsoortGebruik" />
+            <node concept="2OqwBi" id="6TIv6nueX9x" role="37wK5m">
+              <node concept="2OqwBi" id="6TIv6nueD1c" role="2Oq$k0">
+                <node concept="1YBJjd" id="6TIv6nueD1d" role="2Oq$k0">
+                  <ref role="1YBMHb" node="6TIv6nueu3e" resolve="testSet" />
+                </node>
+                <node concept="3TrEf2" id="6TIv6nueD1e" role="2OqNvi">
+                  <ref role="3Tt5mk" to="6ldf:66DCH_Y_VAz" resolve="teTesten" />
+                </node>
+              </node>
+              <node concept="2qgKlT" id="6TIv6nueXUk" role="2OqNvi">
+                <ref role="37wK5l" to="u5to:fUFYwerYVb" resolve="regels" />
+                <node concept="2OqwBi" id="6TIv6nueYyj" role="37wK5m">
+                  <node concept="1YBJjd" id="6TIv6nueY8y" role="2Oq$k0">
+                    <ref role="1YBMHb" node="6TIv6nueu3e" resolve="testSet" />
+                  </node>
+                  <node concept="2qgKlT" id="6TIv6nueZxz" role="2OqNvi">
+                    <ref role="37wK5l" to="r02f:2Q_SH8HVDmN" resolve="rekendatum" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="6TIv6nueSS4" role="3cqZAp" />
+      <node concept="3clFbJ" id="6TIv6nueDnO" role="3cqZAp">
+        <node concept="3clFbS" id="6TIv6nueDnQ" role="3clFbx">
+          <node concept="2MkqsV" id="6TIv6nueSPa" role="3cqZAp">
+            <node concept="3cpWs3" id="6TIv6nufj1T" role="2MkJ7o">
+              <node concept="Xl_RD" id="6TIv6nufjaE" role="3uHU7w">
+                <property role="Xl_RC" value=". Kies als 'te testen' een regelgroep die de definitie bevat" />
+              </node>
+              <node concept="3cpWs3" id="6TIv6nuf5yz" role="3uHU7B">
+                <node concept="Xl_RD" id="6TIv6nuf3SP" role="3uHU7B">
+                  <property role="Xl_RC" value="Dagsoortdefinitie ontbreekt in de testscope voor: " />
+                </node>
+                <node concept="2OqwBi" id="6TIv6nufgMQ" role="3uHU7w">
+                  <node concept="2OqwBi" id="6TIv6nufaya" role="2Oq$k0">
+                    <node concept="37vLTw" id="6TIv6nuf5Eq" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6TIv6nueD19" resolve="ontbrekendeDefinities" />
+                    </node>
+                    <node concept="3$u5V9" id="6TIv6nufeXk" role="2OqNvi">
+                      <node concept="1bVj0M" id="6TIv6nufeXm" role="23t8la">
+                        <node concept="3clFbS" id="6TIv6nufeXn" role="1bW5cS">
+                          <node concept="3clFbF" id="6TIv6nuffdt" role="3cqZAp">
+                            <node concept="2OqwBi" id="6TIv6nuffB_" role="3clFbG">
+                              <node concept="37vLTw" id="6TIv6nuffds" role="2Oq$k0">
+                                <ref role="3cqZAo" node="6TIv6nufeXo" resolve="it" />
+                              </node>
+                              <node concept="3TrcHB" id="6TIv6nufgqq" role="2OqNvi">
+                                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="gl6BB" id="6TIv6nufeXo" role="1bW2Oz">
+                          <property role="TrG5h" value="it" />
+                          <node concept="2jxLKc" id="6TIv6nufeXp" role="1tU5fm" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3uJxvA" id="6TIv6nufhmw" role="2OqNvi">
+                    <node concept="Xl_RD" id="6TIv6nufiIF" role="3uJOhx">
+                      <property role="Xl_RC" value=", " />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="6TIv6nuf1tZ" role="1urrMF">
+              <node concept="1YBJjd" id="6TIv6nuf19B" role="2Oq$k0">
+                <ref role="1YBMHb" node="6TIv6nueu3e" resolve="testSet" />
+              </node>
+              <node concept="3TrEf2" id="6TIv6nuf3zV" role="2OqNvi">
+                <ref role="3Tt5mk" to="6ldf:66DCH_Y_VAz" resolve="teTesten" />
+              </node>
+            </node>
+            <node concept="AMVWg" id="6TIv6nuAFc8" role="lGtFl">
+              <property role="TrG5h" value="DagsoortDefinitieOntbreekt" />
+            </node>
+          </node>
+        </node>
+        <node concept="2OqwBi" id="6TIv6nueJ7Q" role="3clFbw">
+          <node concept="37vLTw" id="6TIv6nueDto" role="2Oq$k0">
+            <ref role="3cqZAo" node="6TIv6nueD19" resolve="ontbrekendeDefinities" />
+          </node>
+          <node concept="3GX2aA" id="6TIv6nueSKL" role="2OqNvi" />
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="6TIv6nueu3e" role="1YuTPh">
+      <property role="TrG5h" value="testSet" />
+      <ref role="1YaFvo" to="6ldf:7JLzC$w1xa8" resolve="TestSet" />
     </node>
   </node>
 </model>
