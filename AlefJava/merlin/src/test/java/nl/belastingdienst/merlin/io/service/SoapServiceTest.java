@@ -23,6 +23,7 @@ import java.nio.charset.StandardCharsets;
 
 import static nl.belastingdienst.merlin.io.TestUtils.*;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static nl.belastingdienst.merlin.io.OutputUtils.assertContains;
 import static nl.belastingdienst.merlin.io.OutputUtils.assertContainsNot;
 import static nl.belastingdienst.merlin.io.OutputUtils.assertEqualOutput;
@@ -176,6 +177,66 @@ class SoapServiceTest {
                 """;
         final ServiceResult serviceResult = soapService.process(toInputStream(input), null);
         assertEquals(ServiceResultType.BAD_REQUEST, serviceResult.getType());
+    }
+
+    @Test
+    void testSoapServiceWithWrongCaseFieldName() throws IOException {
+        final InputMessageMock<PersonType> mockPerson = new InputMessageMock<>(PersonType.class);
+        mockPerson.addElement(new InputAttribute<>("forName", false, null, PersonType.name, new StringToStringReader()));
+        final Request request = new RequestMock();
+        request.addComplexProperty(new InputComplexProperty("person", null, false, mockPerson, Cardinality.SINGLE, FactSide.LEFT, null));
+        final OutputMessage outputMockPerson = new OutputMessageMock();
+        outputMockPerson.addField(new OutputAttribute<>("forName", false, PersonType.name, newStringToStringWriter()));
+        final Response response = new ResponseMock();
+        response.addElement(new OutputComplexProperty("person", null, false, false, null, PersonType.class, outputMockPerson));
+        final SoapService soapService = new SoapServiceMock(request, response, PersonType.class, "berekenEnkelvoudigerelatie", "rsenkelvoudigerelatieMsg");
+        final String input = """
+                <?xml version="1.0" encoding="UTF-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:alef="http://evr.example.org"><soap:Header/><soap:Body>
+                    <alef:BEREKENENKELVOUDIGERELATIE>
+                      <rsenkelvoudigerelatieMsg>
+                        <request rekenjaar="2012">
+                          <person>
+                            <forName>test</forName>
+                          </person>
+                        </request>
+                      </rsenkelvoudigerelatieMsg>
+                    </alef:BEREKENENKELVOUDIGERELATIE>
+                  </soap:Body></soap:Envelope>
+                """;
+        final ServiceResult serviceResult = soapService.process(toInputStream(input), null);
+        final String actualOutput = toString(serviceResult.getOutputStream());
+        assertEquals(ServiceResultType.INTERNAL_EXCEPTION, serviceResult.getType(), () -> "Output was: " + actualOutput);
+        assertTrue(actualOutput.contains("Expected field name 'berekenEnkelvoudigerelatie' but found 'BEREKENENKELVOUDIGERELATIE'"), () -> "Unexpected output: " + actualOutput);
+    }
+
+    @Test
+    void testSoapServiceWithWrongCaseEnvelopeName() throws IOException {
+        final InputMessageMock<PersonType> mockPerson = new InputMessageMock<>(PersonType.class);
+        mockPerson.addElement(new InputAttribute<>("forName", false, null, PersonType.name, new StringToStringReader()));
+        final Request request = new RequestMock();
+        request.addComplexProperty(new InputComplexProperty("person", null, false, mockPerson, Cardinality.SINGLE, FactSide.LEFT, null));
+        final OutputMessage outputMockPerson = new OutputMessageMock();
+        outputMockPerson.addField(new OutputAttribute<>("forName", false, PersonType.name, newStringToStringWriter()));
+        final Response response = new ResponseMock();
+        response.addElement(new OutputComplexProperty("person", null, false, false, null, PersonType.class, outputMockPerson));
+        final SoapService soapService = new SoapServiceMock(request, response, PersonType.class, "berekenEnkelvoudigerelatie", "rsenkelvoudigerelatieMsg");
+        final String input = """
+                <?xml version="1.0" encoding="UTF-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:alef="http://evr.example.org"><soap:body>
+                    <alef:berekenEnkelvoudigerelatie>
+                      <rsenkelvoudigerelatieMsg>
+                        <request rekenjaar="2012">
+                          <person>
+                            <forName>test</forName>
+                          </person>
+                        </request>
+                      </rsenkelvoudigerelatieMsg>
+                    </alef:berekenEnkelvoudigerelatie>
+                  </soap:body></soap:Envelope>
+                """;
+        final ServiceResult serviceResult = soapService.process(toInputStream(input), null);
+        final String actualOutput = toString(serviceResult.getOutputStream());
+        assertEquals(ServiceResultType.INTERNAL_EXCEPTION, serviceResult.getType(), () -> "Output was: " + actualOutput);
+        assertTrue(actualOutput.contains("Expected field name 'Body' but found 'body'"), () -> "Unexpected output: " + actualOutput);
     }
 
     @Test

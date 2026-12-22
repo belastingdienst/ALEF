@@ -39,6 +39,10 @@ public interface ContentParser extends LocationInfoProvider {
 
     boolean isInsideKvPairSection();
 
+    default boolean isXml() {
+        return false;
+    }
+
     void startRecording();
 
     void stopRecording();

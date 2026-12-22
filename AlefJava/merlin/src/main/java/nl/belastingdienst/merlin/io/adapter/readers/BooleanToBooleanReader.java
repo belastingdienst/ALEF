@@ -38,9 +38,10 @@ public class BooleanToBooleanReader extends AbstractReader<Boolean, Boolean> {
         if (value == null) {
             return null;
         }
-        if (!value.equalsIgnoreCase("true") && !value.equalsIgnoreCase("false")) {
+        final boolean zeroOne = parser.isXml() && (value.equals("0") || value.equals("1"));
+        if (!value.equals("true") && !value.equals("false") && !zeroOne) {
             Validators.parseBooleanError(universe, parser, value);
         }
-        return Boolean.parseBoolean(value);
+        return value.equals("true") || (zeroOne && value.equals("1"));
     }
 }
