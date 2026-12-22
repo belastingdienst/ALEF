@@ -80,6 +80,19 @@ class ParserOtherTest {
     }
 
     @Test
+    void testRootNamespaceCapture() throws IOException {
+        final String xml = """
+                <soapenv:Envelope xmlns:soapenv="http://www.w3.org/2003/05/soap-envelope" xmlns:tns="http://evr.example.org"><soapenv:Body/></soapenv:Envelope>
+                """;
+        final ContentParser parser = new XmlParser(asInputStream(xml), null);
+        parser.beginObject();
+        assertEquals("soapenv", parser.rootPrefix());
+        assertEquals("http://www.w3.org/2003/05/soap-envelope", parser.rootNamespaceURI());
+        assertEquals("tns", parser.rootPrefixForNamespace("http://evr.example.org"));
+        assertNull(parser.rootPrefixForNamespace("http://unknown.example.org"));
+    }
+
+    @Test
     void testSkipEmptyValue() throws IOException {
         final String xml = """
                 <message>
