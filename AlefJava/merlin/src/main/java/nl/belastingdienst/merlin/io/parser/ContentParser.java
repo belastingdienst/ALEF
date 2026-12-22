@@ -39,6 +39,18 @@ public interface ContentParser extends LocationInfoProvider {
 
     boolean isInsideKvPairSection();
 
+    default String rootPrefix() {
+        return null;
+    }
+
+    default String rootNamespaceURI() {
+        return null;
+    }
+
+    default String rootPrefixForNamespace(String namespaceURI) {
+        return null;
+    }
+
     void startRecording();
 
     void stopRecording();
