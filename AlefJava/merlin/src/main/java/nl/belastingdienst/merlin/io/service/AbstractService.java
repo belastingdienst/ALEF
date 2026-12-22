@@ -9,6 +9,7 @@ import nl.belastingdienst.merlin.base.MObjectType;
 import nl.belastingdienst.merlin.base.MUniverse;
 import nl.belastingdienst.merlin.io.adapter.AdapterRegistry;
 import nl.belastingdienst.merlin.io.generator.ContentGenerator;
+import nl.belastingdienst.merlin.io.parser.ContentParser;
 import nl.belastingdienst.merlin.io.parser.ParseException;
 
 import java.io.ByteArrayOutputStream;
@@ -134,6 +135,19 @@ public abstract class AbstractService<T extends MObjectType, I> {
             return new ServiceResult(ServiceResultType.INTERNAL_EXCEPTION, outputStream);
         }
     }
+
+    protected MObject processRecordedRequest(MUniverse universe, ContentParser parser) throws IOException {
+        parser.startGatheringLocationInfo();
+        parser.startRecording();
+        parseRequestName(universe, parser);
+        final MObject mainObject = requestHandler.process(universe, parser, false, getMainObjectType());
+        parser.stopRecording();
+        parser.stopGatheringLocationInfo();
+        parser.ignoreName(ALEFConstants.RESPONSE);
+        return mainObject;
+    }
+
+    protected abstract void parseRequestName(MUniverse universe, ContentParser parser) throws IOException;
 
     protected abstract MObject parseRequest(MUniverse universe, InputStream inputStream, ContentGenerator generator) throws IOException;
 
