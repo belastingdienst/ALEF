@@ -60,6 +60,11 @@ public class ValueReturningParserMock implements ContentParser {
     }
 
     @Override
+    public void ignoreName(String fieldName) throws IOException {
+        // mock
+    }
+
+    @Override
     public void skipValue() throws IOException {
         // mock
     }

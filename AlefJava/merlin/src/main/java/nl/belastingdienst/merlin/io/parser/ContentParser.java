@@ -23,6 +23,8 @@ public interface ContentParser extends LocationInfoProvider {
 
     void expectName(String expectedFieldName) throws IOException;
 
+    void ignoreName(String fieldName) throws IOException;
+
     void skipValue() throws IOException;
 
     String nextValue() throws IOException;
