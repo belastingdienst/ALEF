@@ -1,5 +1,6 @@
 package nl.belastingdienst.alef_runtime.time.daykind;
 
+import nl.belastingdienst.alef_runtime.DateUtil;
 import nl.belastingdienst.alef_runtime.time.*;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -77,6 +78,6 @@ public class MonthValidity extends PeriodicValidity {
 
     @Override
     public String toString() {
-        return "Month == " + Month.of(month + 1).toString().toLowerCase();
+        return "Month == " + Month.of(month + 1).toString().toLowerCase(DateUtil.DUTCH_LOCALE);
     }
 }
