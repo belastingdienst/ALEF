@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 import java.io.IOException;
 import java.util.Collections;
 import java.util.List;
+import java.util.Locale;
 import java.util.Set;
 
 import static nl.belastingdienst.merlin.io.input.SubStringCondition.*;
@@ -156,5 +157,24 @@ class InputTextSpecificTest extends InputElementTest {
                 new StringToStringReader(), Collections.emptyList());
         final MObject alefObject = process(textSpecificItem, "house");
         assertEquals("house", alefObject.getProperty(PersonType.tags, 1).get());
+    }
+
+    @Test
+    void testCaseInsensitiveIsLocaleIndependent() throws IOException {
+        final Locale previousLocale = Locale.getDefault();
+        Locale.setDefault(Locale.forLanguageTag("tr-TR"));
+        try {
+            final InputTextSpecific listItem = new InputTextSpecific("code", false, null, PersonType.code, new StringToStringReader(), List.of(
+                    new ListTextSpecificItem(Set.of("HUIS"), false, false, PersonType.houseOwner)
+            ));
+            assertEquals(Boolean.TRUE, process(listItem, "huis").getProperty(PersonType.houseOwner).get());
+
+            final InputTextSpecific singleItem = new InputTextSpecific("code", false, null, PersonType.code, new StringToStringReader(), List.of(
+                    new TextSpecificItem("huis", CONTAINS, false, false, PersonType.houseOwner)
+            ));
+            assertEquals(Boolean.TRUE, process(singleItem, "HUIS").getProperty(PersonType.houseOwner).get());
+        } finally {
+            Locale.setDefault(previousLocale);
+        }
     }
 }
