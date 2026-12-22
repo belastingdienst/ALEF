@@ -68,7 +68,7 @@ public enum TimeGranularity {
         throw new IllegalArgumentException("Onbekende granulariteit: " + alefName);
     }
     public static TimeGranularity fromString(String s) {
-        final String clean_string = s.trim().toLowerCase();
+        final String clean_string = s.trim().toLowerCase(DateUtil.DUTCH_LOCALE);
         for (TimeGranularity tg : TimeGranularity.values()) {
              if (tg.getAlefEnum().equals(clean_string) ||
                 tg.getPlural().equals(clean_string))
