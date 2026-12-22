@@ -26,6 +26,11 @@ public class XmlParser extends JacksonParser {
     }
 
     @Override
+    public boolean isXml() {
+        return true;
+    }
+
+    @Override
     public final void beginObject() throws IOException {
         expectedXmlState = XmlState.BEGIN_OBJECT;
         super.beginObject();

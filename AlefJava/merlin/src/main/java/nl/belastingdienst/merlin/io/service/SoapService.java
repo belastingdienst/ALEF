@@ -16,7 +16,6 @@ import nl.belastingdienst.merlin.io.parser.XmlParser;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
-import java.util.Objects;
 
 public abstract class SoapService<T extends MObjectType> extends AbstractService<T, SOAPMessage> {
     private static final String SOAP_ENVELOPE_NAMESPACE = "http://schemas.xmlsoap.org/soap/envelope/";
@@ -97,10 +96,10 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
         generator.beginObject();
         // if the message contains a header, skip it
         final String name = parser.nextName();
-        if (name.equalsIgnoreCase("Header")) {
+        if (name.equals("Header")) {
             parser.skipValue();
             expectFieldName("Body", parser);
-        } else if (!name.equalsIgnoreCase("Body")) {
+        } else if (!name.equals("Body")) {
             throwUnexpectedFieldException("Body", name);
         }
         parser.beginObject();
@@ -126,8 +125,8 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
     }
 
     private void expectFieldName(String expectedFieldName, ContentParser parser) throws IOException {
-        final String actualFieldName = parser.nextName().toLowerCase();
-        if (!Objects.equals(expectedFieldName.toLowerCase(), actualFieldName)) {
+        final String actualFieldName = parser.nextName();
+        if (!expectedFieldName.equals(actualFieldName)) {
             throwUnexpectedFieldException(expectedFieldName, actualFieldName);
         }
     }
