@@ -35,6 +35,7 @@ public abstract class RestService<T extends MObjectType> extends AbstractService
         final MObject mainObject = requestHandler.process(universe, parser, false, getMainObjectType());
         parser.stopRecording();
         parser.stopGatheringLocationInfo();
+        parser.ignoreName(ALEFConstants.RESPONSE);
         parser.endObject();
         return mainObject;
     }

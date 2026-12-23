@@ -92,6 +92,7 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
         final MObject rootObject = requestHandler.process(universe, parser, false, getMainObjectType());
         parser.stopRecording();
         parser.stopGatheringLocationInfo();
+        parser.ignoreName(ALEFConstants.RESPONSE);
         parser.endObject(); // message
         parser.endObject(); // method
         parser.endObject(); // body

@@ -101,8 +101,21 @@ public abstract class AbstractParser implements ContentParser {
     public void expectName(String expectedFieldName) throws IOException {
         final String actualFieldName = nextName();
         if (!Objects.equals(expectedFieldName, actualFieldName)) {
-            throw new ParseException(String.format("Expected name: %s, but found: %s", actualFieldName, actualFieldName));
+            throw new ParseException(String.format("Expected name: %s, but found: %s", expectedFieldName, actualFieldName));
         }
+    }
+
+    @Override
+    public void ignoreName(String fieldName) throws IOException {
+        final ContentToken nextToken = peek();
+        if (nextToken == ContentToken.END_OBJECT || nextToken == ContentToken.END_COLLECTION) {
+            return;
+        }
+        final String actualFieldName = nextName();
+        if (!Objects.equals(fieldName, actualFieldName)) {
+            throw new ParseException(String.format("Expected field name '%s', but found '%s' at %s", fieldName, actualFieldName, getLocationInfo()));
+        }
+        skipValue();
     }
 
     @Override
