@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class DateUtilTest {
 
@@ -65,6 +66,19 @@ class DateUtilTest {
         assertIsEasterSunday(2040, 4,  1);
         assertIsEasterSunday(2041, 4, 21);
     }
+
+    @Test
+    void addDagsoortZonderPassendeDagStoptMetFout(){
+        LocalDateTime start = LocalDateTime.of(2021, 1, 4, 0, 0);
+        assertThrows(IllegalStateException.class, () -> DateUtil.addDagsoort(start, BigRational.valueOf(1), d -> false));
+    }
+
+    @Test
+    void addDagsoortSchrikkeldagBinnenVierJaar(){
+        LocalDateTime start = LocalDateTime.of(2021, 3, 1, 0, 0);
+        assertEquals(LocalDateTime.of(2024, 2, 29, 0,0), DateUtil.addDagsoort(start, BigRational.valueOf(1), d -> d.getMonthValue() == 2 && d.getDayOfMonth() == 29));
+    }
+
     private void assertIsEasterSunday(int year, int month, int day) {
         assertEquals(DateUtil.easterSundayFor(year), LocalDate.of(year, month, day));
     }
