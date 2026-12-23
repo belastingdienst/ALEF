@@ -30,6 +30,8 @@
   <property name="generated.buildscripts.module" location="${project.home}/build/buildscripts-generated-module29/buildscripts-generated-module29.msd" />
   <property name="mps.generator.skipUnmodifiedModels" value="false" />
   <property name="mps.ant.log" value="warn" />
+  <!-- unique id per target project, so nested runs (reused projects) can run MPS in parallel instances -->
+  <basename property="project.name" file="${project.home}" />
 
   <path id="path.mps.ant.path">
     <pathelement location="${mps_home}/lib/ant/lib/ant-mps.jar" />
@@ -82,8 +84,8 @@
       <macro name="build-extensions.home" path="${build-extensions.home}" />
       <macro name="project.home" path="${project.home}" />
       <jvmargs>
-        <arg value="-Didea.config.path=${build.dir}/config-generate-buildscripts" />
-        <arg value="-Didea.system.path=${build.dir}/system-generate-buildscripts" />
+        <arg value="-Didea.config.path=${build.dir}/config-generate-buildscripts-${project.name}" />
+        <arg value="-Didea.system.path=${build.dir}/system-generate-buildscripts-${project.name}" />
         <arg value="-Djava.system.class.loader=com.intellij.util.lang.PathClassLoader" />
         <arg value="-Djna.boot.library.path=${artifacts.mps}/lib/jna" />
         <arg value="-ea" />
