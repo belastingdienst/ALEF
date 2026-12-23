@@ -37,6 +37,49 @@ class ParserOtherTest {
     }
 
     @Test
+    void testIgnoreNameMethod() throws IOException {
+        final String xml = """
+                <message>
+                    <skip>ignored</skip>
+                    <value>expected</value>
+                </message>
+                """;
+        final ContentParser parser = new XmlParser(asInputStream(xml), null);
+        parser.beginObject();
+        parser.ignoreName("skip");
+        parser.expectName("value");
+        assertEquals("expected", parser.nextValue());
+        parser.ignoreName("absent");
+        parser.endObject();
+    }
+
+    @Test
+    void testIgnoreNameWithWrongName() throws IOException {
+        final String xml = """
+                <message>
+                    <skip>ignored</skip>
+                </message>
+                """;
+        final ContentParser parser = new XmlParser(asInputStream(xml), null);
+        parser.beginObject();
+        assertThrows(ParseException.class, () -> parser.ignoreName("wrongName"));
+    }
+
+    @Test
+    void testIgnoreNameJson() throws IOException {
+        final String json = """
+                { "skip" : "ignored", "value" : "expected" }
+                """;
+        final ContentParser parser = new JsonParser(asInputStream(json));
+        parser.beginObject();
+        parser.ignoreName("skip");
+        parser.expectName("value");
+        assertEquals("expected", parser.nextValue());
+        parser.ignoreName("absent");
+        parser.endObject();
+    }
+
+    @Test
     void testSkipEmptyValue() throws IOException {
         final String xml = """
                 <message>
