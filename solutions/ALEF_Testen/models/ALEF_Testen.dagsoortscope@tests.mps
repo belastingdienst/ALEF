@@ -330,6 +330,7 @@
       </concept>
       <concept id="1162935959151" name="jetbrains.mps.baseLanguage.collections.structure.GetSizeOperation" flags="nn" index="34oBXx" />
       <concept id="1165525191778" name="jetbrains.mps.baseLanguage.collections.structure.GetFirstOperation" flags="nn" index="1uHKPH" />
+      <concept id="1165530316231" name="jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation" flags="nn" index="1v1jN8" />
     </language>
   </registry>
   <node concept="1lH9Xt" id="6TIv6nufmyf">
@@ -624,6 +625,28 @@
   <node concept="1lH9Xt" id="6TIv6nuCcCK">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
     <property role="TrG5h" value="GeenFout_DefinitieInRegelgroep" />
+    <node concept="1LZb2c" id="23GtopgKiL3" role="1SL9yI">
+      <property role="TrG5h" value="geenOntbrekendeDefinitie" />
+      <node concept="3cqZAl" id="23GtopgKiL4" role="3clF45" />
+      <node concept="3clFbS" id="23GtopgKiL8" role="3clF47">
+        <node concept="1gVbGN" id="23GtopgKkuZ" role="3cqZAp">
+          <node concept="2OqwBi" id="23GtopgKmyJ" role="1gVkn0">
+            <node concept="2OqwBi" id="23GtopgKl5I" role="2Oq$k0">
+              <node concept="3xONca" id="23GtopgKkMj" role="2Oq$k0">
+                <ref role="3xOPvv" node="23GtopgKjYI" resolve="TS3" />
+              </node>
+              <node concept="2qgKlT" id="23GtopgKm01" role="2OqNvi">
+                <ref role="37wK5l" to="r02f:23GtopgcjpS" resolve="ontbrekendeDagsoortDefinities" />
+              </node>
+            </node>
+            <node concept="1v1jN8" id="23GtopgKny5" role="2OqNvi" />
+          </node>
+          <node concept="Xl_RD" id="23GtopgKotf" role="1gVpfI">
+            <property role="Xl_RC" value="verwacht geen ontbrekende dagsoortdefinitie" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1qefOq" id="6TIv6nuCcCL" role="1SKRRt">
       <node concept="1rXTK1" id="6TIv6nuCcCN" role="1qenE9">
         <property role="TrG5h" value="TS3" />
@@ -676,6 +699,9 @@
           <node concept="17AEQp" id="6TIv6nuCcDb" role="3WoufU">
             <ref role="17AE6y" node="4B9uwajtq3" resolve="RG" />
           </node>
+        </node>
+        <node concept="3xLA65" id="23GtopgKjYI" role="lGtFl">
+          <property role="TrG5h" value="TS3" />
         </node>
       </node>
     </node>
@@ -854,6 +880,28 @@
   <node concept="1lH9Xt" id="6TIv6nuCdmx">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
     <property role="TrG5h" value="GeenFout_OptellenZonderDatum" />
+    <node concept="1LZb2c" id="lsrNStb4a$" role="1SL9yI">
+      <property role="TrG5h" value="geenOntbrekendeDefinitie" />
+      <node concept="3cqZAl" id="lsrNStb4a_" role="3clF45" />
+      <node concept="3clFbS" id="lsrNStb4aA" role="3clF47">
+        <node concept="1gVbGN" id="lsrNStb4aB" role="3cqZAp">
+          <node concept="2OqwBi" id="lsrNStb4aC" role="1gVkn0">
+            <node concept="2OqwBi" id="lsrNStb4aD" role="2Oq$k0">
+              <node concept="3xONca" id="lsrNStb4aE" role="2Oq$k0">
+                <ref role="3xOPvv" node="lsrNStb4uZ" resolve="TS4" />
+              </node>
+              <node concept="2qgKlT" id="lsrNStb4aF" role="2OqNvi">
+                <ref role="37wK5l" to="r02f:23GtopgcjpS" resolve="ontbrekendeDagsoortDefinities" />
+              </node>
+            </node>
+            <node concept="1v1jN8" id="lsrNStb4aG" role="2OqNvi" />
+          </node>
+          <node concept="Xl_RD" id="lsrNStb4aH" role="1gVpfI">
+            <property role="Xl_RC" value="verwacht geen ontbrekende dagsoortdefinitie" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1qefOq" id="6TIv6nuCdGi" role="1SKRRt">
       <node concept="1rXTK1" id="6TIv6nuCdGk" role="1qenE9">
         <property role="TrG5h" value="TS4" />
@@ -900,6 +948,9 @@
         </node>
         <node concept="1rXTKl" id="6TIv6nuCdGG" role="vfxHU">
           <ref role="1G6pT_" node="6LvdrEiplKY" resolve="Y" />
+        </node>
+        <node concept="3xLA65" id="lsrNStb4uZ" role="lGtFl">
+          <property role="TrG5h" value="TS4" />
         </node>
       </node>
     </node>
@@ -971,6 +1022,28 @@
   <node concept="1lH9Xt" id="6TIv6nuCfNJ">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
     <property role="TrG5h" value="GeenFout_DefinitieZelfTesten" />
+    <node concept="1LZb2c" id="lsrNStb3HT" role="1SL9yI">
+      <property role="TrG5h" value="geenOntbrekendeDefinitie" />
+      <node concept="3cqZAl" id="lsrNStb3HU" role="3clF45" />
+      <node concept="3clFbS" id="lsrNStb3HV" role="3clF47">
+        <node concept="1gVbGN" id="lsrNStb3HW" role="3cqZAp">
+          <node concept="2OqwBi" id="lsrNStb3HX" role="1gVkn0">
+            <node concept="2OqwBi" id="lsrNStb3HY" role="2Oq$k0">
+              <node concept="3xONca" id="lsrNStb3HZ" role="2Oq$k0">
+                <ref role="3xOPvv" node="lsrNStb3zH" resolve="TS6" />
+              </node>
+              <node concept="2qgKlT" id="lsrNStb3I0" role="2OqNvi">
+                <ref role="37wK5l" to="r02f:23GtopgcjpS" resolve="ontbrekendeDagsoortDefinities" />
+              </node>
+            </node>
+            <node concept="1v1jN8" id="lsrNStb3I1" role="2OqNvi" />
+          </node>
+          <node concept="Xl_RD" id="lsrNStb3I2" role="1gVpfI">
+            <property role="Xl_RC" value="verwacht geen ontbrekende dagsoortdefinitie" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1qefOq" id="6TIv6nuCfNK" role="1SKRRt">
       <node concept="1rXTK1" id="6TIv6nuCfNM" role="1qenE9">
         <property role="TrG5h" value="TS6" />
@@ -1004,6 +1077,9 @@
         </node>
         <node concept="1rXTKl" id="6TIv6nuCfO6" role="vfxHU">
           <ref role="1G6pT_" node="6LvdrEipOP0" resolve="defWerkDag" />
+        </node>
+        <node concept="3xLA65" id="lsrNStb3zH" role="lGtFl">
+          <property role="TrG5h" value="TS6" />
         </node>
       </node>
     </node>
@@ -1226,7 +1302,7 @@
     <node concept="1uxNW$" id="4B9uwajts5" role="1HSqhF" />
   </node>
   <node concept="2XOHcx" id="4i$YdOZN4wU">
-    <property role="2XOHcw" value="{alef.home}" />
+    <property role="2XOHcw" value="${alef.home}" />
   </node>
 </model>
 

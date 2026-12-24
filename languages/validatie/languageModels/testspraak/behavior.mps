@@ -2647,6 +2647,56 @@
         </node>
       </node>
     </node>
+    <node concept="13i0hz" id="23GtopgcjpS" role="13h7CS">
+      <property role="TrG5h" value="ontbrekendeDagsoortDefinities" />
+      <node concept="3Tm1VV" id="23GtopgcjpT" role="1B3o_S" />
+      <node concept="A3Dl8" id="23GtopgcCGn" role="3clF45">
+        <node concept="3Tqbb2" id="23GtopgcCZA" role="A3Ik2">
+          <ref role="ehGHo" to="3ic2:4SRT32yWMLH" resolve="Dagsoort" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="23GtopgcjpV" role="3clF47">
+        <node concept="3clFbJ" id="6TIv6nueudB" role="3cqZAp">
+          <node concept="3clFbC" id="6TIv6nuewPh" role="3clFbw">
+            <node concept="10Nm6u" id="6TIv6nuex1a" role="3uHU7w" />
+            <node concept="2OqwBi" id="6TIv6nueuAT" role="3uHU7B">
+              <node concept="3TrEf2" id="6TIv6nuewoz" role="2OqNvi">
+                <ref role="3Tt5mk" to="6ldf:66DCH_Y_VAz" resolve="teTesten" />
+              </node>
+              <node concept="13iPFW" id="23Gtopgd_4p" role="2Oq$k0" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="6TIv6nueudD" role="3clFbx">
+            <node concept="3cpWs6" id="6TIv6nuex3G" role="3cqZAp">
+              <node concept="10Nm6u" id="23GtopgdK3Y" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="23GtopgeDJe" role="3cqZAp">
+          <node concept="2YIFZM" id="6TIv6nueD1a" role="3cqZAk">
+            <ref role="37wK5l" to="u5to:6LvdrEimE2m" resolve="ontbrekendeDefinities" />
+            <ref role="1Pybhc" to="u5to:6LvdrEii_Fu" resolve="DagsoortGebruik" />
+            <node concept="2OqwBi" id="6TIv6nueX9x" role="37wK5m">
+              <node concept="2OqwBi" id="6TIv6nueD1c" role="2Oq$k0">
+                <node concept="3TrEf2" id="6TIv6nueD1e" role="2OqNvi">
+                  <ref role="3Tt5mk" to="6ldf:66DCH_Y_VAz" resolve="teTesten" />
+                </node>
+                <node concept="13iPFW" id="23Gtopgejs0" role="2Oq$k0" />
+              </node>
+              <node concept="2qgKlT" id="6TIv6nueXUk" role="2OqNvi">
+                <ref role="37wK5l" to="u5to:fUFYwerYVb" resolve="regels" />
+                <node concept="2OqwBi" id="6TIv6nueYyj" role="37wK5m">
+                  <node concept="2qgKlT" id="6TIv6nueZxz" role="2OqNvi">
+                    <ref role="37wK5l" node="2Q_SH8HVDmN" resolve="rekendatum" />
+                  </node>
+                  <node concept="13iPFW" id="23Gtopgel3X" role="2Oq$k0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="13i0hz" id="6IMif0FbRr$" role="13h7CS">
       <property role="13i0iv" value="false" />
       <property role="TrG5h" value="getScope" />

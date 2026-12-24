@@ -1029,7 +1029,7 @@
     </node>
   </node>
   <node concept="2XOHcx" id="4i$YdOZN7fr">
-    <property role="2XOHcw" value="{alef.home}" />
+    <property role="2XOHcw" value="${alef.home}" />
   </node>
 </model>
 
