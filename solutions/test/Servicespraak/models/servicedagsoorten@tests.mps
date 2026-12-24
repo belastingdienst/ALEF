@@ -35,6 +35,7 @@
       <concept id="1216989428737" name="jetbrains.mps.lang.test.structure.TestNode" flags="ng" index="1qefOq">
         <child id="1216989461394" name="nodeToCheck" index="1qenE9" />
       </concept>
+      <concept id="1210673684636" name="jetbrains.mps.lang.test.structure.TestNodeAnnotation" flags="ng" index="3xLA65" />
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
@@ -421,6 +422,9 @@
           </node>
           <node concept="17AEQp" id="5CBX$PVFD6D" role="2dhVIB">
             <ref role="17AE6y" node="5CBX$PV$kx1" resolve="B_met" />
+          </node>
+          <node concept="3xLA65" id="lsrNSv6wmb" role="lGtFl">
+            <property role="TrG5h" value="E_met" />
           </node>
         </node>
       </node>
