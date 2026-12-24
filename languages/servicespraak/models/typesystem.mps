@@ -10132,5 +10132,93 @@
       <ref role="1YaFvo" to="ku5w:5Q$0M5Zaft0" resolve="Choice" />
     </node>
   </node>
+  <node concept="18kY7G" id="5CBX$PVflrg">
+    <property role="TrG5h" value="check_Entrypoint_dagsoortdefinities" />
+    <node concept="3clFbS" id="5CBX$PVflrh" role="18ibNy">
+      <node concept="3cpWs8" id="lsrNSvRkcQ" role="3cqZAp">
+        <node concept="3cpWsn" id="lsrNSvRkcR" role="3cpWs9">
+          <property role="TrG5h" value="ontbrekendeDefinities" />
+          <node concept="A3Dl8" id="lsrNSvRjJx" role="1tU5fm">
+            <node concept="3Tqbb2" id="lsrNSvRjJ$" role="A3Ik2">
+              <ref role="ehGHo" to="3ic2:4SRT32yWMLH" resolve="Dagsoort" />
+            </node>
+          </node>
+          <node concept="2OqwBi" id="lsrNSvRkcS" role="33vP2m">
+            <node concept="1YBJjd" id="lsrNSvRkcT" role="2Oq$k0">
+              <ref role="1YBMHb" node="5CBX$PVflrj" resolve="entrypoint" />
+            </node>
+            <node concept="2qgKlT" id="lsrNSvRkcU" role="2OqNvi">
+              <ref role="37wK5l" to="txb8:lsrNSuniep" resolve="ontbrekendeDagsoortDefinities" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="lsrNSvRpJi" role="3cqZAp" />
+      <node concept="3clFbJ" id="5CBX$PVfVdB" role="3cqZAp">
+        <node concept="3clFbS" id="5CBX$PVfVdD" role="3clFbx">
+          <node concept="2MkqsV" id="5CBX$PVg5oY" role="3cqZAp">
+            <node concept="3cpWs3" id="5CBX$PVgr2G" role="2MkJ7o">
+              <node concept="Xl_RD" id="5CBX$PVgrj1" role="3uHU7w">
+                <property role="Xl_RC" value=". Voeg de regelgroep met de definitie toe aan dit entrypoint, direct of via een regelgroepbundel." />
+              </node>
+              <node concept="3cpWs3" id="5CBX$PVg8nx" role="3uHU7B">
+                <node concept="Xl_RD" id="5CBX$PVg5p$" role="3uHU7B">
+                  <property role="Xl_RC" value="Dagsoortdefinitie ontbreekt voor: " />
+                </node>
+                <node concept="2OqwBi" id="5CBX$PVgoJI" role="3uHU7w">
+                  <node concept="2OqwBi" id="5CBX$PVgdpC" role="2Oq$k0">
+                    <node concept="37vLTw" id="5CBX$PVg8uz" role="2Oq$k0">
+                      <ref role="3cqZAo" node="lsrNSvRkcR" resolve="ontbrekendeDefinities" />
+                    </node>
+                    <node concept="3$u5V9" id="5CBX$PVgmQX" role="2OqNvi">
+                      <node concept="1bVj0M" id="5CBX$PVgmQZ" role="23t8la">
+                        <node concept="3clFbS" id="5CBX$PVgmR0" role="1bW5cS">
+                          <node concept="3clFbF" id="5CBX$PVgn2a" role="3cqZAp">
+                            <node concept="2OqwBi" id="5CBX$PVgn$I" role="3clFbG">
+                              <node concept="37vLTw" id="5CBX$PVgn29" role="2Oq$k0">
+                                <ref role="3cqZAo" node="5CBX$PVgmR1" resolve="it" />
+                              </node>
+                              <node concept="3TrcHB" id="5CBX$PVgonC" role="2OqNvi">
+                                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="gl6BB" id="5CBX$PVgmR1" role="1bW2Oz">
+                          <property role="TrG5h" value="it" />
+                          <node concept="2jxLKc" id="5CBX$PVgmR2" role="1tU5fm" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3uJxvA" id="5CBX$PVgpkq" role="2OqNvi">
+                    <node concept="Xl_RD" id="5CBX$PVgpPr" role="3uJOhx">
+                      <property role="Xl_RC" value=", " />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1YBJjd" id="5CBX$PVg5pa" role="1urrMF">
+              <ref role="1YBMHb" node="5CBX$PVflrj" resolve="entrypoint" />
+            </node>
+            <node concept="AMVWg" id="5CBX$PVguXM" role="lGtFl">
+              <property role="TrG5h" value="EntrypointDagsoortDefinitieOntbreekt" />
+            </node>
+          </node>
+        </node>
+        <node concept="2OqwBi" id="5CBX$PVg11p" role="3clFbw">
+          <node concept="37vLTw" id="5CBX$PVfVnP" role="2Oq$k0">
+            <ref role="3cqZAo" node="lsrNSvRkcR" resolve="ontbrekendeDefinities" />
+          </node>
+          <node concept="3GX2aA" id="5CBX$PVg5mw" role="2OqNvi" />
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="5CBX$PVflrj" role="1YuTPh">
+      <property role="TrG5h" value="entrypoint" />
+      <ref role="1YaFvo" to="ku5w:2a2AOY30XUX" resolve="Entrypoint" />
+    </node>
+  </node>
 </model>
 

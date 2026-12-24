@@ -56,6 +56,10 @@ public class DateUtil {
     private static final DateTimeFormatter SECOND_FORMATTER = DateTimeFormatter.ofPattern(SECONDFORMAT_PATTERN);
     private static final DateTimeFormatter DATETIME_FORMATTER = DateTimeFormatter.ofPattern(TIMESTAMPFORMAT_PATTERN);
 
+    /*
+    * Longest accepted gap between two days of a dagsoort (29 February: almost 4 years)
+    * */
+    private static final int MAX_DAGEN_ZONDER_DAGSOORT = 4 * 366 + 1;
 
     public static String fromIso8601ToAlef(String s) {
         if (s == null) { return null; }
@@ -200,8 +204,14 @@ public class DateUtil {
             n = -n;
         }
         while (n > 0) {
-            d = d.plusDays(step);
-            if (dagsoort.test(d)) n--;
+            int gezocht = 0;
+            do {
+                d = d.plusDays(step);
+                if (++gezocht > MAX_DAGEN_ZONDER_DAGSOORT){
+                    throw new IllegalStateException("Geen dag van de dagsoort gevonden binnen " + MAX_DAGEN_ZONDER_DAGSOORT + " dagen vanaf " + startDag.toLocalDate() + ": ontbreekt de dagsoortdefinitie?");
+                }
+            } while (!dagsoort.test(d));
+            n--;
         }
         return d;
     }
