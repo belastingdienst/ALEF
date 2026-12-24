@@ -10214,7 +10214,7 @@
           <node concept="2MkqsV" id="5CBX$PVg5oY" role="3cqZAp">
             <node concept="3cpWs3" id="5CBX$PVgr2G" role="2MkJ7o">
               <node concept="Xl_RD" id="5CBX$PVgrj1" role="3uHU7w">
-                <property role="Xl_RC" value=". Voeg de regelgroep met de definitie toe aan de flow van dit entrypoint." />
+                <property role="Xl_RC" value=". Voeg de regelgroep met de definitie toe aan dit entrypoint, direct of via een regelgroepbundel." />
               </node>
               <node concept="3cpWs3" id="5CBX$PVg8nx" role="3uHU7B">
                 <node concept="Xl_RD" id="5CBX$PVg5p$" role="3uHU7B">
