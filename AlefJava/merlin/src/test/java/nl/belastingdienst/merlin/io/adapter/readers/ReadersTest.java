@@ -25,7 +25,8 @@ class ReadersTest {
         parserMock.setValue("FaLSE");
         assertEquals(false, reader.read(universe, parserMock));
         parserMock.setValue("TRue");
-        assertEquals(true, reader.read(universe, parserMock));
+        assertEquals(false, reader.read(universe, parserMock));
+        assertEquals(2, universe.getViolations().size(), "Wrong-case booleans must give a validation error");
     }
 
     @Test
@@ -189,6 +190,33 @@ class ReadersTest {
         final ValueReturningParserMock parserMock2 = new ValueReturningParserMock("false");
         assertNull(reader.read(universe, parserMock2));
         assertEquals(2, universe.getViolations().size());
+    }
+
+    @Test
+    void testBooleanToBooleanReaderXmlAcceptsZeroOne() throws IOException {
+        final ValueReturningParserMock parserMock = new ValueReturningParserMock("0") {
+            @Override
+            public boolean isXml() {
+                return true;
+            }
+        };
+        final MUniverse universe = new MUniverse(true);
+        final BooleanToBooleanReader reader = new BooleanToBooleanReader();
+        assertEquals(false, reader.read(universe, parserMock));
+        parserMock.setValue("1");
+        assertEquals(true, reader.read(universe, parserMock));
+        assertEquals(0, universe.getViolations().size());
+    }
+
+    @Test
+    void testBooleanToBooleanReaderJsonRejectsZeroOne() throws IOException {
+        final ValueReturningParserMock parserMock = new ValueReturningParserMock("0");
+        final MUniverse universe = new MUniverse(true);
+        final BooleanToBooleanReader reader = new BooleanToBooleanReader();
+        assertEquals(false, reader.read(universe, parserMock));
+        parserMock.setValue("1");
+        assertEquals(false, reader.read(universe, parserMock));
+        assertEquals(2, universe.getViolations().size(), "JSON must reject 0/1 booleans");
     }
 
     private enum TestEnum implements Labeled {
