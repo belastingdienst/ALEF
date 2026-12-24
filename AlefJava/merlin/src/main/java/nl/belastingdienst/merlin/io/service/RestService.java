@@ -29,17 +29,12 @@ public abstract class RestService<T extends MObjectType> extends AbstractService
     protected MObject parseRequest(MUniverse universe, InputStream inputStream, ContentGenerator generator) throws IOException {
         final ContentParser parser = new JsonParser(inputStream, generator.getInternalGenerator());
         parser.beginObject();
-        parser.startGatheringLocationInfo();
-        parser.startRecording();
-        parseRequestName(universe, parser);
-        final MObject mainObject = requestHandler.process(universe, parser, false, getMainObjectType());
-        parser.stopRecording();
-        parser.stopGatheringLocationInfo();
+        final MObject mainObject = processRecordedRequest(universe, parser);
         parser.endObject();
         return mainObject;
     }
 
-    private void parseRequestName(MUniverse universe, ContentParser parser) throws IOException {
+    protected void parseRequestName(MUniverse universe, ContentParser parser) throws IOException {
         final String requestName = parser.nextName();
         if (!ALEFConstants.REQUEST.equals(requestName)) {
             universe.add(Violation.of("Expected '" + ALEFConstants.REQUEST + "' but found '" + requestName + "' at " + parser.getLocationInfo(), ViolationKind.INPUT_VALIDATION));

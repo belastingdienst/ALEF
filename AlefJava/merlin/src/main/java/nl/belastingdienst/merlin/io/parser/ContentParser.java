@@ -23,6 +23,8 @@ public interface ContentParser extends LocationInfoProvider {
 
     void expectName(String expectedFieldName) throws IOException;
 
+    void ignoreName(String fieldName) throws IOException;
+
     void skipValue() throws IOException;
 
     String nextValue() throws IOException;
@@ -36,6 +38,18 @@ public interface ContentParser extends LocationInfoProvider {
     void enterKvPairSection() throws IOException;
 
     boolean isInsideKvPairSection();
+
+    default String rootPrefix() {
+        return null;
+    }
+
+    default String rootNamespaceURI() {
+        return null;
+    }
+
+    default String rootPrefixForNamespace(String namespaceURI) {
+        return null;
+    }
 
     void startRecording();
 

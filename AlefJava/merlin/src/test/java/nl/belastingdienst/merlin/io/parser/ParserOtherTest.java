@@ -37,6 +37,62 @@ class ParserOtherTest {
     }
 
     @Test
+    void testIgnoreNameMethod() throws IOException {
+        final String xml = """
+                <message>
+                    <skip>ignored</skip>
+                    <value>expected</value>
+                </message>
+                """;
+        final ContentParser parser = new XmlParser(asInputStream(xml), null);
+        parser.beginObject();
+        parser.ignoreName("skip");
+        parser.expectName("value");
+        assertEquals("expected", parser.nextValue());
+        parser.ignoreName("absent");
+        parser.endObject();
+    }
+
+    @Test
+    void testIgnoreNameWithWrongName() throws IOException {
+        final String xml = """
+                <message>
+                    <skip>ignored</skip>
+                </message>
+                """;
+        final ContentParser parser = new XmlParser(asInputStream(xml), null);
+        parser.beginObject();
+        assertThrows(ParseException.class, () -> parser.ignoreName("wrongName"));
+    }
+
+    @Test
+    void testIgnoreNameJson() throws IOException {
+        final String json = """
+                { "skip" : "ignored", "value" : "expected" }
+                """;
+        final ContentParser parser = new JsonParser(asInputStream(json));
+        parser.beginObject();
+        parser.ignoreName("skip");
+        parser.expectName("value");
+        assertEquals("expected", parser.nextValue());
+        parser.ignoreName("absent");
+        parser.endObject();
+    }
+
+    @Test
+    void testRootNamespaceCapture() throws IOException {
+        final String xml = """
+                <soapenv:Envelope xmlns:soapenv="http://www.w3.org/2003/05/soap-envelope" xmlns:tns="http://evr.example.org"><soapenv:Body/></soapenv:Envelope>
+                """;
+        final ContentParser parser = new XmlParser(asInputStream(xml), null);
+        parser.beginObject();
+        assertEquals("soapenv", parser.rootPrefix());
+        assertEquals("http://www.w3.org/2003/05/soap-envelope", parser.rootNamespaceURI());
+        assertEquals("tns", parser.rootPrefixForNamespace("http://evr.example.org"));
+        assertNull(parser.rootPrefixForNamespace("http://unknown.example.org"));
+    }
+
+    @Test
     void testSkipEmptyValue() throws IOException {
         final String xml = """
                 <message>

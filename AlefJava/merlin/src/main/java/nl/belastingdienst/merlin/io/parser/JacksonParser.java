@@ -9,11 +9,17 @@ import com.fasterxml.jackson.dataformat.xml.ser.ToXmlGenerator;
 import javax.xml.stream.XMLStreamConstants;
 import javax.xml.stream.XMLStreamReader;
 import java.io.IOException;
+import java.util.HashMap;
+import java.util.Map;
 
 public abstract class JacksonParser extends LookAheadParser {
     private boolean recording = false;
     private final JsonParser jsonParser;
     private final JsonGenerator recorder;
+    private String rootPrefix;
+    private String rootNamespaceURI;
+    private final Map<String, String> rootPrefixesByNamespace = new HashMap<>();
+    private boolean rootCaptured;
 
     protected JacksonParser(JsonParser jsonParser, JsonGenerator recorder) {
         this.jsonParser = jsonParser;
@@ -51,6 +57,21 @@ public abstract class JacksonParser extends LookAheadParser {
     }
 
     @Override
+    public String rootPrefix() {
+        return rootPrefix;
+    }
+
+    @Override
+    public String rootNamespaceURI() {
+        return rootNamespaceURI;
+    }
+
+    @Override
+    public String rootPrefixForNamespace(String namespaceURI) {
+        return rootPrefixesByNamespace.get(namespaceURI);
+    }
+
+    @Override
     protected ContentToken internalNextToken(boolean isPeeking) throws IOException {
         return retrieveNextToken(isPeeking);
     }
@@ -77,6 +98,7 @@ public abstract class JacksonParser extends LookAheadParser {
 
     protected ContentToken retrieveNextToken(boolean isPeeking) throws IOException {
         final JsonToken jsonToken = jsonParser.nextToken();
+        captureRootNamespaces();
         if (recording && jsonToken != null) {
             if (jsonToken == JsonToken.FIELD_NAME && jsonParser instanceof FromXmlParser fromXmlParser && fromXmlParser.getStaxReader().getEventType() == XMLStreamConstants.START_ELEMENT) {
                 final XMLStreamReader staxReader = fromXmlParser.getStaxReader();
@@ -87,6 +109,22 @@ public abstract class JacksonParser extends LookAheadParser {
             recorder.copyCurrentEventExact(jsonParser);
         }
         return asMessageToken(jsonToken);
+    }
+
+    private void captureRootNamespaces() {
+        if (rootCaptured || !(jsonParser instanceof FromXmlParser fromXmlParser)) {
+            return;
+        }
+        final XMLStreamReader staxReader = fromXmlParser.getStaxReader();
+        if (staxReader.getEventType() != XMLStreamConstants.START_ELEMENT) {
+            return;
+        }
+        rootCaptured = true;
+        rootPrefix = staxReader.getPrefix();
+        rootNamespaceURI = staxReader.getNamespaceURI();
+        for (int i = 0; i < staxReader.getNamespaceCount(); i++) {
+            rootPrefixesByNamespace.put(staxReader.getNamespaceURI(i), staxReader.getNamespacePrefix(i));
+        }
     }
 
     @SuppressWarnings("java:S1130") // exception is used in overrides
