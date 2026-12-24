@@ -25,6 +25,9 @@
         <reference id="8333855927540250453" name="declaration" index="39XzEq" />
       </concept>
       <concept id="4531408400484511853" name="jetbrains.mps.lang.test.structure.ReportErrorStatementReference" flags="ng" index="2PYRI3" />
+      <concept id="5097124989038916362" name="jetbrains.mps.lang.test.structure.TestInfo" flags="ng" index="2XOHcx">
+        <property id="5097124989038916363" name="projectPath" index="2XOHcw" />
+      </concept>
       <concept id="1216913645126" name="jetbrains.mps.lang.test.structure.NodesTestCase" flags="lg" index="1lH9Xt">
         <property id="2616911529524314943" name="accessMode" index="3DII0k" />
         <child id="1217501822150" name="nodesToCheck" index="1SKRRt" />
@@ -163,6 +166,7 @@
       </concept>
       <concept id="8880636053084576132" name="servicespraak.structure.ComplexInvoerBerichtVeld" flags="ng" index="KB4bO" />
       <concept id="8880636053083348511" name="servicespraak.structure.ComplexBerichtVeld" flags="ng" index="KGglJ">
+        <property id="8614874206088486545" name="maxOccurs" index="h6B3z" />
         <property id="5169558314231147739" name="omsluitendElement" index="3MPX$Y" />
         <reference id="8880636053083348520" name="sub" index="KGglo" />
       </concept>
@@ -306,8 +310,9 @@
           <property role="TrG5h" value="E" />
           <node concept="KB4bO" id="5CBX$PVCPHj" role="2xTiv3">
             <property role="3MPX$Y" value="true" />
-            <property role="TrG5h" value="OT_invoer" />
-            <ref role="KGglo" node="5CBX$PVCvNc" resolve="OT_invoer" />
+            <property role="TrG5h" value="in1" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" node="5CBX$PVCvNc" resolve="InvoerBericht" />
           </node>
           <node concept="7CXmI" id="5CBX$PVCSrJ" role="lGtFl">
             <node concept="1TM$A" id="5CBX$PVCSrK" role="7EUXB">
@@ -324,7 +329,7 @@
     </node>
   </node>
   <node concept="2785BV" id="5CBX$PVCvNc">
-    <property role="TrG5h" value="OT_invoer" />
+    <property role="TrG5h" value="InvoerBericht" />
     <ref role="1Ig6_r" node="5CBX$PVrY6D" resolve="OT" />
     <node concept="1IH5HN" id="5CBX$PVCvNd" role="2785Bw">
       <ref role="1IJyWM" node="5CBX$PVrY6O" resolve="datum1" />
@@ -346,8 +351,9 @@
           <property role="TrG5h" value="E" />
           <node concept="KB4bO" id="5CBX$PVCI2F" role="2xTiv3">
             <property role="3MPX$Y" value="true" />
-            <property role="TrG5h" value="OT_invoer" />
-            <ref role="KGglo" node="5CBX$PVCvNc" resolve="OT_invoer" />
+            <property role="TrG5h" value="in2" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" node="5CBX$PVCvNc" resolve="InvoerBericht" />
           </node>
           <node concept="17AEQp" id="5CBX$PVD48J" role="2dhVIB">
             <ref role="17AE6y" node="5CBX$PVu3CR" resolve="RG_def" />
@@ -378,8 +384,9 @@
           </node>
           <node concept="KB4bO" id="5CBX$PVDck5" role="2xTiv3">
             <property role="3MPX$Y" value="true" />
-            <property role="TrG5h" value="Ot_invoer" />
-            <ref role="KGglo" node="5CBX$PVCvNc" resolve="OT_invoer" />
+            <property role="TrG5h" value="in3" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" node="5CBX$PVCvNc" resolve="InvoerBericht" />
           </node>
           <node concept="7CXmI" id="5CBX$PVDeGF" role="lGtFl">
             <node concept="1TM$A" id="5CBX$PVDeGG" role="7EUXB">
@@ -408,8 +415,9 @@
           <property role="TrG5h" value="E" />
           <node concept="KB4bO" id="5CBX$PVFBU_" role="2xTiv3">
             <property role="3MPX$Y" value="true" />
-            <property role="TrG5h" value="OT_invoer" />
-            <ref role="KGglo" node="5CBX$PVCvNc" resolve="OT_invoer" />
+            <property role="TrG5h" value="in4" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" node="5CBX$PVCvNc" resolve="InvoerBericht" />
           </node>
           <node concept="17AEQp" id="5CBX$PVFD6D" role="2dhVIB">
             <ref role="17AE6y" node="5CBX$PV$kx1" resolve="B_met" />
@@ -427,9 +435,9 @@
         <property role="2R2JXj" value="ts5" />
         <property role="2R2JWx" value="ts5" />
         <node concept="2xwknM" id="5CBX$PVFPkn" role="2xxADg">
-          <property role="1bH1VB" value="Message" />
-          <property role="2xUFKJ" value="Request" />
-          <property role="2xUFKI" value="Response" />
+          <property role="1bH1VB" value="Message1" />
+          <property role="2xUFKJ" value="Request1" />
+          <property role="2xUFKI" value="Response1" />
           <property role="2xUFmC" value="rekenjaar" />
           <property role="TrG5h" value="E_ok" />
           <node concept="17AEQp" id="5CBX$PVFQGK" role="2dhVIB">
@@ -440,20 +448,22 @@
           </node>
           <node concept="KB4bO" id="5CBX$PVFRTl" role="2xTiv3">
             <property role="3MPX$Y" value="true" />
-            <property role="TrG5h" value="OT_invoer" />
-            <ref role="KGglo" node="5CBX$PVCvNc" resolve="OT_invoer" />
+            <property role="TrG5h" value="in5_1" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" node="5CBX$PVCvNc" resolve="InvoerBericht" />
           </node>
         </node>
         <node concept="2xwknM" id="5CBX$PVFTSw" role="2xxADg">
-          <property role="1bH1VB" value="Message" />
-          <property role="2xUFKJ" value="Request" />
-          <property role="2xUFKI" value="Response" />
+          <property role="1bH1VB" value="Message2" />
+          <property role="2xUFKJ" value="Request2" />
+          <property role="2xUFKI" value="Response2" />
           <property role="2xUFmC" value="rekenjaar" />
           <property role="TrG5h" value="E_fout" />
           <node concept="KB4bO" id="5CBX$PVFUF9" role="2xTiv3">
             <property role="3MPX$Y" value="true" />
-            <property role="TrG5h" value="OT_invoer" />
-            <ref role="KGglo" node="5CBX$PVCvNc" resolve="OT_invoer" />
+            <property role="TrG5h" value="in5_2" />
+            <property role="h6B3z" value="1" />
+            <ref role="KGglo" node="5CBX$PVCvNc" resolve="InvoerBericht" />
           </node>
           <node concept="17AEQp" id="5CBX$PVFWtm" role="2dhVIB">
             <ref role="17AE6y" node="5CBX$PVrY7y" resolve="RG_regels" />
@@ -468,6 +478,9 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="2XOHcx" id="4i$YdOZMi75">
+    <property role="2XOHcw" value="{alef.home}" />
   </node>
 </model>
 
