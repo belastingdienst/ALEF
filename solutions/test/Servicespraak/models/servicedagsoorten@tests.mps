@@ -8,10 +8,13 @@
     <use id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak" version="19" />
     <use id="d8af31be-1847-4d5b-8686-78e232d4e0f8" name="servicespraak" version="19" />
     <use id="65239ca4-9057-41f8-999d-97fa1a60b298" name="besturingspraak" version="2" />
+    <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
+    <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
   </languages>
   <imports>
     <import index="9nho" ref="r:4172b106-22c7-49a2-9043-c1e488e6f56c(standaard.funcs)" />
     <import index="93yo" ref="r:68b13fff-e947-4e21-bdf2-464c338ec0c2(servicespraak.typesystem)" />
+    <import index="txb8" ref="r:6d537c47-71e0-4074-bdff-6df0d77b3827(servicespraak.behavior)" implicit="true" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -31,11 +34,40 @@
       <concept id="1216913645126" name="jetbrains.mps.lang.test.structure.NodesTestCase" flags="lg" index="1lH9Xt">
         <property id="2616911529524314943" name="accessMode" index="3DII0k" />
         <child id="1217501822150" name="nodesToCheck" index="1SKRRt" />
+        <child id="1217501895093" name="testMethods" index="1SL9yI" />
       </concept>
       <concept id="1216989428737" name="jetbrains.mps.lang.test.structure.TestNode" flags="ng" index="1qefOq">
         <child id="1216989461394" name="nodeToCheck" index="1qenE9" />
       </concept>
       <concept id="1210673684636" name="jetbrains.mps.lang.test.structure.TestNodeAnnotation" flags="ng" index="3xLA65" />
+      <concept id="1210674524691" name="jetbrains.mps.lang.test.structure.TestNodeReference" flags="nn" index="3xONca">
+        <reference id="1210674534086" name="declaration" index="3xOPvv" />
+      </concept>
+      <concept id="1225978065297" name="jetbrains.mps.lang.test.structure.SimpleNodeTest" flags="ng" index="1LZb2c" />
+    </language>
+    <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
+      <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
+        <child id="1197027771414" name="operand" index="2Oq$k0" />
+        <child id="1197027833540" name="operation" index="2OqNvi" />
+      </concept>
+      <concept id="1070475926800" name="jetbrains.mps.baseLanguage.structure.StringLiteral" flags="nn" index="Xl_RD">
+        <property id="1070475926801" name="value" index="Xl_RC" />
+      </concept>
+      <concept id="1068580123132" name="jetbrains.mps.baseLanguage.structure.BaseMethodDeclaration" flags="ng" index="3clF44">
+        <child id="1068580123133" name="returnType" index="3clF45" />
+        <child id="1068580123135" name="body" index="3clF47" />
+      </concept>
+      <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
+        <child id="1068581517665" name="statement" index="3cqZAp" />
+      </concept>
+      <concept id="1068581517677" name="jetbrains.mps.baseLanguage.structure.VoidType" flags="in" index="3cqZAl" />
+      <concept id="1160998861373" name="jetbrains.mps.baseLanguage.structure.AssertStatement" flags="nn" index="1gVbGN">
+        <child id="1160998896846" name="condition" index="1gVkn0" />
+        <child id="1160998916832" name="message" index="1gVpfI" />
+      </concept>
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
+        <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
+      </concept>
     </language>
     <language id="09c04f52-88c5-4bd6-a481-cabab9f61ff5" name="contexts">
       <concept id="4485080112264973245" name="contexts.structure.Witruimte" flags="ng" index="1uxNW$" />
@@ -137,6 +169,9 @@
       <concept id="5917060184181965945" name="gegevensspraak.structure.NumeriekeLiteral" flags="ng" index="1EQTEq" />
       <concept id="5636224356220873837" name="gegevensspraak.structure.Dagsoort" flags="ng" index="3GLcxt" />
     </language>
+    <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
+    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
@@ -175,6 +210,9 @@
       <concept id="2657656834082458620" name="servicespraak.structure.DirectAttribuut" flags="ng" index="1IJyWN">
         <reference id="2657656834082458621" name="attr" index="1IJyWM" />
       </concept>
+    </language>
+    <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
+      <concept id="1165530316231" name="jetbrains.mps.baseLanguage.collections.structure.IsEmptyOperation" flags="nn" index="1v1jN8" />
     </language>
   </registry>
   <node concept="2bv6Cm" id="5CBX$PVrY6A">
@@ -339,6 +377,28 @@
   <node concept="1lH9Xt" id="5CBX$PVCxZu">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
     <property role="TrG5h" value="GeenFout_RegelgroepMetDefinitie" />
+    <node concept="1LZb2c" id="lsrNSvQWwh" role="1SL9yI">
+      <property role="TrG5h" value="geenOntbrekendeDefinitie" />
+      <node concept="3cqZAl" id="lsrNSvQWwi" role="3clF45" />
+      <node concept="3clFbS" id="lsrNSvQWwj" role="3clF47">
+        <node concept="1gVbGN" id="lsrNSvQWwk" role="3cqZAp">
+          <node concept="2OqwBi" id="lsrNSvQWwl" role="1gVkn0">
+            <node concept="2OqwBi" id="lsrNSvQWwm" role="2Oq$k0">
+              <node concept="2qgKlT" id="lsrNSvQWwo" role="2OqNvi">
+                <ref role="37wK5l" to="txb8:lsrNSuniep" resolve="ontbrekendeDagsoortDefinities" />
+              </node>
+              <node concept="3xONca" id="lsrNSvQY87" role="2Oq$k0">
+                <ref role="3xOPvv" node="lsrNSvQXm6" resolve="E_met" />
+              </node>
+            </node>
+            <node concept="1v1jN8" id="lsrNSvQWwp" role="2OqNvi" />
+          </node>
+          <node concept="Xl_RD" id="lsrNSvQWwq" role="1gVpfI">
+            <property role="Xl_RC" value="verwacht geen ontbrekende dagsoortdefinitie" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1qefOq" id="5CBX$PVCznR" role="1SKRRt">
       <node concept="2kTx5H" id="5CBX$PVCzL9" role="1qenE9">
         <property role="TrG5h" value="TestService2" />
@@ -361,6 +421,9 @@
           </node>
           <node concept="17AEQp" id="5CBX$PVD4lq" role="2dhVIB">
             <ref role="17AE6y" node="5CBX$PVrY7y" resolve="RG_regels" />
+          </node>
+          <node concept="3xLA65" id="lsrNSvQXm6" role="lGtFl">
+            <property role="TrG5h" value="E_met" />
           </node>
         </node>
       </node>
@@ -403,6 +466,28 @@
   <node concept="1lH9Xt" id="5CBX$PVFrFG">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
     <property role="TrG5h" value="GeenFout_BundelMetDefinitie" />
+    <node concept="1LZb2c" id="lsrNSvQ$9t" role="1SL9yI">
+      <property role="TrG5h" value="geenOntbrekendeDefinitie" />
+      <node concept="3cqZAl" id="lsrNSvQ$9u" role="3clF45" />
+      <node concept="3clFbS" id="lsrNSvQ$9y" role="3clF47">
+        <node concept="1gVbGN" id="lsrNSvQD7P" role="3cqZAp">
+          <node concept="2OqwBi" id="lsrNSvQDsK" role="1gVkn0">
+            <node concept="2OqwBi" id="lsrNSvQDlb" role="2Oq$k0">
+              <node concept="3xONca" id="lsrNSvQDeR" role="2Oq$k0">
+                <ref role="3xOPvv" node="lsrNSv6wmb" resolve="E_met" />
+              </node>
+              <node concept="2qgKlT" id="lsrNSvQDoT" role="2OqNvi">
+                <ref role="37wK5l" to="txb8:lsrNSuniep" resolve="ontbrekendeDagsoortDefinities" />
+              </node>
+            </node>
+            <node concept="1v1jN8" id="lsrNSvQEqT" role="2OqNvi" />
+          </node>
+          <node concept="Xl_RD" id="lsrNStb3I2" role="1gVpfI">
+            <property role="Xl_RC" value="verwacht geen ontbrekende dagsoortdefinitie" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1qefOq" id="5CBX$PVFtgH" role="1SKRRt">
       <node concept="2kTx5H" id="5CBX$PVF$zV" role="1qenE9">
         <property role="TrG5h" value="TestService4" />
