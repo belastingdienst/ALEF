@@ -768,6 +768,11 @@
             <ref role="3bR37D" to="ffeo:5xa9wY2vhaI" resolve="jetbrains.mps.ant.execution" />
           </node>
         </node>
+        <node concept="1SiIV0" id="3NthrskZXDr" role="3bR37C">
+          <node concept="3bR9La" id="3NthrskZXDs" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7pdFgzxlDoI" resolve="jetbrains.mps.build.workflow" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="2pUEfbEamR1" role="2G$12L">
         <property role="BnDLt" value="true" />
