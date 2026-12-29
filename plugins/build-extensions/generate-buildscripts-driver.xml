@@ -52,7 +52,7 @@
   
   <target name="assemble">
     <mkdir dir="${build.layout}" />
-    <echo file="${build.layout}/build.properties">generate-buildscripts-driver.project.home=${project.home}${line.separator}generate-buildscripts-driver.mps.home=${mps.home}${line.separator}generate-buildscripts-driver.build-extensions.home=${build-extensions.home}</echo>
+    <echo file="${build.layout}/build.properties">generate-buildscripts-driver.project.home=${project.home}${line.separator}generate-buildscripts-driver.mps.home=${mps.home}${line.separator}generate-buildscripts-driver.build-extensions.home=${build-extensions.home}${line.separator}generate-buildscripts-driver.alef.artifactId=${alef.artifactId}</echo>
   </target>
   
   <target name="buildDependents" />
@@ -75,6 +75,7 @@
       <macro name="project.home" path="${project.home}" />
       <plugin path="${artifacts.build-extensions-project-plugin}/build-extensions-project" id="build_extensions_project" />
       <plugin path="${artifacts.build-extensions-plugin}/build-extensions" id="build_extensions" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/com.dslfoundry.plaintextgen" id="com.dslfoundry.plaintextgen" />
       <plugin path="${artifacts.de.itemis.mps.extensions}/de-itemis-mps-selection" id="de.itemis.mps.selection" />
       <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.celllayout" id="de.itemis.mps.celllayout" />
       <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.extensions.build" id="de.itemis.mps.extensions.build" />
@@ -108,6 +109,7 @@
         <arg value="-Djna.boot.library.path=${artifacts.mps}/lib/jna" />
         <arg value="-ea" />
         <arg value="-Xmx2048m" />
+        <arg value="-Dalef.artifactId=${alef.artifactId}" />
       </jvmargs>
     </generateBuildscripts>
   </target>
@@ -119,6 +121,7 @@
       <settings refid="m2m-defaults" />
       <plugin path="${artifacts.build-extensions-project-plugin}/build-extensions-project" id="build_extensions_project" />
       <plugin path="${artifacts.build-extensions-plugin}/build-extensions" id="build_extensions" />
+      <plugin path="${artifacts.de.itemis.mps.extensions}/com.dslfoundry.plaintextgen" id="com.dslfoundry.plaintextgen" />
       <plugin path="${artifacts.de.itemis.mps.extensions}/de-itemis-mps-selection" id="de.itemis.mps.selection" />
       <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.celllayout" id="de.itemis.mps.celllayout" />
       <plugin path="${artifacts.de.itemis.mps.extensions}/de.itemis.mps.extensions.build" id="de.itemis.mps.extensions.build" />
@@ -151,5 +154,25 @@
       <macro name="build-extensions.home" path="${build-extensions.home}" />
       <macro name="project.home" path="${project.home}" />
     </generate>
+  </target>
+  
+  <target name="generateAndBuild">
+    <antcall target="generateBuildscripts" />
+    <loadfile property="mps.project.name" srcFile="${project.home}/.mps/.name">
+      <filterchain>
+        <striplinebreaks />
+        <trim />
+      </filterchain>
+    </loadfile>
+    <ant dir="${project.home}" antfile="${project.home}/${mps.project.name}.xml" inheritAll="false">
+      <target name="clean" />
+      <target name="assemble" />
+      <property name="alef.home" value="${mps.home}" />
+      <property name="project.home" value="${project.home}" />
+      <property name="artifacts.mps" value="${mps.home}" />
+      <property name="artifacts.build-extensions-plugin" value="${artifacts.build-extensions-plugin}" />
+      <property name="artifacts.build-extensions-project-plugin" value="${artifacts.build-extensions-project-plugin}" />
+      <property name="artifacts.de.itemis.mps.extensions" value="${artifacts.de.itemis.mps.extensions}" />
+    </ant>
   </target>
 </project>

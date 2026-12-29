@@ -5,6 +5,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <use id="d7706f63-9be2-479c-a3da-ae92af1e64d5" name="jetbrains.mps.lang.generator.generationContext" version="2" />
+    <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -1044,8 +1045,37 @@
       <node concept="3clFbS" id="lnR0sfq9wU" role="3clF47">
         <node concept="3cpWs6" id="lnR0sfq9Iv" role="3cqZAp">
           <node concept="3cpWs3" id="uE3FKzvu7_" role="3cqZAk">
-            <node concept="Xl_RD" id="uE3FKzvu7C" role="3uHU7w">
-              <property role="Xl_RC" value="/" />
+            <node concept="1eOMI4" id="7dy8NS8Wln6" role="3uHU7w">
+              <node concept="3K4zz7" id="7dy8NS8Wln7" role="1eOMHV">
+                <node concept="3y3z36" id="7dy8NS8Wln8" role="3K4Cdx">
+                  <node concept="2OqwBi" id="7dy8NS8Wln9" role="3uHU7B">
+                    <node concept="13iPFW" id="7dy8NS8Wlna" role="2Oq$k0" />
+                    <node concept="3TrcHB" id="7dy8NS8Wlnb" role="2OqNvi">
+                      <ref role="3TsBF5" to="8het:7dy8NS8Vbyz" resolve="projectPath" />
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="7dy8NS8Wlnc" role="3uHU7w" />
+                </node>
+                <node concept="3cpWs3" id="7dy8NS8Wlnd" role="3K4E3e">
+                  <node concept="3cpWs3" id="7dy8NS8Wlne" role="3uHU7B">
+                    <node concept="Xl_RD" id="7dy8NS8Wlnf" role="3uHU7B">
+                      <property role="Xl_RC" value="/" />
+                    </node>
+                    <node concept="2OqwBi" id="7dy8NS8Wlng" role="3uHU7w">
+                      <node concept="13iPFW" id="7dy8NS8Wlnh" role="2Oq$k0" />
+                      <node concept="3TrcHB" id="7dy8NS8Wlni" role="2OqNvi">
+                        <ref role="3TsBF5" to="8het:7dy8NS8Vbyz" resolve="projectPath" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="7dy8NS8Wlnj" role="3uHU7w">
+                    <property role="Xl_RC" value="/" />
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="7dy8NS8Wlnk" role="3K4GZi">
+                  <property role="Xl_RC" value="/" />
+                </node>
+              </node>
             </node>
             <node concept="3cpWs3" id="uE3FKzny20" role="3uHU7B">
               <node concept="1eOMI4" id="lnR0sfs9Dt" role="3uHU7B">

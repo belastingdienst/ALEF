@@ -533,6 +533,11 @@
       <property role="20lbJX" value="fLJekj6/_1__n" />
       <ref role="20lvS9" node="2Vrx8AbNxiu" resolve="ScriptCall" />
     </node>
+    <node concept="1TJgyi" id="7dy8NS8Vbyz" role="1TKVEl">
+      <property role="IQ2nx" value="8314246611424032931" />
+      <property role="TrG5h" value="projectPath" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
   </node>
   <node concept="1TIwiD" id="2UHAeiJ818x">
     <property role="EcuMT" value="3363512604673708577" />

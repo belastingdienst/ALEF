@@ -17,6 +17,15 @@
       <concept id="5423338990219630088" name="jetbrains.mps.build.workflow.structure.BwfAntProjectPart" flags="ng" index="2jOCgr">
         <child id="5423338990219631493" name="element" index="2jOCAm" />
       </concept>
+      <concept id="2769948622284546675" name="jetbrains.mps.build.workflow.structure.BwfTask" flags="ng" index="2VaFvF">
+        <child id="2769948622284546679" name="subTasks" index="2VaFvJ" />
+      </concept>
+      <concept id="2769948622284546677" name="jetbrains.mps.build.workflow.structure.BwfSubTask" flags="ng" index="2VaFvH">
+        <child id="2769948622284606050" name="statements" index="2VaTZU" />
+      </concept>
+      <concept id="2769948622284768359" name="jetbrains.mps.build.workflow.structure.BwfAntStatement" flags="ng" index="2Vbh7Z">
+        <child id="2769948622284768360" name="element" index="2Vbh7K" />
+      </concept>
     </language>
     <language id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml">
       <concept id="6666499814681541919" name="jetbrains.mps.core.xml.structure.XmlTextValue" flags="ng" index="2pMdtt">
@@ -1175,6 +1184,10 @@
           <property role="3B1p1R" value="${artifacts.build-extensions-plugin}/build-extensions" />
           <property role="3B1p1K" value="build_extensions" />
         </node>
+        <node concept="3B1p1V" id="7dy8NS84YzM" role="3B1p1X">
+          <property role="3B1p1K" value="com.dslfoundry.plaintextgen" />
+          <property role="3B1p1R" value="${artifacts.de.itemis.mps.extensions}/com.dslfoundry.plaintextgen" />
+        </node>
         <node concept="3B1p1V" id="7dy8NS6txcG" role="3B1p1X">
           <property role="3B1p1K" value="de.itemis.mps.selection" />
           <property role="3B1p1R" value="${artifacts.de.itemis.mps.extensions}/de-itemis-mps-selection" />
@@ -1297,6 +1310,9 @@
         <node concept="3B1p1U" id="5apCtIPTU5O" role="3B1p1W">
           <property role="3B1p1Q" value="-Xmx2048m" />
         </node>
+        <node concept="3B1p1U" id="7dy8NS88GyN" role="3B1p1W">
+          <property role="3B1p1Q" value="-Dalef.artifactId=${alef.artifactId}" />
+        </node>
       </node>
       <node concept="3B1p15" id="5apCtIPTU5P" role="1y0Vin">
         <property role="TrG5h" value="generate" />
@@ -1328,6 +1344,10 @@
         <node concept="3B1p1V" id="5apCtIPTU5V" role="3B1p1X">
           <property role="3B1p1R" value="${artifacts.build-extensions-plugin}/build-extensions" />
           <property role="3B1p1K" value="build_extensions" />
+        </node>
+        <node concept="3B1p1V" id="7dy8NS853aT" role="3B1p1X">
+          <property role="3B1p1K" value="com.dslfoundry.plaintextgen" />
+          <property role="3B1p1R" value="${artifacts.de.itemis.mps.extensions}/com.dslfoundry.plaintextgen" />
         </node>
         <node concept="3B1p1V" id="5apCtIPTU5W" role="3B1p1X">
           <property role="3B1p1R" value="${artifacts.de.itemis.mps.extensions}/de-itemis-mps-selection" />
@@ -1416,6 +1436,197 @@
           <property role="3B1p1Q" value="-Xmx2048m" />
         </node>
       </node>
+      <node concept="2VaFvF" id="7dy8NS8a1H9" role="1y0Vin">
+        <property role="TrG5h" value="generateAndBuild" />
+        <node concept="2VaFvH" id="7dy8NS8a1Ha" role="2VaFvJ">
+          <property role="TrG5h" value="generateAndBuild" />
+          <node concept="2Vbh7Z" id="7dy8NS8a1Hb" role="2VaTZU">
+            <node concept="2pNNFK" id="7dy8NS8a1Hc" role="2Vbh7K">
+              <property role="2pNNFO" value="antcall" />
+              <property role="qg3DV" value="true" />
+              <node concept="2pNUuL" id="7dy8NS8a1Hd" role="2pNNFR">
+                <property role="2pNUuO" value="target" />
+                <node concept="2pMdtt" id="7dy8NS8a1He" role="2pMdts">
+                  <property role="2pMdty" value="generateBuildscripts" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2Vbh7Z" id="7dy8NS8a1Hf" role="2VaTZU">
+            <node concept="2pNNFK" id="7dy8NS8a1Hg" role="2Vbh7K">
+              <property role="2pNNFO" value="loadfile" />
+              <property role="qg3DV" value="false" />
+              <node concept="2pNUuL" id="7dy8NS8a1Hh" role="2pNNFR">
+                <property role="2pNUuO" value="property" />
+                <node concept="2pMdtt" id="7dy8NS8a1Hi" role="2pMdts">
+                  <property role="2pMdty" value="mps.project.name" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="7dy8NS8a1Hj" role="2pNNFR">
+                <property role="2pNUuO" value="srcFile" />
+                <node concept="2pMdtt" id="7dy8NS8a1Hk" role="2pMdts">
+                  <property role="2pMdty" value="${project.home}/.mps/.name" />
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1Hl" role="3o6s8t">
+                <property role="2pNNFO" value="filterchain" />
+                <property role="qg3DV" value="false" />
+                <node concept="2pNNFK" id="7dy8NS8a1Hm" role="3o6s8t">
+                  <property role="2pNNFO" value="striplinebreaks" />
+                  <property role="qg3DV" value="true" />
+                </node>
+                <node concept="2pNNFK" id="7dy8NS8a1Hn" role="3o6s8t">
+                  <property role="2pNNFO" value="trim" />
+                  <property role="qg3DV" value="true" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2Vbh7Z" id="7dy8NS8a1Ho" role="2VaTZU">
+            <node concept="2pNNFK" id="7dy8NS8a1Hp" role="2Vbh7K">
+              <property role="2pNNFO" value="ant" />
+              <property role="qg3DV" value="false" />
+              <node concept="2pNUuL" id="7dy8NS8a1Hq" role="2pNNFR">
+                <property role="2pNUuO" value="dir" />
+                <node concept="2pMdtt" id="7dy8NS8a1Hr" role="2pMdts">
+                  <property role="2pMdty" value="${project.home}" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="7dy8NS8a1Hs" role="2pNNFR">
+                <property role="2pNUuO" value="antfile" />
+                <node concept="2pMdtt" id="7dy8NS8a1Ht" role="2pMdts">
+                  <property role="2pMdty" value="${project.home}/${mps.project.name}.xml" />
+                </node>
+              </node>
+              <node concept="2pNUuL" id="7dy8NS8a1Hu" role="2pNNFR">
+                <property role="2pNUuO" value="inheritAll" />
+                <node concept="2pMdtt" id="7dy8NS8a1Hv" role="2pMdts">
+                  <property role="2pMdty" value="false" />
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1Hw" role="3o6s8t">
+                <property role="2pNNFO" value="target" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1Hx" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1Hy" role="2pMdts">
+                    <property role="2pMdty" value="clean" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1Hz" role="3o6s8t">
+                <property role="2pNNFO" value="target" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1H$" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1H_" role="2pMdts">
+                    <property role="2pMdty" value="assemble" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1HA" role="3o6s8t">
+                <property role="2pNNFO" value="property" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1HB" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HC" role="2pMdts">
+                    <property role="2pMdty" value="alef.home" />
+                  </node>
+                </node>
+                <node concept="2pNUuL" id="7dy8NS8a1HD" role="2pNNFR">
+                  <property role="2pNUuO" value="value" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HE" role="2pMdts">
+                    <property role="2pMdty" value="${mps.home}" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1HF" role="3o6s8t">
+                <property role="2pNNFO" value="property" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1HG" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HH" role="2pMdts">
+                    <property role="2pMdty" value="project.home" />
+                  </node>
+                </node>
+                <node concept="2pNUuL" id="7dy8NS8a1HI" role="2pNNFR">
+                  <property role="2pNUuO" value="value" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HJ" role="2pMdts">
+                    <property role="2pMdty" value="${project.home}" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1HK" role="3o6s8t">
+                <property role="2pNNFO" value="property" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1HL" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HM" role="2pMdts">
+                    <property role="2pMdty" value="artifacts.mps" />
+                  </node>
+                </node>
+                <node concept="2pNUuL" id="7dy8NS8a1HN" role="2pNNFR">
+                  <property role="2pNUuO" value="value" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HO" role="2pMdts">
+                    <property role="2pMdty" value="${mps.home}" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1HP" role="3o6s8t">
+                <property role="2pNNFO" value="property" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1HQ" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HR" role="2pMdts">
+                    <property role="2pMdty" value="artifacts.build-extensions-plugin" />
+                  </node>
+                </node>
+                <node concept="2pNUuL" id="7dy8NS8a1HS" role="2pNNFR">
+                  <property role="2pNUuO" value="value" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HT" role="2pMdts">
+                    <property role="2pMdty" value="${artifacts.build-extensions-plugin}" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8MxsZ" role="3o6s8t">
+                <property role="2pNNFO" value="property" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8Mxt0" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8Mxt1" role="2pMdts">
+                    <property role="2pMdty" value="artifacts.build-extensions-project-plugin" />
+                  </node>
+                </node>
+                <node concept="2pNUuL" id="7dy8NS8Mxt2" role="2pNNFR">
+                  <property role="2pNUuO" value="value" />
+                  <node concept="2pMdtt" id="7dy8NS8Mxt3" role="2pMdts">
+                    <property role="2pMdty" value="${artifacts.build-extensions-project-plugin}" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2pNNFK" id="7dy8NS8a1HU" role="3o6s8t">
+                <property role="2pNNFO" value="property" />
+                <property role="qg3DV" value="true" />
+                <node concept="2pNUuL" id="7dy8NS8a1HV" role="2pNNFR">
+                  <property role="2pNUuO" value="name" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HW" role="2pMdts">
+                    <property role="2pMdty" value="artifacts.de.itemis.mps.extensions" />
+                  </node>
+                </node>
+                <node concept="2pNUuL" id="7dy8NS8a1HX" role="2pNNFR">
+                  <property role="2pNUuO" value="value" />
+                  <node concept="2pMdtt" id="7dy8NS8a1HY" role="2pMdts">
+                    <property role="2pMdty" value="${artifacts.de.itemis.mps.extensions}" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2kB4xC" id="7dy8NS88BU_" role="1l3spd">
+      <property role="TrG5h" value="alef.artifactId" />
     </node>
   </node>
 </model>
