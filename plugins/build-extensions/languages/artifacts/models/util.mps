@@ -1536,12 +1536,86 @@
             </node>
           </node>
         </node>
-        <node concept="YS8fn" id="7dy8NS85sGR" role="3cqZAp">
-          <node concept="2ShNRf" id="7dy8NS85sIN" role="YScLw">
-            <node concept="1pGfFk" id="7dy8NS85sOY" role="2ShVmc">
-              <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
-              <node concept="Xl_RD" id="7dy8NS85sOZ" role="37wK5m">
-                <property role="Xl_RC" value="Cannot determine MPS home from java.home, mps.home.path, mps.home, or MPS_HOME" />
+        <node concept="3clFbJ" id="2GFk9IbceQl" role="3cqZAp">
+          <node concept="1Wc70l" id="2GFk9IbceQm" role="3clFbw">
+            <node concept="3y3z36" id="2GFk9IbceQn" role="3uHU7B">
+              <node concept="2YIFZM" id="2GFk9IbceR2" role="3uHU7B">
+                <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
+                <ref role="37wK5l" to="wyt6:~System.getProperty(java.lang.String)" resolve="getProperty" />
+                <node concept="Xl_RD" id="2GFk9IbceR3" role="37wK5m">
+                  <property role="Xl_RC" value="java.class.path" />
+                </node>
+              </node>
+              <node concept="10Nm6u" id="2GFk9IbceQq" role="3uHU7w" />
+            </node>
+            <node concept="2OqwBi" id="2GFk9IbceYp" role="3uHU7w">
+              <node concept="2YIFZM" id="2GFk9IbceRm" role="2Oq$k0">
+                <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
+                <ref role="37wK5l" to="wyt6:~System.getProperty(java.lang.String)" resolve="getProperty" />
+                <node concept="Xl_RD" id="2GFk9IbceRn" role="37wK5m">
+                  <property role="Xl_RC" value="java.class.path" />
+                </node>
+              </node>
+              <node concept="liA8E" id="2GFk9IbceYq" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+                <node concept="Xl_RD" id="2GFk9IbceYr" role="37wK5m">
+                  <property role="Xl_RC" value="/lib/" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="9aQIb" id="2GFk9IbceQF" role="9aQIa">
+            <node concept="3clFbS" id="2GFk9IbceQG" role="9aQI4">
+              <node concept="YS8fn" id="2GFk9IbceQJ" role="3cqZAp">
+                <node concept="2ShNRf" id="2GFk9IbceRo" role="YScLw">
+                  <node concept="1pGfFk" id="2GFk9IbceXz" role="2ShVmc">
+                    <ref role="37wK5l" to="wyt6:~RuntimeException.&lt;init&gt;(java.lang.String)" resolve="RuntimeException" />
+                    <node concept="Xl_RD" id="2GFk9IbceX$" role="37wK5m">
+                      <property role="Xl_RC" value="Cannot determine MPS home from java.home, mps.home.path, mps.home, idea.home.path, java.class.path, or MPS_HOME" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2GFk9IbceQw" role="3clFbx">
+            <node concept="3cpWs8" id="2GFk9IbceQy" role="3cqZAp">
+              <node concept="3cpWsn" id="2GFk9IbceQx" role="3cpWs9">
+                <property role="TrG5h" value="cp" />
+                <node concept="3uibUv" id="2GFk9IbceQz" role="1tU5fm">
+                  <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+                </node>
+                <node concept="2YIFZM" id="2GFk9IbceXJ" role="33vP2m">
+                  <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
+                  <ref role="37wK5l" to="wyt6:~System.getProperty(java.lang.String)" resolve="getProperty" />
+                  <node concept="Xl_RD" id="2GFk9IbceXK" role="37wK5m">
+                    <property role="Xl_RC" value="java.class.path" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3cpWs6" id="2GFk9IbceQA" role="3cqZAp">
+              <node concept="2OqwBi" id="2GFk9IbceYE" role="3cqZAk">
+                <node concept="37vLTw" id="2GFk9IbceXV" role="2Oq$k0">
+                  <ref role="3cqZAo" node="2GFk9IbceQx" resolve="cp" />
+                </node>
+                <node concept="liA8E" id="2GFk9IbceYF" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.substring(int,int)" resolve="substring" />
+                  <node concept="3cmrfG" id="2GFk9IbceYG" role="37wK5m">
+                    <property role="3cmrfH" value="0" />
+                  </node>
+                  <node concept="2OqwBi" id="2GFk9IbceZa" role="37wK5m">
+                    <node concept="37vLTw" id="2GFk9IbceYT" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2GFk9IbceQx" resolve="cp" />
+                    </node>
+                    <node concept="liA8E" id="2GFk9IbceZb" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~String.indexOf(java.lang.String)" resolve="indexOf" />
+                      <node concept="Xl_RD" id="2GFk9IbceZc" role="37wK5m">
+                        <property role="Xl_RC" value="/lib/" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
               </node>
             </node>
           </node>
