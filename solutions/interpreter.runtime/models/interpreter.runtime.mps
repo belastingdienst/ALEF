@@ -9519,29 +9519,69 @@
                       <node concept="10Nm6u" id="4$o279Sp7MZ" role="3uHU7w" />
                     </node>
                     <node concept="3clFbS" id="3zW3CFQA6z5" role="3clFbx">
-                      <node concept="3clFbF" id="5N$PH5Sk$3E" role="3cqZAp">
-                        <node concept="2OqwBi" id="5N$PH5Sk_wF" role="3clFbG">
-                          <node concept="2OqwBi" id="5N$PH5Sk$O1" role="2Oq$k0">
-                            <node concept="37vLTw" id="4$o279Sp292" role="2Oq$k0">
+                      <node concept="3cpWs8" id="5xZJs2Md03o" role="3cqZAp">
+                        <node concept="3cpWsn" id="5xZJs2Md03p" role="3cpWs9">
+                          <property role="TrG5h" value="projectModelAccess" />
+                          <node concept="3uibUv" id="5xZJs2McZAv" role="1tU5fm">
+                            <ref role="3uigEE" to="lui2:~ModelAccess" resolve="ModelAccess" />
+                          </node>
+                          <node concept="2OqwBi" id="5xZJs2Md03q" role="33vP2m">
+                            <node concept="37vLTw" id="5xZJs2Md03r" role="2Oq$k0">
                               <ref role="3cqZAo" node="4$o279Sp290" resolve="project" />
                             </node>
-                            <node concept="liA8E" id="5N$PH5Sk_mK" role="2OqNvi">
+                            <node concept="liA8E" id="5xZJs2Md03s" role="2OqNvi">
                               <ref role="37wK5l" to="z1c3:~Project.getModelAccess()" resolve="getModelAccess" />
                             </node>
                           </node>
-                          <node concept="liA8E" id="5N$PH5Sk_EV" role="2OqNvi">
-                            <ref role="37wK5l" to="lui2:~ModelAccess.executeCommand(java.lang.Runnable)" resolve="executeCommand" />
-                            <node concept="1bVj0M" id="5N$PH5Sk_NI" role="37wK5m">
-                              <node concept="3clFbS" id="5N$PH5Sk_NJ" role="1bW5cS">
-                                <node concept="3clFbF" id="5N$PH5Sk_NK" role="3cqZAp">
-                                  <node concept="2OqwBi" id="5N$PH5Sk_NL" role="3clFbG">
-                                    <node concept="37vLTw" id="5N$PH5Sk_NM" role="2Oq$k0">
-                                      <ref role="3cqZAo" node="16a3Qt5ew5I" resolve="tmpModel" />
-                                    </node>
-                                    <node concept="liA8E" id="5N$PH5Sk_NN" role="2OqNvi">
-                                      <ref role="37wK5l" to="mhbf:~SModel.addRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="addRootNode" />
-                                      <node concept="37vLTw" id="5N$PH5Sk_NO" role="37wK5m">
-                                        <ref role="3cqZAo" node="6nechdRvHKO" resolve="node" />
+                        </node>
+                      </node>
+                      <node concept="3clFbJ" id="5xZJs2McZpB" role="3cqZAp">
+                        <node concept="3clFbS" id="5xZJs2McZpD" role="3clFbx">
+                          <node concept="3clFbF" id="5xZJs2Md4Zm" role="3cqZAp">
+                            <node concept="2OqwBi" id="5xZJs2Md4Zo" role="3clFbG">
+                              <node concept="37vLTw" id="5xZJs2Md4Zp" role="2Oq$k0">
+                                <ref role="3cqZAo" node="16a3Qt5ew5I" resolve="tmpModel" />
+                              </node>
+                              <node concept="liA8E" id="5xZJs2Md4Zq" role="2OqNvi">
+                                <ref role="37wK5l" to="mhbf:~SModel.addRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="addRootNode" />
+                                <node concept="37vLTw" id="5xZJs2Md4Zr" role="37wK5m">
+                                  <ref role="3cqZAo" node="6nechdRvHKO" resolve="node" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="5xZJs2Md3kt" role="3clFbw">
+                          <node concept="37vLTw" id="5xZJs2Md2UO" role="2Oq$k0">
+                            <ref role="3cqZAo" node="5xZJs2Md03p" resolve="projectModelAccess" />
+                          </node>
+                          <node concept="liA8E" id="5xZJs2Md46V" role="2OqNvi">
+                            <ref role="37wK5l" to="lui2:~ModelAccess.canWrite()" resolve="canWrite" />
+                          </node>
+                        </node>
+                        <node concept="9aQIb" id="5xZJs2Md61y" role="9aQIa">
+                          <node concept="3clFbS" id="5xZJs2Md61z" role="9aQI4">
+                            <node concept="3clFbF" id="5N$PH5Sk$3E" role="3cqZAp">
+                              <node concept="2OqwBi" id="5N$PH5Sk_wF" role="3clFbG">
+                                <node concept="37vLTw" id="5xZJs2Md03t" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="5xZJs2Md03p" resolve="projectModelAccess" />
+                                </node>
+                                <node concept="liA8E" id="5N$PH5Sk_EV" role="2OqNvi">
+                                  <ref role="37wK5l" to="lui2:~ModelAccess.executeCommand(java.lang.Runnable)" resolve="executeCommand" />
+                                  <node concept="1bVj0M" id="5N$PH5Sk_NI" role="37wK5m">
+                                    <node concept="3clFbS" id="5N$PH5Sk_NJ" role="1bW5cS">
+                                      <node concept="3clFbF" id="5N$PH5Sk_NK" role="3cqZAp">
+                                        <node concept="2OqwBi" id="5N$PH5Sk_NL" role="3clFbG">
+                                          <node concept="37vLTw" id="5N$PH5Sk_NM" role="2Oq$k0">
+                                            <ref role="3cqZAo" node="16a3Qt5ew5I" resolve="tmpModel" />
+                                          </node>
+                                          <node concept="liA8E" id="5N$PH5Sk_NN" role="2OqNvi">
+                                            <ref role="37wK5l" to="mhbf:~SModel.addRootNode(org.jetbrains.mps.openapi.model.SNode)" resolve="addRootNode" />
+                                            <node concept="37vLTw" id="5N$PH5Sk_NO" role="37wK5m">
+                                              <ref role="3cqZAo" node="6nechdRvHKO" resolve="node" />
+                                            </node>
+                                          </node>
+                                        </node>
                                       </node>
                                     </node>
                                   </node>
@@ -16052,22 +16092,12 @@
                 </node>
                 <node concept="3cpWs6" id="1Of8kFW7L$9" role="3cqZAp" />
               </node>
-              <node concept="1Wc70l" id="1Of8kFW5L$Y" role="3clFbw">
-                <node concept="2OqwBi" id="1Of8kFW5M5b" role="3uHU7w">
-                  <node concept="37vLTw" id="1Of8kFW5LW9" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5K7JCaOInJC" resolve="modelAccess" />
-                  </node>
-                  <node concept="liA8E" id="1Of8kFW5MgX" role="2OqNvi">
-                    <ref role="37wK5l" to="lui2:~ModelAccess.isCommandAction()" resolve="isCommandAction" />
-                  </node>
+              <node concept="2OqwBi" id="5K7JCaOInJW" role="3clFbw">
+                <node concept="37vLTw" id="5K7JCaOInJX" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5K7JCaOInJC" resolve="modelAccess" />
                 </node>
-                <node concept="2OqwBi" id="5K7JCaOInJW" role="3uHU7B">
-                  <node concept="37vLTw" id="5K7JCaOInJX" role="2Oq$k0">
-                    <ref role="3cqZAo" node="5K7JCaOInJC" resolve="modelAccess" />
-                  </node>
-                  <node concept="liA8E" id="5K7JCaOInJY" role="2OqNvi">
-                    <ref role="37wK5l" to="lui2:~ModelAccess.canWrite()" resolve="canWrite" />
-                  </node>
+                <node concept="liA8E" id="5K7JCaOInJY" role="2OqNvi">
+                  <ref role="37wK5l" to="lui2:~ModelAccess.canWrite()" resolve="canWrite" />
                 </node>
               </node>
             </node>

@@ -1,5 +1,6 @@
 package nl.belastingdienst.alef_runtime.time.daykind;
 
+import nl.belastingdienst.alef_runtime.DateUtil;
 import nl.belastingdienst.alef_runtime.time.*;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -77,6 +78,6 @@ public class DayInWeek extends PeriodicValidity {
 
     @Override
     public String toString() {
-        return DayOfWeek.of(this.dayOfWeek).toString().toLowerCase();
+        return DayOfWeek.of(this.dayOfWeek).toString().toLowerCase(DateUtil.DUTCH_LOCALE);
     }
 }
