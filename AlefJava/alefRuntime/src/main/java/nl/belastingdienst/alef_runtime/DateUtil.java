@@ -5,6 +5,7 @@ import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeFormatterBuilder;
 import java.time.format.DateTimeParseException;
 import java.time.format.ResolverStyle;
+import java.util.Locale;
 import java.util.function.Predicate;
 
 @SuppressWarnings({"unused", "WeakerAccess"})
@@ -12,6 +13,7 @@ public class DateUtil {
     private DateUtil(){}
 
     public static final ZoneId DUTCH_TIMEZONE = ZoneId.of("Europe/Amsterdam");
+    public static final Locale DUTCH_LOCALE = Locale.forLanguageTag("nl-NL");
     private static final DateTimeFormatter OPTIONAL_ISO = new DateTimeFormatterBuilder()
             .parseCaseInsensitive()
             .append(DateTimeFormatter.ISO_LOCAL_DATE)

@@ -7,6 +7,7 @@ import java.io.ByteArrayOutputStream;
 import static java.nio.charset.StandardCharsets.UTF_8;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class OutputUtils {
     private OutputUtils() {
@@ -31,6 +32,14 @@ public class OutputUtils {
     public static void assertEqualOutput(final String expected, final ByteArrayOutputStream actualOutputStream) {
         final String actual = actualOutputStream.toString(UTF_8);
         assertEqualOutput(expected, actual);
+    }
+
+    public static void assertContains(final String expected, final String actual) {
+        assertTrue(actual.contains(expected), () -> "Expected output to contain <" + expected + "> but was:\n" + actual);
+    }
+
+    public static void assertContainsNot(final String expected, final String actual) {
+        assertFalse(actual.contains(expected), () -> "Expected output not to contain <" + expected + "> but was:\n" + actual);
     }
 
     private static void assertUtf8(final String input) {

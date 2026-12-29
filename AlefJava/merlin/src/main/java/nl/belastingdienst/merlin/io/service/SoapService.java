@@ -16,9 +16,12 @@ import nl.belastingdienst.merlin.io.parser.XmlParser;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
-import java.util.Objects;
 
 public abstract class SoapService<T extends MObjectType> extends AbstractService<T, SOAPMessage> {
+    private static final String SOAP_ENVELOPE_NAMESPACE = "http://schemas.xmlsoap.org/soap/envelope/";
+    private static final String DEFAULT_ENVELOPE_PREFIX = "soap";
+    private static final String DEFAULT_SERVICE_PREFIX = "alef";
+
     private final ContentType contentType;
     private final String methodName;
     private final String messageName;
@@ -35,15 +38,8 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
 
     @Override
     protected ContentGenerator beginResponse(OutputStream outputStream) throws IOException {
-        final ContentGenerator generator = createGenerator(outputStream);
-        generateSoapEnvelop(generator);
-        generator.writeFieldName("soap:Body");
-        generator.beginObject();
-        generator.writeFieldName("alef:" + methodName + "Response");
-        generator.beginObject();
-        generator.writeFieldName("return");
-        generator.beginObject();
-        return generator;
+        // the prologue is written from parseSoapEnvelope once the request prefixes are known
+        return createGenerator(outputStream);
     }
 
     @Override
@@ -68,30 +64,20 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
     @Override
     protected MObject parseRequest(MUniverse universe, InputStream inputStream, ContentGenerator generator) throws IOException {
         final ContentParser contentParser = createParser(inputStream, generator.getInternalGenerator());
-        return parseSoapEnvelope(universe, contentParser);
+        return parseSoapEnvelope(universe, contentParser, generator);
     }
 
-    private MObject parseSoapEnvelope(MUniverse universe, ContentParser parser) throws IOException {
-        parser.beginObject(); // envelope
-        // if the message contains a header, skip it
-        final String name = parser.nextName();
-        if (name.equalsIgnoreCase("Header")) {
-            parser.skipValue();
-            expectFieldName("Body", parser);
-        } else if (!name.equalsIgnoreCase("Body")) {
-            throwUnexpectedFieldException("Body", name);
-        }
-        parser.beginObject();
+    private MObject parseSoapEnvelope(MUniverse universe, ContentParser parser, ContentGenerator generator) throws IOException {
+        final String servicePrefix = beginEnvelope(parser, generator);
         expectFieldName(methodName, parser);
+        generator.writeFieldName(servicePrefix.isEmpty() ? methodName + "Response" : servicePrefix + ":" + methodName + "Response");
+        generator.beginObject();
+        generator.writeFieldName("return");
+        generator.beginObject();
         parser.beginObject();
         expectFieldName(messageName, parser);
         parser.beginObject();
-        parser.startGatheringLocationInfo();
-        parser.startRecording();
-        expectFieldName(ALEFConstants.REQUEST, parser);
-        final MObject rootObject = requestHandler.process(universe, parser, false, getMainObjectType());
-        parser.stopRecording();
-        parser.stopGatheringLocationInfo();
+        final MObject rootObject = processRecordedRequest(universe, parser);
         parser.endObject(); // message
         parser.endObject(); // method
         parser.endObject(); // body
@@ -99,18 +85,48 @@ public abstract class SoapService<T extends MObjectType> extends AbstractService
         return rootObject;
     }
 
-    private void generateSoapEnvelop(ContentGenerator generator) throws IOException {
-        generator.writeRootFieldName("soap:Envelope");
+    private String beginEnvelope(ContentParser parser, ContentGenerator generator) throws IOException {
+        parser.beginObject(); // envelope
+        final String envelopePrefix = defaultIfBlank(parser.rootPrefix(), DEFAULT_ENVELOPE_PREFIX);
+        final String envelopeNamespace = defaultIfBlank(parser.rootNamespaceURI(), SOAP_ENVELOPE_NAMESPACE);
+        final String declaredServicePrefix = parser.rootPrefixForNamespace(serviceNamespace);
+        final String servicePrefix = declaredServicePrefix == null ? DEFAULT_SERVICE_PREFIX : declaredServicePrefix;
+        generateSoapEnvelop(generator, envelopePrefix, envelopeNamespace, servicePrefix);
+        generator.writeFieldName(envelopePrefix + ":Body");
+        generator.beginObject();
+        // if the message contains a header, skip it
+        final String name = parser.nextName();
+        if (name.equals("Header")) {
+            parser.skipValue();
+            expectFieldName("Body", parser);
+        } else if (!name.equals("Body")) {
+            throwUnexpectedFieldException("Body", name);
+        }
+        parser.beginObject();
+        return servicePrefix;
+    }
+
+    @Override
+    protected void parseRequestName(MUniverse universe, ContentParser parser) throws IOException {
+        expectFieldName(ALEFConstants.REQUEST, parser);
+    }
+
+    private void generateSoapEnvelop(ContentGenerator generator, String envelopePrefix, String envelopeNamespace, String servicePrefix) throws IOException {
+        generator.writeRootFieldName(envelopePrefix + ":Envelope");
         generator.beginObject();
         generator.setNextIsAttribute(true);
-        generator.writeStringField("xmlns:soap", "http://schemas.xmlsoap.org/soap/envelope/");
-        generator.writeStringField("xmlns:alef", serviceNamespace);
+        generator.writeStringField("xmlns:" + envelopePrefix, envelopeNamespace);
+        generator.writeStringField(servicePrefix.isEmpty() ? "xmlns" : "xmlns:" + servicePrefix, serviceNamespace);
         generator.setNextIsAttribute(false);
     }
 
+    private static String defaultIfBlank(String value, String fallback) {
+        return value == null || value.isEmpty() ? fallback : value;
+    }
+
     private void expectFieldName(String expectedFieldName, ContentParser parser) throws IOException {
-        final String actualFieldName = parser.nextName().toLowerCase();
-        if (!Objects.equals(expectedFieldName.toLowerCase(), actualFieldName)) {
+        final String actualFieldName = parser.nextName();
+        if (!expectedFieldName.equals(actualFieldName)) {
             throwUnexpectedFieldException(expectedFieldName, actualFieldName);
         }
     }
