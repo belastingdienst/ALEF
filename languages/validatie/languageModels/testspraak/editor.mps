@@ -1984,7 +1984,7 @@
                                         <ref role="3cqZAo" node="7_JvM81q2bK" resolve="regel" />
                                       </node>
                                       <node concept="2qgKlT" id="7_JvM81q8by" role="2OqNvi">
-                                        <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoort" />
+                                        <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                                       </node>
                                     </node>
                                   </node>

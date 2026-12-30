@@ -4910,7 +4910,7 @@
                             <ref role="3cqZAo" node="5vSJaT$FK01" resolve="it" />
                           </node>
                           <node concept="2qgKlT" id="4jqVfZvQtea" role="2OqNvi">
-                            <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoort" />
+                            <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                           </node>
                         </node>
                         <node concept="10Nm6u" id="4jqVfZvQv54" role="3uHU7w" />
@@ -9103,7 +9103,7 @@
                         </node>
                       </node>
                       <node concept="2qgKlT" id="5Eh$aHraKRH" role="2OqNvi">
-                        <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoort" />
+                        <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                       </node>
                     </node>
                     <node concept="10Nm6u" id="5Eh$aHraKRA" role="3uHU7w" />
@@ -22242,7 +22242,7 @@
                 </node>
               </node>
               <node concept="2qgKlT" id="4jqVfZwkn6k" role="2OqNvi">
-                <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoort" />
+                <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoortDefinitie" />
               </node>
             </node>
           </node>
@@ -25723,7 +25723,7 @@
                                   <ref role="3cqZAo" node="6WTdkoSULcg" resolve="regel" />
                                 </node>
                                 <node concept="2qgKlT" id="5Eh$aHrLX8i" role="2OqNvi">
-                                  <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoort" />
+                                  <ref role="37wK5l" to="u5to:284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                                 </node>
                               </node>
                             </node>
