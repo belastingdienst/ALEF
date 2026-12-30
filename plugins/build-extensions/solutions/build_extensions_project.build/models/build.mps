@@ -900,6 +900,44 @@
           </node>
         </node>
       </node>
+      <node concept="1E1JtA" id="7YQiS2GRqY_" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="build_extensions.boot" />
+        <property role="3LESm3" value="a6310c61-0b48-444d-8be7-67cbd760e828" />
+        <node concept="55IIr" id="7YQiS2GRqYC" role="3LF7KH">
+          <node concept="2Ry0Ak" id="7YQiS2GRGJM" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7YQiS2GRGK7" role="2Ry0An">
+              <property role="2Ry0Am" value="build_extensions.boot" />
+              <node concept="2Ry0Ak" id="7YQiS2GRGKI" role="2Ry0An">
+                <property role="2Ry0Am" value="build_extensions.boot.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="7YQiS2GRr58" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="7YQiS2GRGMl" role="1HemKq">
+            <node concept="398BVA" id="7YQiS2GRGMd" role="3LXTmr">
+              <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+              <node concept="2Ry0Ak" id="7YQiS2GRGMe" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7YQiS2GRGMf" role="2Ry0An">
+                  <property role="2Ry0Am" value="build_extensions.boot" />
+                  <node concept="2Ry0Ak" id="7YQiS2GRGMg" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7YQiS2GRGMm" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="1X3_iC" id="5J2K8X6tZUY" role="lGtFl">
         <property role="3V$3am" value="modules" />
         <property role="3V$3ak" value="0cf935df-4699-4e9c-a132-fa109541cba3/1500819558095907805/1500819558095907806" />

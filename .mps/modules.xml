@@ -77,6 +77,7 @@
       <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/MPSProject.build/MPSProject.build.msd" folder="plugins.build-extensions" />
       <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/Sisyphus.boot/Sisyphus.boot.msd" folder="plugins.build-extensions" />
       <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/Sisyphus.run/Sisyphus.run.msd" folder="plugins.build-extensions" />
+      <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/build_extensions.boot/build_extensions.boot.msd" folder="plugins.build-extensions" />
       <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/build_extensions.build/build_extensions.build.msd" folder="plugins.build-extensions" />
       <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/build_extensions.build_build/build_extensions.build_build.msd" folder="plugins.build-extensions" />
       <modulePath path="$PROJECT_DIR$/plugins/build-extensions/solutions/build_extensions.plugin/build_extensions.plugin.msd" folder="plugins.build-extensions" />

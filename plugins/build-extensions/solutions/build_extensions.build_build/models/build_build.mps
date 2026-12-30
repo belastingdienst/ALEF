@@ -23,6 +23,7 @@
         <property id="8618885170173601779" name="head" index="2Ry0Am" />
         <child id="8618885170173601778" name="tail" index="2Ry0An" />
       </concept>
+      <concept id="6647099934206700647" name="jetbrains.mps.build.structure.BuildJavaPlugin" flags="ng" index="10PD9b" />
       <concept id="7389400916848136194" name="jetbrains.mps.build.structure.BuildFolderMacro" flags="ng" index="398rNT">
         <child id="7389400916848144618" name="defaultPath" index="398pKh" />
       </concept>
@@ -62,9 +63,6 @@
       <concept id="5253498789149585690" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleDependencyOnModule" flags="ng" index="3bR9La">
         <reference id="5253498789149547705" name="module" index="3bR37D" />
       </concept>
-      <concept id="763829979718664966" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleResources" flags="ng" index="3rtmxn">
-        <child id="763829979718664967" name="files" index="3rtmxm" />
-      </concept>
       <concept id="4278635856200817744" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleModelRoot" flags="ng" index="1BupzO">
         <property id="8137134783396907368" name="convert2binary" index="1Hdu6h" />
         <property id="8137134783396676838" name="extracted" index="1HemKv" />
@@ -86,178 +84,10 @@
     <property role="2DA0ip" value="../.." />
     <property role="TrG5h" value="build_build" />
     <property role="turDy" value="build_build_extensions.xml" />
+    <node concept="10PD9b" id="2GFk9Ibocgt" role="10PD9s" />
     <node concept="398rNT" id="5wkx61sphl6" role="1l3spd">
       <property role="TrG5h" value="build-extensions.home" />
       <node concept="55IIr" id="5wkx61sphmq" role="398pKh" />
-    </node>
-    <node concept="1E1JtA" id="2pUEfbE5lpo" role="3989C9">
-      <property role="BnDLt" value="true" />
-      <property role="TrG5h" value="build_extensions.build" />
-      <property role="3LESm3" value="6ffe5f7f-b17f-4002-8dc7-77d77a27c2f0" />
-      <node concept="55IIr" id="2pUEfbE5lpq" role="3LF7KH">
-        <node concept="2Ry0Ak" id="2pUEfbE5lpt" role="iGT6I">
-          <property role="2Ry0Am" value="solutions" />
-          <node concept="2Ry0Ak" id="2pUEfbE5lpw" role="2Ry0An">
-            <property role="2Ry0Am" value="build_extensions.build" />
-            <node concept="2Ry0Ak" id="2pUEfbEfqeU" role="2Ry0An">
-              <property role="2Ry0Am" value="build_extensions.build.msd" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1BupzO" id="2pUEfbE5lpC" role="3bR31x">
-        <property role="3ZfqAx" value="models" />
-        <property role="1Hdu6h" value="true" />
-        <property role="1HemKv" value="true" />
-        <node concept="3LXTmp" id="4fKrFIHHtVI" role="1HemKq">
-          <node concept="398BVA" id="4fKrFIHHtVA" role="3LXTmr">
-            <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
-            <node concept="2Ry0Ak" id="4fKrFIHHtVB" role="iGT6I">
-              <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="4fKrFIHHtVC" role="2Ry0An">
-                <property role="2Ry0Am" value="build_extensions.build" />
-                <node concept="2Ry0Ak" id="4fKrFIHHtVD" role="2Ry0An">
-                  <property role="2Ry0Am" value="models" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3qWCbU" id="4fKrFIHHtVJ" role="3LXTna">
-            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="2pUEfbE5lq4" role="3bR37C">
-        <node concept="3bR9La" id="2pUEfbE5lq5" role="1SiIV1">
-          <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
-        </node>
-      </node>
-      <node concept="3rtmxn" id="7YBtU2RxRid" role="3bR31x">
-        <node concept="3LXTmp" id="7YBtU2RxRie" role="3rtmxm">
-          <node concept="3qWCbU" id="7YBtU2RxRif" role="3LXTna">
-            <property role="3qWCbO" value="icons/**, resources/**" />
-          </node>
-          <node concept="55IIr" id="7YBtU2RxRig" role="3LXTmr">
-            <node concept="2Ry0Ak" id="7YBtU2RxRih" role="iGT6I">
-              <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="7YBtU2RxRii" role="2Ry0An">
-                <property role="2Ry0Am" value="build_extensions.build" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="4fKrFIHHtV$" role="3bR37C">
-        <node concept="3bR9La" id="4fKrFIHHtV_" role="1SiIV1">
-          <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
-        </node>
-      </node>
-    </node>
-    <node concept="1E1JtA" id="5J2K8X6r2Se" role="3989C9">
-      <property role="BnDLt" value="true" />
-      <property role="TrG5h" value="build_extensions_project.build" />
-      <property role="3LESm3" value="82215b1e-2910-4fd6-b46d-34aab5bf0ac1" />
-      <node concept="55IIr" id="5J2K8X6r2Sg" role="3LF7KH">
-        <node concept="2Ry0Ak" id="5J2K8X6r2Sj" role="iGT6I">
-          <property role="2Ry0Am" value="solutions" />
-          <node concept="2Ry0Ak" id="5J2K8X6r2Sm" role="2Ry0An">
-            <property role="2Ry0Am" value="build_extensions_project.build" />
-            <node concept="2Ry0Ak" id="5J2K8X6r2Sp" role="2Ry0An">
-              <property role="2Ry0Am" value="build_extensions_project.build.msd" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="5J2K8X6r2Sy" role="3bR37C">
-        <node concept="3bR9La" id="5J2K8X6r2Sz" role="1SiIV1">
-          <ref role="3bR37D" node="2pUEfbE5lpo" resolve="build_extensions.build" />
-        </node>
-      </node>
-      <node concept="1SiIV0" id="5J2K8X6r2S$" role="3bR37C">
-        <node concept="3bR9La" id="5J2K8X6r2S_" role="1SiIV1">
-          <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
-        </node>
-      </node>
-      <node concept="1SiIV0" id="5J2K8X6r2SA" role="3bR37C">
-        <node concept="3bR9La" id="5J2K8X6r2SB" role="1SiIV1">
-          <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
-        </node>
-      </node>
-      <node concept="1BupzO" id="5J2K8X6r2SK" role="3bR31x">
-        <property role="3ZfqAx" value="models" />
-        <property role="1Hdu6h" value="true" />
-        <property role="1HemKv" value="true" />
-        <node concept="3LXTmp" id="5J2K8X6r2SL" role="1HemKq">
-          <node concept="398BVA" id="5J2K8X6r2SC" role="3LXTmr">
-            <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
-            <node concept="2Ry0Ak" id="5J2K8X6r2SD" role="iGT6I">
-              <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="5J2K8X6r2SE" role="2Ry0An">
-                <property role="2Ry0Am" value="build_extensions_project.build" />
-                <node concept="2Ry0Ak" id="5J2K8X6r2SF" role="2Ry0An">
-                  <property role="2Ry0Am" value="models" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3qWCbU" id="5J2K8X6r2SM" role="3LXTna">
-            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1E1JtA" id="7PORH1YEhoF" role="3989C9">
-      <property role="BnDLt" value="true" />
-      <property role="TrG5h" value="build_extensions.test.build" />
-      <property role="3LESm3" value="211bd156-dbfc-4fb0-a582-60c12b0873e7" />
-      <node concept="55IIr" id="7PORH1YEhoH" role="3LF7KH">
-        <node concept="2Ry0Ak" id="7PORH1YEhpt" role="iGT6I">
-          <property role="2Ry0Am" value="solutions" />
-          <node concept="2Ry0Ak" id="7PORH1YEhpJ" role="2Ry0An">
-            <property role="2Ry0Am" value="build_extensions.test.build" />
-            <node concept="2Ry0Ak" id="7PORH1YEhq1" role="2Ry0An">
-              <property role="2Ry0Am" value="build_extensions.test.build.msd" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="7PORH1YEhql" role="3bR37C">
-        <node concept="3bR9La" id="7PORH1YEhqm" role="1SiIV1">
-          <ref role="3bR37D" node="2pUEfbE5lpo" resolve="build_extensions.build" />
-        </node>
-      </node>
-      <node concept="1SiIV0" id="7PORH1YEhqn" role="3bR37C">
-        <node concept="3bR9La" id="7PORH1YEhqo" role="1SiIV1">
-          <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
-        </node>
-      </node>
-      <node concept="1BupzO" id="7PORH1YEhqt" role="3bR31x">
-        <property role="3ZfqAx" value="models" />
-        <property role="1Hdu6h" value="true" />
-        <property role="1HemKv" value="true" />
-        <node concept="3LXTmp" id="4fKrFIHHtVS" role="1HemKq">
-          <node concept="398BVA" id="4fKrFIHHtVK" role="3LXTmr">
-            <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
-            <node concept="2Ry0Ak" id="4fKrFIHHtVL" role="iGT6I">
-              <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="4fKrFIHHtVM" role="2Ry0An">
-                <property role="2Ry0Am" value="build_extensions.test.build" />
-                <node concept="2Ry0Ak" id="4fKrFIHHtVN" role="2Ry0An">
-                  <property role="2Ry0Am" value="models" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3qWCbU" id="4fKrFIHHtVT" role="3LXTna">
-            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
-          </node>
-        </node>
-      </node>
-      <node concept="1SiIV0" id="3P5efK_9gPz" role="3bR37C">
-        <node concept="3bR9La" id="3P5efK_9gP$" role="1SiIV1">
-          <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
-        </node>
-      </node>
     </node>
     <node concept="398rNT" id="3QUgeVhkrjv" role="1l3spd">
       <property role="TrG5h" value="mps.home" />
@@ -291,6 +121,163 @@
                 <property role="2Ry0Am" value="extra-mps-plugins" />
               </node>
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1E1JtA" id="7YQiS2GPKAB" role="3989C9">
+      <property role="BnDLt" value="true" />
+      <property role="TrG5h" value="build_extensions.build" />
+      <property role="3LESm3" value="6ffe5f7f-b17f-4002-8dc7-77d77a27c2f0" />
+      <node concept="398BVA" id="7YQiS2GPKBd" role="3LF7KH">
+        <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+        <node concept="2Ry0Ak" id="7YQiS2GPKCX" role="iGT6I">
+          <property role="2Ry0Am" value="solutions" />
+          <node concept="2Ry0Ak" id="7YQiS2GPKE8" role="2Ry0An">
+            <property role="2Ry0Am" value="build_extensions.build" />
+            <node concept="2Ry0Ak" id="7YQiS2GPKEt" role="2Ry0An">
+              <property role="2Ry0Am" value="build_extensions.build.msd" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GPKF2" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GPKF3" role="1SiIV1">
+          <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GPKF4" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GPKF5" role="1SiIV1">
+          <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
+        </node>
+      </node>
+      <node concept="1BupzO" id="7YQiS2GPKFe" role="3bR31x">
+        <property role="3ZfqAx" value="models" />
+        <property role="1Hdu6h" value="true" />
+        <property role="1HemKv" value="true" />
+        <node concept="3LXTmp" id="7YQiS2GPKFf" role="1HemKq">
+          <node concept="398BVA" id="7YQiS2GPKF6" role="3LXTmr">
+            <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+            <node concept="2Ry0Ak" id="7YQiS2GPKF7" role="iGT6I">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="7YQiS2GPKF8" role="2Ry0An">
+                <property role="2Ry0Am" value="build_extensions.build" />
+                <node concept="2Ry0Ak" id="7YQiS2GPKF9" role="2Ry0An">
+                  <property role="2Ry0Am" value="models" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3qWCbU" id="7YQiS2GPKFg" role="3LXTna">
+            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1E1JtA" id="7YQiS2GRExX" role="3989C9">
+      <property role="BnDLt" value="true" />
+      <property role="TrG5h" value="build_extensions_project.build" />
+      <property role="3LESm3" value="82215b1e-2910-4fd6-b46d-34aab5bf0ac1" />
+      <node concept="398BVA" id="7YQiS2GREyQ" role="3LF7KH">
+        <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+        <node concept="2Ry0Ak" id="7YQiS2GREzc" role="iGT6I">
+          <property role="2Ry0Am" value="solutions" />
+          <node concept="2Ry0Ak" id="7YQiS2GRE$5" role="2Ry0An">
+            <property role="2Ry0Am" value="build_extensions_project.build" />
+            <node concept="2Ry0Ak" id="7YQiS2GRE$q" role="2Ry0An">
+              <property role="2Ry0Am" value="build_extensions_project.build.msd" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GRE_7" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GRE_8" role="1SiIV1">
+          <ref role="3bR37D" node="7YQiS2GPKAB" resolve="build_extensions.build" />
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GRE_9" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GRE_a" role="1SiIV1">
+          <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GRE_b" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GRE_c" role="1SiIV1">
+          <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
+        </node>
+      </node>
+      <node concept="1BupzO" id="7YQiS2GRE_l" role="3bR31x">
+        <property role="3ZfqAx" value="models" />
+        <property role="1Hdu6h" value="true" />
+        <property role="1HemKv" value="true" />
+        <node concept="3LXTmp" id="7YQiS2GRE_m" role="1HemKq">
+          <node concept="398BVA" id="7YQiS2GRE_d" role="3LXTmr">
+            <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+            <node concept="2Ry0Ak" id="7YQiS2GRE_e" role="iGT6I">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="7YQiS2GRE_f" role="2Ry0An">
+                <property role="2Ry0Am" value="build_extensions_project.build" />
+                <node concept="2Ry0Ak" id="7YQiS2GRE_g" role="2Ry0An">
+                  <property role="2Ry0Am" value="models" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3qWCbU" id="7YQiS2GRE_n" role="3LXTna">
+            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1E1JtA" id="7YQiS2GQX5u" role="3989C9">
+      <property role="BnDLt" value="true" />
+      <property role="TrG5h" value="build_extensions.test.build" />
+      <property role="3LESm3" value="211bd156-dbfc-4fb0-a582-60c12b0873e7" />
+      <node concept="398BVA" id="7YQiS2GQX6n" role="3LF7KH">
+        <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+        <node concept="2Ry0Ak" id="7YQiS2GQX7h" role="iGT6I">
+          <property role="2Ry0Am" value="solutions" />
+          <node concept="2Ry0Ak" id="7YQiS2GQX8s" role="2Ry0An">
+            <property role="2Ry0Am" value="build_extensions.test.build" />
+            <node concept="2Ry0Ak" id="7YQiS2GQX9l" role="2Ry0An">
+              <property role="2Ry0Am" value="build_extensions.test.build.msd" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GQXaj" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GQXak" role="1SiIV1">
+          <ref role="3bR37D" node="7YQiS2GPKAB" resolve="build_extensions.build" />
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GQXal" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GQXam" role="1SiIV1">
+          <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
+        </node>
+      </node>
+      <node concept="1SiIV0" id="7YQiS2GQXan" role="3bR37C">
+        <node concept="3bR9La" id="7YQiS2GQXao" role="1SiIV1">
+          <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
+        </node>
+      </node>
+      <node concept="1BupzO" id="7YQiS2GQXax" role="3bR31x">
+        <property role="3ZfqAx" value="models" />
+        <property role="1Hdu6h" value="true" />
+        <property role="1HemKv" value="true" />
+        <node concept="3LXTmp" id="7YQiS2GQXay" role="1HemKq">
+          <node concept="398BVA" id="7YQiS2GQXap" role="3LXTmr">
+            <ref role="398BVh" node="5wkx61sphl6" resolve="build-extensions.home" />
+            <node concept="2Ry0Ak" id="7YQiS2GQXaq" role="iGT6I">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="7YQiS2GQXar" role="2Ry0An">
+                <property role="2Ry0Am" value="build_extensions.test.build" />
+                <node concept="2Ry0Ak" id="7YQiS2GQXas" role="2Ry0An">
+                  <property role="2Ry0Am" value="models" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3qWCbU" id="7YQiS2GQXaz" role="3LXTna">
+            <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
           </node>
         </node>
       </node>
