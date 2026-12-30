@@ -5606,7 +5606,7 @@
                           <ref role="3cqZAo" node="5vSJaT$FK9e" resolve="it" />
                         </node>
                         <node concept="2qgKlT" id="Jpyd_U4Hcm" role="2OqNvi">
-                          <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoort" />
+                          <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                         </node>
                       </node>
                     </node>
@@ -5649,7 +5649,7 @@
                           <ref role="3cqZAo" node="5vSJaT$FK9g" resolve="it" />
                         </node>
                         <node concept="2qgKlT" id="Jpyd_U6oVy" role="2OqNvi">
-                          <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoort" />
+                          <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                         </node>
                       </node>
                       <node concept="10Nm6u" id="Jpyd_U6oVv" role="3uHU7w" />
@@ -5695,7 +5695,7 @@
                               <ref role="3cqZAo" node="5vSJaT$FK9i" resolve="it" />
                             </node>
                             <node concept="2qgKlT" id="Jpyd_U6PNw" role="2OqNvi">
-                              <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoort" />
+                              <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                             </node>
                           </node>
                         </node>
@@ -14820,7 +14820,7 @@
       </node>
     </node>
     <node concept="13i0hz" id="284lcsCPqmy" role="13h7CS">
-      <property role="TrG5h" value="alsDagsoort" />
+      <property role="TrG5h" value="alsDagsoortDefinitie" />
       <node concept="3Tm1VV" id="284lcsCPqmz" role="1B3o_S" />
       <node concept="3Tqbb2" id="284lcsCPqzs" role="3clF45">
         <ref role="ehGHo" to="m234:284lcsCmNUh" resolve="DagsoortDefinitie" />
@@ -21400,7 +21400,7 @@
                           <ref role="3cqZAo" node="5vSJaT$FKbe" resolve="regel" />
                         </node>
                         <node concept="2qgKlT" id="4j1RvvN17YA" role="2OqNvi">
-                          <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoort" />
+                          <ref role="37wK5l" node="284lcsCPqmy" resolve="alsDagsoortDefinitie" />
                         </node>
                       </node>
                       <node concept="3w_OXm" id="4j1RvvNautT" role="2OqNvi" />
