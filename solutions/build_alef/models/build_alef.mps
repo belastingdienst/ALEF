@@ -10,6 +10,7 @@
     <use id="de3cc6fa-d12e-43b7-a674-50c5e4dbb6c8" name="checkproject" version="0" />
     <use id="9a244687-dfa9-4fe1-be0a-b7a1c754e930" name="buildAlefProject" version="0" />
     <use id="d5033cee-f632-44b6-b308-89d4fbde34ff" name="jetbrains.mps.build.startup" version="0" />
+    <use id="479c7a8c-02f9-43b5-9139-d910cb22f298" name="jetbrains.mps.core.xml" version="0" />
   </languages>
   <imports>
     <import index="ffeo" ref="r:874d959d-e3b4-4d04-b931-ca849af130dd(jetbrains.mps.ide.build)" />
@@ -2258,6 +2259,15 @@
           <node concept="L2wRC" id="5bL3Bhg6se6" role="39821P">
             <ref role="L2wRA" node="5bL3Bhg6sAx" resolve="alef.template" />
           </node>
+          <node concept="L2wRC" id="4Qzgdp0bpWl" role="39821P">
+            <ref role="L2wRA" node="4Qzgdp0bpTp" resolve="Specificatie" />
+          </node>
+          <node concept="L2wRC" id="4Qzgdp0bpWm" role="39821P">
+            <ref role="L2wRA" node="4Qzgdp0bpUb" resolve="Testen" />
+          </node>
+          <node concept="L2wRC" id="4Qzgdp0bpWn" role="39821P">
+            <ref role="L2wRA" node="4Qzgdp0bpUX" resolve="Build" />
+          </node>
         </node>
       </node>
     </node>
@@ -2383,6 +2393,16 @@
             <property role="2pNUuO" value="implementation" />
             <node concept="2pMdtt" id="5bL3Bhg4Ow9" role="2pMdts">
               <property role="2pMdty" value="alef.template.project.AlefProjectTemplate" />
+            </node>
+          </node>
+        </node>
+        <node concept="2pNNFK" id="7g4E2DlNXKt" role="3o6s8t">
+          <property role="2pNNFO" value="mps.LanguageLibrary" />
+          <property role="qg3DV" value="true" />
+          <node concept="2pNUuL" id="7g4E2DlNXKu" role="2pNNFR">
+            <property role="2pNUuO" value="dir" />
+            <node concept="2pMdtt" id="7g4E2DlNXKv" role="2pMdts">
+              <property role="2pMdty" value="/lib" />
             </node>
           </node>
         </node>
@@ -8211,68 +8231,254 @@
             <ref role="3bR37D" to="ffeo:1TaHNgiIbJt" resolve="jetbrains.mps.ide.platform" />
           </node>
         </node>
-        <node concept="1SiIV0" id="_uF4rtjsbU" role="3bR37C">
-          <node concept="3bR9La" id="_uF4rtjsbV" role="1SiIV1">
-            <ref role="3bR37D" node="4wvGeDpkGS5" resolve="regelspraak" />
+        <node concept="1SiIV0" id="4Qzgdp0hZLV" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0hZLW" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
           </node>
         </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiuQ" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiuR" role="1SiIV1">
-            <ref role="3bR37D" to="1rlr:57FUaq1smkz" resolve="build_extensions.build" />
+        <node concept="1SiIV0" id="4Qzgdp0oC6J" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0oC6K" role="1SiIV1">
+            <ref role="3bR37D" node="4Qzgdp0bpTp" resolve="Specificatie" />
           </node>
         </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiuS" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiuT" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:7pdFgzxlDoA" resolve="jetbrains.mps.build" />
+        <node concept="1SiIV0" id="4Qzgdp0oC6L" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0oC6M" role="1SiIV1">
+            <ref role="3bR37D" node="4Qzgdp0bpUb" resolve="Testen" />
           </node>
         </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiuU" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiuV" role="1SiIV1">
-            <ref role="3bR37D" to="tfry:1izTxFAOHJY" resolve="projecthygiene.build" />
+        <node concept="1SiIV0" id="4Qzgdp0oC6N" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0oC6O" role="1SiIV1">
+            <ref role="3bR37D" node="4Qzgdp0bpUX" resolve="Build" />
           </node>
         </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiuW" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiuX" role="1SiIV1">
-            <ref role="3bR37D" to="kwfd:4ehlzZQ7LMl" resolve="linguistics.build" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiv0" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiv1" role="1SiIV1">
-            <ref role="3bR37D" to="4a8c:7nCo6uzk3iO" resolve="json.build" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiv2" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiv3" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="5Oj7OLCwiv4" role="3bR37C">
-          <node concept="3bR9La" id="5Oj7OLCwiv5" role="1SiIV1">
-            <ref role="3bR37D" to="l03:3rjKD6C5kmJ" resolve="translator.build" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1DVvB5CSDCB" role="3bR37C">
-          <node concept="3bR9La" id="1DVvB5CSDCC" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:3X9rC2XIG0s" resolve="jetbrains.mps.build.mps.tests" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="7iEd7_cSO5D" role="3bR37C">
-          <node concept="3bR9La" id="7iEd7_cSO5E" role="1SiIV1">
+        <node concept="1SiIV0" id="6cu$uUIZIw_" role="3bR37C">
+          <node concept="3bR9La" id="6cu$uUIZIwA" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7pdFgzxlDoP" resolve="jetbrains.mps.build.mps" />
           </node>
         </node>
-        <node concept="1SiIV0" id="7iEd7_cSO5F" role="3bR37C">
-          <node concept="3bR9La" id="7iEd7_cSO5G" role="1SiIV1">
+        <node concept="1SiIV0" id="6zj_7KTkQuk" role="3bR37C">
+          <node concept="3bR9La" id="6zj_7KTkQul" role="1SiIV1">
+            <ref role="3bR37D" node="2zob2wY3r5y" resolve="beslistabelspraak" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6zj_7KTkQum" role="3bR37C">
+          <node concept="3bR9La" id="6zj_7KTkQun" role="1SiIV1">
+            <ref role="3bR37D" node="4wvGeDpkGS5" resolve="regelspraak" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="4Qzgdp0bpTp" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="Specificatie" />
+        <property role="3LESm3" value="1b8a4320-9534-4c23-b395-6019d34a1d6d" />
+        <node concept="398BVA" id="4Qzgdp0bpTq" role="3LF7KH">
+          <ref role="398BVh" node="4wvGeDpkH53" resolve="alef" />
+          <node concept="2Ry0Ak" id="4Qzgdp0bpVJ" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="4Qzgdp0bpVK" role="2Ry0An">
+              <property role="2Ry0Am" value="alef.template" />
+              <node concept="2Ry0Ak" id="4Qzgdp0bpVL" role="2Ry0An">
+                <property role="2Ry0Am" value="example-project" />
+                <node concept="2Ry0Ak" id="4Qzgdp0bpVM" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="4Qzgdp0bpVN" role="2Ry0An">
+                    <property role="2Ry0Am" value="Specificatie" />
+                    <node concept="2Ry0Ak" id="4Qzgdp0bpVO" role="2Ry0An">
+                      <property role="2Ry0Am" value="Specificatie.msd" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="4Qzgdp0bpTw" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="4Qzgdp0bpTP" role="1HemKq">
+            <node concept="398BVA" id="4Qzgdp0bpU5" role="3LXTmr">
+              <ref role="398BVh" node="4wvGeDpkH53" resolve="alef" />
+              <node concept="2Ry0Ak" id="4Qzgdp0bpVP" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="4Qzgdp0bpVQ" role="2Ry0An">
+                  <property role="2Ry0Am" value="alef.template" />
+                  <node concept="2Ry0Ak" id="4Qzgdp0bpVR" role="2Ry0An">
+                    <property role="2Ry0Am" value="example-project" />
+                    <node concept="2Ry0Ak" id="4Qzgdp0bpVS" role="2Ry0An">
+                      <property role="2Ry0Am" value="solutions" />
+                      <node concept="2Ry0Ak" id="4Qzgdp0bpVT" role="2Ry0An">
+                        <property role="2Ry0Am" value="Specificatie" />
+                        <node concept="2Ry0Ak" id="4Qzgdp0bpVU" role="2Ry0An">
+                          <property role="2Ry0Am" value="models" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="4Qzgdp0bpU6" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="4Qzgdp0bpUb" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="Testen" />
+        <property role="3LESm3" value="c3ea0cb2-4972-495f-8d1b-56456ab239b0" />
+        <node concept="398BVA" id="4Qzgdp0bpUc" role="3LF7KH">
+          <ref role="398BVh" node="4wvGeDpkH53" resolve="alef" />
+          <node concept="2Ry0Ak" id="4Qzgdp0bpVV" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="4Qzgdp0bpVW" role="2Ry0An">
+              <property role="2Ry0Am" value="alef.template" />
+              <node concept="2Ry0Ak" id="4Qzgdp0bpVX" role="2Ry0An">
+                <property role="2Ry0Am" value="example-project" />
+                <node concept="2Ry0Ak" id="4Qzgdp0bpVY" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="4Qzgdp0bpVZ" role="2Ry0An">
+                    <property role="2Ry0Am" value="Testen" />
+                    <node concept="2Ry0Ak" id="4Qzgdp0bpW0" role="2Ry0An">
+                      <property role="2Ry0Am" value="Testen.msd" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="4Qzgdp0bpUi" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="4Qzgdp0bpUB" role="1HemKq">
+            <node concept="398BVA" id="4Qzgdp0bpUR" role="3LXTmr">
+              <ref role="398BVh" node="4wvGeDpkH53" resolve="alef" />
+              <node concept="2Ry0Ak" id="4Qzgdp0bpW1" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="4Qzgdp0bpW2" role="2Ry0An">
+                  <property role="2Ry0Am" value="alef.template" />
+                  <node concept="2Ry0Ak" id="4Qzgdp0bpW3" role="2Ry0An">
+                    <property role="2Ry0Am" value="example-project" />
+                    <node concept="2Ry0Ak" id="4Qzgdp0bpW4" role="2Ry0An">
+                      <property role="2Ry0Am" value="solutions" />
+                      <node concept="2Ry0Ak" id="4Qzgdp0bpW5" role="2Ry0An">
+                        <property role="2Ry0Am" value="Testen" />
+                        <node concept="2Ry0Ak" id="4Qzgdp0bpW6" role="2Ry0An">
+                          <property role="2Ry0Am" value="models" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="4Qzgdp0bpUS" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpW7" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpW8" role="1SiIV1">
+            <ref role="3bR37D" node="4Qzgdp0bpTp" resolve="Specificatie" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="4Qzgdp0bpUX" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="Build" />
+        <property role="3LESm3" value="7592e3e7-d1c5-4661-b463-9a0ae6f33a35" />
+        <node concept="398BVA" id="4Qzgdp0bpUY" role="3LF7KH">
+          <ref role="398BVh" node="4wvGeDpkH53" resolve="alef" />
+          <node concept="2Ry0Ak" id="4Qzgdp0bpW9" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="4Qzgdp0bpWa" role="2Ry0An">
+              <property role="2Ry0Am" value="alef.template" />
+              <node concept="2Ry0Ak" id="4Qzgdp0bpWb" role="2Ry0An">
+                <property role="2Ry0Am" value="example-project" />
+                <node concept="2Ry0Ak" id="4Qzgdp0bpWc" role="2Ry0An">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="4Qzgdp0bpWd" role="2Ry0An">
+                    <property role="2Ry0Am" value="Build" />
+                    <node concept="2Ry0Ak" id="4Qzgdp0bpWe" role="2Ry0An">
+                      <property role="2Ry0Am" value="Build.msd" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="4Qzgdp0bpV4" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="4Qzgdp0bpVp" role="1HemKq">
+            <node concept="398BVA" id="4Qzgdp0bpVD" role="3LXTmr">
+              <ref role="398BVh" node="4wvGeDpkH53" resolve="alef" />
+              <node concept="2Ry0Ak" id="4Qzgdp0bpWf" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="4Qzgdp0bpWg" role="2Ry0An">
+                  <property role="2Ry0Am" value="alef.template" />
+                  <node concept="2Ry0Ak" id="4Qzgdp0bpWh" role="2Ry0An">
+                    <property role="2Ry0Am" value="example-project" />
+                    <node concept="2Ry0Ak" id="4Qzgdp0bpWi" role="2Ry0An">
+                      <property role="2Ry0Am" value="solutions" />
+                      <node concept="2Ry0Ak" id="4Qzgdp0bpWj" role="2Ry0An">
+                        <property role="2Ry0Am" value="Build" />
+                        <node concept="2Ry0Ak" id="4Qzgdp0bpWk" role="2Ry0An">
+                          <property role="2Ry0Am" value="models" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="4Qzgdp0bpVE" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpV7" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVs" role="1SiIV1">
+            <ref role="3bR37D" to="1rlr:57FUaq1smkz" resolve="build_extensions.build" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpV9" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVu" role="1SiIV1">
+            <ref role="3bR37D" to="tfry:1izTxFAOHJY" resolve="projecthygiene.build" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpVa" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVv" role="1SiIV1">
+            <ref role="3bR37D" to="kwfd:4ehlzZQ7LMl" resolve="linguistics.build" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpVb" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVw" role="1SiIV1">
+            <ref role="3bR37D" to="4a8c:7nCo6uzk3iO" resolve="json.build" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpVc" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVx" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpVd" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVy" role="1SiIV1">
+            <ref role="3bR37D" to="l03:3rjKD6C5kmJ" resolve="translator.build" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4Qzgdp0bpVg" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpV_" role="1SiIV1">
             <ref role="3bR37D" node="5xoVUqn26Fd" resolve="build_alef" />
           </node>
         </node>
-        <node concept="1SiIV0" id="5rZWcnwgrVm" role="3bR37C">
-          <node concept="3bR9La" id="5rZWcnwgrVn" role="1SiIV1">
-            <ref role="3bR37D" node="QJxhUGsRLC" resolve="testspraak" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="LxvEVM_NRK" role="3bR37C">
-          <node concept="3bR9La" id="LxvEVM_NRL" role="1SiIV1">
+        <node concept="1SiIV0" id="4Qzgdp0bpVi" role="3bR37C">
+          <node concept="3bR9La" id="4Qzgdp0bpVB" role="1SiIV1">
             <ref role="3bR37D" to="90a9:PE3B26VOkn" resolve="de.itemis.mps.extensions.build" />
           </node>
         </node>
