@@ -59,6 +59,8 @@ junit*.properties
 /Testgevallen-in-excel/IMPORT/*.*
 # /build_build.xml: do not ignore! it is the only ANT file that should be in Git!
 /**/build/
+# The example-project Build solution is source, not generated Ant output.
+!/solutions/alef.template/example-project/solutions/Build/
 /**/*-plugin.xml
 /**/*-mpsplugin.xml
 /**/*-demo.xml
